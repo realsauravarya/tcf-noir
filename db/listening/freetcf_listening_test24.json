@@ -1,0 +1,1579 @@
+{
+  "id": "freetcf_listening_test24",
+  "section": "listening",
+  "title": "FreeTCF — Test 24",
+  "code": "OP-FREETCF-T24",
+  "sourcePdf": "",
+  "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test24&qnumber=1",
+  "questionCount": 39,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "questions": [
+    {
+      "id": "TEST24-Q1",
+      "num": 1,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez les 4 propositions. Choisissez celle qui correspond à l’image.",
+      "promptEn": "Listen to the 4 suggestions. Choose the one that matches the image.",
+      "scene": "",
+      "imageUrl": "https://r2.freetcf.com/questions/image/listening/S%C3%A9rie_166_quizId_64/Capture-decran-2023-04-26-152821.jpg.webp",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/224q1_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "A.\nJ'aimerais ouvrir ce colis.\nC'est un cadeau.\nB.\nJe n'arrive pas à écrire le courrier pour le directeur.\nC.\nJe voudrais envoyer cette lettre, s'il vous plaît.\nD.\nLe facteur est passé.\nTu vas chercher le courrier",
+      "transcriptEn": "A.\nI would like to open this package.\nIt's a gift.\nb.\nI can't write the letter for the director.\nc.\nI would like to send this letter, please.\nD.\nThe postman came by.\nYou go get the mail",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST24-Q2",
+      "num": 2,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez les 4 propositions. Choisissez celle qui correspond à l’image.",
+      "promptEn": "Listen to the 4 suggestions. Choose the one that matches the image.",
+      "scene": "",
+      "imageUrl": "https://r2.freetcf.com/questions/image/listening/S%C3%A9rie_166_quizId_64/co24q1img2.png.webp",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/224q2.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Coucou, pétatou.\nRegardez image 2.\nA.\nMadame, c'est l'île aussi.\nB.\nMadame, je peux m'asseoir c.\nMadame, où est notre billet d.\nMadame, vous voulez ma place",
+      "transcriptEn": "Hello, petatou.\nLook at image 2.\nA.\nMadam, it's the island too.\nb.\nMadam, I can sit down c.\nMadam, where is our ticket d.\nMadam, you want my place",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST24-Q3",
+      "num": 3,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "https://r2.freetcf.com/questions/image/listening/S%C3%A9rie_166_quizId_64/co24q1img3.png",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/CO24Q3-new-1.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Regardez l'image 3.\nA.\nJe vais rendre mon livre.\nAttends-moi.\nB.\nJ'ai besoin d'un nouveau pull.\nEntrons ici.\nC.\nLe restaurant est encore ouvert.\nViens avec moi.\nC.\nC'est vraiment trop lourd.\nAppelle un taxi.",
+      "transcriptEn": "Look at picture 3.\nA.\nI'm going to return my book.\nWait for me.\nb.\nI need a new sweater.\nLet's come in here.\nc.\nThe restaurant is still open.\nCome with me.\nc.\nIt's really too heavy.\nCall a taxi.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST24-Q4",
+      "num": 4,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "https://r2.freetcf.com/questions/image/listening/S%C3%A9rie_166_quizId_64/Capture-decran-2024-01-21-144932.jpg.webp",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/CO24-4_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Regardez, image 4.\nA.\nIl est interdit de courir.\nB.\nLe toboggan est fermé.\nC.\nMettez votre bonnet de bain.\nD.\nVous devez sortir de l'eau.",
+      "transcriptEn": "Look, picture 4.\nA.\nRunning is prohibited.\nb.\nThe slide is closed.\nc.\nPut on your swimming cap.\nD.\nYou have to get out of the water.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST24-Q5",
+      "num": 5,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/CO24Q5-new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Question 5.\nEst-ce que tu peux me prêter ce livre s'il te plaît?\nA.\nBien sûr, ça t'intéresse?\nB.\nOui, tu aimes cette musique?\nC.\nPas de problème.\nQui vient?\nD.\nTu vas à la bibliothèque?",
+      "transcriptEn": "Question 5.\nCan you lend me this book please?\nA.\nSure, are you interested?\nb.\nYes, do you like this music?\nc.\nNo problem.\nWho is coming?\nD.\nAre you going to the library?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST24-Q6",
+      "num": 6,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/24Q6R-2_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Tu viens au cinéma avec moi a, bonne journée, à ce soir.\nB, c'est une bonne idée.\nC, merci de ta visite.\nD, oui, ça va bien.",
+      "transcriptEn": "You come to the cinema with me, have a good day, see you tonight.\nB, that's a good idea.\nC, thank you for your visit.\nD, yes, it's going well.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST24-Q7",
+      "num": 7,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions Choisissez la bonne réponse",
+      "promptEn": "Listen to the sound extract and the 4 suggestions Choose the correct answer",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/CO24Q7-new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Question 7.\nJe vais au concert de ZAZ aux Francopholies de Montréal.\nQu'est-ce que tu penses de cet artiste?\nAh, J'aime beaucoup ces chansons.\nB.\nJe préfère les petites salles.\nC.\nJe sais jouer de la guitare.\nD.\nJe te remercie de l'invitation.",
+      "transcriptEn": "Question 7.\nI'm going to the ZAZ concert at the Francopholies in Montreal.\nWhat do you think of this artist?\nAh, I really like these songs.\nb.\nI prefer small rooms.\nc.\nI know how to play guitar.\nD.\nThank you for the invitation.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST24-Q8",
+      "num": 8,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez le document sonore et la question Choisissez la bonne réponse",
+      "promptEn": "Listen to the audio document and the question Choose the correct answer",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/CO24Q8-new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Question 8, Cédric, où a lieu la fête d'anniversaire d'Ahmed?\nA.\nChez ses parents.\nB.\nIl a 23 ans.\nC.\nIl y a 30 personnes.\nD.\nLe 12 janvier.",
+      "transcriptEn": "Question 8, Cedric, where is Ahmed's birthday party?\nA.\nAt his parents' house.\nb.\nHe is 23 years old.\nc.\nThere are 30 people.\nD.\nJanuary 12.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST24-Q9",
+      "num": 9,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez le document sonore et la question Choisissez la bonne réponse",
+      "promptEn": "Listen to the audio document and the question Choose the correct answer",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/CO24Q9-new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Question 9.\nQui s'occupe d'acheter les fleurs pour l'anniversaire de Marina?\nA.\nBien, je crois que c'est vous.\nB.\nNon, occupe-toi des invités plutôt.\nC.\nNon, pas maintenant, je n'ai pas le temps.\nT.\nTrès bien.\nÇa, c'est une très bonne idée.",
+      "transcriptEn": "Question 9.\nWho's buying the flowers for Marina's birthday?\nA.\nWell, I think it's you.\nb.\nNo, take care of the guests instead.\nc.\nNo, not now, I don't have time.\nT.\nVery good.\nThat's a very good idea.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST24-Q10",
+      "num": 10,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez le document sonore et la question Choisissez la bonne réponse",
+      "promptEn": "Listen to the audio document and the question Choose the correct answer",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/CO24Q10-new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Question 10.\nAllô bonjour, je voudrais parler à madame Fajet s'il vous plaît.\nJe suis désolée, madame Fajet est absente toute la matinée.\nAh zut, c'est embêtant.\nA.\nParlez après le bip sonore.\nB.\nPatientez un instant.\nC.\nRappelez après 14 heures.\nT.\nRevenez demain.",
+      "transcriptEn": "Question 10.\nHello hello, I would like to speak to Mrs. Fajet please.\nI'm sorry, Mrs. Fajet is away all morning.\nOh damn, that’s annoying.\nA.\nSpeak after the beep.\nb.\nWait a moment.\nc.\nCall back after 2 p.m.\nT.\nCome back tomorrow.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST24-Q11",
+      "num": 11,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/CO24Q11-new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Alors Karine, c'était bien ton voyage?\nOui, c'était génial.\nJ'ai rencontré des gens très sympas, je me suis promenée dans des paysages magnifiques, j'ai mangé des spécialités étonnantes, mais surtout j'ai réalisé un reportage photo dans un très beau marché au Pérou.\nC'était la 1re fois.\nJe suis fière d'avoir été si créative.\nEt d'ailleurs, je vais bientôt faire une exposition.\nTu viendras?\nAvec plaisir.\nQuestion 11.\nPour Karine, qu'est-ce qui a été le plus important dans son voyage?",
+      "transcriptEn": "So Karine, was your trip good?\nYes, it was great.\nI met very nice people, I walked in magnificent landscapes, I ate amazing specialties, but above all I made a photo report in a very beautiful market in Peru.\nIt was the first time.\nI'm proud to have been so creative.\nAnd besides, I'm going to have an exhibition soon.\nWill you come?\nMy pleasure.\nQuestion 11.\nFor Karine, what was the most important in her journey?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle a acheté des objets originaux.",
+          "en": "She bought original objects."
+        },
+        {
+          "key": "B",
+          "fr": "Elle a appris des recettes locales.",
+          "en": "She learned local recipes."
+        },
+        {
+          "key": "C",
+          "fr": "Elle a réalisé un projet artistique..",
+          "en": "She carried out an artistic project..."
+        },
+        {
+          "key": "D",
+          "fr": "Elle s’est fait de nouveaux amis.",
+          "en": "She made new friends."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST24-Q12",
+      "num": 12,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/CO24Q12-new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "La 1re qualité pour être un bon guide interprète, je dirais que c'est la curiosité.\nLa 2e qualité, c'est de savoir écouter son public.\nMais le plus important, c'est qu'il faut aimer les gens.\nJ'ai de très bons souvenirs de personnes, par exemple, de canadiens à l'opéra de Paris, qui sont revenus le lendemain pour me faire la surprise et m'offrir du sirop d'érable.\nJ'ai trouvé cela très gentil.\nQuestion 12.\nSelon cette intervenante, qu'est-ce qui est essentiel pour être un bon guide interprète?",
+      "transcriptEn": "The first quality to be a good guide interpreter, I would say it is curiosity.\nThe 2nd quality is knowing how to listen to your audience.\nBut the most important thing is that you have to love people.\nI have very good memories of people, for example, Canadians at the Paris opera, who came back the next day to surprise me and offer me maple syrup.\nI found that very nice.\nQuestion 12.\nAccording to this speaker, what is essential to being a good guide interpreter?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Avoir une bonne mémoire.",
+          "en": "Have a good memory."
+        },
+        {
+          "key": "B",
+          "fr": "Être ouvert aux autres.",
+          "en": "Be open to others."
+        },
+        {
+          "key": "C",
+          "fr": "Parler plusieurs langues.",
+          "en": "Speak several languages."
+        },
+        {
+          "key": "D",
+          "fr": "Posséder une bonne culture.",
+          "en": "Have a good culture."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST24-Q13",
+      "num": 13,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/224q13.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Maintenant que les examens universitaires sont finis, qu'est-ce que tu vas faire Je voudrais faire un stage de langue espagnole pendant un mois.\nBonne idée, j'en ai fait rien l'année dernière en Argentine.\nC'était super.\nJe ne veux pas aller si loin, je pense plutôt à l'Essane.\nTu devrais aller dans le sud, à Sebille.\nC'est une ville magnifique.\nPourquoi pas Mais j'ai un petit budget.\nJe dois voir si je veux trouver un logement pas trop cher.\nQuestion traîne.\nDe quoi parlent ces 2 personnes",
+      "transcriptEn": "Now that the university exams are over, what are you going to do? I would like to do a Spanish language course for a month.\nGood idea, I didn't do any of that last year in Argentina.\nIt was great.\nI don't want to go that far, I'm thinking more about Essane.\nYou should go south, to Sebille.\nIt's a magnificent city.\nWhy not But I have a small budget.\nI have to see if I want to find accommodation that is not too expensive.\nQuestion drags.\nWhat are these 2 people talking about?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De leur voyage en Angleterre.",
+          "en": "From their trip to England."
+        },
+        {
+          "key": "B",
+          "fr": "Des résultats des examens.",
+          "en": "Exam results."
+        },
+        {
+          "key": "C",
+          "fr": "Du cout de la vie en ville.",
+          "en": "On the cost of living in the city."
+        },
+        {
+          "key": "D",
+          "fr": "D’un séjour linguistique.",
+          "en": "A language stay."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST24-Q14",
+      "num": 14,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/CO24Q14-new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Tu m'achètes ces bonbons?\nCe sont mes préférés.\nNon, il y en a encore à la maison.\nAh bon?\nLesquels?\nCeux que ta grand-mère t'a donnés.\nAh oui, c'est vrai, mais ils ne sont pas aussi bons et ceux-là sont sans sucre.\nQuestion 14.\nPourquoi la mère refuse-t-elle d'acheter des bonbons?",
+      "transcriptEn": "Are you buying me these candies?\nThese are my favorites.\nNo, there are still some at home.\nAh good?\nWhich ones?\nThe ones your grandmother gave you.\nOh yes, that's true, but they're not as good and these are sugar-free.\nQuestion 14.\nWhy does mother refuse to buy candy?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Parce qu’elle interdit à sa fille d’en manger.",
+          "en": "Because she forbids her daughter from eating it."
+        },
+        {
+          "key": "B",
+          "fr": "Parce qu’elle déteste les sucreries.",
+          "en": "Because she hates sweets."
+        },
+        {
+          "key": "C",
+          "fr": "Parce que sa fille a un problème de poids.",
+          "en": "Because her daughter has a weight problem."
+        },
+        {
+          "key": "D",
+          "fr": "Parce qu’il en reste encore chez elles.",
+          "en": "Because they still have some left."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST24-Q15",
+      "num": 15,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/224q15_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Votre association génération médiateur réunit en cette fin de semaine près de 150 jeunes médiateurs à la grande arche et de la défense.\nIls sont collégiens, lycéens ou étudiants, mais qu'est-ce qu'un médiateur À quoi sert-il dans un collège lycée C'est un jeune qui a suivi une formation particulière.\nIl est ensuite au service de ses camarades dans son établissement.\nIl peut intervenir si ses camarades le misent demain ou bien il propose lui-même son aide quand il y a des copains qui sont en conflit, qui connaissent une rivalité.\nSouvent, le médiateur va pouvoir intervenir avant que le conflit ne se mette à dégénérer et à se transformer en violence.\nQuestion 15.\nQuel est le sujet de cet interview",
+      "transcriptEn": "Your Generation Mediator association brings together nearly 150 young mediators at La Grande Arche and Defense this weekend.\nThey are middle school, high school or university students, but what is a mediator? What is his use in a middle school? This is a young person who has undergone special training.\nHe then serves his comrades in his establishment.\nHe can intervene if his comrades challenge him tomorrow or he himself offers his help when there are friends who are in conflict, who are experiencing a rivalry.\nOften, the mediator will be able to intervene before the conflict begins to degenerate and turn into violence.\nQuestion 15.\nWhat is the subject of this interview?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La création d’un réseau de médiateurs.",
+          "en": "The creation of a network of mediators."
+        },
+        {
+          "key": "B",
+          "fr": "Le financement nécessaire aux médiateurs.",
+          "en": "The necessary funding for mediators."
+        },
+        {
+          "key": "C",
+          "fr": "Le partage d’expérience entre médiateurs.",
+          "en": "Sharing experience between mediators."
+        },
+        {
+          "key": "D",
+          "fr": "Le rôle des médiateurs en milieu scolaire.",
+          "en": "The role of mediators in schools."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST24-Q16",
+      "num": 16,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/24Q16R-1_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Pour ce sexuagénaire à la retraite, le bruit est aussi une source de fatigue et de tension.\nMoi le bruit m'en fait j'ai toujours dit absolument, j'arrive à un âge où on a peut-être besoin de moins de sommeil, mais il est évident qu'en bordure de boulard périphérique, je n'arrive pas à supporter ce niveau sonore qui est permanent.\nEntre autres, il faut aussi ne pas oublier que même si l'intensité routière diminue en nuit, on est réveillé par des bruits un peu exceptionnels, une moto pétard à dents qui passe ou une voiture qui passe à 200 à l'heure sur le boulevard avec, c'est ce qu'on constate régulièrement.\nQuestions saines.\nQu'est-ce qui empêche cet homme de dormir",
+      "transcriptEn": "For this retired sixty-year-old, noise is also a source of fatigue and tension.\nThe noise bothers me, I have always said absolutely, I am reaching an age where we perhaps need less sleep, but it is obvious that on the edge of the ring road, I cannot tolerate this level of noise which is constant.\nAmong other things, we must also not forget that even if the intensity of the road decreases at night, we are woken up by somewhat unusual noises, a toothy firecracker motorcycle passing by or a car going at 200 miles an hour on the boulevard with it, this is what we regularly see.\nHealthy questions.\nWhat's keeping this man from sleeping?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les conducteurs qui Klaxonnent au feu rouge.",
+          "en": "Drivers honking at red lights."
+        },
+        {
+          "key": "B",
+          "fr": "Les motards qui s’amusent sur le parking.",
+          "en": "Bikers having fun in the parking lot."
+        },
+        {
+          "key": "C",
+          "fr": "Les ouvriers qui travaillent sur l’autoroute.",
+          "en": "Workers working on the highway."
+        },
+        {
+          "key": "D",
+          "fr": "Les véhiculent qui circulent près de chez lui.",
+          "en": "The vehicles that circulate near his home."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST24-Q17",
+      "num": 17,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/24Q17R-1_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Ami au Qatar, Morte et Mibek de Tion Original, les politiciens ont publié un ouvrage actuel, Paris et Tébalantour au coeur de Napoléon.\nAu temps de nous faire découvrir les réfugiés qui ont compté au cours de tête mériale, mais aussi les pratiquants pavot, les constructions des plus emblématiques les transformations les plus remarquables vis-à-vis par Napoléon.\nCar quand il est mort à la mer, il nourrit de grands pépins comme la capitale, l'homme de triomphe, la colonne Bandourne.\nEt qui en dit-on Quel est le sujet",
+      "transcriptEn": "Friend in Qatar, Morte and Mibek of Tion Original, the politicians have published a current work, Paris and Tébalantour in the heart of Napoleon.\nAt the time of making us discover the refugees who counted during the tête meriale course, but also the poppy practitioners, the most emblematic constructions and the most remarkable transformations vis-à-vis Napoleon.\nBecause when he died at sea, he harbored great problems like the capital, the man of triumph, the Bandourne column.\nAnd who do they say? What is the subject?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La découverte des palais de l’empereur.",
+          "en": "The discovery of the emperor's palaces."
+        },
+        {
+          "key": "B",
+          "fr": "L’élargissement de Paris à ses environs.",
+          "en": "The enlargement of Paris to its surroundings."
+        },
+        {
+          "key": "C",
+          "fr": "Les lieux qui ont changé sous Napoléon.",
+          "en": "Places that changed under Napoleon."
+        },
+        {
+          "key": "D",
+          "fr": "Les traces des batailles napoléoniennes.",
+          "en": "Traces of Napoleonic battles."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST24-Q18",
+      "num": 18,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/24Q18R-1_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "À Ottawa, des premières règles de crado est la conduite tellement de plaques de canber au manque climatique.\nEnfin, a des yeux de containers qui nous a démenés dans 5 ans d'oeil du monde, afin de récolter des ponts pour lutter contre le canta.",
+      "transcriptEn": "In Ottawa, from the first rules of filth is the conduct so many canber plates to the lack of climate.\nFinally, has the eyes of containers which took us in 5 years of eye of the world, in order to collect bridges to fight against the canta.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’état de la recherche mondiale sur le cancer.",
+          "en": "The state of global cancer research."
+        },
+        {
+          "key": "B",
+          "fr": "L’élargissement des ministres européens de l’écologie.",
+          "en": "The enlargement of European ministers of ecology."
+        },
+        {
+          "key": "C",
+          "fr": "La lutte contre le réchauffement climatique en Asie.",
+          "en": "The fight against global warming in Asia."
+        },
+        {
+          "key": "D",
+          "fr": "Un reportage sur les lieux d’un tremblement de terre.",
+          "en": "A report from the scene of an earthquake."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST24-Q19",
+      "num": 19,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/24Q19R-1_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonjour à tous.\nWakid et d'informations sur la capitulation et les premiers problèmes de vacuum sur les bruits de froid.\nPour le premier week-end, les vacances scolaires, il y a beaucoup de monde, Donc faites très attention quand il n'est pas vendu.\nEt n'oubliez pas de vous arrêter toutes les 2 heures pour faire une pub.\nEt tout bien.\nQuelle information donne Jovan",
+      "transcriptEn": "Hello everyone.\nWakid and information on capitulation and the first vacuum problems on cold noises.\nFor the first weekend, the school holidays, there are a lot of people, so be very careful when it is not sold.\nAnd don't forget to stop every 2 hours to do an ad.\nAnd all good.\nWhat information does Jovan give",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les accidents sont importants.",
+          "en": "Accidents are important."
+        },
+        {
+          "key": "B",
+          "fr": "Les arrêts sont interdits.",
+          "en": "Stops are prohibited."
+        },
+        {
+          "key": "C",
+          "fr": "Les départs sont nombreux.",
+          "en": "There are many departures."
+        },
+        {
+          "key": "D",
+          "fr": "Les embouteillages sont finis.",
+          "en": "The traffic jams are over."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST24-Q20",
+      "num": 20,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/224q20_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Hélène Carrer Dancos, votre article nous informe du danger qui menace l'existence et le développement des lycées français de l'étranger.\nOui, ces lycées étaient payants et ils sont devenus gratuits en 2007.\nCette décision au départ généreuse se retourne finalement contre les lycées, car les entreprises qui payaient ne le font plus.\nC'est l'État seul qui soutient les lycées.\nDonc quand cela deviendra trop lourd pour l'État, ils risquent de vouloir enfermer certains.\nQuestion 20.\nPour Hélène Carrer.\nProblèmes des lycées, vous les prenez.",
+      "transcriptEn": "Hélène Carrer Dancos, your article informs us of the danger which threatens the existence and development of French high schools abroad.\nYes, these high schools were fee-paying and they became free in 2007.\nThis initially generous decision ultimately turned against the high schools, because the companies that paid no longer do so.\nIt is the State alone which supports high schools.\nSo when it becomes too burdensome for the state, they may want to lock some people up.\nQuestion 20.\nFor Hélène Carrer.\nHigh school problems, you take them.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Le nombre d’élèves est en baisse.",
+          "en": "The number of students is decreasing."
+        },
+        {
+          "key": "B",
+          "fr": "Les frais de scolarité sont élevés.",
+          "en": "Tuition fees are high."
+        },
+        {
+          "key": "C",
+          "fr": "Leurs programmes sont inadaptés.",
+          "en": "Their programs are inadequate."
+        },
+        {
+          "key": "D",
+          "fr": "Leurs financements sont fragilisés.",
+          "en": "Their funding is weakened."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST24-Q21",
+      "num": 21,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/224q21_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Régis Soliverrez, bonjour.\nBonjour, Philippe.\nRégis, vous lancez une aventure, enfin, lycéens, dans une aventure assez incroyable qui est de participer à la réalisation d'un film, un film avec un réalisateur professionnel, avec des professionnels du cinéma.\nIl s'appelle François Chailloux.\nOui, à l'occasion du festival de de Luchon.\nOui, j'ai rencontré François, je lui dit que je voulais faire un film.\nQuel est le projet de Régis Oliverès et de ses élèves",
+      "transcriptEn": "Régis Soliverrez, hello.\nHello, Philippe.\nRégis, you are launching an adventure, finally, high school students, in a quite incredible adventure which is to participate in the making of a film, a film with a professional director, with cinema professionals.\nHis name is François Chailloux.\nYes, on the occasion of the Luchon festival.\nYes, I met François, I told him that I wanted to make a film.\nWhat is the project of Régis Oliverès and his students?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Interviewer un réalisateur.",
+          "en": "Interview a director."
+        },
+        {
+          "key": "B",
+          "fr": "Participer à un festival.",
+          "en": "Attend a festival."
+        },
+        {
+          "key": "C",
+          "fr": "Tourner un film.",
+          "en": "Shoot a film."
+        },
+        {
+          "key": "D",
+          "fr": "Visiter des studios de cinéma.",
+          "en": "Visit movie studios."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST24-Q22",
+      "num": 22,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/224q22.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Monsieur Morales, vous êtes donc secrétaire de la fédération syndicale des travailleurs de l'alimentation de l'agro-industrie et industries similaires.\nComment jugez-vous les rapports entre votre organisation syndicale et les patrons\nDans le cadre des discussions avec les partenaires sociaux, l'organisation patronale nous a récemment proposé, à titre expérimental, un système de résolution alternative des conflits.\nCe système prévoit la formation par le patronat de médiateurs soi-disant indépendants et permettrait, je cite leurs représentantes, d'intervenir en amont des conflits sociaux pour éviter le recours lent et coûteux aux inspections du travail et aux tribunaux.\nQuelle belle initiative.\nMais une question me taraude, comment peut-on prétendre être à la fois juge et parti\nQuestion 22.\nComment cet individu reçoit-il la proposition patronale",
+      "transcriptEn": "Mr. Morales, you are therefore secretary of the union federation of food workers in agro-industry and similar industries.\nHow do you judge the relationship between your union organization and the bosses?\nAs part of discussions with the social partners, the employers' organization recently offered us, on an experimental basis, an alternative conflict resolution system.\nThis system provides for the training by employers of so-called independent mediators and would allow, I quote their representatives, to intervene upstream of social conflicts to avoid the slow and costly recourse to labor inspections and the courts.\nWhat a great initiative.\nBut a question torments me, how can one claim to be both judge and party?\nQuestion 22.\nHow does this individual receive the employer's proposal?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il est ironique.",
+          "en": "It's ironic."
+        },
+        {
+          "key": "B",
+          "fr": "Il est favorable.",
+          "en": "He is supportive."
+        },
+        {
+          "key": "C",
+          "fr": "Il est plein d’espoir.",
+          "en": "He is full of hope."
+        },
+        {
+          "key": "D",
+          "fr": "Il est méprisant.",
+          "en": "He is contemptuous."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST24-Q23",
+      "num": 23,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/224q23.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonjour monsieur.\nMadame Lefebvre, de la direction des ressources humaines de la société Agipro.\nJe vous appelle au sujet de votre candidature pour le poste de graphiste.\nVotre CV a été présélectionné par la directrice des ressources humaines.\nSi ce poste vous intéresse toujours, nous allons venir vous rencontrer dans les prochains jours.\nMerci de me rappeler au 0 un 25 38 67 54.\nAu revoir.\nQuestion 23.\nPourquoi madame Lefèdre a-t-elle appelé monsieur Loupy?",
+      "transcriptEn": "Hello sir.\nMs. Lefebvre, from the human resources department of the company Agipro.\nI'm calling about your application for the graphic designer position.\nYour CV has been pre-selected by the Human Resources Director.\nIf you are still interested in this position, we will come and meet you in the coming days.\nPlease call me back at 0 a 25 38 67 54.\nGoodbye.\nQuestion 23.\nWhy did Madame Lefèdre call Monsieur Loupy?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour lui annoncer le rejet de sa proposition.",
+          "en": "To announce the rejection of his proposal."
+        },
+        {
+          "key": "B",
+          "fr": "Pour lui confirmer un rendez-vous de travail.",
+          "en": "To confirm a work appointment."
+        },
+        {
+          "key": "C",
+          "fr": "Pour lui demander des documents supplémentaires.",
+          "en": "To request additional documents."
+        },
+        {
+          "key": "D",
+          "fr": "Pour lui fixer un entretien d’embauche.",
+          "en": "To set up a job interview for him."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST24-Q24",
+      "num": 24,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/224q24.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Dis-moi Paul, c'est quoi la pêche blanche au Quevet On l'appelle blanche parce qu'on pêche l'hiver à la ligne en creusant des trous dans la glace des lacs et des bédières gelées.\nMais vous, vous devez geler et attendre le patient sans bouger.\nNon, car chaque pêcheur se produise du froid en installant une cabane en bois au-dessus des trous.\nC'est une pêche d'intérieur Ok que ça.\nEn tout cas, le poisson est bien fait.\nQuestion vingt-quatre.\nPourquoi les pêcheurs utilisent-ils une cabane",
+      "transcriptEn": "Tell me Paul, what is ice fishing in Quevet We call it white because we fish in winter by angling by digging holes in the ice of the lakes and frozen ponds.\nBut you have to freeze and wait for the patient without moving.\nNo, because every fisherman protects himself from the cold by installing a wooden cabin above the holes.\nIt's an indoor fishing Ok, that's it.\nIn any case, the fish is well done.\nQuestion twenty-four.\nWhy do fishermen use a shack",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour conserver le poisson.",
+          "en": "To preserve fish."
+        },
+        {
+          "key": "B",
+          "fr": "Pour ranger leur matériel.",
+          "en": "To store their equipment."
+        },
+        {
+          "key": "C",
+          "fr": "Pour se réchauffer.",
+          "en": "To warm up."
+        },
+        {
+          "key": "D",
+          "fr": "Pour se reposer.",
+          "en": "To rest."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST24-Q25",
+      "num": 25,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/CO24Q25-new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "La commission de Bruxelles a décidé de poursuivre la France devant la cour européenne de justice pour n'avoir pas débarrassé les eaux bretonnes des nitrates qui les polluent.\nLe montant de l'amende réclamée est déjà fixé, 28000000 d'euros.\nReste le citoyen consommateur.\nIl sera peut-être l'acteur du dénouement de ce drame arthurien.\nAcceptera-t-il encore longtemps à l'heure du consensus autour du pacte écologique, de subventionner l'agriculture industrielle une fois, de payer une 2e fois pour éliminer les pollutions qu'elle laisse dans ses sillons et de passer à la caisse une 3e fois pour acheter plus cher des produits aussi vitaux que l'eau du robinet parce qu'elle n'est pas buvable sans traitement massif.\nQuestion 25, que dénonce le journaliste?",
+      "transcriptEn": "The Brussels commission has decided to sue France before the European Court of Justice for not having rid Breton waters of the nitrates which pollute them.\nThe amount of the fine requested has already been set, 2,8000,000 euros.\nThere remains the citizen consumer.\nHe will perhaps be the actor in the outcome of this Arthurian drama.\nWill he accept for a long time in the era of consensus around the ecological pact, to subsidize industrial agriculture once, to pay a second time to eliminate the pollution it leaves in its furrows and to go to the checkout a third time to buy more expensive products as vital as tap water because it is not drinkable without massive treatment.\nQuestion 25, what is the journalist denouncing?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’impact financier de la pollution sur les citoyens.",
+          "en": "The financial impact of pollution on citizens."
+        },
+        {
+          "key": "B",
+          "fr": "L’ordonnance autoritaire de la Cour européenne.",
+          "en": "The authoritarian order of the European Court."
+        },
+        {
+          "key": "C",
+          "fr": "Le coût de l’assainissement de l’eau par les industriels.",
+          "en": "The cost of water sanitation by manufacturers."
+        },
+        {
+          "key": "D",
+          "fr": "Les retombées du pacte écologique sur la production.",
+          "en": "The impact of the ecological pact on production."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST24-Q26",
+      "num": 26,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/224q26_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Le prénom que vos parents vous ont donné vous rebute Vous pouvez en changer, mais ce n'est pas une simple formalité.\nIl faut obligatoirement faire appel à un avocat qui dépose le dossier auprès du tribunal de grande instance du lieu de naissance ou du domicile du demandeur.\nLa principale difficulté, comme le souligne maître David Bachalard, est de parvenir à convaincre les juges du bien fondé de sa requête.\nOn peut changer de prénom à condition de justifier d'un intérêt légitime.\nLa francisation par exemple.\nMais ça peut être également des personnes qui souhaitent mettre en adéquation leur prénom avec leurs convictions religieuses.\nEt puis, il y a des cas beaucoup plus atypiques.\nUne personne qui souffre de son prénom parce qu'il a un caractère quelque peu ridicule, qui rencontre des difficultés.\nPourquoi changer de prénom peut-il s'avérer difficile",
+      "transcriptEn": "The first name your parents gave you puts you off. You can change it, but it's not a simple formality.\nIt is necessary to call on a lawyer who files the file with the high court of the applicant's place of birth or domicile.\nThe main difficulty, as Maître David Bachalard points out, is to convince the judges of the merits of his request.\nYou can change your first name provided you have a legitimate interest.\nFrancization for example.\nBut it can also be people who wish to align their first name with their religious beliefs.\nAnd then, there are much more atypical cases.\nA person who suffers from his first name because he has a somewhat ridiculous character, who encounters difficulties.\nWhy changing your first name can be difficult",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il faut obtenir l’accord de la famille.",
+          "en": "Agreement must be obtained from the family."
+        },
+        {
+          "key": "B",
+          "fr": "Il faut prouver la nécessité de la démarche.",
+          "en": "It is necessary to prove the necessity of the approach."
+        },
+        {
+          "key": "C",
+          "fr": "Il y’a de nombreux documents à l’assemblée.",
+          "en": "There are many documents at the meeting."
+        },
+        {
+          "key": "D",
+          "fr": "Il y’a des frais de procédures élevés.",
+          "en": "There are high procedural costs."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST24-Q27",
+      "num": 27,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/224q27.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Mesdames, messieurs, bienvenue sur Ulbatoos Vela société Satin, au service de notre clientèle.\nNous allons découvrir ensemble Paris, au gré de la Seine.\nC'est comme un year cas pied ou un motocar.\nVoici Motomogra.\nDu 10 heures à 10 heures, nous avons longé des quais et passé de nombreux bureaux.\nNous nous arrêterons devant Notre-Dame de Paris, les musées du Lot et d'Orsay.\nEnfin, nous arriverons au Trocadet.\nPour vous remettre de toutes ces émotions, un déjeuner est prévu ici même à 12 heures 30.\nUn bus viendra vous reprendre à 13 heures 30 pour vous conduire à votre hôtel.\nPassez un très agréable moment en notre compagnie.\nQuestion vingt-sept.\nQue propose la guide autoriste",
+      "transcriptEn": "Ladies and gentlemen, welcome to Ulbatoos Vela Satin company, serving our customers.\nWe will discover Paris together, along the Seine.\nIt's like a foot case or a motorcycle.\nThis is Motomogra.\nFrom 10 a.m. to 10 a.m., we walked along the quays and passed many offices.\nWe will stop in front of Notre-Dame de Paris, the Lot and Orsay museums.\nFinally, we will arrive at Trocadet.\nTo recover from all these emotions, a lunch is planned here at 12:30 p.m.\nA bus will pick you up at 1:30 p.m. to take you to your hotel.\nHave a wonderful time with us.\nQuestion twenty-seven.\nWhat does the authoritarian guide offer?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un tour de la capitale en bus découvert.",
+          "en": "A tour of the capital in an open bus."
+        },
+        {
+          "key": "B",
+          "fr": "Un parcours à pied long des quais.",
+          "en": "A walking route along the quays."
+        },
+        {
+          "key": "C",
+          "fr": "Une visite guidée du musée du Louvre.",
+          "en": "A guided tour of the Louvre Museum."
+        },
+        {
+          "key": "D",
+          "fr": "Une croisière promenade sur la Seine.",
+          "en": "A cruise on the Seine."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST24-Q28",
+      "num": 28,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/224q28.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Je pense que le chef de département a raison.\nIl faudrait modifier la façon dont nous fonctionnons et redéfinir clairement les missions de chacun.\nOui, je suis d'accord.\nD'autant que nous avons eu des incompréhensions entre nous ces derniers temps.\nD'après moi, elles sont directement liées au fait que personne ne sait précisément où commence son rôle et surtout où il s'arrête dans le projet.\nTout à fait d'accord.\nMoi-même, je suis un peu perdu.\nSi tout le monde essaie de tout faire, on ne sera jamais d'accord au sein de ce service.\nSans compter que ça ne nous fait pas gagner de temps.\nBien.\nAlors, mettons ça à l'ordre de la réunion d'équipe de demain.\nQuestion 28.\nQuel est l'objet de la",
+      "transcriptEn": "I think the head of department is right.\nWe should change the way we operate and clearly redefine everyone's missions.\nYes, I agree.\nEspecially since we have had some misunderstandings between us lately.\nIn my opinion, they are directly linked to the fact that no one knows precisely where their role begins and especially where it stops in the project.\nTotally agree.\nI'm a little lost myself.\nIf everyone tries to do everything, we will never agree within this department.\nNot to mention that it doesn't save us any time.\nGOOD.\nSo, let's put this on the agenda for tomorrow's team meeting.\nQuestion 28.\nWhat is the purpose of the",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La répartition des taches dans le service.",
+          "en": "The distribution of tasks in the service."
+        },
+        {
+          "key": "B",
+          "fr": "Le manque d’expérience de l’équipe.",
+          "en": "The team’s lack of experience."
+        },
+        {
+          "key": "C",
+          "fr": "Le retard pris dans la réalisation d’un projet.",
+          "en": "The delay in completing a project."
+        },
+        {
+          "key": "D",
+          "fr": "Les désaccords entre employeur et employés.",
+          "en": "Disagreements between employer and employees."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST24-Q29",
+      "num": 29,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/224q29_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Nous informons nos auditeurs qu'en raison d'un arrêt de travail observé par certaines catégories de personnel, l'ensemble de nos journaux et de nos émissions de la journée sera remplacé par un programme musical continu.\n2 bulletins d'information assurés par des personnels non grévistes seront diffusés à 13 heures et à 20 heures.\nNous prions nos auditeurs de nous excuser de cette situation.\nC'était un communiqué de la direction de la station.\nQuel est le but de ce communiqué",
+      "transcriptEn": "We inform our listeners that due to a work stoppage observed by certain categories of staff, all of our daily news and broadcasts will be replaced by a continuous musical program.\n2 news bulletins provided by non-striking staff will be broadcast at 1 p.m. and 8 p.m.\nWe apologize to our listeners for this situation.\nIt was a press release from the station management.\nWhat is the purpose of this press release?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Annoncer la diffusion exceptionnelle, en direct, d’un festival de musique.",
+          "en": "Announce the exceptional live broadcast of a music festival."
+        },
+        {
+          "key": "B",
+          "fr": "Dire pourquoi des journalistes et des techniciens ont cessé le travail.",
+          "en": "Say why journalists and technicians stopped working."
+        },
+        {
+          "key": "C",
+          "fr": "Expliquer pourquoi on attend de la musique au lieu des programmes habituels.",
+          "en": "Explain why we expect music instead of the usual programs."
+        },
+        {
+          "key": "D",
+          "fr": "Rappeler les changements de programme dus à la nouvelle grille horaire.",
+          "en": "Remind you of program changes due to the new timetable."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST24-Q30",
+      "num": 30,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/224q30.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Avoir un beau sourire est un atout majeur de notre bien-être et un élément important dans notre relation avec les autres.\nNous en parlons avec le docteur Franck Amoyel, bonjour.\nBonjour.\nComment d'abord définiriez-vous le sourire C'est un atout extraordinaire qui produit une grande confiance qui attire le regard des autres.\nEn plus, il participe à la relation sociale.\nVous savez, un sourire heureux nous rend heureux, un sourire triste nous rend triste.\nEt toutes ces expressions de visage finalement, pénètrent notre inconscient et c'est notre cerveau qui les décode.\nCe qu'il faut savoir aussi c'est que le sourire il est inné, il est déterminé génétiquement.\nQuestion 30.\nQuel est le rôle du sourire d'après ce docteur",
+      "transcriptEn": "Having a beautiful smile is a major asset to our well-being and an important element in our relationships with others.\nWe are talking about it with Doctor Franck Amoyel, hello.\nGood morning.\nHow would you first define the smile? It is an extraordinary asset that produces great confidence that attracts the attention of others.\nIn addition, it participates in social relations.\nYou know, a happy smile makes us happy, a sad smile makes us sad.\nAnd all these facial expressions ultimately penetrate our unconscious and it is our brain that decodes them.\nWhat you also need to know is that the smile is innate, it is genetically determined.\nQuestion 30.\nWhat is the role of the smile according to this doctor",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il aide à lutter efficacement contre la tristesse.",
+          "en": "It helps to effectively combat sadness."
+        },
+        {
+          "key": "B",
+          "fr": "Il est indispensable pour l’activité de notre cerveau.",
+          "en": "It is essential for the activity of our brain."
+        },
+        {
+          "key": "C",
+          "fr": "Il montre les progrès dans l’apprentissage des émotions.",
+          "en": "It shows progress in learning emotions."
+        },
+        {
+          "key": "D",
+          "fr": "Il permet d’entrer en relation avec les autres.",
+          "en": "It allows you to connect with others."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST24-Q31",
+      "num": 31,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/CO24Q31-new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Inutile d'aller chercher plus loin pour en entendre parler, télévision, internet, radio, magazine sont envahies de messages prenant les bienfaits du développement durable.\nDes émissions d'information aux messages publicitaires des entreprises à les écouter sont toutes devenues responsables, le développement durable est selon la définition proposée en dix-neuf-cent-quatre-vingt-sept par la commission mondiale sur l'environnement et le développement, un développement répond aux besoins des générations du présent sans compromettre la capacité des générations futures à répondre aux leurs.\nLe développement durable repose sur 3 piliers, environnemental, social et économique qui devrait être étroitement lié.\nOr, bien souvent, seule la dimension écologique est évoquée au détriment de l'aspect social et économique.\nQuestion 31, selon ce journaliste, qu'est-ce qui pose problème dans la façon dont le développement durable est présenté?",
+      "transcriptEn": "No need to look any further to hear about it, television, internet, radio and magazines are flooded with messages about the benefits of sustainable development.\nFrom news broadcasts to advertising messages from companies to listen to them have all become responsible, sustainable development is according to the definition proposed in nineteen hundred and eighty-seven by the World Commission on Environment and Development, development meets the needs of present generations without compromising the ability of future generations to meet theirs.\nSustainable development is based on 3 pillars, environmental, social and economic which should be closely linked.\nHowever, very often, only the ecological dimension is mentioned to the detriment of the social and economic aspect.\nQuestion 31, according to this journalist, what is the problem with the way sustainable development is presented?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ce sont surtout ses adversaires qui s’expriment.",
+          "en": "It is mainly his opponents who speak out."
+        },
+        {
+          "key": "B",
+          "fr": "Les médias consacrent trop de temps au sujet.",
+          "en": "The media spends too much time on the subject."
+        },
+        {
+          "key": "C",
+          "fr": "On met rarement en avant tous les domaines concernés.",
+          "en": "We rarely highlight all the areas concerned."
+        },
+        {
+          "key": "D",
+          "fr": "Sa définition exacte reste encore à établir.",
+          "en": "Its exact definition remains to be established."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST24-Q32",
+      "num": 32,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/224q32.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Et je me suis rendu compte que nous vivions dans un monde où nous ne nous autorisions pas à être nous-mêmes, à nous écouter, à nous respecter.\nEt c'est surtout ce ce cette manière dont nous sommes pris par une forme d'auto-exploitation qui emmène tant de gens jusque jusqu'à l'épuisement, jusqu'au burn-out qui m'a donné envie de dire juste sauvez votre peau, devenez narcissique.\nEt, et je crois qu'en fait être, être narcissique, c'est pouvoir s'écouter, se rencontrer, se respecter.\nEt je crois que ça, c'est vraiment aujourd'hui crucial.\nQuestion 32.\nQue déplore cet homme à propos des individus dans le monde actuel",
+      "transcriptEn": "And I realized that we lived in a world where we did not allow ourselves to be ourselves, to listen to ourselves, to respect ourselves.\nAnd it is above all this way in which we are taken by a form of self-exploitation which takes so many people to the point of exhaustion, to burn-out which made me want to say just save your skin, become a narcissist.\nAnd, and I believe that in fact to be, to be narcissistic, is to be able to listen to yourself, to meet yourself, to respect yourself.\nAnd I believe that that is really crucial today.\nQuestion 32.\nWhat does this man deplore about individuals in today's world?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’absence de formes d’altruisme.",
+          "en": "The absence of forms of altruism."
+        },
+        {
+          "key": "B",
+          "fr": "La place accordée à l’apparence.",
+          "en": "The place given to appearance."
+        },
+        {
+          "key": "C",
+          "fr": "La superficialité des relations.",
+          "en": "The superficiality of relationships."
+        },
+        {
+          "key": "D",
+          "fr": "Le manque d’estime de soi.",
+          "en": "Lack of self-esteem."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST24-Q33",
+      "num": 33,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/224q33.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Chicago, vous fondez d'abord un état moyen.\nPourquoi Vous savez, quand je suis revenu de Chicago, j'étais là pendant les quelques années à prendre les photographies des bâtiments via.\nÀ Montréal.\nOui parce que c'était une façon de marquer chaque quartier de Montréal.\nJe faisais ça avec mes photographes très bien.\nQuand nous étions dans ce ensemble, les couvent, on nous a dit, mais faut que tu étais aussi.\nLe bâtiment, c'est vétuste.\nOn va de démolir un petit plâtre comme ça partout.\nAlors finalement, en pays, il valait vraiment ça.\nSurtout que tu venais de Chicago et puis tous les villes au coeur de 3, ça n'arrive un peu partout, il y avait peut-être un bâtiment qui est resté debout, le bâtiment, le secteur meilleur, et puis tout s'est aplati sur cette référence.\nQuestion trente-trois.\nDans quel but a été fait ce reportage photo",
+      "transcriptEn": "Chicago, you first found a middle state.\nWhy You know, when I came back from Chicago, I was there for a few years taking photographs of the buildings via.\nIn Montreal.\nYes because it was a way of marking each neighborhood of Montreal.\nI did that with my photographers very well.\nWhen we were in this group, the convent, we were told, but you must be too.\nThe building is dilapidated.\nWe're going to demolish a little plaster like that everywhere.\nSo finally, in the country, he was really worth it.\nEspecially since you came from Chicago and then all the cities in the heart of 3, it happens almost everywhere, there was perhaps a building that remained standing, the building, the best sector, and then everything flattened out on this reference.\nQuestion thirty-three.\nFor what purpose was this photo report made?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour accélérer la rénovation d’anciennes constructions.",
+          "en": "To speed up the renovation of old buildings."
+        },
+        {
+          "key": "B",
+          "fr": "Pour comparer les styles des maisons nord-américaines.",
+          "en": "To compare the styles of North American houses."
+        },
+        {
+          "key": "C",
+          "fr": "Pour conserver la trace du patrimoine architectural.",
+          "en": "To preserve the trace of architectural heritage."
+        },
+        {
+          "key": "D",
+          "fr": "Pour dénoncer la dégradation des logements urbains.",
+          "en": "To denounce the deterioration of urban housing."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST24-Q34",
+      "num": 34,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/CO24Q34-new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Plus cher, plus fragile, pas meilleur en goût les produits bio?\nOui, parfois.\nMais la malbouffe abîme l'environnement et la santé.\nIl faut savoir ce que l'on veut, continuer vers le chaos ou sauver l'espoir.\nQuelle patience il faut avoir pour subir à longueur de temps les inepties de médias?\nChaque fois qu'une étude scientifique révèle que les aliments bio ne sont pas meilleurs que les aliments non bio, la presse se jette dessus.\nComme si un tabou tombait, comme si une vérité fracassante venait enfin dénoncer une intox induisant le consommateur en erreur.\nL'info se retrouve à la une des journaux.\nÇa y est, on les tient, le bio, c'est du flan.\nQuestion 34, que dénonce cette personne?",
+      "transcriptEn": "More expensive, more fragile, no better tasting organic products?\nYes, sometimes.\nBut junk food damages the environment and health.\nYou have to know what you want, continue towards chaos or save hope.\nHow much patience do you need to have to endure media nonsense all the time?\nEvery time a scientific study reveals that organic foods are no better than non-organic foods, the press pounces on it.\nAs if a taboo was falling, as if a shattering truth had finally come to denounce a falsehood misleading the consumer.\nThe news is on the front page of the newspapers.\nThat's it, we've got them, organic is rubbish.\nQuestion 34, what is this person denouncing?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La mauvaise qualité de l’alimentation.",
+          "en": "Poor food quality."
+        },
+        {
+          "key": "B",
+          "fr": "L’absence de protection du consommateur.",
+          "en": "Lack of consumer protection."
+        },
+        {
+          "key": "C",
+          "fr": "Le manque d’esprit critique des médias.",
+          "en": "The lack of critical thinking in the media."
+        },
+        {
+          "key": "D",
+          "fr": "Le peu de fiabilité des travaux scientifiques.",
+          "en": "The unreliability of scientific work."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST24-Q35",
+      "num": 35,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/CO24Q35-new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Dans les années 60, il y avait 200000 bars en France.\nAujourd'hui, ils ne sont plus que 36000.\nLe secteur de la nuit emploie 230000 personnes à Paris.\nPour Denis Taledec, directeur de la Fédération nationale des cafés culture, l'enjeu est donc de taille.\nCe bassin d'emplois est en train de disparaître en France.\nCe sont des emplois non délocalisables et destinés à un public local.\nC'est une véritable économie liée à l'hôtellerie restauration, à la filière boissons, mais aussi au secteur culturel qui produit aussi de l'emploi artistique.\nIl faut allier enjeux économiques, régulation de l'espace public, mais aussi ce qu'on pourrait appeler un droit à la fête.\nQuestion 35, que dénonce Denis Talbec?",
+      "transcriptEn": "In the 1960s, there were 200,000 bars in France.\nToday, there are only 36,000 left.\nThe nightlife sector employs 230,000 people in Paris.\nFor Denis Taledec, director of the National Federation of Cafés Culture, the stakes are therefore high.\nThis employment pool is disappearing in France.\nThese are jobs that cannot be relocated and are intended for a local audience.\nIt is a real economy linked to the hotel and restaurant industry, the drinks sector, but also to the cultural sector which also produces artistic employment.\nWe must combine economic issues, regulation of public space, but also what we could call a right to party.\nQuestion 35, what is Denis Talbec denouncing?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La difficulté d’ouvrir des lieux de fêtes dans l’espace urbain.",
+          "en": "The difficulty of opening party venues in urban space."
+        },
+        {
+          "key": "B",
+          "fr": "La perte d’emplois liée à la disparition des cafés.",
+          "en": "The loss of jobs linked to the disappearance of cafes."
+        },
+        {
+          "key": "C",
+          "fr": "Les politiques publiques dans le secteur culturel.",
+          "en": "Public policies in the cultural sector."
+        },
+        {
+          "key": "D",
+          "fr": "Les réglementations économiques de l’hôtellerie-restauration.",
+          "en": "Economic regulations in the hotel and catering industry."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST24-Q36",
+      "num": 36,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/224q36.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Recruter grâce aux réseaux sociaux, ce n'est plus une tendance émergente, mais bien un mouvement de fond selon l'Insee et ça annonce Philippe de nouvelles façons d'embaucher.\nOui en 4 ans, la part des entreprises qui utilisent les médias sociaux a plus que doublé.\nLes entreprises sont donc de plus en plus présentes sur la toile et celles qui qui sont et bien elles s'en servent de plus en plus pour recruter.\nLe cas de 44 pour 100 d'entre elles.\nQuestion 36.\nDans quel but les entreprises utilisent-elles les nouveaux médias",
+      "transcriptEn": "Recruiting using social networks is no longer an emerging trend, but rather a fundamental movement according to INSEE and this heralds new ways for Philippe to hire.\nYes, in 4 years, the share of companies using social media has more than doubled.\nCompanies are therefore more and more present on the web and those that are, they are using it more and more to recruit.\nThe case of 44 per 100 of them.\nQuestion 36.\nFor what purpose do companies use new media?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour faire connaître leurs services.",
+          "en": "To promote their services."
+        },
+        {
+          "key": "B",
+          "fr": "Pour rechercher des collaborateurs.",
+          "en": "To find collaborators."
+        },
+        {
+          "key": "C",
+          "fr": "Pour s’informer sur la concurrence.",
+          "en": "To find out about the competition."
+        },
+        {
+          "key": "D",
+          "fr": "Pour vendre leurs produits en ligne.",
+          "en": "To sell their products online."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST24-Q37",
+      "num": 37,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/24Q37FR_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Qu'est-ce que vous avez en couverture ce mois-ci Ce mois-ci, on se questionne sur la présence de pétrole dans le golfe Saint-Laurent, dans le sous-sol du golfe Saint-Laurent.\nIl y beaucoup de controverses au sujet de son exploitation, son extraction, sur les dommages potentiels que ça pourrait causer au golfe, est un écosystème assez précieux et assez unique aussi au monde.\nMais il y a aussi cette richesse qu'on ne soupçonnait pas il y a une vingtaine, trentaine d'années, ce pétrole dans le sous-sol.\nAlors ça fait des des débats de société assez importants ici.\nQu'est-ce qui fait polémique",
+      "transcriptEn": "What do you have on your cover this month This month, we are wondering about the presence of oil in the Gulf of St. Lawrence, in the subsoil of the Gulf of St. Lawrence.\nThere is a lot of controversy about its exploitation, its extraction, about the potential damage that it could cause to the gulf, it is a fairly precious ecosystem and also quite unique in the world.\nBut there is also this wealth that we did not suspect twenty, thirty years ago, this oil in the subsoil.\nSo there are some pretty important social debates here.\nWhat is controversial",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’industrialisation galopante des rives.",
+          "en": "The galloping industrialization of the banks."
+        },
+        {
+          "key": "B",
+          "fr": "La dégradation d’un site naturel rural.",
+          "en": "The degradation of a rural natural site."
+        },
+        {
+          "key": "C",
+          "fr": "La pollution des nappes phréatiques.",
+          "en": "Pollution of groundwater."
+        },
+        {
+          "key": "D",
+          "fr": "La raréfaction des énergies fossiles.",
+          "en": "The scarcity of fossil fuels."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST24-Q38",
+      "num": 38,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/224q38_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Alors aussi bien dans le public que dans le privé, cette, ce mal-être au travail résulte selon vous d'une mutation sociale profonde et structurelle du marché du travail de notre rapport au travail\nCe que l'on constate, c'est que, pour essayer de résumer ça, le travail était issu, étymologiquement, du trivial 9, le poteau de torture.\nTu gagneras ta vie à la sueur de ton front, et caetera, c'est-à-dire la pénibilité physique.\nOr, on constate, et c'est le paradoxe, qu'en fait, le temps de travail dans la vie a plutôt diminué, et la pénibilité physique a considérablement diminué dans la plupart des métiers.\nMais ça a été compensé par, ou transformé par une charge psychique, une mobilisation psychique et une pénibilité subjective, et donc le malaise s'est placé.\nQuestion trente-huit.\nExplique l'intervenant à propos de la pénibilité au travail.",
+      "transcriptEn": "So both in the public and in the private sector, this, this unhappiness at work results, according to you, from a profound social and structural change in the labor market and our relationship to work.\nWhat we see is that, to try to summarize this, the work came, etymologically, from the trivial 9, the torture post.\nYou will earn your living by the sweat of your brow, et cetera, that is to say physical hardship.\nHowever, we see, and this is the paradox, that in fact, working time in life has rather decreased, and physical arduousness has considerably decreased in most professions.\nBut this was compensated for, or transformed by a psychic load, a psychic mobilization and a subjective difficulty, and therefore the discomfort took place.\nQuestion thirty-eight.\nExplains the speaker about arduousness at work.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La pénibilité au travail est d’ordre physique.",
+          "en": "The difficulty at work is physical."
+        },
+        {
+          "key": "B",
+          "fr": "Moins de travail physique, plus de stress explique le malaise.",
+          "en": "Less physical work, more stress explains the discomfort."
+        },
+        {
+          "key": "C",
+          "fr": "Augmentation de la pénibilité physique et psychique.",
+          "en": "Increased physical and psychological hardship."
+        },
+        {
+          "key": "D",
+          "fr": "Le malaise vient de plus de travail dans le privé.",
+          "en": "The discomfort comes from more work in the private sector."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST24-Q39",
+      "num": 39,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/224q39_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Peut-être aurais-je dû moi aussi faire l'acquisition de l'un de ses nombreux manuels du bonheur proposés par la librairie Eyrolles.\nCela m'aurait peut-être aidé à positiver, à voir les choses autrement comme le prône justement ses ouvrages.\nAinsi je ne saurais pas rentrer avec la sensation un peu déprimante, je dois le dire que pour être heureux, bien il faut faire des efforts, le bonheur n'est pas inné nous disent les spécialistes, il s'apprend et donc au rayon bonheur de la librairie, donc je ne l'invente pas, y bien une étiquette bonheur sur un rayon.\nLes manuels proposent leur aide à grands coups d'exercices, de conseils rédigés généralement à l'impératif, on lit, ne vous souciez pas du regard des autres.\nQuelle conclusion la journaliste tire-t-elle de sa visite dans cette librairie",
+      "transcriptEn": "Perhaps I too should have acquired one of his many happiness manuals offered by the Eyrolles bookstore.\nThis would perhaps have helped me to be positive, to see things differently, as his works advocate.\nSo I wouldn't know how to go home with the slightly depressing feeling, I must say that to be happy, well you have to make an effort, happiness is not innate, the specialists tell us, it is learned and therefore in the happiness section of the bookstore, so I am not inventing it, there is indeed a happiness label on a shelf.\nThe manuals offer their help with lots of exercises, advice generally written in the imperative, we read, don't worry about how others see you.\nWhat conclusion does the journalist draw from her visit to this bookstore?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Acheter des livres sur le bonheur rend heureux.",
+          "en": "Buying books about happiness makes you happy."
+        },
+        {
+          "key": "B",
+          "fr": "Chacun de nous est prédisposé au bonheur.",
+          "en": "Each of us is predisposed to happiness."
+        },
+        {
+          "key": "C",
+          "fr": "Des cours de bonheur s’imposent dès l’enfance.",
+          "en": "Happiness lessons are essential from childhood."
+        },
+        {
+          "key": "D",
+          "fr": "L’accès au bonheur nécessite du travail.",
+          "en": "Access to happiness requires work."
+        }
+      ],
+      "correct": "D"
+    }
+  ]
+}

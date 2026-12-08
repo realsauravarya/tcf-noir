@@ -1,0 +1,1579 @@
+{
+  "id": "freetcf_reading_free2",
+  "section": "reading",
+  "title": "FreeTCF — Free Test 2",
+  "code": "OP-FREETCF-R-F2",
+  "sourcePdf": "",
+  "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=free2&qnumber=1",
+  "questionCount": 39,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "questions": [
+    {
+      "id": "CE-FREE2-Q1",
+      "num": 1,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Où va Delphine ?",
+      "promptEn": "Where is Delphine going?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Delphine, je t'attends au coin de la rue, devant la pharmacie. Fais vite, le film commence dans 10 minutes !",
+      "passageEn": "Delphine, I'm waiting for you on the corner, in front of the pharmacy. Hurry, the film starts in 10 minutes!",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Chez le docteur.",
+          "en": "At the doctor's."
+        },
+        {
+          "key": "B",
+          "fr": "En ville.",
+          "en": "In town."
+        },
+        {
+          "key": "C",
+          "fr": "À la maison.",
+          "en": "At home."
+        },
+        {
+          "key": "D",
+          "fr": "Au cinéma.",
+          "en": "At the cinema."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-FREE2-Q2",
+      "num": 2,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Pourquoi le professeur laisse-t-il ce message ?",
+      "promptEn": "Why does the teacher leave this message?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Information aux élèves de 3eA\nLe cours de biologie aura exceptionnellement lieu au 4e étage en salle 406.\nL'horaire reste le même.\nVotre professeur",
+      "passageEn": "Information for 3eA students\nThe biology class will exceptionally take place on the 4th floor in room 406.\nThe schedule remains the same.\nYour teacher",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour préciser les devoirs à faire.",
+          "en": "To specify the homework to be done."
+        },
+        {
+          "key": "B",
+          "fr": "Pour indiquer un changement de salle.",
+          "en": "To indicate a change of room."
+        },
+        {
+          "key": "C",
+          "fr": "Pour donner la date de l’examen.",
+          "en": "To give the date of the exam."
+        },
+        {
+          "key": "D",
+          "fr": "Pour annuler la classe du jour.",
+          "en": "To cancel today's class."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-FREE2-Q3",
+      "num": 3,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Quand le client peut-il aller dans ce salon ?",
+      "promptEn": "When can a customer go to this salon?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Salon Tiff – Tiff\nCoiffeur visagiste\nOuvert du mardi au samedi.\nDe 10h à 13h et de 14h à 19h du mardi au vendredi.\nSans interruption le samedi.\nFermé le lundi et le jeudi matin.\nSur rendez-vous uniquement.",
+      "passageEn": "Salon Tiff – Tiff\nHair stylist\nOpen Tuesday to Saturday.\nFrom 10 a.m. to 1 p.m. and from 2 p.m. to 7 p.m. Tuesday to Friday.\nWithout interruption on Saturday.\nClosed Monday and Thursday morning.\nBy appointment only.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Le lundi à 14h.",
+          "en": "Monday at 2 p.m."
+        },
+        {
+          "key": "B",
+          "fr": "Le mercredi à 13h.",
+          "en": "Wednesday at 1 p.m."
+        },
+        {
+          "key": "C",
+          "fr": "Le vendredi à 14h.",
+          "en": "Friday at 2 p.m."
+        },
+        {
+          "key": "D",
+          "fr": "Le jeudi à 10h.",
+          "en": "Thursday at 10 a.m."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-FREE2-Q4",
+      "num": 4,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Que propose Sami ?",
+      "promptEn": "What does Sami propose?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "De : sami.bec@yahoo.fr\nÀ : <copains de fac>\nObjet : Mina\nBonjour à tous,\nMina déménage la semaine prochaine à Bruxelles. Elle prépare une fête pour son départ. Vous êtes d’accord lui offrir un petit souvenir ?\nRépondez-moi vite !\nSami",
+      "passageEn": "From: sami.bec@yahoo.fr\nTo: <college friends>\nSubject: Mina\nHello everyone,\nMina is moving to Brussels next week. She is preparing a party for his departure. Do you agree to give him a little souvenir?\nAnswer me quickly!\nSami",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’acheter un cadeau.",
+          "en": "To buy a gift."
+        },
+        {
+          "key": "B",
+          "fr": "D’aller à Bruxelles.",
+          "en": "To go to Brussels."
+        },
+        {
+          "key": "C",
+          "fr": "D’écrire à Mina.",
+          "en": "To write to Mina."
+        },
+        {
+          "key": "D",
+          "fr": "D’organiser une fête.",
+          "en": "To organize a party."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-FREE2-Q5",
+      "num": 5,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que propose ce document ?",
+      "promptEn": "What does this document offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Hôtel de la Montagne\nBienvenue à l'hôtel de la Montagne\nParking gratuit.\nAccessible aux personnes à mobilité réduite.\nLes chiens tenus en laisse sont les bienvenus.\nLes chèques Vacances sont acceptés.\nPiscine\nRestauration sur place. Voir la page : http://www.aumenudelamontagne.fr",
+      "passageEn": "Mountain Hotel\nWelcome to the Hôtel de la Montagne\nFree parking.\nAccessible to people with reduced mobility.\nDogs on a leash are welcome.\nHoliday vouchers are accepted.\nSwimming pool\nCatering on site. See the page: http://www.aumenudelamontagne.fr",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des consignes de sécurité.",
+          "en": "Safety instructions."
+        },
+        {
+          "key": "B",
+          "fr": "Des idées de vacances.",
+          "en": "Vacation ideas."
+        },
+        {
+          "key": "C",
+          "fr": "Des informations pratiques.",
+          "en": "Practical information."
+        },
+        {
+          "key": "D",
+          "fr": "Des conseils pour touristes.",
+          "en": "Advice for tourists."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-FREE2-Q6",
+      "num": 6,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que demande-t-on dans cette lettre ?",
+      "promptEn": "What is being requested in this letter?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Madame, Monsieur,\nJe vous informe que je ne souhaite plus recevoir le magazine Santé et Forme à partir du 1er septembre. Je vous remercie par avance de votre compréhension et vous prie de recevoir mes meilleures salutations.\nCaroline Durand.",
+      "passageEn": "Madam, Sir,\nI inform you that I no longer wish to receive the Santé et Forme magazine from September 1st. I thank you in advance for your understanding and ask you to receive my best regards.\nCaroline Durand.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La réception d’un produit.",
+          "en": "Receipt of a product."
+        },
+        {
+          "key": "B",
+          "fr": "L’arrêt d’un abonnement.",
+          "en": "Canceling a subscription."
+        },
+        {
+          "key": "C",
+          "fr": "Le remboursement d’un article.",
+          "en": "Reimbursement of an item."
+        },
+        {
+          "key": "D",
+          "fr": "L’envoi d’un magazine.",
+          "en": "Sending a magazine."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-FREE2-Q7",
+      "num": 7,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Laquelle de ces affirmations est correcte ?",
+      "promptEn": "Which of these statements is correct?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "BILLET à composter avant l'accès au train\nLYON PART DIEU → Paris\nTGV 6339\nDépart 01/12 à06H56 de LYON PART DIEU\nArriv. à08H56 à PARIS\nPERIODE DE POINTE TGV\nVALABLE AVEC UN COUPON FREQUENCE\nClasse 2 VOITURE 07\nPLACE ASSISE 83\n01COULOIR\nDUPLEX : EN HAUT\nDépart à de ***\nArriv. à à Classe *\nPrix par voyageur : 40.70\nPrix EUR **40.70",
+      "passageEn": "TICKET to be validated before accessing the train\nLYON PART DIEU → Paris\nTGV 6339\nDeparture 01/12 at 06:56 from LYON PART DIEU\nArrival. at 8:56 a.m. in PARIS\nTGV PEAK PERIOD\nVALID WITH A FREQUENCY COUPON\nClass 2 CAR 07\nSEATING 83\n01HALLWAY\nDUPLEX: UPPER\nDeparture at ***\nArrival. to to Class *\nPrice per traveler: 40.70\nPrice EUR **40.70",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Le voyageur se rend à Paris.",
+          "en": "The traveler goes to Paris."
+        },
+        {
+          "key": "B",
+          "fr": "Le voyageur se rend à Lyon.",
+          "en": "The traveler goes to Lyon."
+        },
+        {
+          "key": "C",
+          "fr": "Le voyageur voyage en première classe.",
+          "en": "The traveler travels first class."
+        },
+        {
+          "key": "D",
+          "fr": "Le voyage a une correspondance.",
+          "en": "The trip has a connection."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-FREE2-Q8",
+      "num": 8,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que propose cette annonce ?",
+      "promptEn": "What does this advertisement offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Profitez de 20 % de réduction pour faire une croisière en Scandinavie\nRéservez votre voyage avant le 1er janvier 2009*\n*Offre soumise à conditions pour un départ de Paris entre le 01/05/09 et le 30/08/09",
+      "passageEn": "Enjoy 20% off on a cruise in Scandinavia\nBook your trip before January 1, 2009*\n*Offer subject to conditions for departure from Paris between 05/01/09 and 08/30/09",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un tarif promotionnel pour un voyage en janvier 2009.",
+          "en": "A promotional rate for a trip in January 2009."
+        },
+        {
+          "key": "B",
+          "fr": "Une croisière à bas prix si vous réservez en 2008.",
+          "en": "A low-cost cruise if you book in 2008."
+        },
+        {
+          "key": "C",
+          "fr": "Un vol en charter de Paris pour la Scandinavie.",
+          "en": "A charter flight from Paris to Scandinavia."
+        },
+        {
+          "key": "D",
+          "fr": "Une promotion valable à l’automne 2009.",
+          "en": "A promotion valid in fall 2009."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-FREE2-Q9",
+      "num": 9,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Qu’est-ce que le message propose ?",
+      "promptEn": "What does the message offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Amusez-vous avec le football !\nTestez vos connaissances avec des jeux de lettres et différents quiz…\nCliquez vite ici !",
+      "passageEn": "Have fun with football!\nTest your knowledge with word games and different quizzes…\nQuickly click here!",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De jouer sur internet.",
+          "en": "To play on the internet."
+        },
+        {
+          "key": "B",
+          "fr": "De participer à un cours.",
+          "en": "To participate in a course."
+        },
+        {
+          "key": "C",
+          "fr": "De gagner un dictionnaire.",
+          "en": "To win a dictionary."
+        },
+        {
+          "key": "D",
+          "fr": "D’assister à un match.",
+          "en": "To attend a match."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-FREE2-Q10",
+      "num": 10,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que propose cette carte ?",
+      "promptEn": "What does this menu offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "L'auberge bleue\nCARTE\nGâteau aux pommes 4,80 €\nTarte aux pommes et fruits rouges 5,00 €\nTarte citron 4,80 €\nCrème au chocolat, glace vanille 5,00 €\nGlace ou sorbet (3 boules de parfums différents) 4,80 €",
+      "passageEn": "The Blue Inn\nMAP\nApple cake €4.80\nApple and red fruit tart €5.00\nLemon tart €4.80\nChocolate cream, vanilla ice cream €5.00\nIce cream or sorbet (3 scoops of different flavors) €4.80",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des salades.",
+          "en": "Salads."
+        },
+        {
+          "key": "B",
+          "fr": "Des desserts.",
+          "en": "Desserts."
+        },
+        {
+          "key": "C",
+          "fr": "Des plats du jour.",
+          "en": "Daily specials."
+        },
+        {
+          "key": "D",
+          "fr": "Des menus enfants.",
+          "en": "Children's menus."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-FREE2-Q11",
+      "num": 11,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quelle est la caractéristique de la Foire de Paris ?",
+      "promptEn": "What is the characteristic of the Foire de Paris?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "C'est parti pour la Foire de Paris. Durant 13 jours, jusqu'au 12 mai, on pourra se balader dans les 19 salons du Parc des expos. Les 3 400 exposants et marques sont répartis en trois univers : maison et environnement (pour refaire son intérieur du sol au plafond), cultures d'ailleurs (pour découvrir des produits exotiques et la gastronomie internationale) et bien-être et loisir (les salons forme et loisirs d'intérieur). La Foire de Paris accueille aussi S.O.A.P Projects, une exposition inédite autour du savon.\nD'après un article paru dans le journal À nous Paris, pp. 6-7, http://fr.1001mags.com, 29 avril 2013.",
+      "passageEn": "Let's go to the Paris Fair. For 13 days, until May 12, you can wander through the 19 exhibition halls of the Parc des Expos. The 3,400 exhibitors and brands are divided into three universes: home and environment (to redo your interior from floor to ceiling), cultures from elsewhere (to discover exotic products and international gastronomy) and well-being and leisure (fitness and indoor leisure fairs). The Paris Fair is also hosting S.O.A.P Projects, a unique exhibition around soap.\nAccording to an article published in the newspaper À nous Paris, pp. 6-7, http://fr.1001mags.com, April 29, 2013.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle expose des objets fabriqués en France.",
+          "en": "It exhibits objects made in France."
+        },
+        {
+          "key": "B",
+          "fr": "Elle présente une grande variété de produits.",
+          "en": "It presents a wide variety of products."
+        },
+        {
+          "key": "C",
+          "fr": "Elle rassemble un petit nombre de stands.",
+          "en": "It brings together a small number of stands."
+        },
+        {
+          "key": "D",
+          "fr": "Elle regroupe les arts du monde entier.",
+          "en": "It brings together arts from all over the world."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-FREE2-Q12",
+      "num": 12,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quel est l’objet de ce texte ?",
+      "promptEn": "What is the purpose of this text?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Monsieur,\nNous avons le plaisir de vous confirmer que vous avez été retenu pour le poste d'Ingénieur commercial au sein de notre entreprise. Comme convenu lors de notre entretien, nous vous adresserons le contrat dans 10 jours. Nous vous remercions de bien vouloir nous le retourner signé avant la fin du mois.\nTrès cordialement,\nLe service des ressources humaines",
+      "passageEn": "Sir,\nWe are pleased to confirm that you have been selected for the position of Sales Engineer within our company. As agreed during our meeting, we will send you the contract in 10 days. We thank you for returning it to us signed before the end of the month.\nVery cordially,\nThe human resources department",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Une explication des projets.",
+          "en": "An explanation of the projects."
+        },
+        {
+          "key": "B",
+          "fr": "Une demande d’informations.",
+          "en": "A request for information."
+        },
+        {
+          "key": "C",
+          "fr": "Une proposition d’embauche.",
+          "en": "A job offer."
+        },
+        {
+          "key": "D",
+          "fr": "Une annonce pour un emploi.",
+          "en": "An advertisement for a job."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-FREE2-Q13",
+      "num": 13,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Pour quelle raison ce message est-il diffusé ?",
+      "promptEn": "Why is this message being circulated?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Cher lecteur,\nVous achetez notre magazine de temps en temps ou régulièrement. Nous aimerions recueillir vos impressions de lecture.\nSi vous avez quelques secondes à nous consacrer, merci de prendre quelques instants pour remplir ce formulaire.",
+      "passageEn": "Dear reader,\nYou buy our magazine from time to time or regularly. We would like to collect your reading impressions.\nIf you have a few seconds to spare, please take a moment to fill out this form.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour mettre à jour les coordonnées des lecteurs.",
+          "en": "To update readers' contact details."
+        },
+        {
+          "key": "B",
+          "fr": "Pour demander l’avis des lecteurs du magazine.",
+          "en": "To ask the opinion of the magazine’s readers."
+        },
+        {
+          "key": "C",
+          "fr": "Pour informer du changement de format du magazine.",
+          "en": "To inform of the change in magazine format."
+        },
+        {
+          "key": "D",
+          "fr": "Pour annoncer la suppression du magazine.",
+          "en": "To announce the deletion of the magazine."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-FREE2-Q14",
+      "num": 14,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Qu’annonce ce message ?",
+      "promptEn": "What does this message announce?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Pendant toute la durée des travaux, nous vous prions de bien vouloir utiliser l'ascenseur situé dans l'aile ouest du bâtiment. Merci de votre compréhension.\nLa direction",
+      "passageEn": "During the entire duration of the work, we kindly ask you to use the elevator located in the west wing of the building. Thank you for your understanding.\nThe management",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des consignes de travail",
+          "en": "Work instructions"
+        },
+        {
+          "key": "B",
+          "fr": "Des mesures temporaires d’accès aux étages.",
+          "en": "Temporary access measures to floors."
+        },
+        {
+          "key": "C",
+          "fr": "Le début de travaux dans l’aile ouest.",
+          "en": "The start of work in the west wing."
+        },
+        {
+          "key": "D",
+          "fr": "De nouvelles mesures de sécurité.",
+          "en": "New security measures."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-FREE2-Q15",
+      "num": 15,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que dit cette annonce ?",
+      "promptEn": "What does this announcement say?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les magasins seront ouverts dimanche.\n★ ★ ★ ★ ★\nComme chaque année à la veille des Fêtes de fin d'année, les magasins ouvriront leurs portes dimanche. Seuls ceux du 2e arrondissement resteront fermés.",
+      "passageEn": "The stores will be open on Sunday.\n★ ★ ★ ★ ★\nLike every year on the eve of the end-of-year holidays, the stores will open their doors on Sunday. Only those in the 2nd arrondissement will remain closed.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les commerces à l’exception de ceux du 2e arrondissement, ouvrent généralement le dimanche.",
+          "en": "Shops, with the exception of those in the 2nd arrondissement, generally open on Sundays."
+        },
+        {
+          "key": "B",
+          "fr": "Une majorité de commerces ouvrira dimanche prochain.",
+          "en": "A majority of businesses will open next Sunday."
+        },
+        {
+          "key": "C",
+          "fr": "Exceptionnellement, tous les commerces ouvriront dimanche prochain.",
+          "en": "Exceptionally, all businesses will open next Sunday."
+        },
+        {
+          "key": "D",
+          "fr": "Les commerces ouvriront prochainement le dimanche.",
+          "en": "Shops will soon open on Sundays."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-FREE2-Q16",
+      "num": 16,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quel est le but de cet événement culturel ?",
+      "promptEn": "What is the purpose of this cultural event?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Cent ans de mode au château de la Reine\nDu 15 septembre au 15 décembre prochains, une exposition consacrée à la mode médiévale se tiendra dans notre petite cité historique : robes, armures, parures et bijoux mais aussi reconstitution de scènes de la vie quotidienne par des historiens seront au programme.\nVenez nombreux !",
+      "passageEn": "One hundred years of fashion at the Queen's Castle\nFrom September 15 to December 15, an exhibition devoted to medieval fashion will be held in our small historic city: dresses, armor, ornaments and jewelry but also reconstructions of scenes from daily life by historians will be on the program.\nCome many!",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Présenter l’univers médiéval sous un angle original.",
+          "en": "Present the medieval universe from an original angle."
+        },
+        {
+          "key": "B",
+          "fr": "Assister à un défilé de mode.",
+          "en": "Attend a fashion show."
+        },
+        {
+          "key": "C",
+          "fr": "Vendre des objets d’art médiéval.",
+          "en": "Sell medieval art objects."
+        },
+        {
+          "key": "D",
+          "fr": "Proposer une conférence – promenade.",
+          "en": "Suggest a conference – walk."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-FREE2-Q17",
+      "num": 17,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que propose le loueur ?",
+      "promptEn": "What is the landlord offering?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Loue une pièce avec cuisine équipée, douche, chauffage… Très lumineux et vue très agréable sur les toits de Paris et sur un parc. Au 7e étage sans ascenseur d'un bel immeuble ancien, très bien entretenu. Quartier très sympa de la place Gambetta. Métro Gambetta (Ligne 3) au pied de l'immeuble. 650 euros, charges comprises. Pour tout renseignement: 01 48 58 59 59.",
+      "passageEn": "Rent a room with equipped kitchen, shower, heating… Very bright and very pleasant view over the roofs of Paris and a park. On the 7th floor without elevator of a beautiful old building, very well maintained. Very nice area of ​​Place Gambetta. Gambetta metro station (Line 3) at the foot of the building. 650 euros, charges included. For any information: 01 48 58 59 59.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un appartement sur deux niveaux.",
+          "en": "An apartment on two levels."
+        },
+        {
+          "key": "B",
+          "fr": "Un appartement au rez-de-chaussée.",
+          "en": "A ground floor apartment."
+        },
+        {
+          "key": "C",
+          "fr": "Un appartement avec terrasse.",
+          "en": "An apartment with terrace."
+        },
+        {
+          "key": "D",
+          "fr": "Un appartement en étage élevé.",
+          "en": "An apartment on a high floor."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-FREE2-Q18",
+      "num": 18,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que propose cette annonce ?",
+      "promptEn": "What does this announcement offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Bienvenue sur Apprendre.TV !\nAvec nos 14 collections d’exercices, vous vous entraînez à comprendre des reportages télévisuels courts, vous vérifiez et améliorez votre grammaire, vous apprenez du vocabulaire.\nLes professeurs de français langue étrangère (FLE) pourront trouver des activités pour la classe sur Enseigner.TV, en suivant le lien, en haut à droite de chaque page.",
+      "passageEn": "Welcome to Learn.TV!\nWith our 14 collections of exercises, you practice understanding short television reports, you check and improve your grammar, you learn vocabulary.\nTeachers of French as a foreign language (FLE) will be able to find activities for the class on Enseigner.TV, by following the link at the top right of each page.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des activités pour apprendre le français en ligne.",
+          "en": "Activities to learn French online."
+        },
+        {
+          "key": "B",
+          "fr": "Des livres de grammaire à acheter sur Internet.",
+          "en": "Grammar books to buy on the Internet."
+        },
+        {
+          "key": "C",
+          "fr": "Des jeux pédagogiques pour les langues étrangères.",
+          "en": "Educational games for foreign languages."
+        },
+        {
+          "key": "D",
+          "fr": "Des cours de perfectionnement pour enseignants.",
+          "en": "Refresher courses for teachers."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-FREE2-Q19",
+      "num": 19,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que font les compagnies aériennes partenaires de TV5Monde ?",
+      "promptEn": "What do the airlines partnering with TV5Monde do?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "TV5MONDE\nDevenez partenaires de TV5MONDE\nDe nombreuses compagnies aériennes nous ont déjà fait confiance en diffusant les programmes de TV5MONDE à bord de leurs avions.\nEn choisissant dans la variété de nos émissions spécialement conçues pour satisfaire les attentes de vos passagers, vous fidélisez chaque jour des millions de voyageurs à travers le monde. Votre compagnie figure sur la page d'accueil de notre site «hôtels-avions» afin que les internautes puissent faire la réservation en ligne de leurs billets d'avion.",
+      "passageEn": "TV5MONDE\nBecome a partner of TV5MONDE\nMany airlines have already trusted us by broadcasting TV5MONDE programs on board their planes.\nBy choosing from the variety of our programs specially designed to meet the expectations of your passengers, you build the loyalty of millions of travelers around the world every day. Your company appears on the home page of our “hotels-planes” site so that Internet users can book their plane tickets online.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elles retransmettent des émissions de TV5Monde durant le vol.",
+          "en": "They broadcast TV5Monde broadcasts during the flight."
+        },
+        {
+          "key": "B",
+          "fr": "Elles transportent les gagnants d’un concours du site TV5Monde.",
+          "en": "They transport the winners of a competition from the TV5Monde site."
+        },
+        {
+          "key": "C",
+          "fr": "Elles proposent des billets d’avion sur le site de TV5Monde.",
+          "en": "They offer plane tickets on the TV5Monde website."
+        },
+        {
+          "key": "D",
+          "fr": "Elles présentent de la publicité pour TV5Monde sur leur site.",
+          "en": "They present advertising for TV5Monde on their site."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-FREE2-Q20",
+      "num": 20,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Dans cet article, quel conseil est donné aux jeunes qui veulent faire des études à Paris ?",
+      "promptEn": "In this article, what advice is given to young people who want to study in Paris?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "L'accès à l'université est libre pour tout diplômé de l'enseignement secondaire. Les candidats devront effectuer sur le site du ministère au maximum 12 vœux de licences. Pour la plupart d'entre elles, en particulier en-dehors de Paris, il n'y a aucune sélection et les candidats peuvent venir de régions différentes. En région parisienne, le nombre de candidats étant supérieur aux places offertes, vous devrez faire 6 vœux. Cette préconisation n'est pas à prendre à la légère. « Si vous ne faites pas six vœux, un algorithme fera passer votre candidature automatiquement après les autres », prévient Bernard Koehret, responsable du programme d'admission postbac. Ensuite, c'est l'administration qui affectera les candidatures par tirage au sort.\nD'après http://www.letudiant.fr",
+      "passageEn": "Access to university is free for any secondary school graduate. Candidates must complete a maximum of 12 license applications on the ministry website. For most of them, particularly outside Paris, there is no selection and candidates may come from different regions. In the Paris region, the number of candidates being greater than the places offered, you will have to make 6 wishes. This recommendation should not be taken lightly. “If you don't make six wishes, an algorithm will automatically place your application after the others,” warns Bernard Koehret, head of the postbaccalaureate admissions program. Then, it is the administration which will allocate the applications by drawing lots.\nAccording to http://www.letudiant.fr",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Bien respecter les délais d’inscription à l’université.",
+          "en": "Respect the university registration deadlines."
+        },
+        {
+          "key": "B",
+          "fr": "S’inscrire dans plus d’universités qu’il est demandé.",
+          "en": "Enroll in more universities than requested."
+        },
+        {
+          "key": "C",
+          "fr": "Respecter rigoureusement les procédures d’inscription.",
+          "en": "Strictly respect the registration procedures."
+        },
+        {
+          "key": "D",
+          "fr": "S’inscrire dans une université dans une autre région.",
+          "en": "Enroll in a university in another region."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-FREE2-Q21",
+      "num": 21,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Qu’apprend-on sur la tradition du muguet ?",
+      "promptEn": "What do we learn about the lily-of-the-valley tradition?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La tradition daterait de la Renaissance et aurait été initiée par le roi Charles IX, qui, séduit par les jolies clochettes du muguet, en aurait offert quelques brins en guise de porte-bonheur à toutes les dames de la cour, la veille de son sacre, le 1er mai. Depuis, la fleur, synonyme de renouveau, se cueille par brassées en ce jour, toujours pour porter chance à celui qui la reçoit.\nCette année, elle a aussi été choisie par la maison\nFragonard, qui lui a dédié toute une ligne éphémère d'objets, bougies et parfums, en l'associant à d'autres de félicité (trèfle à quatre feuilles, coccinelle…), que l'on appréciera tout particulièrement aujourd'hui.\nÀ nous Paris, n°605, p. 48, 29 avril 2013.",
+      "passageEn": "The tradition dates back to the Renaissance and was initiated by King Charles IX, who, seduced by the pretty bells of the lily of the valley, offered a few sprigs as a good luck charm to all the ladies of the court, the day before his coronation, on May 1st. Since then, the flower, synonymous with renewal, is picked in armfuls on this day, always to bring luck to the person who receives it.\nThis year, she was also chosen by the house\nFragonard, who dedicated an entire ephemeral line of objects, candles and perfumes to her, associating her with other joyful things (four-leaf clover, ladybug, etc.), which we will particularly appreciate today.\nÀ nous Paris, n°605, p. 48, April 29, 2013.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle a changé de signification avec le temps.",
+          "en": "It has changed its meaning over time."
+        },
+        {
+          "key": "B",
+          "fr": "Elle est plus populaire de nos jours qu’avant.",
+          "en": "It is more popular nowadays than before."
+        },
+        {
+          "key": "C",
+          "fr": "Elle a été remplacée par une autre coutume.",
+          "en": "It was replaced by another custom."
+        },
+        {
+          "key": "D",
+          "fr": "Elle trouve son origine dans l’Histoire de France.",
+          "en": "It finds its origin in the History of France."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-FREE2-Q22",
+      "num": 22,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel message principal fait passer le journaliste ?",
+      "promptEn": "What main message does the journalist convey?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les trois quarts des Français sondés pour le journal L'Expansion sont d'accord : nos grandes marques de luxe sont les meilleurs ambassadeurs de la France à l'étranger. Mais nos belles griffes sont surtout la meilleure réponse à la délocalisation massive de nos emplois industriels. Quand les marques de chaussettes ou de jouets achètent pour quelques centimes des modèles fabriqués à l'étranger, nos maisons de luxe engrangent des milliers d'euros de marge sur les bijoux, parfums et sacs produits par des artisans français et vendus aux nouveaux milliardaires du monde entier. « C'est de la délocalisation à l'envers », aime à résumer Bernard Arnault, le PDG du Groupe LVMH.\nD'après un article du site http://lexpansion.lexpress.fr, 1er décembre 2006, http://lexpansion.lexpress.fr",
+      "passageEn": "Three-quarters of French people surveyed for the newspaper L'Expansion agree: our major luxury brands are the best ambassadors of France abroad. But our beautiful brands are above all the best response to the massive relocation of our industrial jobs. When sock or toy brands buy models made abroad for a few cents, our luxury houses reap thousands of euros in margins on jewelry, perfumes and bags produced by French artisans and sold to new billionaires around the world. “It’s relocation in reverse,” Bernard Arnault, CEO of the LVMH Group, likes to summarize.\nAccording to an article on the site http://lexpansion.lexpress.fr, December 1, 2006, http://lexpansion.lexpress.fr",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Le luxe est l’industrie française la plus rentable de toutes.",
+          "en": "Luxury is the most profitable French industry of all."
+        },
+        {
+          "key": "B",
+          "fr": "Le luxe est la meilleure des industries françaises.",
+          "en": "Luxury is the best of French industries."
+        },
+        {
+          "key": "C",
+          "fr": "L’industrie du luxe fait d’abord travailler des Français.",
+          "en": "The luxury industry primarily employs French people."
+        },
+        {
+          "key": "D",
+          "fr": "Le luxe représente le vrai savoir-faire à la française.",
+          "en": "Luxury represents true French know-how."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-FREE2-Q23",
+      "num": 23,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel est l’objectif de ce message ?",
+      "promptEn": "What is the purpose of this message?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "À TOUS NOS ABONNÉS\nEn raison d'une grève touchant l'ensemble des quotidiens nationaux, vous n'avez pas reçu votre journal aujourd'hui et nous en sommes sincèrement désolés. Pour vous permettre de rester à la pointe de l'information, nous vous ouvrons gratuitement pendant cette journée du 15 avril l'accès à l'intégralité du journal en ligne.",
+      "passageEn": "TO ALL OUR SUBSCRIBERS\nDue to a strike affecting all national dailies, you did not receive your newspaper today and we are sincerely sorry. To allow you to stay at the forefront of information, we are giving you free access to the entire online newspaper during this day of April 15.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Prévenir de la suppression de l’abonnement.",
+          "en": "Notify of subscription deletion."
+        },
+        {
+          "key": "B",
+          "fr": "Expliquer l’envoi du mauvais magazine.",
+          "en": "Explain sending the wrong magazine."
+        },
+        {
+          "key": "C",
+          "fr": "Informer des problèmes de livraison.",
+          "en": "Inform of delivery problems."
+        },
+        {
+          "key": "D",
+          "fr": "S’excuser du délai tardif de la réponse.",
+          "en": "Apologies for the late response."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-FREE2-Q24",
+      "num": 24,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel aspect de la ville d’Amsterdam est mis en valeur ?",
+      "promptEn": "Which aspect of the city of Amsterdam is highlighted?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "PARTIR À LA DÉCOUVERTE… D'AMSTERDAM\nBALADE AU FIL DE L'EAU\nNombreuses sont les villes comparées à Venise à travers le monde. Mais une en particulier surnage parmi les autres : Amsterdam. Nichée sur les rives du fleuve Amstel, dont elle tire en partie son nom, celle qu'on appelle la « Venise du Nord » charme tous ses visiteurs. Ses canaux dans lesquels se mirent de beaux immeubles aux façades élancées – environ 7 000 maisons sont classées monuments historiques – et son centre-ville quasi hermétique à la circulation automobile en font un paradis pour les marcheurs et les cyclistes. Et cela tombe bien, car la ville n'est pas très étendue et se laisse parcourir facilement. Avec, d'un quartier à l'autre, des ambiances très différentes.",
+      "passageEn": "DISCOVER… AMSTERDAM\nWATER WALK\nThere are many cities compared to Venice around the world. But one in particular stands out among the others: Amsterdam. Nestled on the banks of the Amstel River, from which it partly takes its name, the so-called “Venice of the North” charms all its visitors. Its canals in which beautiful buildings with slender facades are located – around 7,000 houses are classified as historic monuments – and its city center almost sealed off from car traffic make it a paradise for walkers and cyclists. And that's a good thing, because the city is not very large and can be explored easily. With, from one district to another, very different atmospheres.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La balade piétonne.",
+          "en": "The pedestrian walk."
+        },
+        {
+          "key": "B",
+          "fr": "La petitesse des maisons.",
+          "en": "The smallness of the houses."
+        },
+        {
+          "key": "C",
+          "fr": "L’état des canaux.",
+          "en": "The status of the channels."
+        },
+        {
+          "key": "D",
+          "fr": "Les dangers de la circulation à vélo.",
+          "en": "The dangers of cycling."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-FREE2-Q25",
+      "num": 25,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Cette appréciation sur la pièce de théâtre est :",
+      "promptEn": "This assessment of the play is:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Premier Shakespeare de la saison, un « Othello » gadget\nOn commencera donc avec cet Othello que l’on se dépêchera d’oublier : le spectacle est d’une indigence rare. L’équipe semble avoir comme à plaisir multiplié des contre-pieds stériles.",
+      "passageEn": "First Shakespeare of the season, a gimmicky “Othello”\nWe will therefore begin with this Othello which we will hasten to forget: the spectacle is of rare indigence. The team seems to have happily multiplied sterile oppositions.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Franchement négative.",
+          "en": "Frankly negative."
+        },
+        {
+          "key": "B",
+          "fr": "Franchement positive.",
+          "en": "Frankly positive."
+        },
+        {
+          "key": "C",
+          "fr": "Neutre.",
+          "en": "Neutral."
+        },
+        {
+          "key": "D",
+          "fr": "Mitigée.",
+          "en": "Mixed."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-FREE2-Q26",
+      "num": 26,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Qu’est-ce qui a modifié le recrutement des pompiers ?",
+      "promptEn": "What changed firefighter recruitment?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les pompiers se font rares\nIls partagent leur vie entre leur métier, leur famille et la caserne. Gardes de week-end, astreintes de nuit, interventions, les pompiers volontaires ne comptent pas leur temps pour aider les autres. Mais l'évolution sociologique de la population rurale modifie les comportements.\nLes nouveaux habitants se portent moins souvent volontaires, et les centres de secours ont du mal à compléter leurs effectifs. Les difficultés de recrutement commencent à avoir des effets dans les plus petits des 8 000 centres établis sur l'ensemble du territoire.\nPar des dispositions fiscales – aides aux entreprises employant des volontaires, avantages sociaux –, l'État tente de freiner la crise des vocations.",
+      "passageEn": "Firefighters are scarce\nThey divide their lives between their job, their family and the barracks. Weekend shifts, night shifts, interventions, volunteer firefighters don't count their time helping others. But the sociological evolution of the rural population modifies behavior.\nNew residents volunteer less often, and rescue centers have difficulty filling their staff. Recruitment difficulties are beginning to have effects in the smallest of the 8,000 centers established throughout the country.\nThrough tax provisions – aid to companies employing volunteers, social benefits – the State is trying to curb the vocations crisis.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’intervention de l’État.",
+          "en": "State intervention."
+        },
+        {
+          "key": "B",
+          "fr": "Des contraintes plus lourdes pour les centres.",
+          "en": "Heavier constraints for the centers."
+        },
+        {
+          "key": "C",
+          "fr": "Une vie professionnelle plus prenante.",
+          "en": "A more demanding professional life."
+        },
+        {
+          "key": "D",
+          "fr": "Les changements qui touchent les compagnes.",
+          "en": "The changes affecting the companions."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-FREE2-Q27",
+      "num": 27,
+      "level": "B2",
+      "points": 21,
+      "prompt": "D’après cet article, pourquoi des actions doivent être menées ?",
+      "promptEn": "According to this article, why must actions be taken?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le beaujolais nouveau arrive ce soir à minuit. Les initiatives se multiplient et les associations de vignerons fleurissent pour redorer l’image de ce vignoble toujours en crise.\n« On se serre les coudes. Le but est d’améliorer l’image en tirant la qualité par le haut, notamment avec les crus, explique Dominique Piron, président d’Expression d’origine, nouvelle structure rassemblant quinze domaines. On ne veut pas tuer le nouveau mais montrer qu’il n’y a pas de pensée et de vin unique en Beaujolais. »\nJB. L",
+      "passageEn": "The Beaujolais Nouveau arrives this evening at midnight. Initiatives are multiplying and winegrowers' associations are flourishing to restore the image of this vineyard, which is still in crisis.\n“We stick together. The goal is to improve the image by driving quality from above, particularly with vintages, explains Dominique Piron, president of Expression d’origine, a new structure bringing together fifteen estates. We do not want to kill the new but to show that there is no single thought or wine in Beaujolais. »\nJB. L",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Parce que ce vin ne s’exporte pas assez.",
+          "en": "Because this wine is not exported enough."
+        },
+        {
+          "key": "B",
+          "fr": "Pour rassembler les différents domaines.",
+          "en": "To bring together the different areas."
+        },
+        {
+          "key": "C",
+          "fr": "Pour améliorer les conditions de production des vignobles.",
+          "en": "To improve the production conditions of the vineyards."
+        },
+        {
+          "key": "D",
+          "fr": "Pour souligner la qualité et la variété de ce vin.",
+          "en": "To highlight the quality and variety of this wine."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-FREE2-Q28",
+      "num": 28,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Que propose le magazine à ses lecteurs ?",
+      "promptEn": "What does the magazine offer its readers?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Euforma vous accompagne depuis six ans.\nSix années d'évolutions, avec une équipe de rédaction dont la volonté constante a été de mieux informer ses lecteurs sur les programmes de leur université. Des rubriques pérennes ont été créées : Osez l'Europe ! Zooms thématiques ou dossiers spéciaux. Parce que Euforma doit encore évoluer pour mieux répondre à vos attentes. Un questionnaire de satisfaction est aujourd'hui en ligne sur la page d'accueil du site Internet de l'agence. Vos réponses nous seront précieuses pour faire évoluer Euforma.",
+      "passageEn": "Euforma has been supporting you for six years.\nSix years of developments, with an editorial team whose constant desire has been to better inform its readers about the programs of their university. Permanent sections have been created: Dare to Europe! Thematic zooms or special files. Because Euforma still needs to evolve to better meet your expectations. A satisfaction questionnaire is now online on the home page of the agency's website. Your answers will be valuable to us in developing Euforma.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De fêter le sixième anniversaire de la publication.",
+          "en": "To celebrate the sixth anniversary of the publication."
+        },
+        {
+          "key": "B",
+          "fr": "De participer à la rédaction des articles.",
+          "en": "To participate in the writing of articles."
+        },
+        {
+          "key": "C",
+          "fr": "De découvrir des changements éditoriaux.",
+          "en": "To discover editorial changes."
+        },
+        {
+          "key": "D",
+          "fr": "De donner leur opinion sur leur journal.",
+          "en": "To give their opinion on their newspaper."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-FREE2-Q29",
+      "num": 29,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Que souhaitait faire le docteur Marrande ?",
+      "promptEn": "What did Dr. Marrande want to do?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le docteur Marrande, le plus illustre et le plus éminent des psychiatres, avait prié trois de ses confrères et quatre savants, s'occupant de sciences naturelles, de venir passer une heure chez lui, dans la maison de santé qu'il dirigeait, pour leur montrer un de ses malades. Aussitôt que ses amis furent réunis, il leur dit : «Je vais vous soumettre le cas le plus bizarre et le plus inquiétant que j'aie jamais rencontré…»",
+      "passageEn": "Doctor Marrande, the most illustrious and eminent of psychiatrists, had asked three of his colleagues and four scientists, dealing with natural sciences, to come and spend an hour with him, in the health center that he directed, to show them one of his patients. As soon as his friends were gathered, he said to them: “I am going to present to you the strangest and most disturbing case I have ever encountered…”",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Faire observer un de ses patients à ses pairs.",
+          "en": "Have one of their patients observed by their peers."
+        },
+        {
+          "key": "B",
+          "fr": "Recueillir l’avis de non-spécialistes.",
+          "en": "Collect the opinions of non-specialists."
+        },
+        {
+          "key": "C",
+          "fr": "Démontrer l’efficacité d’une thérapie originale.",
+          "en": "Demonstrate the effectiveness of an original therapy."
+        },
+        {
+          "key": "D",
+          "fr": "Inaugurer un nouveau type d’établissement.",
+          "en": "Inaugurate a new type of establishment."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-FREE2-Q30",
+      "num": 30,
+      "level": "C1",
+      "points": 26,
+      "prompt": "De quoi se plaint l’auteur de cet article ?",
+      "promptEn": "What does the author of this article complain about?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Sainte-Rose-du-Nord est un pays étonnant. Tout monte et descend dans ce morceau de terre. Même que le village québécois s'appelait jadis «la descente des femmes».\nIl offre des points de vue qui donnent envie de se précipiter sur des pinceaux et de mettre de la couleur partout.\nL'Auberge du Presbytère nous attendait, chambre des vicaires. La plus humble, tout en haut de l'escalier, à droite. Sébastien Granet et Hélène Lavoie, la cheffe, nous ont accueillis malgré un autobus de visiteurs qui ripaillaient.\nUn temps pour écrire, se calmer. Le soleil aplatissait le chemin du Quai à grands coups de langue ! Nous avions une petite place sur la terrasse. Un point de vue unique sur le fjord du Saguenay. Dommage ces fils et ces poteaux qui balafrent le décor. Comme des griffures sur un Picasso. Faudrait bannir les fils au pays de Sainte-Rose. Un vrai fléau !\nD'après un article de Cyberpresse, http://www.lapresse.ca",
+      "passageEn": "Sainte-Rose-du-Nord is an astonishing country. Everything goes up and down in this piece of land. Even though the Quebec village was once called “the descent of women”.\nIt offers views that make you want to grab your paintbrushes and add color everywhere.\nThe Presbytery Inn awaited us, vicars' room. The humblest one, at the top of the stairs, on the right. Sébastien Granet and Hélène Lavoie, the chef, welcomed us despite a busload of visitors laughing.\nA time to write, to calm down. The sun flattened the path to the Quai with great licks! We had a small place on the terrace. A unique view of the Saguenay Fjord. Too bad these wires and these poles which scar the decor. Like scratches on a Picasso. The sons should be banished to the land of Sainte-Rose. A real scourge!\nAccording to an article from Cyberpresse, http://www.lapresse.ca",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De bruit que font les touristes.",
+          "en": "Noise made by tourists."
+        },
+        {
+          "key": "B",
+          "fr": "Des installations électroniques.",
+          "en": "Electronic installations."
+        },
+        {
+          "key": "C",
+          "fr": "De l’isolement de ce village.",
+          "en": "From the isolation of this village."
+        },
+        {
+          "key": "D",
+          "fr": "De rien en particulier.",
+          "en": "Nothing in particular."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-FREE2-Q31",
+      "num": 31,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Qu’explique l’article sur les liens entre le prénom porté et l’individu ?",
+      "promptEn": "What does the article explain about the links between the first name one bears and the individual?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "LE SAVIEZ-VOUS ?\nOn aime plus ou moins son propre prénom. Plusieurs critères interviennent dans cette autoévaluation : une sonorité fluide ou le fait d'être court. D'après certaines études effectuées dans les années 1990, il y aurait un lien positif entre le fait d'apprécier son prénom et l'estime de soi. Des résultats plus récents indiquent d'autres bénéfices, comme la satisfaction dans la vie et une plus grande tendance au bonheur. Constituant notre première identité sociale, entendu des dizaines de fois dans une seule journée, le prénom a donc une importance considerable. Il marque la vie, et peut même influencer la vie sentimentale. Certaines sonorités du prénom peuvent influencer la perception de l'attrait physique. On trouve plus attirante une personne dont on apprécie la phonologie du prénom. Enfin, on a intérêt à porter un prénom commun plutôt qu'un prénom rare, car la familiarité est perçue positivement. Il a été ainsi découvert qu'une personne a plus de chances d'obtenir satisfaction à sa requête si son interlocuteur porte le même prénom qu'elle.",
+      "passageEn": "DID YOU KNOW?\nWe more or less like our own first name. Several criteria are involved in this self-evaluation: a fluid sound or the fact of being short. According to certain studies carried out in the 1990s, there is a positive link between liking your first name and self-esteem. More recent results indicate other benefits, such as life satisfaction and a greater tendency toward happiness. Constituting our first social identity, heard dozens of times in a single day, the first name therefore has considerable importance. It marks life, and can even influence one’s emotional life. Certain sounds of the first name can influence the perception of physical attractiveness. We find more attractive a person whose first name we like. Finally, it is better to have a common first name rather than a rare first name, because familiarity is perceived positively. It was thus discovered that a person is more likely to obtain satisfaction from their request if the person they are talking to has the same first name as them.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La familiarité peut être créée grâce au fait de porter un prénom rare.",
+          "en": "Familiarity can be created through having a rare first name."
+        },
+        {
+          "key": "B",
+          "fr": "Une autoévaluation permet d’accepter un prénom qui n’est pas aimé.",
+          "en": "A self-assessment allows you to accept a first name that you don’t like."
+        },
+        {
+          "key": "C",
+          "fr": "L’attirance pour quelqu’un est renforcée par la consonance du prénom.",
+          "en": "Attraction to someone is reinforced by the sound of the first name."
+        },
+        {
+          "key": "D",
+          "fr": "La répétition du prénom influe sur l’humeur de l’interlocuteur.",
+          "en": "The repetition of the first name influences the mood of the interlocutor."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-FREE2-Q32",
+      "num": 32,
+      "level": "C1",
+      "points": 26,
+      "prompt": "À quel genre littéraire appartient cet extrait ?",
+      "promptEn": "To which literary genre does this excerpt belong?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Je forme une entreprise qui n'eut jamais d'exemple, et dont l'exécution n'aura point d'imitateur. Je veux montrer à mes semblables un homme dans toute la vérité de la nature ; et cet homme, ce sera moi.\nMoi seul. Je sens mon cœur, et je connais les hommes. Je ne suis fait comme aucun de ceux que j'ai vus ; j'ose croire n'être fait comme aucun de ceux qui existent. Si je ne vaux pas mieux, au moins je suis autre. Si la nature a bien ou mal fait de briser le moule dans lequel elle m'a jeté, c'est ce dont on ne peut juger qu'après m'avoir lu.\nQue la trompette du jugement dernier sonne quand elle voudra, je viendrai, ce livre à la main, me présenter devant le souverain juge. Je dirai hautement : « Voilà ce que j'ai fait, ce que j'ai pensé, ce que je fus. J'ai dit le bien et le mal avec la même franchise. Je n'ai rien tu de mauvais, rien ajouté de bon ; et s'il m'est arrivé d'employer quelque ornement indifférent, ce n'a jamais été que pour remplir un vide occasionné par mon défaut de mémoire. J'ai pu supposer vrai ce que je savais avoir pu l'être, jamais ce que je savais être faux. Je me suis montré tel que je fus : méprisable et vil quand je l'ai été ; bon, généreux, sublime, quand je l'ai été ; j'ai dévoilé mon intérieur tel que tu l'as vu toi-même. Être éternel, rassemble autour de moi l'innombrable foule de mes semblables ; qu'ils écoutent mes confessions, qu'ils gémissent de mes indignités, qu'ils rougissent de mes misères. Que chacun d'eux découvre à son tour son cœur au pied de ton trône avec la même sincérité, et puis qu'un seul te dise, s'il l'ose : je fus meilleur que cet homme-là.",
+      "passageEn": "I am forming an enterprise which has never had an example, and whose execution will have no imitator. I want to show my fellow men a man in all the truth of nature; and that man will be me.\nMe alone. I feel my heart, and I know men. I am not made like any of those I have seen; I dare to believe that I am not made like any of those who exist. If I'm not better, at least I'm different. Whether nature has done well or badly to break the mold into which she has cast me, that is what one can only judge after reading me.\nLet the trumpet of the last judgment sound when it wishes, I will come, this book in my hand, to present myself before the sovereign judge. I will say loudly: “This is what I did, what I thought, what I was. I said the good and the bad with the same frankness. I have left nothing bad, added nothing good; and if I have ever used some indifferent ornament, it has only ever been to fill a void caused by my lack of memory. I was able to assume true what I knew could have been true, never what I knew to be false. I showed myself as I was: contemptible and vile when I was; good, generous, sublime, when I have been; I revealed my interior as you saw it yourself. Being eternal, gathers around me the innumerable crowd of my fellow men; let them listen to my confessions, let them groan for my indignities, let them blush for my miseries. Let each of them in turn reveal his heart at the foot of your throne with the same sincerity, and then let only one tell you, if he dares: I was better than that man.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Au journal intime.",
+          "en": "In the diary."
+        },
+        {
+          "key": "B",
+          "fr": "À la biographie.",
+          "en": "To the biography."
+        },
+        {
+          "key": "C",
+          "fr": "Au mémoire.",
+          "en": "In memory."
+        },
+        {
+          "key": "D",
+          "fr": "À l’autobiographie.",
+          "en": "To the autobiography."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-FREE2-Q33",
+      "num": 33,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Que nous apprend cet article ?",
+      "promptEn": "What does this article tell us?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les gilets jaunes de sécurité un vêtement multi-usage\nDepuis le 5 octobre, cet accessoire est obligatoire et omniprésent\nC'est jaune, c'est moche, ça ne va rien avec rien » : en faisant la publicité des fameux « gilet jaune » de sécurité, le couturier Karl Lagerfeld n'avait sans doute pas pensé que celui-ci aurait de multiples usages.\nDans bien des véhicules, il sert d'ornement pour le siège avant droit au point que certains y voient un symbole de la « beaufitude ». Sur le réseau en ligne Facebook, on ne compte pas moins de 200 groupes s'insurgeant « contre le gilet fluo sur le siège passager ».\nTous les usagers de la route, même ceux qui n'y sont pas contraints, en ont fait un accessoire de sécurité. « Je le porte toujours en scooter, ça fait un peu agent de la DDE (direction départementale de l'équipement), mais ça permet d'être vu », confie Guillaume, 35 ans, qui vit à Paris. Certains cyclistes roulant en ville l'ont adopté, alors que le gilet n'est obligatoire que la nuit hors agglomération pour cette catégorie de véhicules.\nLes militants associatifs en ont fait un accessoire qui leur permet de se faire remarquer lors des distributions de tracts aux passants ou des signatures de pétition. En forêt, les promeneurs l'enfilent au-dessus de leurs vêtements pour être vus des chasseurs, qui eux-mêmes portent des gilets voyants lorsqu'ils procèdent à une battue.",
+      "passageEn": "Yellow safety vests, a multi-use garment\nSince October 5, this accessory is obligatory and omnipresent\nIt’s yellow, it’s ugly, it doesn’t go with anything”: when advertising the famous “yellow safety vest”, the fashion designer Karl Lagerfeld probably didn’t think that it would have multiple uses.\nIn many vehicles, it serves as an ornament for the right front seat to the point that some see it as a symbol of “beaufitude”. On the online network Facebook, there are no less than 200 groups protesting “against the fluorescent vest on the passenger seat”.\nAll road users, even those who are not required to, have made it a safety accessory. “I always wear it on a scooter, it looks a bit like an agent of the DDE (departmental equipment department), but it allows you to be seen,” confides Guillaume, 35, who lives in Paris. Some cyclists riding in town have adopted it, while the vest is only obligatory at night outside built-up areas for this category of vehicles.\nCommunity activists have made it an accessory that allows them to stand out when distributing leaflets to passers-by or signing petitions. In the forest, walkers put it on over their clothing to be seen by hunters, who themselves wear flashy vests when they go on a hunt.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Le gilet jaune est un accessoire que les usagers rejettent pour son manque d’efficacité.",
+          "en": "The yellow vest is an accessory that users reject for its lack of effectiveness."
+        },
+        {
+          "key": "B",
+          "fr": "Le gilet jaune a ses détracteurs, mais est utilisé en dehors du cadre obligatoire.",
+          "en": "The yellow vest has its detractors, but is used outside the obligatory framework."
+        },
+        {
+          "key": "C",
+          "fr": "Le gilet jaune est un accessoire chic et plébiscité par tous.",
+          "en": "The yellow vest is a chic accessory popular with everyone."
+        },
+        {
+          "key": "D",
+          "fr": "Le règlement stipule que le gilet jaune doit être utilisé par les cyclistes circulant en ville et par les chaussures.",
+          "en": "The regulations stipulate that the yellow vest must be used by cyclists traveling in the city and by shoes."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-FREE2-Q34",
+      "num": 34,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quelle est la démarche adoptée par les responsables de cette exposition ?",
+      "promptEn": "What approach have the organizers of this exhibition adopted?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Chaque homme porte en lui son vécu, sa culture et, lors de ses migrations, l’entremêle à de nouvelles cultures et force est de constater que Paris est aujourd’hui une ville métisse.\nEn tant qu’auteurs, nous avons souhaité à travers l’exposition itinérante « Paris la Métisse », révéler les correspondances entre des êtres aux identités différentes et aux origines diverses. Notre reportage se veut être un témoignage humaniste d’un Paris métis à travers des photographies noir & blanc représentant des fragments de vie perçus au hasard des rues, des rencontres, des événements, des festivals, de la vie quotidienne...",
+      "passageEn": "Each man carries within him his experience, his culture and, during his migrations, interweaves it with new cultures and it is clear that Paris is today a mixed city.\nAs authors, we wanted, through the traveling exhibition “Paris la Métisse”, to reveal the correspondences between beings with different identities and diverse origins. Our report aims to be a humanist testimony of a mixed-race Paris through black & white photographs representing fragments of life perceived at random in the streets, meetings, events, festivals, daily life...",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Recueillir et diffuser les témoignages des visiteurs.",
+          "en": "Collect and disseminate visitor testimonials."
+        },
+        {
+          "key": "B",
+          "fr": "Mettre en scène des migrants dans différents lieux.",
+          "en": "Showcase migrants in different places."
+        },
+        {
+          "key": "C",
+          "fr": "Présenter une série d’entretiens filmés dans les rues.",
+          "en": "Present a series of interviews filmed in the streets."
+        },
+        {
+          "key": "D",
+          "fr": "Photographier les ressemblances entre les habitants.",
+          "en": "Photograph the similarities between the inhabitants."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-FREE2-Q35",
+      "num": 35,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quel pari professionnel a fait Vincent ?",
+      "promptEn": "What professional bet did Vincent make?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Et si le marché intérieur chinois était le dernier eldorado pour les chefs d'entreprise ?\nC'est le pari qu'a fait Vincent, un Québécois spécialisé dans la crème glacée et installé, avec femme et enfants, à Hong Kong. Les affaires marchent bien : la population raffole de ses créations sucrées ! Vincent innove sans cesse. Petit secret du reportage : après quelques essais avec le raisin, Vincent travaille en ce moment sur un nouveau parfum : la glace au foie gras ! Sa société conquiert chaque année de nouvelles parts de marché. Vincent multiplie ses points de vente.",
+      "passageEn": "What if the Chinese domestic market was the last Eldorado for business leaders?\nThis is the bet made by Vincent, a Quebecer specializing in ice cream and living, with his wife and children, in Hong Kong. Business is going well: the population loves their sweet creations! Vincent is constantly innovating. Little secret from the report: after a few tests with grapes, Vincent is currently working on a new flavor: foie gras ice cream! His company conquers new market shares every year. Vincent is increasing his points of sale.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Redéfinir sa stratégie commerciale.",
+          "en": "Redefine your commercial strategy."
+        },
+        {
+          "key": "B",
+          "fr": "Diversifier ses services à la clientèle.",
+          "en": "Diversify its customer services."
+        },
+        {
+          "key": "C",
+          "fr": "Implanter son entreprise à l’étranger.",
+          "en": "Establish your business abroad."
+        },
+        {
+          "key": "D",
+          "fr": "Vendre ses produits à perte, au début.",
+          "en": "Sell your products at a loss at first."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-FREE2-Q36",
+      "num": 36,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Que présente le rapport sur l’avenir des retraites ?",
+      "promptEn": "What does the report on the future of pensions present?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Une large majorité de Français est favorable à la modification du calcul de la retraite des fonctionnaires dans le cadre de la réforme en préparation, selon un sondage publié vendredi.\nTrois Français sur quatre (75 %) sont favorables à ce que les pensions des fonctionnaires soient calculées sur les salaires des dix dernières années et non plus des six derniers mois comme aujourd'hui, contre 25 dans le privé. Cette option ferait partie des pistes du rapport sur l'avenir des retraites qui doit être officiellement remis la semaine prochaine et sur lequel va s'appuyer le gouvernement pour sa réforme prévue d'ici la fin de l'année. Selon le sondage, 86 % des salariés du privé sont d'accord avec cette mesure contre 65 % des salariés du public. 66 % des sympathisants de gauche y sont favorables contre 82 % des sympathisants de droite.\nD'après un article paru sur le site Internet L'Expansion-L'express http://lexpansion.lexpress.fr",
+      "passageEn": "A large majority of French people are in favor of changing the calculation of civil servants' retirement as part of the reform in preparation, according to a poll published Friday.\nThree out of four French people (75%) are in favor of civil servants' pensions being calculated on the salaries of the last ten years and no longer the last six months as today, compared to 25 in the private sector. This option would be one of the avenues of the report on the future of pensions which must be officially submitted next week and on which the government will rely for its reform planned by the end of the year. According to the survey, 86% of private sector employees agree with this measure compared to 65% of public sector employees. 66% of left-wing supporters are in favor compared to 82% of right-wing supporters.\nAccording to an article published on the website L'Expansion-L'express http://lexpansion.lexpress.fr",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Une harmonisation du mode de calcul pour tous les salariés.",
+          "en": "Harmonization of the calculation method for all employees."
+        },
+        {
+          "key": "B",
+          "fr": "Une indemnisation fixe par tranche d’années travaillées.",
+          "en": "Fixed compensation per year worked."
+        },
+        {
+          "key": "C",
+          "fr": "Une revalorisation du montant des primes de retraite.",
+          "en": "An increase in the amount of retirement bonuses."
+        },
+        {
+          "key": "D",
+          "fr": "Une réduction des écarts entre les secteurs publics et privés.",
+          "en": "A reduction in the gaps between the public and private sectors."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-FREE2-Q37",
+      "num": 37,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Qu’explique le texte à propos de l’innovation sur la bouteille de champagne ?",
+      "promptEn": "What does the text explain about the innovation on the champagne bottle?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "LE CHAMPAGNE FAIT UN GESTE\nPOUR LA PLANÈTE\nLe comité interprofessionnel des vins de champagne (CIVC) a annoncé mardi le lancement d'un nouveau standard de bouteille, plus légère de 65 grammes pour réduire l'émission de carbone de la filière. Cette innovation n'est cependant pas discernable à l'œil nu. Le poids actuel de la bouteille de champagne est de 900 grammes contre 450 à 500 grammes pour les autres vins. « Le champagne nécessite une bouteille plus résistante que les autres vins du fait du dégagement de gaz qui exerce une pression de 6 kilogrammes au centimètre carré », a expliqué Daniel Lorson, porte-parole du CIVC. L'utilisation de la nouvelle bouteille, qui passe de 900 g à 835 g, doit réduire cette empreinte de 8 000 tonnes, l'équivalent de l'émission actuelle de 4 000 voitures. « Avec cette bouteille plus légère, mais tout aussi performante, nous réalisons un double avantage, écologique d'une part, mais aussi économique en raison de la baisse des frais de transport », souligne Daniel Lorson.",
+      "passageEn": "CHAMPAGNE MAKES A GESTURE\nFOR THE PLANET\nThe interprofessional champagne wine committee (CIVC) announced on Tuesday the launch of a new bottle standard, 65 grams lighter to reduce the sector's carbon emissions. This innovation, however, is not discernible to the naked eye. The current weight of the bottle of champagne is 900 grams compared to 450 to 500 grams for other wines. “Champagne requires a more resistant bottle than other wines due to the release of gas which exerts a pressure of 6 kilograms per square centimeter,” explained Daniel Lorson, spokesperson for the CIVC. The use of the new bottle, which goes from 900 g to 835 g, should reduce this footprint by 8,000 tonnes, the equivalent of the current emissions of 4,000 cars. “With this lighter, but equally efficient bottle, we achieve a double advantage, ecological on the one hand, but also economical due to the reduction in transport costs,” underlines Daniel Lorson.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Le modèle reste inchangé.",
+          "en": "The model remains unchanged."
+        },
+        {
+          "key": "B",
+          "fr": "La bouteille imite celle des vins.",
+          "en": "The bottle imitates that of the wines."
+        },
+        {
+          "key": "C",
+          "fr": "Le changement est imperceptible.",
+          "en": "The change is imperceptible."
+        },
+        {
+          "key": "D",
+          "fr": "Le matériau est plus résistant.",
+          "en": "The material is more durable."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-FREE2-Q38",
+      "num": 38,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Dans cet essai, pourquoi Baudelaire critique-t-il les peintres de son époque ?",
+      "promptEn": "In this essay, why does Baudelaire criticize the painters of his time?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Si nous jetons un coup d'œil sur nos expositions de tableaux modernes, nous sommes frappés de la tendance générale des artistes à habiller tous les sujets de costumes anciens. Presque tous se servent des modes et des meubles de la Renaissance, comme David se servait des modes et des meubles romains, ne pouvait pas faire autrement que de les habiller à l'antique, tandis que les peintres actuels, choisissant des sujets d'une nature générale applicable à toutes les époques, s'obstinent à les affubler des costumes du Moyen Age, de la Renaissance ou de l'Orient. C'est évidemment le signe d'une grande paresse; car il est beaucoup plus commode de déclarer que tout est laid dans l'habit d'une époque, que de s'appliquer à en extraire la beauté mystérieuse qui y peut être contenue, si minime ou si légère qu'elle soit. La modernité, c'est le transitoire, le fugitif, le contingent, la moitié de l'art, dont l'autre moitié est l'éternel et l'immuable. Il y a eu une modernité pour chaque peintre ancien; la plupart des beaux portraits qui nous restent des temps antérieurs sont revêtus des costumes de leur époque. Ils sont parfaitement harmonieux, parce que le costume, la coiffure et même le geste, le regard et le sourire (chaque époque a son port, son regard et son sourire) forment un tout d'une complète vitalité. Cet élément transitoire, fugitif, dont les métamorphoses sont si fréquentes, vous n'avez pas le droit de le mépriser ou de vous en passer.",
+      "passageEn": "If we take a look at our exhibitions of modern paintings, we are struck by the general tendency of artists to dress all subjects in ancient costumes. Almost all of them use Renaissance fashions and furniture, just as David used Roman fashions and furniture, and could not do otherwise than dress them in the antique style, while current painters, choosing subjects of a general nature applicable to all periods, persist in adorning them with the costumes of the Middle Ages, the Renaissance or the Orient. This is obviously a sign of great laziness; because it is much more convenient to declare that everything is ugly in the clothing of an era, than to endeavor to extract from it the mysterious beauty which may be contained therein, however minimal or however slight it may be. Modernity is the transitory, the fugitive, the contingent, half of art, the other half of which is the eternal and the immutable. There has been a modernity for each ancient painter; Most of the beautiful portraits that remain to us from earlier times are dressed in the costumes of their time. They are perfectly harmonious, because the costume, the hairstyle and even the gesture, the look and the smile (each era has its bearing, its look and its smile) form a whole of complete vitality. This transitory, fleeting element, whose metamorphoses are so frequent, you have no right to despise it or do without it.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils méprisent l’héritage antique.",
+          "en": "They despise ancient heritage."
+        },
+        {
+          "key": "B",
+          "fr": "Ils vouent une admiration trop importante aux œuvres anciennes.",
+          "en": "They have too much admiration for ancient works."
+        },
+        {
+          "key": "C",
+          "fr": "Ils créent des œuvres auxquelles il manque l’éternel et l’immuable.",
+          "en": "They create works that lack the eternal and the immutable."
+        },
+        {
+          "key": "D",
+          "fr": "Ils n’intègrent pas la modernité à leurs représentations",
+          "en": "They do not integrate modernity into their representations"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-FREE2-Q39",
+      "num": 39,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Que recouvre l’engouement actuel des séjours à la montagne ?",
+      "promptEn": "What lies behind the current craze for mountain stays?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Comment expliquer le succès récent des activités d'altitude, de ces sports pratiqués en pleine nature ?\nPourquoi la montagne est-elle si fréquentée qu'elle en devient une « version jour de la boîte de nuit » ? Des sociologues avancent une réponse : rien n'est plus culturel que la « nature », façonnée par la main de l'homme depuis des siècles. En fait, la nature est un espace où l'on se projette et dans lequel on vient réaliser des rêves en partie stéréotypés. Le touriste représente ainsi sans le savoir une figure héroïque : il est un combattant ! Il devient le sportif qui se bat contre lui-même ou contre le temps.",
+      "passageEn": "How can we explain the recent success of high-altitude activities, these sports practiced in the great outdoors?\nWhy is the mountain so busy that it becomes a “daytime version of the nightclub”? Sociologists put forward an answer: nothing is more cultural than “nature”, shaped by the hand of man for centuries. In fact, nature is a space where we project ourselves and into which we come to realize partly stereotypical dreams. The tourist thus unknowingly represents a heroic figure: he is a fighter! He becomes the athlete who fights against himself or against time.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La quête de défis.",
+          "en": "The quest for challenges."
+        },
+        {
+          "key": "B",
+          "fr": "La communion dans l’effort.",
+          "en": "Communion in effort."
+        },
+        {
+          "key": "C",
+          "fr": "La soif de liberté.",
+          "en": "The thirst for freedom."
+        },
+        {
+          "key": "D",
+          "fr": "La nostalgie de la nature.",
+          "en": "Nostalgia for nature."
+        }
+      ],
+      "correct": "A"
+    }
+  ]
+}

@@ -1,0 +1,1579 @@
+{
+  "id": "freetcf_reading_free1",
+  "section": "reading",
+  "title": "FreeTCF — Free Test 1",
+  "code": "OP-FREETCF-R-F1",
+  "sourcePdf": "",
+  "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=free1&qnumber=1",
+  "questionCount": 39,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "questions": [
+    {
+      "id": "CE-FREE1-Q1",
+      "num": 1,
+      "level": "A1",
+      "points": 3,
+      "prompt": "À quelle heure va arriver Julie ?",
+      "promptEn": "At what time will Julie arrive?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Il est 17 heures. Je suis chez Paul. Je rentre à la maison à 19 heures. On mange à 20 heures ou plus tard ?\nBises\nJulie",
+      "passageEn": "It's 5 p.m. I'm at Paul's. I get home at 7 p.m. Should we eat at 8 p.m. or later?\nKisses\nJulie",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "À 19 heures.",
+          "en": "At 7 p.m."
+        },
+        {
+          "key": "B",
+          "fr": "À 17 heures.",
+          "en": "At 5 p.m."
+        },
+        {
+          "key": "C",
+          "fr": "À 21 heures.",
+          "en": "At 9 p.m."
+        },
+        {
+          "key": "D",
+          "fr": "À 20 heures.",
+          "en": "At 8 p.m."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-FREE1-Q2",
+      "num": 2,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Que propose Anne dans ce message ?",
+      "promptEn": "What does Anne propose in this message?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Nous allons au parc avec Stéphanie.\nEst-ce que tu veux venir avec nous ?\nOn se retrouve devant l'entrée dans un quart d'heure ?\nÀ tout de suite !\nAnne",
+      "passageEn": "We are going to the park with Stéphanie.\nDo you want to come with us?\nShall we meet at the entrance in fifteen minutes?\nSee you right away!\nAnne",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un emploi.",
+          "en": "A job."
+        },
+        {
+          "key": "B",
+          "fr": "Une aide.",
+          "en": "Help."
+        },
+        {
+          "key": "C",
+          "fr": "Un service.",
+          "en": "A service."
+        },
+        {
+          "key": "D",
+          "fr": "Un rendez-vous.",
+          "en": "A meeting."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-FREE1-Q3",
+      "num": 3,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Ce Pass est valable :",
+      "promptEn": "This Pass is valid for:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "FESTIVAL INTERNATIONAL DU CINÉMA\nCe Pass donne accès à tous les films pour 1 € seulement, du 16 mars 2007, 21 heures au 17 mars 2007, minuit.",
+      "passageEn": "INTERNATIONAL CINEMA FESTIVAL\nThis Pass gives access to all films for just €1, from March 16, 2007, 9 p.m. to March 17, 2007, midnight.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Une semaine.",
+          "en": "A week."
+        },
+        {
+          "key": "B",
+          "fr": "Un an.",
+          "en": "One year."
+        },
+        {
+          "key": "C",
+          "fr": "Un jour.",
+          "en": "One day."
+        },
+        {
+          "key": "D",
+          "fr": "Un mois.",
+          "en": "One month."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-FREE1-Q4",
+      "num": 4,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Que doit faire Loïc ?",
+      "promptEn": "What must Loïc do?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Envoyer Enregistrer Imprimer\nDe… paul@message.org\nÀ… loic@moncourriel.asso.fr\nObjet : Demain\nLoïc, tu viens toujours me chercher demain ?\nMon train arrive à 11h.\nMerci,\n--\nPaul",
+      "passageEn": "Send Save Print\nFrom… paul@message.org\nAt… loic@moncourriel.asso.fr\nSubject: Tomorrow\nLoïc, are you still coming to pick me up tomorrow?\nMy train arrives at 11am.\nThank you,\n--\nPaul",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Réserver une place.",
+          "en": "Reserve a place."
+        },
+        {
+          "key": "B",
+          "fr": "Prendre un train.",
+          "en": "Take a train."
+        },
+        {
+          "key": "C",
+          "fr": "Acheter un billet.",
+          "en": "Buy a ticket."
+        },
+        {
+          "key": "D",
+          "fr": "Allez à la gare.",
+          "en": "Go to the station."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-FREE1-Q5",
+      "num": 5,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Pourquoi Sarah a écrit ce message ?",
+      "promptEn": "Why did Sarah write this message?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Hier, tu n'es pas venu. Je t'ai attendu 1 heure devant le cinéma dans le froid. N'oublie pas notre rendez-vous ce soir au restaurant ! Envoie-moi un message et dis-moi à quelle heure on se rencontre. Sarah.",
+      "passageEn": "Yesterday you didn't come. I waited for you for an hour outside the cinema in the cold. Don't forget our meeting this evening at the restaurant! Send me a message and let me know what time we meet. Sarah.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour annuler un dîner au restaurant avec son ami.",
+          "en": "To cancel a dinner at a restaurant with your friend."
+        },
+        {
+          "key": "B",
+          "fr": "Pour changer la date d’un rendez-vous au cinéma.",
+          "en": "To change the date of an appointment at the cinema."
+        },
+        {
+          "key": "C",
+          "fr": "Pour demander une confirmation de rendez-vous.",
+          "en": "To request an appointment confirmation."
+        },
+        {
+          "key": "D",
+          "fr": "Pour donner un rendez-vous à son ami.",
+          "en": "To arrange a date with his friend."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-FREE1-Q6",
+      "num": 6,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Pourquoi la personne écrit-elle ce message ?",
+      "promptEn": "Why is the person writing this message?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Monsieur,\nPour faire suite à votre courrier, je me rendrai avec grand plaisir à la présentation du programme de la nouvelle saison de votre théâtre.\nJe serai accompagné d'une personne.\nCordialement,\nJean Duquesnes",
+      "passageEn": "Sir,\nTo follow up on your letter, I will attend with great pleasure the presentation of the program for the new season of your theater.\nI will be accompanied by one person.\nSincerely,\nJean Duquesnes",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour répondre à une invitation.",
+          "en": "To respond to an invitation."
+        },
+        {
+          "key": "B",
+          "fr": "Pour demander des renseignements.",
+          "en": "To request information."
+        },
+        {
+          "key": "C",
+          "fr": "Pour obtenir une confirmation.",
+          "en": "To get confirmation."
+        },
+        {
+          "key": "D",
+          "fr": "Pour faire une réclamation.",
+          "en": "To make a claim."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-FREE1-Q7",
+      "num": 7,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que représente ce document ?",
+      "promptEn": "What does this document represent?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Recup'points\nFaites un stage pour récupérer vos points de permis de conduire\n(sessions sur un week-end ou plusieurs soirées). Prix intéressants.\nInscrivez-vous vite sur notre site : www.recupointspermis.fr",
+      "passageEn": "Recup'points\nTake an internship to recover your driving license points\n(sessions over a weekend or several evenings). Attractive prices.\nRegister quickly on our site: www.recupointspermis.fr",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Une publicité.",
+          "en": "An advertisement."
+        },
+        {
+          "key": "B",
+          "fr": "Une notice.",
+          "en": "A notice."
+        },
+        {
+          "key": "C",
+          "fr": "Une consigne de sécurité.",
+          "en": "A safety instruction."
+        },
+        {
+          "key": "D",
+          "fr": "Une invitation.",
+          "en": "An invitation."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-FREE1-Q8",
+      "num": 8,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Ce panneau se trouve dans :",
+      "promptEn": "This sign is found in:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Tarifs 2007\nPlein tarif 12,50 euros\n(hors expositions temporaires)\nTarif réduit 8,50 euros\n(familles nombreuses, étudiants, seniors)\nGratuit\n(demandeurs d'emploi, groupes scolaires accompagnés, moins de 18 ans, enseignants)",
+      "passageEn": "2007 prices\nFull price 12.50 euros\n(excluding temporary exhibitions)\nReduced price 8.50 euros\n(large families, students, seniors)\nFree\n(job seekers, supported school groups, under 18s, teachers)",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un théâtre.",
+          "en": "A theater."
+        },
+        {
+          "key": "B",
+          "fr": "Une piscine.",
+          "en": "A swimming pool."
+        },
+        {
+          "key": "C",
+          "fr": "Une bibliothèque.",
+          "en": "A library."
+        },
+        {
+          "key": "D",
+          "fr": "Un musée.",
+          "en": "A museum."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-FREE1-Q9",
+      "num": 9,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que doit faire Omar ?",
+      "promptEn": "What must Omar do?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Salut Omar, Je rentre tard ce soir car je mange au restaurant. S'il te plaît, n'oublie pas de donner à manger au chat, sa boîte est dans le frigo.\nMerci,\nAli.",
+      "passageEn": "Hi Omar, I'm coming home late this evening because I'm eating at the restaurant. Please don't forget to feed the cat, its box is in the fridge.\nThank you,\nAli.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Faire des courses.",
+          "en": "Go shopping."
+        },
+        {
+          "key": "B",
+          "fr": "Nourrir le chat.",
+          "en": "Feed the cat."
+        },
+        {
+          "key": "C",
+          "fr": "Dîner avec Ali.",
+          "en": "Dinner with Ali."
+        },
+        {
+          "key": "D",
+          "fr": "Préparer le repas.",
+          "en": "Prepare the meal."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-FREE1-Q10",
+      "num": 10,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que fête Marie ?",
+      "promptEn": "What is Marie celebrating?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Bonjour !\nVoilà, l'année à l'université se termine. Pour fêter ça, je vous invite tous dans mon nouvel appartement vendredi soir à 20 h. Je peux ramener en voiture ceux qui habitent loin. J'attends vos réponses.\nÀ bientôt !\nMarie",
+      "passageEn": "Hello!\nSo, the year at university is over. To celebrate, I'm inviting you all to my new apartment Friday evening at 8 p.m. I can bring back by car those who live far away. I await your answers.\nSee you soon !\nMary",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Son emménagement.",
+          "en": "His move."
+        },
+        {
+          "key": "B",
+          "fr": "La fin des cours.",
+          "en": "The end of classes."
+        },
+        {
+          "key": "C",
+          "fr": "Son anniversaire.",
+          "en": "His birthday."
+        },
+        {
+          "key": "D",
+          "fr": "L’achat de sa voiture.",
+          "en": "Buying your car."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-FREE1-Q11",
+      "num": 11,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que fait M. Ribaud ?",
+      "promptEn": "What does Mr. Ribaud do?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Paris, le Samedi 1er Juin\nMadame,\nJ'ai l'honneur et la joie de vous informer de la naissance de mon enfant en date du 8 octobre.\nAussi je souhaiterais bénéficier de mes 3 jours de congés du 15 octobre au 18 octobre, conformément aux dispositions du Code du Travail relatif aux événements familiaux.\nDans l'attente de votre réponse, veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.\nMonsieur Ribaud",
+      "passageEn": "Paris, Saturday June 1st\nMadam,\nI have the honor and joy to inform you of the birth of my child on October 8.\nAlso I would like to benefit from my 3 days of leave from October 15 to October 18, in accordance with the provisions of the Labor Code relating to family events.\nWhile awaiting your response, please accept, Madam, Sir, the expression of my distinguished greetings.\nMr Ribaud",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il rappelle un événement",
+          "en": "It recalls an event"
+        },
+        {
+          "key": "B",
+          "fr": "Il demande un repos.",
+          "en": "He asks for a rest."
+        },
+        {
+          "key": "C",
+          "fr": "Il annonce une naissance.",
+          "en": "He announces a birth."
+        },
+        {
+          "key": "D",
+          "fr": "Il cherche du travail.",
+          "en": "He is looking for work."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-FREE1-Q12",
+      "num": 12,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que feront les Français cet été ?",
+      "promptEn": "What will the French do this summer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le portefeuille des Français, avec un budget vacances d'été en baisse de 12 % en 2013, ne les mènera pas loin de chez eux... L'été approche avec un objectif : quitter votre bureau et la triste météo. Deux petites semaines de congés cet été, c'est ce que prendront 65 % des Français employés à temps plein. 41 % estiment qu'ils passeront leurs vacances chez eux. Car, pour 19 % d'entre eux, les vacances représentent un luxe hors de portée. Pour mémoire, une enquête publiée en mai montre que le budget vacances des Français est en baisse de 142 euros sur un an (– 12 %).\nD'après http://www.20minutes.fr, 6 juin 2013.",
+      "passageEn": "The French's wallet, with a summer vacation budget down 12% in 2013, will not take them far from home... Summer is approaching with one objective: to leave your office and the sad weather. Two short weeks of vacation this summer is what 65% of French people employed full time will take. 41% believe they will spend their vacation at home. Because, for 19% of them, vacations represent a luxury that is out of reach. For the record, a survey published in May shows that the French vacation budget is down by 142 euros over one year (– 12%).\nAccording to http://www.20minutes.fr, June 6, 2013.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La moitié d’entre eux restera à la maison.",
+          "en": "Half of them will stay at home."
+        },
+        {
+          "key": "B",
+          "fr": "La moitié d’entre eux partira en vacances.",
+          "en": "Half of them will go on vacation."
+        },
+        {
+          "key": "C",
+          "fr": "La majorité d’entre eux restera à la maison.",
+          "en": "The majority of them will stay at home."
+        },
+        {
+          "key": "D",
+          "fr": "La majorité d’entre eux partira en vacances.",
+          "en": "The majority of them will go on vacation."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-FREE1-Q13",
+      "num": 13,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quelle information est communiquée à la personne qui reçoit cette lettre ?",
+      "promptEn": "What information is communicated to the person receiving this letter?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Nous vous remercions de votre intérêt pour notre établissement et vous confirmons que nous avons reçu votre dossier d'inscription pour la semaine du 5 avril. Nous vous ferons parvenir très bientôt le calendrier complet du programme.\nPour toutes autres demandes, nous vous prions de bien vouloir vous adresser directement à la personne en charge de votre programme.",
+      "passageEn": "We thank you for your interest in our establishment and confirm that we have received your registration file for the week of April 5. We will send you the full program schedule very soon.\nFor all other requests, please contact the person in charge of your program directly.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Le changement des dates.",
+          "en": "The change of dates."
+        },
+        {
+          "key": "B",
+          "fr": "Les conditions d’acceptation.",
+          "en": "Conditions of acceptance."
+        },
+        {
+          "key": "C",
+          "fr": "Les procédures de recrutement.",
+          "en": "Recruitment procedures."
+        },
+        {
+          "key": "D",
+          "fr": "La suite donnée à son dossier.",
+          "en": "The follow-up given to his file."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-FREE1-Q14",
+      "num": 14,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que propose le magazine ?",
+      "promptEn": "What does the magazine offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Notre magazine a décidé de réunir les actualités les plus originales, les plus comiques publiées dans la presse dite « sérieuse » et sur Internet. Un canard adopté par un chat, un cambrioleur qui s'endort sur le canapé de sa victime, un perroquet capable de tenir une conversation… c'est insolite, surtout inutile mais ça fait rire tout le monde. Ces histoires d'une vie, d'un moment, sont sans doute à faire partager au plus grand nombre mais surtout vous faire réfléchir à ce dont vous n'auriez sans doute jamais pensé avant…",
+      "passageEn": "Our magazine has decided to bring together the most original and comical news published in the so-called “serious” press and on the Internet. A duck adopted by a cat, a burglar who falls asleep on his victim's sofa, a parrot capable of holding a conversation... it's unusual, above all useless, but it makes everyone laugh. These stories of a life, of a moment, are undoubtedly to be shared with as many people as possible but above all to make you think about what you would probably never have thought of before...",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des histoires drôles tirées de la vie quotidienne.",
+          "en": "Funny stories from everyday life."
+        },
+        {
+          "key": "B",
+          "fr": "Des caricatures de la presse internationale.",
+          "en": "Caricatures from the international press."
+        },
+        {
+          "key": "C",
+          "fr": "Des réflexions sur les grands thèmes d’actualité.",
+          "en": "Reflections on major current issues."
+        },
+        {
+          "key": "D",
+          "fr": "Des nouvelles pour être partagées sur internet.",
+          "en": "News to be shared on the internet."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-FREE1-Q15",
+      "num": 15,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quel est le but de cette annonce ?",
+      "promptEn": "What is the purpose of this announcement?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Salon Jeunes diplômés les 25 et 26 avril.\nVous avez entre 23 et 28 ans.\nVous êtes diplômés en Ingénierie informatique.\nVous êtes motivés, dynamiques et organisés.\nMunissez-vous de votre CV et venez nous rencontrer au salon Jeunes Diplômés.",
+      "passageEn": "Young graduates fair on April 25 and 26.\nYou are between 23 and 28 years old.\nYou have degrees in Computer Engineering.\nYou are motivated, dynamic and organized.\nBring your CV and come meet us at the Young Graduates lounge.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Informer sur la création d’un nouveau diplôme.",
+          "en": "Inform about the creation of a new diploma."
+        },
+        {
+          "key": "B",
+          "fr": "Présenter une nouvelle méthode de rédaction de CV.",
+          "en": "Present a new method of CV writing."
+        },
+        {
+          "key": "C",
+          "fr": "Proposer l’organisation d’une conférence.",
+          "en": "Propose the organization of a conference."
+        },
+        {
+          "key": "D",
+          "fr": "Annoncer un événement de recrutement.",
+          "en": "Announce a recruiting event."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-FREE1-Q16",
+      "num": 16,
+      "level": "B1",
+      "points": 15,
+      "prompt": "L’annonce s’adresse à",
+      "promptEn": "The announcement is addressed to:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Collecte de sang\nDonnez votre sang. Nous serons dans votre ville demain de midi à 16h sur la place de l'hôtel de ville.\nLe Centre de Transfusion Sanguine souhaiterait venir tous les mois avec un camion d'aphérèse.\nEn effet, le Centre a besoin de plaquettes et de plasma afin de subvenir à des besoins ponctuels.\nToute personne désireuse de donner en aphérèse peut se faire connaître afin que nous établissions une liste de donneurs potentiels susceptibles d'être sollicités rapidement.\nNOUS COMPTONS SUR VOTRE GÉNÉROSITÉ",
+      "passageEn": "Blood collection\nDonate your blood. We will be in your city tomorrow from noon to 4 p.m. on the city hall square.\nThe Blood Transfusion Center would like to come every month with an apheresis truck.\nIndeed, the Center needs platelets and plasma to meet occasional needs.\nAnyone wishing to donate in apheresis can make themselves known so that we can establish a list of potential donors likely to be contacted quickly.\nWE COUNT ON YOUR GENEROSITY",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De futurs médecins spécialisés dans la collecte de sang et plaquettes.",
+          "en": "Future doctors specializing in blood and platelet collection."
+        },
+        {
+          "key": "B",
+          "fr": "Des patients en attente d’une transfusion.",
+          "en": "Patients waiting for a transfusion."
+        },
+        {
+          "key": "C",
+          "fr": "Des donneurs potentiels.",
+          "en": "Potential donors."
+        },
+        {
+          "key": "D",
+          "fr": "Un centre de transfusion sanguine.",
+          "en": "A blood transfusion center."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-FREE1-Q17",
+      "num": 17,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Cette carte indique que :",
+      "promptEn": "This card indicates that:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Revecez 10 euros en bons cadeaux\nPour 50 euros d'achat",
+      "passageEn": "Receive 10 euros in gift vouchers\nFor 50 euros of purchase",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’acheteur pourra gagner de 10 à 50 euros en cadeaux.",
+          "en": "The buyer will be able to win 10 to 50 euros in gifts."
+        },
+        {
+          "key": "B",
+          "fr": "L’acheteur aura de bons cadeaux s’il dépense 50 euros au moins.",
+          "en": "The buyer will get gift vouchers if they spend at least 50 euros."
+        },
+        {
+          "key": "C",
+          "fr": "L’acheteur recevra de bons cadeaux s’il dépense au moins 10 euros.",
+          "en": "The buyer will receive gift vouchers if they spend at least 10 euros."
+        },
+        {
+          "key": "D",
+          "fr": "L’acheteur sera remboursé de 10 euros à partir de 50 euros d’achat.",
+          "en": "The buyer will be refunded 10 euros from 50 euros of purchase."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-FREE1-Q18",
+      "num": 18,
+      "level": "B1",
+      "points": 15,
+      "prompt": "L’affiche informe que :",
+      "promptEn": "The notice informs that:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le cours de M. Poulain n'aura pas lieu aujourd'hui.\nIl sera reporté ultérieurement.",
+      "passageEn": "Mr. Poulain's class will not take place today.\nIt will be postponed later.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Le cours aura lieu demain.",
+          "en": "The class will take place tomorrow."
+        },
+        {
+          "key": "B",
+          "fr": "Le cours a eu lieu aujourd’hui.",
+          "en": "The course took place today."
+        },
+        {
+          "key": "C",
+          "fr": "M. Poulain est souffrant.",
+          "en": "Mr. Poulain is unwell."
+        },
+        {
+          "key": "D",
+          "fr": "Le cours aura lieu à une autre date.",
+          "en": "The course will take place on another date."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-FREE1-Q19",
+      "num": 19,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quelle est la particularité de cette émission ?",
+      "promptEn": "What is special about this broadcast?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "7 jours sur la planète\nCette semaine, nous vous proposons une émission spéciale qui répond à l'un de vos vœux les plus chers : découvrir les coulisses de «7 jours sur la planète». Car vous êtes toujours plus nombreux à nous demander comment le magazine se prépare.\nCette émission particulière a donc pour objectif de répondre à votre curiosité et de vous éclairer sur notre travail, celui de «7 jours sur la planète» mais aussi celui de toute une rédaction.",
+      "passageEn": "7 days on the planet\nThis week, we offer you a special program that responds to one of your dearest wishes: to discover behind the scenes of “7 days on the planet”. Because more and more of you are asking us how the magazine is being prepared.\nThis particular program therefore aims to respond to your curiosity and enlighten you on our work, that of “7 days on the planet” but also that of an entire editorial team.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle a été réalisée à la demande du public.",
+          "en": "It was produced at the request of the public."
+        },
+        {
+          "key": "B",
+          "fr": "Elle a été produite en une semaine.",
+          "en": "It was produced in a week."
+        },
+        {
+          "key": "C",
+          "fr": "Elle a été tournée dans un théâtre.",
+          "en": "It was filmed in a theater."
+        },
+        {
+          "key": "D",
+          "fr": "Elle a été rediffusée sept fois.",
+          "en": "It was rebroadcast seven times."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-FREE1-Q20",
+      "num": 20,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Qu’affirme le conseiller linguistique de Radio-Canada ?",
+      "promptEn": "What does the Radio-Canada linguistic adviser state?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La qualité du français utilisé dans les médias québécois est acceptable, mais perfectible. « L'avenir du français dans l'information est plutôt rassurant. Au fil des ans, les secteurs de la presse écrite et de l'information radio et télévision ont été moins touchés par les excès de familiarité ou la dégradation relative de certains aspects de la langue », écrit Guy Bertrand, conseiller linguistique à Radio-Canada. « Les bafouillages, les lapsus, les tournures lourdes ou un peu maladroites sans gravité sont excusables dans une émission ou l'improvisation tient une place importante », dit-il. Dans la plupart des médias, « la simplicité, la convivialité et, dans une certaine mesure, la familiarité sont des qualités médiatiques\nD'après un article de Norman Delisle, http://www.ledevoir.com",
+      "passageEn": "The quality of French used in Quebec media is acceptable, but could be improved. “The future of French in information is rather reassuring. Over the years, the written press and radio and television information sectors have been less affected by excess familiarity or the relative degradation of certain aspects of the language,” writes Guy Bertrand, linguistic advisor at Radio-Canada. “Stuttering, slips of the tongue, heavy or slightly clumsy expressions without seriousness are excusable in a show where improvisation plays an important role,” he says. In most media, “simplicity, friendliness and, to some extent, familiarity are media qualities\nAccording to an article by Norman Delisle, http://www.ledevoir.com",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les journalistes peuvent, de manière raisonnable, se permettre certaines familiarités.",
+          "en": "Journalists can reasonably afford certain familiarities."
+        },
+        {
+          "key": "B",
+          "fr": "Les journalistes parlent un français soutenu et beaucoup plus convenable qu’avant.",
+          "en": "The journalists speak sustained and much more decent French than before."
+        },
+        {
+          "key": "C",
+          "fr": "Les journalistes devraient davantage improviser et rendre leur français moins familier.",
+          "en": "Journalists should improvise more and make their French less familiar."
+        },
+        {
+          "key": "D",
+          "fr": "Les journalistes devraient rendre leur français moins convivial et surtout plus simple.",
+          "en": "Journalists should make their French less user-friendly and above all simpler."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-FREE1-Q21",
+      "num": 21,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Sur quoi portera cette conférence ?",
+      "promptEn": "What will this conference be about?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "CYCLE DE CONFÉRENCE :\nL'ENTRETIEN DE RECRUTEMENT\nPAR PHILIPPE VILLEMUS\nJEUDI 22 AVRIL 2010 À 14 HEURES\nComme tous les ans, cette conférence sera centrée sur l'entretien de recrutement, Philippe Villemus exposera son approche scientifique visant à aider les recruteurs à mieux choisir parmi les postulants et expliquera comment créer de bonnes conditions pour un entretien d'embauche efficace. Il apportera également des conseils pour les futurs recrutés.",
+      "passageEn": "CONFERENCE CYCLE:\nTHE RECRUITMENT INTERVIEW\nBY PHILIPPE VILLEMUS\nTHURSDAY APRIL 22, 2010 AT 2 P.M.\nLike every year, this conference will focus on the recruitment interview. Philippe Villemus will present his scientific approach aimed at helping recruiters to better choose among applicants and will explain how to create good conditions for an effective job interview. He will also provide advice for future recruits.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Sur la façon de mieux aborder l’entretien de recrutement.",
+          "en": "On how to better approach the recruitment interview."
+        },
+        {
+          "key": "B",
+          "fr": "Sur la présentation des prochains postes à pourvoir.",
+          "en": "On the presentation of the next vacancies."
+        },
+        {
+          "key": "C",
+          "fr": "Sur l’intérêt de se diriger vers une filière scientifique.",
+          "en": "On the benefits of moving towards a scientific career."
+        },
+        {
+          "key": "D",
+          "fr": "Sur le compte rendu annuel du moral des recruteurs.",
+          "en": "On the annual recruiter morale report."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-FREE1-Q22",
+      "num": 22,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Pourquoi est-il conseillé de se rendre au restaurant de Chryssoula?",
+      "promptEn": "Why is it recommended to go to Chryssoula's restaurant?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "« ULYSSE EN GAULE »\nConnaissez-vous la cuisine grecque ? Quelque soit la réponse, allez la découvrir ou la redécouvrir dans ce restaurant-traiteur où vous êtes accueillis à bras ouverts par Chryssoula. Dans ce quartier où foisonnent les restaurants grecs, chacun sait qu'elle prépare mieux que personne les recettes typiques de son pays d'origine. Arrivée en France voilà vingt-cinq ans, la patronne a fait du chemin à force de labeur et de conviction. Aujourd'hui, elle régale ses hôtes et l'on revient souvent à sa table. Derrière le comptoir, on aperçoit aussi de nombreux produits d'épiceries fines. La cuisine grecque comme nulle part ailleurs !",
+      "passageEn": "“ULYSSES IN GAUL”\nDo you know Greek cuisine? Whatever the answer, go discover it or rediscover it in this catering restaurant where you are welcomed with open arms by Chryssoula. In this area where Greek restaurants abound, everyone knows that she prepares the typical recipes of her country of origin better than anyone. Arriving in France twenty-five years ago, the boss has come a long way through hard work and conviction. Today, she delights her guests and we often return to her table. Behind the counter, you can also see many delicatessen products. Greek cuisine like nowhere else!",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il est unique dans le quartier.",
+          "en": "It is unique in the neighborhood."
+        },
+        {
+          "key": "B",
+          "fr": "Il offre une cuisine authentique.",
+          "en": "It offers authentic cuisine."
+        },
+        {
+          "key": "C",
+          "fr": "Il propose des prix intéressants.",
+          "en": "It offers attractive prices."
+        },
+        {
+          "key": "D",
+          "fr": "Il reçoit une clientèle jeune.",
+          "en": "It receives a young clientele."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-FREE1-Q23",
+      "num": 23,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Que peut-on expérimenter à partir du 5 avril prochain au Futuroscope ?",
+      "promptEn": "What can be experienced from next April 5 at Futuroscope?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "SAFARI DU FUTUR\nEmbarquement pour une nouvelle attraction innovante au Futuroscope. A partir du 5 avril, les visiteurs participent à un safari d'anticipation, grâce à la technologie de la réalité augmentée, déployée, ici, à une échelle exceptionnelle. Pour approcher pendant quelques minutes les animaux qui peupleront notre Terre dans cent ou deux cents millions d'années, ils embarquent dans des véhicules d'expédition vers une steppe aride, puis une vallée marécageuse, des fonds marins et une jungle tropicale. Là, équipés de jumelles immersives et de bracelets capteurs de mouvements, ils voient apparaître en 3 D d'étranges bestioles et peuvent même interagir avec eux !\nUne immersion fulgurante.",
+      "passageEn": "SAFARI OF THE FUTURE\nBoarding for a new innovative attraction at Futuroscope. From April 5, visitors take part in an anticipation safari, thanks to augmented reality technology, deployed here on an exceptional scale. To approach for a few minutes the animals that will populate our Earth in a hundred or two hundred million years, they board expedition vehicles towards an arid steppe, then a marshy valley, the seabed and a tropical jungle. There, equipped with immersive binoculars and motion sensor bracelets, they see strange creatures appear in 3D and can even interact with them!\nA dazzling immersion.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Voyager dans le temps afin d’observer des animaux préhistoriques.",
+          "en": "Travel back in time to observe prehistoric animals."
+        },
+        {
+          "key": "B",
+          "fr": "Entrer dans le monde virtuel de la faune du futur.",
+          "en": "Enter the virtual wildlife world of the future."
+        },
+        {
+          "key": "C",
+          "fr": "Faire un safari au milieu d’un parc zoologique exceptionnel.",
+          "en": "Take a safari in the middle of an exceptional zoological park."
+        },
+        {
+          "key": "D",
+          "fr": "Voir une exposition sur les nouvelles technologies d’anticipation.",
+          "en": "See an exhibition on new anticipation technologies."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-FREE1-Q24",
+      "num": 24,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quelle est la phrase qui correspond le mieux aux propos du journaliste ?",
+      "promptEn": "Which sentence best matches the journalist's remarks?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Il y a 25 ans, l'ultime cours de Michel Foucault au Collège de France\nQuelques semaines avant de mourir, en 1984, le philosophe Michel Foucault donnait son dernier cours au collège de France. Un quart de siècle après, la publication de ses conférences publiques permet d'entendre une parole éblouissante. Quel est le lien entre la « vie philosophique » droite et parfaitement vertueuse telle que la rêvaient ou la pratiquaient certains Anciens (en particulier les cyniques grecs) et le désir de révolution qui anime les modernes ? Foucault établit son raisonnement avec une clarté incisive, mais aussi une immense capacité à faire surgir des paysages nouveaux de textes connus. Ce professeur dont les cours attiraient les foules et suscitaient l'enthousiasme, comme le rappelle l'historien Paul Veyne, détestait la position magistrale. Penseur des marges et de la délinquance il a tout essayé pour échapper aux effets d'autorité symbolique instaurés par son rôle et son aura.",
+      "passageEn": "25 years ago, Michel Foucault's final course at the Collège de France\nA few weeks before his death, in 1984, the philosopher Michel Foucault gave his last lecture at the Collège de France. A quarter of a century later, the publication of his public lectures allows us to hear his dazzling words. What is the link between the upright and perfectly virtuous “philosophical life” as dreamed of or practiced by certain Ancients (in particular the Greek Cynics) and the desire for revolution that drives the moderns? Foucault establishes his reasoning with incisive clarity, but also an immense capacity to bring out new landscapes from known texts. This professor whose courses attracted crowds and aroused enthusiasm, as the historian Paul Veyne recalls, hated the magisterial position. A thinker of the margins and delinquency, he tried everything to escape the effects of symbolic authority established by his role and his aura.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Michel Foucault a toujours aimé les controverses anciennes/modernes.",
+          "en": "Michel Foucault has always loved ancient/modern controversies."
+        },
+        {
+          "key": "B",
+          "fr": "Michel Foucault a laissé de nombreux écrits sur la vie philosophique.",
+          "en": "Michel Foucault left numerous writings on philosophical life."
+        },
+        {
+          "key": "C",
+          "fr": "Michel Foucault est redécouvert grâce à de nouvelles publications.",
+          "en": "Michel Foucault is rediscovered thanks to new publications."
+        },
+        {
+          "key": "D",
+          "fr": "Michel Foucault est mort juste après son dernier cours.",
+          "en": "Michel Foucault died just after his last class."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-FREE1-Q25",
+      "num": 25,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quelle est l’origine de la surprise des scientifiques ?",
+      "promptEn": "What is the origin of the scientists' surprise?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Climat\nL'Antarctique se réchauffe\nL'Antarctique s'est réchauffée au cours des cinquante dernières années, selon une étude américaine publiée, jeudi 22 janvier, dans la revue Nature. Les rares données disponibles indiquaient jusqu'alors un réchauffement de la péninsule antarctique, mais un net refroidissement du centre du continent. La nouvelle reconstitution statistique suggère que, dans l'ouest, la température s'est élevée de 0,1 °C par décennie, notamment en hiver et au printemps, compensant un refroidissement moindre de la partie est à l'automne. Le mécanisme responsable de ce réchauffement régional reste mal compris.",
+      "passageEn": "Climate\nAntarctica is warming\nAntarctica has warmed over the last fifty years, according to an American study published Thursday, January 22, in the journal Nature. The scant data available until now indicated a warming of the Antarctic Peninsula, but a clear cooling of the center of the continent. The new statistical reconstruction suggests that, in the west, the temperature rose by 0.1°C per decade, particularly in winter and spring, compensating for less cooling in the eastern part in the fall. The mechanism responsible for this regional warming remains poorly understood.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils pensaient que l’Antarctique était une région plus froide dans sa partie est.",
+          "en": "They thought that Antarctica was a colder region in its eastern part."
+        },
+        {
+          "key": "B",
+          "fr": "Ils se doutaient qu’un réchauffement climatique général se produisait depuis dix ans.",
+          "en": "They suspected that general global warming had been occurring for ten years."
+        },
+        {
+          "key": "C",
+          "fr": "Les statistiques montrent qu’une partie de l’Antarctique se réchauffe plus vite qu’initialement constaté.",
+          "en": "Statistics show that part of Antarctica is warming faster than initially observed."
+        },
+        {
+          "key": "D",
+          "fr": "Ils comprennent mal le phénomène de réchauffement dans la partie Ouest.",
+          "en": "They poorly understand the warming phenomenon in the Western part."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-FREE1-Q26",
+      "num": 26,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel regard sur les deux villes a été choisi ?",
+      "promptEn": "What perspective on the two cities was chosen?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "BRÉSIL\nSão Paulo et Rio : à l'occasion de l'année de la France au Brésil, les deux villes phares du Brésil contemporain se laissent découvrir à travers une exploration libre des médias. Interviews, portraits vidéos, reportages photographiques, sons : rencontres avec des acteurs de la francophonie et des représentants de la culture brésilienne.",
+      "passageEn": "BRAZIL\nSão Paulo and Rio: on the occasion of the year of France in Brazil, the two key cities of contemporary Brazil can be discovered through a free exploration of the media. Interviews, video portraits, photographic reports, sounds: meetings with French-speaking actors and representatives of Brazilian culture.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Journalistique.",
+          "en": "Journalistic."
+        },
+        {
+          "key": "B",
+          "fr": "Linguistique.",
+          "en": "Linguistics."
+        },
+        {
+          "key": "C",
+          "fr": "Cinématographique.",
+          "en": "Cinematic."
+        },
+        {
+          "key": "D",
+          "fr": "Politique.",
+          "en": "Politics."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-FREE1-Q27",
+      "num": 27,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel titre résume le parcours d’Angèle ?",
+      "promptEn": "Which title sums up Angèle's career path?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "À Amsterdam, Angèle a appris à dresser son œil. Photographe de renommée internationale, elle multiplie les expos et le prix de ses tirages s'envole. Native du Cameroun, la jeune femme n'a jamais regretté le choix des Pays-Bas. Elle y a trouvé, dit-elle, « un vent de liberté tout à fait inédit ». À force d'obstination et de travail (elle a mis seulement 6 mois à apprendre le néerlandais), Angèle est devenue un artiste « qui compte ».",
+      "passageEn": "In Amsterdam, Angèle learned to train her eye. An internationally renowned photographer, she has numerous exhibitions and the price of her prints is soaring. A native of Cameroon, the young woman has never regretted her choice of the Netherlands. She found there, she says, “a completely new wind of freedom”. Through persistence and work (it only took her 6 months to learn Dutch), Angèle became an artist “who counts”.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des décisions difficiles.",
+          "en": "Difficult decisions."
+        },
+        {
+          "key": "B",
+          "fr": "Une émigration réussie.",
+          "en": "A successful emigration."
+        },
+        {
+          "key": "C",
+          "fr": "L’adaptation à la vie citadine.",
+          "en": "Adapting to city life."
+        },
+        {
+          "key": "D",
+          "fr": "La dure leçon du photographe.",
+          "en": "The photographer's hard lesson."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-FREE1-Q28",
+      "num": 28,
+      "level": "B2",
+      "points": 21,
+      "prompt": "De quoi traite cet article ?",
+      "promptEn": "What is this article about?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Plus près du paradis\nDes senteurs, un feu d'artifice de saveurs et soudain vous êtes transportés… à Bali, dans un monde de douceur. Cette ambassade d'Indonésie, près du Louvre, joue la cuisine délicate avec des produits de première qualité. Optez pour la table de riz Bandung et vous verrez arriver une myriade de petits plats dont les satés Ayam (brochettes de poulet à la sauce cacahuète) et le bœuf mijoté au lait de coco. Superbe carte des vins. Les vendredis soirs, un spectacle de danses balinaises. Réservation fortement conseillée.",
+      "passageEn": "Closer to paradise\nScents, a fireworks display of flavors and suddenly you are transported... to Bali, into a world of sweetness. This Indonesian embassy, ​​near the Louvre, plays delicate cuisine with top quality products. Opt for the Bandung rice table and you will see a myriad of small dishes including Ayam satays (chicken skewers with peanut sauce) and beef simmered in coconut milk. Superb wine list. Friday evenings, a Balinese dance show. Reservations strongly recommended.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’un restaurant raffiné.",
+          "en": "From a refined restaurant."
+        },
+        {
+          "key": "B",
+          "fr": "D’un voyage organisé.",
+          "en": "An organized trip."
+        },
+        {
+          "key": "C",
+          "fr": "D’un événement culturel.",
+          "en": "A cultural event."
+        },
+        {
+          "key": "D",
+          "fr": "D’un service consulaire.",
+          "en": "From a consular service."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-FREE1-Q29",
+      "num": 29,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Pourquoi est-il difficile de choisir un restaurant à Séoul ?",
+      "promptEn": "Why is it difficult to choose a restaurant in Seoul?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Séoul pourrait sans doute remporter le titre de la ville au plus grand nombre de restaurants par habitant. Mais face à un tel choix, il est naturel d'éprouver un certain embarras : comment choisir le bon restaurant dans une rue qui peut en contenir des dizaines ?\nVoici une règle toute simple qui vous permettra de trouver de manière infaillible la meilleure cuisine de la capitale : il vous suffit de regarder la carte. Une offre pléthorique de plats divers et variés ? Passez votre chemin. Une spécialité clairement définie, comme le poisson, le tofu ou le poulet ? Bon signe. Un plat unique, comme ici une soupe de nouilles ? [...] Bingo ! Vous pouvez entrer les yeux fermés.",
+      "passageEn": "Seoul could arguably take the title of city with the most restaurants per capita. But faced with such a choice, it is natural to feel a certain embarrassment: how to choose the right restaurant on a street that can contain dozens of them?\nHere is a simple rule that will allow you to unerringly find the best cuisine in the capital: all you have to do is look at the menu. A plethora of diverse and varied dishes? Go your way. A clearly defined specialty, such as fish, tofu or chicken? Good sign. A unique dish, like this noodle soup? [...] Bingo! You can enter with your eyes closed.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les guides manquent de précisions.",
+          "en": "The guides lack details."
+        },
+        {
+          "key": "B",
+          "fr": "Les adresses sont mal indiquées.",
+          "en": "The addresses are incorrectly indicated."
+        },
+        {
+          "key": "C",
+          "fr": "Les noms des plats sont inconnus.",
+          "en": "The names of the dishes are unknown."
+        },
+        {
+          "key": "D",
+          "fr": "Les établissements sont innombrables.",
+          "en": "The establishments are innumerable."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-FREE1-Q30",
+      "num": 30,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Que dénonce principalement l’auteur de cet article ?",
+      "promptEn": "What does the author mainly denounce in this article?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Qui peut nier qu'aujourd'hui, disposer de moyens de paiement, quel que soit le niveau de revenus perçus, relève de la plus élémentaire des nécessités sociales ? Mais cette nécessité a-t-elle pour autant été érigée en droit ? Dans notre société, c'est aux établissements bancaires en situation de monopole sur les moyens de paiement qu'il appartient partout d'en décider. Leur pouvoir discriminatoire consiste purement et simplement à sélectionner ceux qui méritent de détenir un compte, assorti des services les plus courants. Cette situation d'exclusion, aussi bien éphémère que durable, conjoncturelle que chronique, n'est pas le lot des marginaux que l'on croit. Elle traverse toutes les catégories socioprofessionnelles, touchant des personnes de tous les âges, de tous les revenus.",
+      "passageEn": "Who can deny that today, having means of payment, whatever the level of income received, is one of the most basic of social necessities? But has this necessity actually been established as a law? In our society, it is up to the banking establishments in a monopoly on means of payment to decide everywhere. Their discriminatory power consists purely and simply of selecting those who deserve to have an account, accompanied by the most common services. This situation of exclusion, both ephemeral and lasting, cyclical as well as chronic, is not the lot of the marginalized that we think. It crosses all socio-professional categories, affecting people of all ages and all incomes.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La durée arbitraire de l’exclusion bancaire décidée par les banques à l’encontre de leurs clients.",
+          "en": "The arbitrary duration of the banking exclusion decided by banks against their customers."
+        },
+        {
+          "key": "B",
+          "fr": "La décision des banques d’exclure systématiquement les plus démunis des moyens de paiement courants.",
+          "en": "The decision of banks to systematically exclude the most deprived from current means of payment."
+        },
+        {
+          "key": "C",
+          "fr": "La dépendance des banques à la conjoncture économique générale qui les empêche d’agir librement.",
+          "en": "The dependence of banks on the general economic situation which prevents them from acting freely."
+        },
+        {
+          "key": "D",
+          "fr": "La décision arbitraire de banques de donner accès ou non à leurs services à certaines personnes.",
+          "en": "The arbitrary decision of banks to give access to their services to certain people or not."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-FREE1-Q31",
+      "num": 31,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quel est le bilan de ces voyageurs au terme de leur aventure ?",
+      "promptEn": "What is these travelers' assessment at the end of their adventure?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Un résumé de quelques lignes est impossible, mais ce qui est certain, c'est que nous revenons changés de ce voyage, pas totalement différents de ce que nous étions auparavant, mais cependant transformés. Plus conscients, plus ouverts sur la réalité de notre monde et de la planète sur laquelle nous vivons, et finalement encore plus curieux aujourd'hui. Si un tour du monde ne fait «que» donner un aperçu des cultures, peuplades et coutumes d'un pays, aujourd'hui nous sommes heureux d'avoir cette connaissance.",
+      "passageEn": "A summary of a few lines is impossible, but what is certain is that we come back changed from this trip, not totally different from what we were before, but nevertheless transformed. More aware, more open to the reality of our world and the planet on which we live, and ultimately even more curious today. If a world tour “only” gives an overview of the cultures, peoples and customs of a country, today we are happy to have this knowledge.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ce voyage a profondément bouleversé leur personnalité.",
+          "en": "This trip profoundly changed their personality."
+        },
+        {
+          "key": "B",
+          "fr": "Ils regrettent de n’avoir eu qu’un aperçu superficiel des cultures.",
+          "en": "They regret having only had a superficial overview of the cultures."
+        },
+        {
+          "key": "C",
+          "fr": "Ils sont devenus des spécialistes des cultures du monde.",
+          "en": "They have become specialists in world cultures."
+        },
+        {
+          "key": "D",
+          "fr": "Ils ont gagné en ouverture d’esprit et en curiosité.",
+          "en": "They have gained in open-mindedness and curiosity."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-FREE1-Q32",
+      "num": 32,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quelle est la proposition qui correspond le mieux à ce contrat d’assurance ?",
+      "promptEn": "Which statement best matches this insurance contract?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "VOTRE CONTRAT\nSon numéro : BB 23012009 BB – il est à rappeler dans toutes vos correspondances\nVéhicule assuré : JET Confort – numéro d'immatriculation : 756 XX 91\nConducteur déclaré : Monsieur Bernard Lenteur.\nUsage : Privé professionnel (fonctionnaires et assimilés)\nGaranties : Responsabilité civile, responsabilité civile attelage, dommages tous accidents, défense pénale et recours suite à sinistre, vol, incendie, bris de glaces, dommages corporels du conducteur, assistance 50 km, équipement hors série et contenu.\nFranchises : 400 euros en catastrophes naturelles, 250 euros en dommages tous accidents,\n100 euros en prêt au volant, 500 euros en prêt au volant si le conducteur est novice.\nVotre cotisation annuelle : 870 euros.\nVotre cotisation tient compte du Bonus Bon Conducteur dont vous bénéficiez.",
+      "passageEn": "YOUR CONTRACT\nIts number: BB 23012009 BB – please remember it in all your correspondence\nInsured vehicle: JET Confort – registration number: 756 XX 91\nStated driver: Mr. Bernard Lenteur.\nUse: Private professional (civil servants and similar)\nGuarantees: Civil liability, hitch civil liability, damage from all accidents, criminal defense and recourse following disaster, theft, fire, broken windows, bodily injury to the driver, 50 km assistance, non-series equipment and content.\nDeductibles: 400 euros for natural disasters, 250 euros for all accident damages,\n100 euros for a driving loan, 500 euros for a driving loan if the driver is a novice.\nYour annual contribution: 870 euros.\nYour contribution takes into account the Good Driver Bonus you benefit from.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’assuré est le seul conducteur autorisé par l’assurance.",
+          "en": "The insured is the only driver authorized by the insurance."
+        },
+        {
+          "key": "B",
+          "fr": "L’assuré est couvert lors d’un usage personnel de son véhicule.",
+          "en": "The insured is covered during personal use of his vehicle."
+        },
+        {
+          "key": "C",
+          "fr": "Les frais sont intégralement pris en charge en cas d’accident de la route.",
+          "en": "Costs are fully covered in the event of a road accident."
+        },
+        {
+          "key": "D",
+          "fr": "L’assurance rembourse tous les frais de dépannage qu’elle que soit la distance entre le lieu d’assistance et le domicile.",
+          "en": "The insurance reimburses all breakdown assistance costs regardless of the distance between the location of assistance and the home."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-FREE1-Q33",
+      "num": 33,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Pourquoi l’assuré doit-il prolonger la validité de sa carte ?",
+      "promptEn": "Why must the insured person extend the validity of their card?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Mutuelle des Enseignants et des Etudiants Francophones – MEEF\nMonsieur,\nAfin de prolonger la validité de votre carte (suite à l'enregistrement des modifications de votre dossier administratif), nous vous invitons à procéder à la mise à jour de votre Carte Vitale, en utilisant une borne télématique.\nMotif de la mise à jour : mutation au 01/01/2009.\nLa mise à jour effectuée, prenez contact avec nos services pour l'édition d'une nouvelle attestation VITALE.\nToutefois, si un même courrier vous est parvenu récemment et que vous avez fait le nécessaire pour la mise à jour de votre carte, veuillez ne pas tenir compte de ce courrier.\nSi vous ne pouvez pas vous déplacer et effectuer en personne cette démarche essentielle, veuillez nous envoyer votre carte par courrier postal. Nous ferons alors le nécessaire et vous la restituerons.\nNous restons à votre disposition,\nPour le directeur,\nLe sous-directeur de l'agence brestoise,\nPierre Vital-Vert",
+      "passageEn": "Mutual Fund for French-speaking Teachers and Students – MEEF\nSir,\nIn order to extend the validity of your card (following the recording of changes to your administrative file), we invite you to update your Carte Vitale, using a telematics terminal.\nReason for update: change on 01/01/2009.\nOnce the update has been completed, contact our services to issue a new VITALE certificate.\nHowever, if the same letter has recently reached you and you have taken the necessary steps to update your card, please disregard this letter.\nIf you cannot travel and complete this essential procedure in person, please send us your card by post. We will then do what is necessary and return it to you.\nWe remain at your disposal,\nFor the director,\nThe deputy director of the Brest agency,\nPierre Vital-Vert",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il a changé de statut.",
+          "en": "He changed his status."
+        },
+        {
+          "key": "B",
+          "fr": "Elle permet l’émission d’une nouvelle carte.",
+          "en": "It allows the issuance of a new card."
+        },
+        {
+          "key": "C",
+          "fr": "Il ne peut pas le faire directement à une borne.",
+          "en": "He cannot do it directly at a terminal."
+        },
+        {
+          "key": "D",
+          "fr": "Elle était périmée.",
+          "en": "It was expired."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-FREE1-Q34",
+      "num": 34,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quel est le but de Jean-Louis Étienne ?",
+      "promptEn": "What is Jean-Louis Étienne's goal?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Écologiste de la première heure, Jean-Louis Étienne vient d'achever une traversée du pôle Nord, dans le but de récolter des données scientifiques sur la régression de la banquise.\nOutre le respect qu'il suscite chez ses confrères scientifiques, Jean-Louis est le professionnel favori des amateurs. «Je joue d'abord un rôle citoyen. Je côtoie en permanence les écoles, du primaire aux hautes-études. En fait, le citoyen ne perçoit pas le réchauffement climatique. La Terre s'est réchauffée de 0,8°C en un siècle, le percevoir est impossible ! Le CO2 est invisible, inodore, il agit sur des décennies... C'est difficile à identifier. Par une pédagogie simple, je cherche à faire comprendre l'urgence de la situation. »",
+      "passageEn": "An ecologist from the start, Jean-Louis Étienne has just completed a crossing of the North Pole, with the aim of collecting scientific data on the regression of the ice pack.\nIn addition to the respect he arouses among his scientific colleagues, Jean-Louis is the favorite professional among amateurs. “I first play a civic role. I am constantly in contact with schools, from primary to higher education. In fact, the citizen does not perceive global warming. The Earth has warmed by 0.8°C in a century, perceiving it is impossible! CO2 is invisible, odorless, it acts over decades... It is difficult to identify. Through a simple pedagogy, I seek to make people understand the urgency of the situation. »",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Conserver à la langue française son caractère international.",
+          "en": "Preserve the French language’s international character."
+        },
+        {
+          "key": "B",
+          "fr": "Expliquer aux citoyens que la planète est en danger.",
+          "en": "Explain to citizens that the planet is in danger."
+        },
+        {
+          "key": "C",
+          "fr": "Aider à relativiser l’impact du changement climatique.",
+          "en": "Help put the impact of climate change into perspective."
+        },
+        {
+          "key": "D",
+          "fr": "Convaincre les lycéens de faire des études en sciences.",
+          "en": "Convince high school students to study science."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-FREE1-Q35",
+      "num": 35,
+      "level": "C1",
+      "points": 26,
+      "prompt": "À quel enjeu la ville de São Paulo se confronte-t-elle ?",
+      "promptEn": "What challenge does the city of São Paulo face?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Trouver des solutions pour limiter les bouchons endémiques est une priorité pour la municipalité de São Paulo. Parmi les mesures adoptées : l'accès au métro pour les vélos personnels dans certaines rames et en dehors des périodes d'affluence. Ces mesures favorisent surtout le déplacement de loisir.\nL'arrivée timide, en décembre 2008, des vélos en libre-service ne semble pas changer les habitudes des Paulistes. Il est vrai que le nombre de 202 vélos\nUsebike pour 11 millions d'habitants reste symbolique.\nAvec seulement 5 lignes de métro en service – et 2 de plus en construction –, le transport continue de s'effectuer surtout en surface avec le bus et la voiture.",
+      "passageEn": "Finding solutions to limit endemic traffic jams is a priority for the municipality of São Paulo. Among the measures adopted: access to the metro for personal bicycles in certain trains and outside busy periods. These measures especially encourage leisure travel.\nThe timid arrival, in December 2008, of self-service bicycles does not seem to change the habits of Paulists. It is true that the number of 202 bicycles\nUsebike for 11 million inhabitants remains symbolic.\nWith only 5 metro lines in service – and 2 more under construction – transport continues to take place mainly on the surface with buses and cars.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Faciliter la circulation dans la ville.",
+          "en": "Facilitate traffic in the city."
+        },
+        {
+          "key": "B",
+          "fr": "Résorber les accidents dans la ville.",
+          "en": "Reduce accidents in the city."
+        },
+        {
+          "key": "C",
+          "fr": "Rénover le parc automobile de la ville.",
+          "en": "Renovate the city's vehicle fleet."
+        },
+        {
+          "key": "D",
+          "fr": "Limiter le nombre de vélos en ville.",
+          "en": "Limit the number of bicycles in town."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-FREE1-Q36",
+      "num": 36,
+      "level": "C2",
+      "points": 33,
+      "prompt": "De quoi le marquis est-il prévenu ?",
+      "promptEn": "What is the marquis warned about?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le marquis la reçut de mauvaise grâce, debout dans le vestibule, et mit un certain temps à comprendre ce qu'elle voulait car c'était une femme aux mots remâchés et aux circonlocutions amphigouriques.\nElle tournait tant autour du pot et plus encore, que le marquis perdit patience.\n– Si vous voulez me dire quelque chose, arrêtez ce galimatias, lança-t-il.\n– Une épidémie de rage nous menace, dit Sagunta, et je suis la seule à posséder les pains de Saint-Hubert, patron des chasseurs et guérisseur des enragés.\n– Je ne vois nul signe d'épidémie, répondit le marquis. Que je sache, on n'a annoncé ni comètes ni éclipses et nos fautes ne sont pas si grandes que Dieu doive s'occuper de nous.\nGabriel Garcia Marquez, De l'amour et autres démons, 1994.",
+      "passageEn": "The marquis received her grudgingly, standing in the vestibule, and took some time to understand what she wanted because she was a woman of garbled words and amphigouric circumlocutions.\nShe was beating around the bush so much and more that the Marquis lost his patience.\n– If you want to tell me something, stop this nonsense, he said.\n– An epidemic of rabies threatens us, said Sagunta, and I am the only one to have the bread of Saint-Hubert, patron saint of hunters and healer of the rabid.\n– I see no sign of an epidemic, replied the marquis. As far as I know, neither comets nor eclipses have been announced and our faults are not so great that God has to deal with us.\nGabriel Garcia Marquez, Of Love and Other Demons, 1994.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’une calamité cosmique.",
+          "en": "Of a cosmic calamity."
+        },
+        {
+          "key": "B",
+          "fr": "D’une catastrophe climatique.",
+          "en": "Of a climatic catastrophe."
+        },
+        {
+          "key": "C",
+          "fr": "D’une maladie terrible.",
+          "en": "From a terrible illness."
+        },
+        {
+          "key": "D",
+          "fr": "D’une malédiction divine.",
+          "en": "Of a divine curse."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-FREE1-Q37",
+      "num": 37,
+      "level": "C2",
+      "points": 33,
+      "prompt": "De quoi est-il question dans cet article ?",
+      "promptEn": "What is this article about?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "LES LANGUES ÉTRANGÈRES : DES MATIÈRES MORTES\n– Comment remédier à cette tendance qui existe en France à enseigner les langues étrangères comme des matières mortes ?\n– La façon même de concevoir l'enseignement doit sans doute être repensée, afin qu'il accorde plus de place à l'expression orale et soit moins formaliste.\nAu-delà, il serait utile de multiplier les échanges d'enseignants entre les pays européens : comment espérer parler un anglais « naturel » si on ne peut que copier quelqu'un dont ce n'est pas la langue maternelle ?\nLe nombre de cours dispensés en anglais, en allemand ou en espagnol par exemple devrait aussi augmenter au fil des années de scolarité, afin qu'au niveau du diplôme seul le français soit encore enseigné en français. On pourrait par exemple introduire un cours d'histoire en anglais au niveau de la seconde, et en rajouter deux autres jusqu'à la terminale. En fait, tout ce qui peut favoriser une proximité quotidienne avec les langues étrangères doit être encouragé. La multiplication des films en version originale par exemple : la Finlande ou les Pays-Bas n'ont pas un bassin linguistique suffisant pour que soient traduits dans leur langue beaucoup de films, et c'est une bénédiction au regard de la connaissance de l'anglais !\nLes séjours linguistiques aussi, devraient être quasi-obligatoires pour tous. Au nom de l'apprentissage des langues mais aussi au nom de l'Europe et de la démocratie.\nD'après la lettre d'information Educational Testing Service,",
+      "passageEn": "FOREIGN LANGUAGES: DEAD MATTER\n– How can we remedy this tendency that exists in France to teach foreign languages as dead subjects?\n– The very way of designing teaching must undoubtedly be rethought, so that it gives more space to oral expression and is less formalistic.\nBeyond that, it would be useful to increase the exchange of teachers between European countries: how can we hope to speak “natural” English if we can only copy someone whose mother tongue is not?\nThe number of courses taught in English, German or Spanish, for example, should also increase over the years of schooling, so that at diploma level only French is still taught in French. For example, we could introduce a history course in English at the second year level, and add two others until the final year. In fact, anything that can promote daily proximity to foreign languages ​​should be encouraged. The proliferation of films in the original version for example: Finland or the Netherlands do not have a sufficient linguistic pool for many films to be translated into their language, and this is a blessing in terms of knowledge of English!\nLanguage stays should also be almost obligatory for everyone. In the name of language learning but also in the name of Europe and democracy.\nAccording to the Educational Testing Service newsletter,",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’amélioration des conditions des étudiants de langues.",
+          "en": "Improving conditions for language students."
+        },
+        {
+          "key": "B",
+          "fr": "La réforme en France pour s’aligner sur le système européen.",
+          "en": "Reform in France to align with the European system."
+        },
+        {
+          "key": "C",
+          "fr": "Les dispositions pour attirer des étudiants européens.",
+          "en": "Arrangements for attracting European students."
+        },
+        {
+          "key": "D",
+          "fr": "La réfection entière du système d’enseignement.",
+          "en": "The entire overhaul of the education system."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-FREE1-Q38",
+      "num": 38,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Selon cet article, pourquoi l’huître est-elle menacée ?",
+      "promptEn": "According to this article, why is the oyster threatened?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Pourquoi donc faut-il sauver les huîtres ?\nA Noël, aucun souci : le précieux mollusque régalera encore, cette saison, petits et grands. Mais qu'en sera-t-il ensuite ?\nCar, comme le révèle l'exemple de l'ostréiculteur breton, sans jeunes éleveurs qui viendront prendre la relève de leurs prédécesseurs, pas d'huître à table. Et tant que la maladie décimera les élevages et empêchera les nouveaux exploitants de faire face à leur dette, pas d'implantation durable possible pour eux. La boucle est tristement bouclée. Premier producteur européen d'huîtres, avec cent trente mille tonnes élevées chaque année, la France devrait affronter les conséquences économiques et sociales importantes d'une baisse de production. Sauver les huîtres, c'est donc d'abord, venir en aide à une profession en danger, et défendre le tissu économique du littoral. Mais c'est aussi préserver des petits plaisirs gustatifs difficilement remplaçables. L'huître sauvage par exemple, ne subit pas les contrôles sanitaires imposés aux parcs et n'en garantit donc pas les qualités. Quant à celle de Chine, elle connaît des conditions maritimes trop différentes pour se faire une place en Europe.",
+      "passageEn": "Why do we need to save oysters?\nAt Christmas, no worries: the precious mollusc will once again delight young and old alike this season. But what will happen next?\nBecause, as the example of the Breton oyster farmer reveals, without young breeders who will come to take over from their predecessors, there will be no oysters on the table. And as long as the disease decimates livestock farms and prevents new operators from meeting their debt, no lasting establishment is possible for them. The circle is sadly closed. Leading European producer of oysters, with one hundred and thirty thousand tonnes raised each year, France would have to face the significant economic and social consequences of a drop in production. Saving oysters means first of all, helping a profession in danger, and defending the economic fabric of the coast. But it also means preserving small taste pleasures that are difficult to replace. Wild oysters, for example, do not undergo the health controls imposed on the parks and therefore do not guarantee their qualities. As for that of China, it experiences maritime conditions too different to find a place in Europe.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "À cause de la concurrence étrangère.",
+          "en": "Because of foreign competition."
+        },
+        {
+          "key": "B",
+          "fr": "À cause de mesures sanitaires trop strictes.",
+          "en": "Because of overly strict health measures."
+        },
+        {
+          "key": "C",
+          "fr": "Parce qu’elle est délaissée par les consommateurs.",
+          "en": "Because it is abandoned by consumers."
+        },
+        {
+          "key": "D",
+          "fr": "Parce qu’elle est touchée par une maladie.",
+          "en": "Because she is affected by an illness."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-FREE1-Q39",
+      "num": 39,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Selon l’auteur, avec quoi rime la prise de risque ?",
+      "promptEn": "According to the author, what does risk-taking go with?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le risque dans la vie est bien trop souvent vu comme la probabilité des répercussions d'un événement non désiré, et les personnes, par besoin de sécurité et de stabilité, anticipent à tort le degré de gravité des pertes potentielles que cela pourrait entraîner. Mais il y a un rôle d'éducation à mener vers une culture du risque : prendre un risque est constructif et fructueux, d'autant qu'on cherche à le comprendre et à le maîtriser… Dans le concept de risque, il s'agit de donner, ou redonner, le goût de l'action, de la réussite entraînant à la fois l'innovation et la créativité, liées à ceux de gain et d'opportunité, voire de survie. Dans de nombreux cas, l'absence de prise de risque, quant à elle, peut être un très gros risque !",
+      "passageEn": "Risk in life is all too often seen as the probability of the repercussions of an unwanted event, and people, out of a need for security and stability, wrongly anticipate the degree of severity of the potential losses this could cause. But there is an educational role in leading towards a culture of risk: taking a risk is constructive and fruitful, especially as we seek to understand and control it... In the concept of risk, it is about giving, or restoring, the taste for action, for success leading to both innovation and creativity, linked to those of gain and opportunity, or even survival. In many cases, the lack of risk-taking can be a very big risk!",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’audace.",
+          "en": "Audacity."
+        },
+        {
+          "key": "B",
+          "fr": "L’intuition.",
+          "en": "Intuition."
+        },
+        {
+          "key": "C",
+          "fr": "L’avidité.",
+          "en": "Greed."
+        },
+        {
+          "key": "D",
+          "fr": "L’inconséquence.",
+          "en": "Inconsistency."
+        }
+      ],
+      "correct": "A"
+    }
+  ]
+}

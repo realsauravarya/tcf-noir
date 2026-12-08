@@ -1,0 +1,1837 @@
+{
+  "version": 1,
+  "tests": [
+    {
+      "id": "freetcf_listening_free1",
+      "section": "listening",
+      "title": "FreeTCF — Free Test 1",
+      "code": "OP-FREETCF-F1",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=free1&qnumber=1",
+      "sourcePdf": "freetcf_listening_free_test_1.pdf",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_free1.json"
+    },
+    {
+      "id": "freetcf_listening_free2",
+      "section": "listening",
+      "title": "FreeTCF — Free Test 2",
+      "code": "OP-FREETCF-F2",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=free2&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_free2.json"
+    },
+    {
+      "id": "freetcf_listening_test1",
+      "section": "listening",
+      "title": "FreeTCF — Test 1",
+      "code": "OP-FREETCF-T1",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test1&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test1.json"
+    },
+    {
+      "id": "freetcf_listening_test2",
+      "section": "listening",
+      "title": "FreeTCF — Test 2",
+      "code": "OP-FREETCF-T2",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test2&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test2.json"
+    },
+    {
+      "id": "freetcf_listening_test3",
+      "section": "listening",
+      "title": "FreeTCF — Test 3",
+      "code": "OP-FREETCF-T3",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test3&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test3.json"
+    },
+    {
+      "id": "freetcf_listening_test4",
+      "section": "listening",
+      "title": "FreeTCF — Test 4",
+      "code": "OP-FREETCF-T4",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test4&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test4.json"
+    },
+    {
+      "id": "freetcf_listening_test5",
+      "section": "listening",
+      "title": "FreeTCF — Test 5",
+      "code": "OP-FREETCF-T5",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test5&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test5.json"
+    },
+    {
+      "id": "freetcf_listening_test6",
+      "section": "listening",
+      "title": "FreeTCF — Test 6",
+      "code": "OP-FREETCF-T6",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test6&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test6.json"
+    },
+    {
+      "id": "freetcf_listening_test7",
+      "section": "listening",
+      "title": "FreeTCF — Test 7",
+      "code": "OP-FREETCF-T7",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test7&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test7.json"
+    },
+    {
+      "id": "freetcf_listening_test8",
+      "section": "listening",
+      "title": "FreeTCF — Test 8",
+      "code": "OP-FREETCF-T8",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test8&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test8.json"
+    },
+    {
+      "id": "freetcf_listening_test9",
+      "section": "listening",
+      "title": "FreeTCF — Test 9",
+      "code": "OP-FREETCF-T9",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test9&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test9.json"
+    },
+    {
+      "id": "freetcf_listening_test10",
+      "section": "listening",
+      "title": "FreeTCF — Test 10",
+      "code": "OP-FREETCF-T10",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test10&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test10.json"
+    },
+    {
+      "id": "freetcf_listening_test11",
+      "section": "listening",
+      "title": "FreeTCF — Test 11",
+      "code": "OP-FREETCF-T11",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test11&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test11.json"
+    },
+    {
+      "id": "freetcf_listening_test12",
+      "section": "listening",
+      "title": "FreeTCF — Test 12",
+      "code": "OP-FREETCF-T12",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test12&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test12.json"
+    },
+    {
+      "id": "freetcf_listening_test13",
+      "section": "listening",
+      "title": "FreeTCF — Test 13",
+      "code": "OP-FREETCF-T13",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test13&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test13.json"
+    },
+    {
+      "id": "freetcf_listening_test14",
+      "section": "listening",
+      "title": "FreeTCF — Test 14",
+      "code": "OP-FREETCF-T14",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test14&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test14.json"
+    },
+    {
+      "id": "freetcf_listening_test15",
+      "section": "listening",
+      "title": "FreeTCF — Test 15",
+      "code": "OP-FREETCF-T15",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test15&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test15.json"
+    },
+    {
+      "id": "freetcf_listening_test16",
+      "section": "listening",
+      "title": "FreeTCF — Test 16",
+      "code": "OP-FREETCF-T16",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test16&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test16.json"
+    },
+    {
+      "id": "freetcf_listening_test17",
+      "section": "listening",
+      "title": "FreeTCF — Test 17",
+      "code": "OP-FREETCF-T17",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test17&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test17.json"
+    },
+    {
+      "id": "freetcf_listening_test18",
+      "section": "listening",
+      "title": "FreeTCF — Test 18",
+      "code": "OP-FREETCF-T18",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test18&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test18.json"
+    },
+    {
+      "id": "freetcf_listening_test19",
+      "section": "listening",
+      "title": "FreeTCF — Test 19",
+      "code": "OP-FREETCF-T19",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test19&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test19.json"
+    },
+    {
+      "id": "freetcf_listening_test20",
+      "section": "listening",
+      "title": "FreeTCF — Test 20",
+      "code": "OP-FREETCF-T20",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test20&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test20.json"
+    },
+    {
+      "id": "freetcf_listening_test21",
+      "section": "listening",
+      "title": "FreeTCF — Test 21",
+      "code": "OP-FREETCF-T21",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test21&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test21.json"
+    },
+    {
+      "id": "freetcf_listening_test22",
+      "section": "listening",
+      "title": "FreeTCF — Test 22",
+      "code": "OP-FREETCF-T22",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test22&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test22.json"
+    },
+    {
+      "id": "freetcf_listening_test23",
+      "section": "listening",
+      "title": "FreeTCF — Test 23",
+      "code": "OP-FREETCF-T23",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test23&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test23.json"
+    },
+    {
+      "id": "freetcf_listening_test24",
+      "section": "listening",
+      "title": "FreeTCF — Test 24",
+      "code": "OP-FREETCF-T24",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test24&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test24.json"
+    },
+    {
+      "id": "freetcf_listening_test25",
+      "section": "listening",
+      "title": "FreeTCF — Test 25",
+      "code": "OP-FREETCF-T25",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test25&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test25.json"
+    },
+    {
+      "id": "freetcf_listening_test26",
+      "section": "listening",
+      "title": "FreeTCF — Test 26",
+      "code": "OP-FREETCF-T26",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test26&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test26.json"
+    },
+    {
+      "id": "freetcf_listening_test27",
+      "section": "listening",
+      "title": "FreeTCF — Test 27",
+      "code": "OP-FREETCF-T27",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test27&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test27.json"
+    },
+    {
+      "id": "freetcf_listening_test28",
+      "section": "listening",
+      "title": "FreeTCF — Test 28",
+      "code": "OP-FREETCF-T28",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test28&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test28.json"
+    },
+    {
+      "id": "freetcf_listening_test29",
+      "section": "listening",
+      "title": "FreeTCF — Test 29",
+      "code": "OP-FREETCF-T29",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test29&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test29.json"
+    },
+    {
+      "id": "freetcf_listening_test30",
+      "section": "listening",
+      "title": "FreeTCF — Test 30",
+      "code": "OP-FREETCF-T30",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test30&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test30.json"
+    },
+    {
+      "id": "freetcf_listening_test31",
+      "section": "listening",
+      "title": "FreeTCF — Test 31",
+      "code": "OP-FREETCF-T31",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test31&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test31.json"
+    },
+    {
+      "id": "freetcf_listening_test32",
+      "section": "listening",
+      "title": "FreeTCF — Test 32",
+      "code": "OP-FREETCF-T32",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test32&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test32.json"
+    },
+    {
+      "id": "freetcf_listening_test33",
+      "section": "listening",
+      "title": "FreeTCF — Test 33",
+      "code": "OP-FREETCF-T33",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test33&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test33.json"
+    },
+    {
+      "id": "freetcf_listening_test34",
+      "section": "listening",
+      "title": "FreeTCF — Test 34",
+      "code": "OP-FREETCF-T34",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test34&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test34.json"
+    },
+    {
+      "id": "freetcf_listening_test35",
+      "section": "listening",
+      "title": "FreeTCF — Test 35",
+      "code": "OP-FREETCF-T35",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test35&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test35.json"
+    },
+    {
+      "id": "freetcf_listening_test36",
+      "section": "listening",
+      "title": "FreeTCF — Test 36",
+      "code": "OP-FREETCF-T36",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test36&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test36.json"
+    },
+    {
+      "id": "freetcf_listening_test37",
+      "section": "listening",
+      "title": "FreeTCF — Test 37",
+      "code": "OP-FREETCF-T37",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test37&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test37.json"
+    },
+    {
+      "id": "freetcf_listening_test38",
+      "section": "listening",
+      "title": "FreeTCF — Test 38",
+      "code": "OP-FREETCF-T38",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test38&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test38.json"
+    },
+    {
+      "id": "freetcf_listening_test39",
+      "section": "listening",
+      "title": "FreeTCF — Test 39",
+      "code": "OP-FREETCF-T39",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test39&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test39.json"
+    },
+    {
+      "id": "freetcf_listening_test40",
+      "section": "listening",
+      "title": "FreeTCF — Test 40",
+      "code": "OP-FREETCF-T40",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test40&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test40.json"
+    },
+    {
+      "id": "freetcf_listening_test41",
+      "section": "listening",
+      "title": "FreeTCF — Test 41",
+      "code": "OP-FREETCF-T41",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test41&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test41.json"
+    },
+    {
+      "id": "freetcf_listening_test42",
+      "section": "listening",
+      "title": "FreeTCF — Test 42",
+      "code": "OP-FREETCF-T42",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test42&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test42.json"
+    },
+    {
+      "id": "freetcf_listening_test43",
+      "section": "listening",
+      "title": "FreeTCF — Test 43",
+      "code": "OP-FREETCF-T43",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test43&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test43.json"
+    },
+    {
+      "id": "freetcf_listening_test44",
+      "section": "listening",
+      "title": "FreeTCF — Test 44",
+      "code": "OP-FREETCF-T44",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test44&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/listening/freetcf_listening_test44.json"
+    },
+    {
+      "id": "freetcf_reading_free1",
+      "section": "reading",
+      "title": "FreeTCF — Free Test 1",
+      "code": "OP-FREETCF-R-F1",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=free1&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_free1.json"
+    },
+    {
+      "id": "freetcf_reading_free2",
+      "section": "reading",
+      "title": "FreeTCF — Free Test 2",
+      "code": "OP-FREETCF-R-F2",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=free2&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_free2.json"
+    },
+    {
+      "id": "freetcf_reading_test1",
+      "section": "reading",
+      "title": "FreeTCF — Test 1",
+      "code": "OP-FREETCF-R-T1",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test1&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test1.json"
+    },
+    {
+      "id": "freetcf_reading_test2",
+      "section": "reading",
+      "title": "FreeTCF — Test 2",
+      "code": "OP-FREETCF-R-T2",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test2&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test2.json"
+    },
+    {
+      "id": "freetcf_reading_test3",
+      "section": "reading",
+      "title": "FreeTCF — Test 3",
+      "code": "OP-FREETCF-R-T3",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test3&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test3.json"
+    },
+    {
+      "id": "freetcf_reading_test4",
+      "section": "reading",
+      "title": "FreeTCF — Test 4",
+      "code": "OP-FREETCF-R-T4",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test4&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test4.json"
+    },
+    {
+      "id": "freetcf_reading_test5",
+      "section": "reading",
+      "title": "FreeTCF — Test 5",
+      "code": "OP-FREETCF-R-T5",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test5&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test5.json"
+    },
+    {
+      "id": "freetcf_reading_test6",
+      "section": "reading",
+      "title": "FreeTCF — Test 6",
+      "code": "OP-FREETCF-R-T6",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test6&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test6.json"
+    },
+    {
+      "id": "freetcf_reading_test7",
+      "section": "reading",
+      "title": "FreeTCF — Test 7",
+      "code": "OP-FREETCF-R-T7",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test7&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test7.json"
+    },
+    {
+      "id": "freetcf_reading_test8",
+      "section": "reading",
+      "title": "FreeTCF — Test 8",
+      "code": "OP-FREETCF-R-T8",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test8&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test8.json"
+    },
+    {
+      "id": "freetcf_reading_test9",
+      "section": "reading",
+      "title": "FreeTCF — Test 9",
+      "code": "OP-FREETCF-R-T9",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test9&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test9.json"
+    },
+    {
+      "id": "freetcf_reading_test10",
+      "section": "reading",
+      "title": "FreeTCF — Test 10",
+      "code": "OP-FREETCF-R-T10",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test10&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test10.json"
+    },
+    {
+      "id": "freetcf_reading_test11",
+      "section": "reading",
+      "title": "FreeTCF — Test 11",
+      "code": "OP-FREETCF-R-T11",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test11&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test11.json"
+    },
+    {
+      "id": "freetcf_reading_test12",
+      "section": "reading",
+      "title": "FreeTCF — Test 12",
+      "code": "OP-FREETCF-R-T12",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test12&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test12.json"
+    },
+    {
+      "id": "freetcf_reading_test13",
+      "section": "reading",
+      "title": "FreeTCF — Test 13",
+      "code": "OP-FREETCF-R-T13",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test13&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test13.json"
+    },
+    {
+      "id": "freetcf_reading_test14",
+      "section": "reading",
+      "title": "FreeTCF — Test 14",
+      "code": "OP-FREETCF-R-T14",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test14&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test14.json"
+    },
+    {
+      "id": "freetcf_reading_test15",
+      "section": "reading",
+      "title": "FreeTCF — Test 15",
+      "code": "OP-FREETCF-R-T15",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test15&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test15.json"
+    },
+    {
+      "id": "freetcf_reading_test16",
+      "section": "reading",
+      "title": "FreeTCF — Test 16",
+      "code": "OP-FREETCF-R-T16",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test16&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test16.json"
+    },
+    {
+      "id": "freetcf_reading_test17",
+      "section": "reading",
+      "title": "FreeTCF — Test 17",
+      "code": "OP-FREETCF-R-T17",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test17&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test17.json"
+    },
+    {
+      "id": "freetcf_reading_test18",
+      "section": "reading",
+      "title": "FreeTCF — Test 18",
+      "code": "OP-FREETCF-R-T18",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test18&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test18.json"
+    },
+    {
+      "id": "freetcf_reading_test19",
+      "section": "reading",
+      "title": "FreeTCF — Test 19",
+      "code": "OP-FREETCF-R-T19",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test19&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test19.json"
+    },
+    {
+      "id": "freetcf_reading_test20",
+      "section": "reading",
+      "title": "FreeTCF — Test 20",
+      "code": "OP-FREETCF-R-T20",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test20&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test20.json"
+    },
+    {
+      "id": "freetcf_reading_test21",
+      "section": "reading",
+      "title": "FreeTCF — Test 21",
+      "code": "OP-FREETCF-R-T21",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test21&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test21.json"
+    },
+    {
+      "id": "freetcf_reading_test22",
+      "section": "reading",
+      "title": "FreeTCF — Test 22",
+      "code": "OP-FREETCF-R-T22",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test22&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test22.json"
+    },
+    {
+      "id": "freetcf_reading_test23",
+      "section": "reading",
+      "title": "FreeTCF — Test 23",
+      "code": "OP-FREETCF-R-T23",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test23&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test23.json"
+    },
+    {
+      "id": "freetcf_reading_test24",
+      "section": "reading",
+      "title": "FreeTCF — Test 24",
+      "code": "OP-FREETCF-R-T24",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test24&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test24.json"
+    },
+    {
+      "id": "freetcf_reading_test25",
+      "section": "reading",
+      "title": "FreeTCF — Test 25",
+      "code": "OP-FREETCF-R-T25",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test25&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test25.json"
+    },
+    {
+      "id": "freetcf_reading_test26",
+      "section": "reading",
+      "title": "FreeTCF — Test 26",
+      "code": "OP-FREETCF-R-T26",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test26&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test26.json"
+    },
+    {
+      "id": "freetcf_reading_test27",
+      "section": "reading",
+      "title": "FreeTCF — Test 27",
+      "code": "OP-FREETCF-R-T27",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test27&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test27.json"
+    },
+    {
+      "id": "freetcf_reading_test28",
+      "section": "reading",
+      "title": "FreeTCF — Test 28",
+      "code": "OP-FREETCF-R-T28",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test28&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test28.json"
+    },
+    {
+      "id": "freetcf_reading_test29",
+      "section": "reading",
+      "title": "FreeTCF — Test 29",
+      "code": "OP-FREETCF-R-T29",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test29&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test29.json"
+    },
+    {
+      "id": "freetcf_reading_test30",
+      "section": "reading",
+      "title": "FreeTCF — Test 30",
+      "code": "OP-FREETCF-R-T30",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test30&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test30.json"
+    },
+    {
+      "id": "freetcf_reading_test31",
+      "section": "reading",
+      "title": "FreeTCF — Test 31",
+      "code": "OP-FREETCF-R-T31",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test31&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test31.json"
+    },
+    {
+      "id": "freetcf_reading_test32",
+      "section": "reading",
+      "title": "FreeTCF — Test 32",
+      "code": "OP-FREETCF-R-T32",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test32&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test32.json"
+    },
+    {
+      "id": "freetcf_reading_test33",
+      "section": "reading",
+      "title": "FreeTCF — Test 33",
+      "code": "OP-FREETCF-R-T33",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test33&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test33.json"
+    },
+    {
+      "id": "freetcf_reading_test34",
+      "section": "reading",
+      "title": "FreeTCF — Test 34",
+      "code": "OP-FREETCF-R-T34",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test34&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test34.json"
+    },
+    {
+      "id": "freetcf_reading_test35",
+      "section": "reading",
+      "title": "FreeTCF — Test 35",
+      "code": "OP-FREETCF-R-T35",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test35&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test35.json"
+    },
+    {
+      "id": "freetcf_reading_test36",
+      "section": "reading",
+      "title": "FreeTCF — Test 36",
+      "code": "OP-FREETCF-R-T36",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test36&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test36.json"
+    },
+    {
+      "id": "freetcf_reading_test37",
+      "section": "reading",
+      "title": "FreeTCF — Test 37",
+      "code": "OP-FREETCF-R-T37",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test37&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test37.json"
+    },
+    {
+      "id": "freetcf_reading_test38",
+      "section": "reading",
+      "title": "FreeTCF — Test 38",
+      "code": "OP-FREETCF-R-T38",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test38&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test38.json"
+    },
+    {
+      "id": "freetcf_reading_test39",
+      "section": "reading",
+      "title": "FreeTCF — Test 39",
+      "code": "OP-FREETCF-R-T39",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test39&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test39.json"
+    },
+    {
+      "id": "freetcf_reading_test40",
+      "section": "reading",
+      "title": "FreeTCF — Test 40",
+      "code": "OP-FREETCF-R-T40",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test40&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test40.json"
+    },
+    {
+      "id": "freetcf_reading_test41",
+      "section": "reading",
+      "title": "FreeTCF — Test 41",
+      "code": "OP-FREETCF-R-T41",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test41&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test41.json"
+    },
+    {
+      "id": "freetcf_reading_test42",
+      "section": "reading",
+      "title": "FreeTCF — Test 42",
+      "code": "OP-FREETCF-R-T42",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test42&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test42.json"
+    },
+    {
+      "id": "freetcf_reading_test43",
+      "section": "reading",
+      "title": "FreeTCF — Test 43",
+      "code": "OP-FREETCF-R-T43",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test43&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test43.json"
+    },
+    {
+      "id": "freetcf_reading_test44",
+      "section": "reading",
+      "title": "FreeTCF — Test 44",
+      "code": "OP-FREETCF-R-T44",
+      "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test44&qnumber=1",
+      "sourcePdf": "",
+      "questionCount": 39,
+      "levels": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "hasTranslations": true,
+      "file": "db/reading/freetcf_reading_test44.json"
+    },
+    {
+      "id": "freetcf_writing_task1",
+      "section": "writing",
+      "title": "Tâche 1 — Messages & Emails",
+      "code": "OP-FREETCF-W-T1",
+      "sourceUrl": "https://freetcf.com/writing?mode=bank&tache=1",
+      "sourcePdf": "",
+      "questionCount": 284,
+      "levels": [
+        "T1"
+      ],
+      "hasTranslations": true,
+      "file": "db/writing/freetcf_writing_task1.json"
+    },
+    {
+      "id": "freetcf_writing_task2",
+      "section": "writing",
+      "title": "Tâche 2 — Articles, Stories & Letters",
+      "code": "OP-FREETCF-W-T2",
+      "sourceUrl": "https://freetcf.com/writing?mode=bank&tache=2",
+      "sourcePdf": "",
+      "questionCount": 293,
+      "levels": [
+        "T2"
+      ],
+      "hasTranslations": true,
+      "file": "db/writing/freetcf_writing_task2.json"
+    },
+    {
+      "id": "freetcf_writing_task3",
+      "section": "writing",
+      "title": "Tâche 3 — Document Synthesis & Opinion",
+      "code": "OP-FREETCF-W-T3",
+      "sourceUrl": "https://freetcf.com/writing?mode=bank&tache=3",
+      "sourcePdf": "",
+      "questionCount": 330,
+      "levels": [
+        "T3"
+      ],
+      "hasTranslations": true,
+      "file": "db/writing/freetcf_writing_task3.json"
+    },
+    {
+      "id": "freetcf_speaking_task1",
+      "section": "speaking",
+      "title": "Tâche 1 — Entretien dirigé (Introduction)",
+      "code": "OP-FREETCF-S-T1",
+      "sourceUrl": "https://freetcf.com/speaking?mode=bank&tache=1",
+      "sourcePdf": "",
+      "questionCount": 256,
+      "levels": [
+        "T1"
+      ],
+      "hasTranslations": true,
+      "file": "db/speaking/freetcf_speaking_task1.json"
+    },
+    {
+      "id": "freetcf_speaking_task2",
+      "section": "speaking",
+      "title": "Tâche 2 — Exercice en interaction (Ask Questions)",
+      "code": "OP-FREETCF-S-T2",
+      "sourceUrl": "https://freetcf.com/speaking?mode=bank&tache=2",
+      "sourcePdf": "",
+      "questionCount": 1095,
+      "levels": [
+        "T2"
+      ],
+      "hasTranslations": true,
+      "file": "db/speaking/freetcf_speaking_task2.json"
+    },
+    {
+      "id": "freetcf_speaking_task3",
+      "section": "speaking",
+      "title": "Tâche 3 — Point de vue (Give Your Opinion)",
+      "code": "OP-FREETCF-S-T3",
+      "sourceUrl": "https://freetcf.com/speaking?mode=bank&tache=3",
+      "sourcePdf": "",
+      "questionCount": 958,
+      "levels": [
+        "T3"
+      ],
+      "hasTranslations": true,
+      "file": "db/speaking/freetcf_speaking_task3.json"
+    }
+  ]
+}

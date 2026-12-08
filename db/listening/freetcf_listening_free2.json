@@ -1,0 +1,1579 @@
+{
+  "id": "freetcf_listening_free2",
+  "section": "listening",
+  "title": "FreeTCF — Free Test 2",
+  "code": "OP-FREETCF-F2",
+  "sourcePdf": "",
+  "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=free2&qnumber=1",
+  "questionCount": 39,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "questions": [
+    {
+      "id": "FREE2-Q1",
+      "num": 1,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez les 4 propositions. Choisissez celle qui correspond à l’image.",
+      "promptEn": "Listen to the 4 statements. Choose the one that matches the image.",
+      "scene": "",
+      "imageUrl": "https://r2.freetcf.com/questions/image/listening_free/free-listening-2/Test-2-Q1.jpg",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q1.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "A. Je suis en retard. B. Quelle heure est-il? C. Je suis en avance. D. Il est 15 heures.",
+      "transcriptEn": "A. I'm late. B. What time is it? C. I am early. D. It’s 3 p.m.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "FREE2-Q2",
+      "num": 2,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez les 4 propositions. Choisissez celle qui correspond à l’image.",
+      "promptEn": "Listen to the 4 statements. Choose the one that matches the image.",
+      "scene": "",
+      "imageUrl": "https://r2.freetcf.com/questions/image/listening_free/free-listening-2/Test-2-Q2.jpg",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q2.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "A. 2 places s'il vous plaît. B. Je vais prendre cette cravate. C. C'est très difficile à lire. D. Il est déjà l'heure de rentrer.",
+      "transcriptEn": "A. 2 places please. B. I'll take this tie. C. It is very difficult to read. D. It's already time to go home.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "FREE2-Q3",
+      "num": 3,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez les 4 propositions. Choisissez celle qui correspond à l’image.",
+      "promptEn": "Listen to the 4 statements. Choose the one that matches the image.",
+      "scene": "",
+      "imageUrl": "https://r2.freetcf.com/questions/image/listening_free/free-listening-2/Test-2-Q3.jpg",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q3.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "A, quelle belle ville. B, l'eau est froide, rentrons. C, chut, tu vas lui faire peur. D, il pleut depuis 3 jours sur cette plage.",
+      "transcriptEn": "A, what a beautiful city. B, the water is cold, let's go home. C, shh, you're going to scare him. D, it has been raining for 3 days on this beach.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "FREE2-Q4",
+      "num": 4,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez les 4 propositions. Choisissez celle qui correspond à l’image.",
+      "promptEn": "Listen to the 4 statements. Choose the one that matches the image.",
+      "scene": "",
+      "imageUrl": "https://r2.freetcf.com/questions/image/listening_free/free-listening-2/Test-2-Q4.jpg",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q4.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "A. Mais éteint la lumière. B. Mais allume la télé. C. Mais ouvre la fenêtre. D. Mais allume la lumière.",
+      "transcriptEn": "A. But turn off the light. B. But turn on the TV. C. But open the window. D. But turn on the light.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "FREE2-Q5",
+      "num": 5,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio clip and the 4 options. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q5.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Mesdames, mesdemoiselles, messieurs, nous vous informons qu'un bar est situé dans la voiture numéro 14. Vous y trouverez un grand choix de boissons chaudes et froides et des pâtisseries. Cette annonce a été passée a, dans un train, b, dans un café, c, dans un magasin, d, dans une boulangerie.",
+      "transcriptEn": "Ladies and gentlemen, we inform you that a bar is located in car number 14. There you will find a large selection of hot and cold drinks and pastries. This advert was placed a, on a train, b, in a café, c, in a store, d, in a bakery.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "FREE2-Q6",
+      "num": 6,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio clip and the 4 propositions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q6.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Et qu'est-ce que tu fais dans la vie en plus de la musique? A, j'ai beaucoup d'amis. B, Je pars en voyage. C. Je suis informaticienne. B. Je viens du Sénégal.",
+      "transcriptEn": "And what do you do for a living besides music? A, I have a lot of friends. B, I'm going on a trip. C. I am a computer scientist. B. I come from Senegal.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "FREE2-Q7",
+      "num": 7,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio clip and the 4 options. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q7.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Je joue de la guitare, et toi, tu joues d'un instrument? A. Oui, j'aime la musique. B. Oui, j'écoute la radio. C. Oui, je joue du piano. D. Oui, je suis au concert.",
+      "transcriptEn": "I play guitar, and you play an instrument? A. Yes, I like music. B. Yes, I listen to the radio. C. Yes, I play the piano. D. Yes, I'm at the concert.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "FREE2-Q8",
+      "num": 8,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio extract and the 4 propositions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q8.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonjour, nous avons réservé une table pour 4 au nom de Durand. Hello, we have reserved a table for 4 under the name Durand. A, avec mes remerciements. A, with my thanks. B. B. Bien sûr, suivez-moi. Of course, follow me. C. C. Enchanté de vous connaître. Pleased to meet you. D. D. Cela n'est pas grave. That is not a problem.",
+      "transcriptEn": "Hello, we reserved a table for 4 in the name of Durand. Hello, we have reserved a table for 4 under the name Durand. A, with my thanks. A, with my thanks. B. B. Of course, follow me. Of course, follow me. C. C. Nice to meet you. Pleased to meet you. D. D. It doesn't matter. That is not a problem.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "FREE2-Q9",
+      "num": 9,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio clip and the 4 propositions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q9.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Quelle est votre date de naissance? What is your date of birth? A. A. Le 12 mai prochain. On 12 May next. B. B. Le 22 juin 1976. On 22 June 1976. C. C. En 1990. In 1990. D. D.",
+      "transcriptEn": "What is your date of birth? What is your date of birth? A. A. May 12. On 12 May next. B. B. June 22, 1976. On June 22, 1976. C. C. In 1990. In 1990. D. D.",
+      "spokenQuestion": "À Bordeaux. In Bordeaux.",
+      "spokenQuestionEn": "In Bordeaux. In Bordeaux.",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "FREE2-Q10",
+      "num": 10,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio clip and the 4 statements. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q10.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Où habites-tu? Where do you live? A. A. Dans le 3e arrondissement. In the 3rd arrondissement. B. B. De Nice. From Nice. C. C. Sophie. Sophie. D. D.",
+      "transcriptEn": "Where do you live? Where do you live? A. A. In the 3rd arrondissement. In the 3rd arrondissement. B.B. From Nice. From Nice. C. C. Sophie. Sophie. D.D.",
+      "spokenQuestion": "Depuis 3 ans. For 3 years.",
+      "spokenQuestionEn": "For 3 years. For 3 years.",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "FREE2-Q11",
+      "num": 11,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "The young woman is... Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q11.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Je ne comprends pas pourquoi Eric ne m'a pas rappelé. Ça m'énerve. Je commence à en avoir marre de son attitude. C'est vrai que ce n'est pas trop sympa. Mais bon, tu devrais patienter encore un peu. Il a peut être eu un empêchement. Un empêchement? Je ne vois pas quel empêchement il a pu avoir pour ne pas m'appeler comme il l'avait dit. Les portables, ça sert à quelque chose, non? Allez, calme-toi. Viens, on va faire un tour en attendant.",
+      "transcriptEn": "I don't understand why Eric didn't call me back. It annoys me. I'm starting to get tired of his attitude. It's true that it's not too nice. But hey, you should wait a little longer. He may have had an impediment. An obstacle? I don't see what reason he could have had not to call me as he said. Cell phones are useful for something, right? Come on, calm down. Come on, let's take a walk while we wait.",
+      "spokenQuestion": "La jeune fille est",
+      "spokenQuestionEn": "The girl is",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Affolée.",
+          "en": "Distraught."
+        },
+        {
+          "key": "B",
+          "fr": "Malheureuse.",
+          "en": "Unhappy."
+        },
+        {
+          "key": "C",
+          "fr": "Inquiète.",
+          "en": "Worried."
+        },
+        {
+          "key": "D",
+          "fr": "Furieuse.",
+          "en": "Furious."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "FREE2-Q12",
+      "num": 12,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer. The man thinks that the mobile phone is...",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q12.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Tu n'as pas de portable, pourquoi? Je n'en ai pas l'utilité. J'ai déjà un fixe chez moi, je trouve cela suffisant. Pourtant, ça peut être pratique en cas d'ennui par exemple. Et si la sonnerie te dérange, tu peux le mettre en mode vibreur. C'est vrai. En plus, cela ne prend pas de place, mais cela m'ennuie beaucoup d'être obligé de répondre à des gens qui m'appellent à n'importe quelle heure et n'importe quand.",
+      "transcriptEn": "You don't have a cell phone, why? I have no use for it. I already have a landline at home, I find that sufficient. However, it can be practical in case of boredom for example. And if the ringtone bothers you, you can put it on vibrate mode. It's true. Plus, it doesn't take up any space, but it annoys me a lot to have to answer people who call me at any hour and any time.",
+      "spokenQuestion": "L'homme trouve que le téléphone mobile est.",
+      "spokenQuestionEn": "The man finds that the mobile phone is.",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Encombrant.",
+          "en": "Cumbersome."
+        },
+        {
+          "key": "B",
+          "fr": "Contraignant.",
+          "en": "Binding."
+        },
+        {
+          "key": "C",
+          "fr": "Inutile.",
+          "en": "Useless."
+        },
+        {
+          "key": "D",
+          "fr": "Bruyant.",
+          "en": "Noisy."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "FREE2-Q13",
+      "num": 13,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "What does the woman ask the man to do?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q13.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Henri, il faut que tu installes cette étagère. Oui, d'accord, mais où? Dans la cuisine, près de la table. Bon, je vais chercher mes outils. Ce ne sera pas très long.",
+      "transcriptEn": "Henri, you need to install this shelf. Yes, okay, but where? In the kitchen, near the table. Okay, I'm going to get my tools. It won't be very long.",
+      "spokenQuestion": "Qu'est-ce que la femme demande à l'homme de faire?",
+      "spokenQuestionEn": "What does the woman ask the man to do?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’acheter un meuble.",
+          "en": "To buy furniture."
+        },
+        {
+          "key": "B",
+          "fr": "De déplacer un meuble.",
+          "en": "To move furniture."
+        },
+        {
+          "key": "C",
+          "fr": "De fixer un meuble.",
+          "en": "To fix a piece of furniture."
+        },
+        {
+          "key": "D",
+          "fr": "De réparer un meuble.",
+          "en": "To repair furniture."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "FREE2-Q14",
+      "num": 14,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q14.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonjour Mehdi, comment vas-tu? Bien docteur, je viens pour ma visite médicale pour le sport. Alors, toujours fan de karaté? Oui, je m'entraîne 4 fois par semaine. Je dors bien, mais je suis très fatigué. Ce n'est pas normal, mais ce n'est pas grave. Je crois que tu fais trop de sport, Mehdi. Il va falloir diminuer tes entraînements. Pour toujours? Non, temps seulement. Tu pourras reprendre normalement dans quelques semaines.",
+      "transcriptEn": "Hello Mehdi, how are you? Well doctor, I'm coming for my medical examination for sports. So, still a karate fan? Yes, I train 4 times a week. I sleep well, but I am very tired. It's not normal, but it doesn't matter. I think you play too much sport, Mehdi. You will have to reduce your training. Forever? No, just time. You will be able to resume normally in a few weeks.",
+      "spokenQuestion": "Que devra faire Mehdi?",
+      "spokenQuestionEn": "What will Mehdi have to do?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Arrêter les séances d’entraînement.",
+          "en": "Stop workouts."
+        },
+        {
+          "key": "B",
+          "fr": "Faire moins de séances d’entraînement.",
+          "en": "Do fewer workouts."
+        },
+        {
+          "key": "C",
+          "fr": "Faire plus de séances d’entraînement.",
+          "en": "Do more workouts."
+        },
+        {
+          "key": "D",
+          "fr": "S’entraîner doucement de la même manière.",
+          "en": "Train slowly in the same way."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "FREE2-Q15",
+      "num": 15,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Where does this couple decide to celebrate their wedding anniversary?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q15.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Et si on organisait une grande fête pour nos 2 ans de mariage? Bonne idée. On pourrait inviter tous les amis à manger à la maison un samedi soir. Je pensais à quelque chose de plus rigolo, comme une soirée à thème. On pourrait demander à tout le monde de se déguiser. Une soirée déguisée avec des Indiens et des princesses. Tu sais que je déteste ce type de fête. Je préfère encore une soirée jeux de société. Pas pour notre anniversaire de mariage quand même. À ce moment là, on peut proposer une soirée en discothèque. Tous nos amis aiment sortir. D'accord, parfait.",
+      "transcriptEn": "What if we organized a big party for our 2 years of marriage? Good idea. We could invite all our friends over for dinner on a Saturday evening. I was thinking of something funnier, like a theme party. We could ask everyone to dress up. A fancy dress party with Indians and princesses. You know I hate this type of party. I still prefer a board game night. Not for our wedding anniversary anyway. At this time, we can suggest an evening at a discotheque. All our friends like to go out. Okay, perfect.",
+      "spokenQuestion": "Où ce couple décide-t-il de fêter son anniversaire de mariage?",
+      "spokenQuestionEn": "Where does this couple decide to celebrate their wedding anniversary?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Au restaurant pour un dîner.",
+          "en": "At the restaurant for dinner."
+        },
+        {
+          "key": "B",
+          "fr": "Chez eux avec leurs amis.",
+          "en": "At home with their friends."
+        },
+        {
+          "key": "C",
+          "fr": "Dans un casino pour jouer.",
+          "en": "In a casino to play."
+        },
+        {
+          "key": "D",
+          "fr": "En ville pour aller danser.",
+          "en": "In town to go dancing."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "FREE2-Q16",
+      "num": 16,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "What type of programme is Planète Club?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q16.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Rejoins-nous tous les samedis pour écouter les DJ des plus grandes discothèques du monde, Planète Club est le rendez-vous des fans d'électro, alors transforme ta chambre en piste de danse, et participe en direct, aux plus grandes soirées d'Ivisa, ou de Sydney. Planète Club, c'est aussi des interviews, des exclusivités et des centaines de cadeaux à gagner. Planète Club, c'est tous les samedis de 23 heures à 5 heures sur Radio Club.",
+      "transcriptEn": "Join us every Saturday to listen to DJs from the biggest nightclubs in the world, Planète Club is the meeting place for electro fans, so transform your room into a dance floor, and participate live in the biggest parties in Ivisa or Sydney. Planète Club also offers interviews, exclusives and hundreds of gifts to win. Planète Club is every Saturday from 11 p.m. to 5 a.m. on Radio Club.",
+      "spokenQuestion": "Quel type d'émission est Planète Club?",
+      "spokenQuestionEn": "What type of show is Planète Club?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Une émission de jeux-concours.",
+          "en": "A quiz show."
+        },
+        {
+          "key": "B",
+          "fr": "Une émission musicale.",
+          "en": "A musical show."
+        },
+        {
+          "key": "C",
+          "fr": "Une émission sur la danse.",
+          "en": "A show about dance."
+        },
+        {
+          "key": "D",
+          "fr": "Une émission sur les voyages.",
+          "en": "A show about travel."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "FREE2-Q17",
+      "num": 17,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "What must the person who receives this message do?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q17.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonjour, madame Granville de la société TELCOM. Nous avons bien reçu votre candidature et souhaiterions vous rencontrer pour un entretien. Pourriez-vous me rappeler afin de convenir d'une date? Merci beaucoup. Au revoir.",
+      "transcriptEn": "Hello, Ms. Granville from TELCOM. We have received your application and would like to meet you for an interview. Could you call me back to arrange a date? Thank you so much. Bye.",
+      "spokenQuestion": "Que doit faire la personne qui reçoit ce message?",
+      "spokenQuestionEn": "What should the person who receives this message do?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Compléter son dossier.",
+          "en": "Complete your file."
+        },
+        {
+          "key": "B",
+          "fr": "Retourner l’appel.",
+          "en": "Return the call."
+        },
+        {
+          "key": "C",
+          "fr": "Écrire un message.",
+          "en": "Write a message."
+        },
+        {
+          "key": "D",
+          "fr": "Envoyer son CV.",
+          "en": "Send your CV."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "FREE2-Q18",
+      "num": 18,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Who is this announcement aimed at?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q18.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "ParisTech propose à ses étudiants internationaux de nombreux cours de langue et culture française pendant leur scolarité. Chaque établissement partenaire offre une gamme d'enseignement de français diversifiés pour que chacun puisse y trouver un apprentissage approprié et une meilleure connaissance de la culture française. Sur notre site internet, vous trouverez les spécificités de chaque établissement, leurs exigences de niveau, la nature des cours, les contacts ainsi que toutes les informations nécessaires à une excellente scolarité.",
+      "transcriptEn": "ParisTech offers its international students numerous French language and culture courses during their studies. Each partner establishment offers a range of diverse French teaching so that everyone can find appropriate learning and a better knowledge of French culture. On our website, you will find the specificities of each establishment, their level requirements, the nature of the courses, the contacts as well as all the information necessary for excellent education.",
+      "spokenQuestion": "À qui s'adresse cette annonce?",
+      "spokenQuestionEn": "Who is this announcement for?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "À des étudiants français désirant étudier la culture.",
+          "en": "To French students wishing to study culture."
+        },
+        {
+          "key": "B",
+          "fr": "À des étudiants internationaux qui viennent en France.",
+          "en": "To international students who come to France."
+        },
+        {
+          "key": "C",
+          "fr": "À des spécialistes d’internet.",
+          "en": "To internet specialists."
+        },
+        {
+          "key": "D",
+          "fr": "À des établissements universitaires.",
+          "en": "To academic establishments."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "FREE2-Q19",
+      "num": 19,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "According to the director, what is the candidate's problem?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q19.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonjour madame Fernandez, prenez place je vous prie. Bonjour monsieur, merci de me recevoir. Oh mais c'est bien naturel, votre CV est impressionnant. Et j'avais quelques questions à vous poser concernant la lettre de motivation et le CV que vous nous avez envoyé. Oui lorsque j'ai vu l'annonce pour le poste journal, ni une ni 2,1 je me suis dit que j'avais le profil idéal pour ce travail. Justement, vous souhaitez travailler comme contrôleur de gestion au sein de notre pôle de l'administration centrale et je vois que votre expérience acquise en cabinet d'audit est plutôt grande. Vous avez travaillé les plus grands, félicitations. Merci monsieur, j'ai en effet je peux le dire un bon bagage de ce côté-là. Et c'est justement tout cela qui me chiffonne un peu. Vous voyez votre CV est impeccable, vos expériences excellentes et vous postulez sur un profil qui conviendrait bien mieux à quelqu'un avec un peu moins d'expérience que vous. Qu'est-ce qui vous a tant intéressé dans cette fiche de poste? Vous savez comme moi monsieur Dufrent que le marché du travail est ce qu'il est et que les places sont chères, alors une place de contrôleur de gestion vous pensez? Oui je vois, je vois. En fait, je pense que nous pourrions faire affaire ensemble mais pas pour ce poste particulier. Je recherche aussi le responsable du pôle de l'administration centrale qui vient de nous abandonner pour aller à la concurrence. Tant pis pour lui. Sa motivation devait bien pour continuer avec nous. Bon, ce poste vous conviendrait mieux. Qu'en pensez-vous? On pourrait vous faire une période d'essai de 2 mois.",
+      "transcriptEn": "Hello Mrs. Fernandez, please take a seat. Hello sir, thank you for having me. Oh but it's only natural, your CV is impressive. And I had a few questions to ask you about the cover letter and CV you sent us. Yes, when I saw the ad for the newspaper position, neither one nor 2.1, I said to myself that I had the ideal profile for this job. Precisely, you wish to work as a management controller within our central administration division and I see that your experience acquired in an audit firm is quite extensive. You have worked the best, congratulations. Thank you sir, I can indeed say that I have good background in this area. And that's exactly what bothers me a little. You see your CV is impeccable, your experience excellent and you apply to a profile that would be much better suited to someone with a little less experience than you. What interested you so much about this job description? You know, as I do, Mr. Dufrent, that the job market is what it is and that positions are expensive, so a position as a management controller, do you think? Yes I see, I see. In fact, I think we could do business together but not for this particular position. I'm also looking for the head of the central administration division who has just left us to go to the competition. Too bad for him. His motivation must have been good to continue with us. Okay, this position would suit you better. What do you think? We could give you a trial period of 2 months.",
+      "spokenQuestion": "Selon le directeur, quel est le problème de la candidate?",
+      "spokenQuestionEn": "According to the director, what is the candidate's problem?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle a une expérience trop grande pour le poste, mais un CV adéquat.",
+          "en": "She has too much experience for the position, but an adequate CV."
+        },
+        {
+          "key": "B",
+          "fr": "Elle a un CV qui ne correspond pas à l’emploi et trop peu d’expérience.",
+          "en": "She has a CV that does not match the job and too little experience."
+        },
+        {
+          "key": "C",
+          "fr": "Son CV et son expérience sont parfaits pour le poste, mais sa motivation est faible.",
+          "en": "His CV and experience are perfect for the position, but his motivation is low."
+        },
+        {
+          "key": "D",
+          "fr": "Son CV et son expérience ne correspondent pas vraiment au type de poste proposé.",
+          "en": "His CV and experience do not really match the type of position offered."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "FREE2-Q20",
+      "num": 20,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q20.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonjour, monsieur. J'enquête sur le vol dont a été victime madame Piver. Vous connaissez bien la victime? Pas très bien. J'ai emménagé ici il YA6 mois. Vous avez déclaré n'avoir rien entendu la nuit du vol. Or, le voleur est passé par la terrasse commune pour fracturer la porte fenêtre. Oui, mais ma chambre est de l'autre côté. En revanche, je me rappelle avoir eu soif dans la nuit et par la fenêtre de la cuisine, j'ai vu un inconnu sortir de l'immeuble. Très intéressant. Vous pouvez m'en dire plus? J'étais à peine réveillé. J'ai juste vu qu'il était grand et qu'il boitait.",
+      "transcriptEn": "Hello, sir. I'm investigating the theft to which Mrs. Piver was the victim. Do you know the victim well? Not very good. I moved here 6 months ago. You said you didn't hear anything the night of the robbery. However, the thief went through the common terrace to break the French window. Yes, but my room is on the other side. On the other hand, I remember being thirsty in the night and through the kitchen window, I saw a stranger coming out of the building. Very interesting. Can you tell me more? I was barely awake. I just saw that he was big and limping.",
+      "spokenQuestion": "Qui est la personne interrogée?",
+      "spokenQuestionEn": "Who is the person being interviewed?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un voisin de palier.",
+          "en": "A next door neighbor."
+        },
+        {
+          "key": "B",
+          "fr": "Le concierge de l’immeuble.",
+          "en": "The building concierge."
+        },
+        {
+          "key": "C",
+          "fr": "La femme de chambre.",
+          "en": "The maid."
+        },
+        {
+          "key": "D",
+          "fr": "Un ami de longue date.",
+          "en": "A long-time friend."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "FREE2-Q21",
+      "num": 21,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q21.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonjour, j'aimerais changer mon billet de train Paris-Bordeaux s'il vous plaît. Normalement, ça ne devrait poser aucune difficulté. Donnez-moi votre billet. Tenez, j'ai raté mon train de midi. Je l'ai attendu à la gare d'Austerlitz et je me suis aperçu trop tard qu'en fait le départ était gare Montparnasse. Ne vous faites pas de souci, je vais pouvoir vous le changer pour le prochain horaire. En revanche, vous risquez de repayer une réservation. Attendez, je vais vérifier. Oui, je comprends. Si je n'étais pas si étourdi, j'aurais lu correctement le nom de la gare de départ sur le billet. C'est assez courant comme erreur. Alors tenez, voilà votre nouveau billet. Vous ne me devez rien finalement.",
+      "transcriptEn": "Hello, I would like to change my Paris-Bordeaux train ticket please. Normally, this should not pose any difficulty. Give me your ticket. Hey, I missed my midday train. I waited for him at Austerlitz station and realized too late that in fact the departure was from Montparnasse station. Don't worry, I will be able to change it for you for the next time. On the other hand, you risk having to repay a reservation. Wait, I'll check. Yes, I understand. If I wasn't so dizzy, I would have read the name of the departure station on the ticket correctly. This is a fairly common error. So here's your new ticket. You don't owe me anything after all.",
+      "spokenQuestion": "Que veut faire le jeune homme?",
+      "spokenQuestionEn": "What does the young man want to do?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il veut échanger le billet de train.",
+          "en": "He wants to exchange the train ticket."
+        },
+        {
+          "key": "B",
+          "fr": "Il veut acheter un billet de train.",
+          "en": "He wants to buy a train ticket."
+        },
+        {
+          "key": "C",
+          "fr": "Il veut rendre son billet de train.",
+          "en": "He wants to return his train ticket."
+        },
+        {
+          "key": "D",
+          "fr": "Il veut se faire rembourser son billet de train.",
+          "en": "He wants to get his train ticket refunded."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "FREE2-Q22",
+      "num": 22,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "What does the woman decide to do?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q22.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Je recherche des ouvrages sur le tourisme en France. Quel genre de référence vous faut-il? Le professeur nous a demandé de rédiger une synthèse sur le sujet. Je vois, ça reste assez général. Je vous conseille de regarder surtout le rayon géographie. Il y aura aussi des revues, des journaux et d'autres supports de recherche? Oui, bibliothèque met également à disposition des CD-ROM et des vidéos cassettes.",
+      "transcriptEn": "I am looking for books on tourism in France. What kind of reference do you need? The professor asked us to write a summary on the subject. I see, it's still quite general. I advise you to especially look at the geography section. There will also be journals, newspapers and other research materials? Yes, the library also provides CD-ROMs and video cassettes.",
+      "spokenQuestion": "Que décide de faire la femme?",
+      "spokenQuestionEn": "What does the woman decide to do?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Emprunter un seul livre.",
+          "en": "Borrow just one book."
+        },
+        {
+          "key": "B",
+          "fr": "Consulter plusieurs sources.",
+          "en": "Consult multiple sources."
+        },
+        {
+          "key": "C",
+          "fr": "Examiner d’abord les documents papier.",
+          "en": "Review the paper documents first."
+        },
+        {
+          "key": "D",
+          "fr": "Travailler sur un thème précis.",
+          "en": "Work on a specific theme."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "FREE2-Q23",
+      "num": 23,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "What is the particularity of the event mentioned in this radio broadcast?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q23.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "En cette semaine, Serge, vous venez avec un conseil, celui de nous munir d'une bonne paire de jumelles dès demain. Pourquoi? Bien parce que demain, c'est la pleine lune. Alors la pleine lune n'est pas un événement exceptionnel puisqu'elle se renouvelle tous les mois très régulièrement. Mais demain, cette pleine lune sera un peu particulière. Elle est un peu particulière parce que c'est la pleine lune la plus proche de l'année. C'est-à-dire la pleine lune arrive au moment où la lune est le plus proche de la Terre, donc ça va être un bel événement. La pleine lune, vous vous souvenez, c'est quand notre satellite est éclairé de face par le soleil, donc effectivement sa phase est pleine.",
+      "transcriptEn": "This week, Serge, you come with some advice, that of providing us with a good pair of binoculars tomorrow. For what? Good because tomorrow is the full moon. So the full moon is not an exceptional event since it happens every month very regularly. But tomorrow, this full moon will be a little special. It's a bit special because it's the closest full moon of the year. That is to say, the full moon comes at the time when the moon is closest to the Earth, so it's going to be a great event. The full moon, you remember, is when our satellite is illuminated from the front by the sun, so indeed its phase is full.",
+      "spokenQuestion": "Quelle est la particularité de l'événement évoqué dans cette émission de radio?",
+      "spokenQuestionEn": "What is special about the event discussed in this radio show?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La lune cachera complètement le soleil.",
+          "en": "The moon will completely obscure the sun."
+        },
+        {
+          "key": "B",
+          "fr": "La lune et la terre seront peu éloignées.",
+          "en": "The moon and the earth will not be far apart."
+        },
+        {
+          "key": "C",
+          "fr": "On verra la lune très proche du soleil.",
+          "en": "We will see the moon very close to the sun."
+        },
+        {
+          "key": "D",
+          "fr": "Un satellite s’approchera de la lune.",
+          "en": "A satellite will approach the moon."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "FREE2-Q24",
+      "num": 24,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "What is new about this cooking workshop?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q24.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Aujourd'hui, on va vous parler de cuisinez-vous, un nouvel atelier de cuisine. Today, we're going to talk to you about cuisinez-vous, a new cooking workshop. Vous vous dites un atelier de cuisine, encore vraiment rien d'original. You think, a cooking workshop, still really nothing original. Et pourtant si, car cuisinez-vous n'est pas un atelier de cuisine classique où l'on vous apprend une technique, c'est un atelier de cuisine à emporter. And yet, yes, because cuisinez-vous is not a classic cooking workshop where you're taught a technique; it's a take-away cooking workshop. L'idée est simple. The idea is simple. On vous prête la cuisine, on vous propose les recettes, on fait les courses et la vaisselle pour vous. You're given the kitchen, you're offered the recipes, and the shopping and the washing up are done for you. Un chef est présent pour vous aider en cas de besoin et vous repartez avec vos créations, plats prêts à cuire ou à congeler et toutes les instructions nécessaires. A chef is present to help you if needed, and you leave with your creations, dishes ready to cook or freeze, and all the necessary instructions. Formidable non? Great, isn't it?",
+      "transcriptEn": "Today, we're going to talk to you about cook-you, a new cooking workshop. Today, we're going to talk to you about cuisine-vous, a new cooking workshop. You call yourself a cooking workshop, still nothing really original. You think, a cooking workshop, still really nothing original. And yet yes, because you cook is not a classic cooking workshop where you are taught a technique, it is a take-away cooking workshop. And yet, yes, because cuisinez-vous is not a classic cooking workshop where you're taught a technique; it's a take-away cooking workshop. The idea is simple. The idea is simple. We lend you the kitchen, we offer you the recipes, we do the shopping and the dishes for you. You're given the kitchen, you're offered the recipes, and the shopping and the washing up are done for you. A chef is on hand to help you if needed and you leave with your creations, dishes ready to cook or freeze and all the necessary instructions. A chef is present to help you if needed, and you leave with your creations, dishes ready to cook or freeze, and all the necessary instructions. Great, right? Great, isn't it?",
+      "spokenQuestion": "Quelle est la nouveauté de cet atelier de cuisine? What is the novelty of this cooking workshop?",
+      "spokenQuestionEn": "What's new about this cooking workshop? What is the novelty of this cooking workshop?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "On enseigne de nouvelles techniques.",
+          "en": "We teach new techniques."
+        },
+        {
+          "key": "B",
+          "fr": "On découvre les différents types d’ateliers.",
+          "en": "We discover the different types of workshops."
+        },
+        {
+          "key": "C",
+          "fr": "On explique comment faire la vaisselle.",
+          "en": "We explain how to do the dishes."
+        },
+        {
+          "key": "D",
+          "fr": "On emporte chez soi les préparations.",
+          "en": "We take the preparations home."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "FREE2-Q25",
+      "num": 25,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "What is the journalist talking about?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q25.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Offrez-vous une bouffée d'oxygène ce week-end. Treat yourself to a breath of fresh air this weekend. Le beau temps aidant, la fête des jardins devrait encore connaître un beau succès. With good weather on our side, the garden festival should once again be a great success. Samedi et dimanche se déroule la 13e édition de la fête des jardins à Paris. The 13th edition of the Paris garden festival takes place on Saturday and Sunday. Partout dans la capitale, les 500 parcs et jardins proposeront visite, concerts, jeux, dégustations ou encore expositions afin que chacun puisse aller découvrir les espaces verts parisiens. Throughout the capital, the 500 parks and gardens will offer visits, concerts, games, tastings, and even exhibitions so that everyone can discover Paris's green spaces. Nouveauté cette année, 5 communes voisines se joignent à l'opération. New this year, 5 neighboring towns are joining the operation. L'ensemble du programme de la fête des jardins est disponible sur WWW point jardin point paris point f r. The full program of the garden festival is available at WWW point jardin point paris point f r.",
+      "transcriptEn": "Treat yourself to a breath of fresh air this weekend. Treat yourself to a breath of fresh air this weekend. With the good weather helping, the garden festival should still be a great success. With good weather on our side, the garden festival should once again be a great success. Saturday and Sunday takes place the 13th edition of the garden festival in Paris. The 13th edition of the Paris garden festival takes place on Saturday and Sunday. Throughout the capital, the 500 parks and gardens will offer tours, concerts, games, tastings and exhibitions so that everyone can discover Parisian green spaces. Throughout the capital, the 500 parks and gardens will offer visits, concerts, games, tastings, and even exhibitions so that everyone can discover Paris's green spaces. New this year, 5 neighboring municipalities are joining the operation. New this year, 5 neighboring towns are joining the operation. The entire garden festival program is available on WWW point jardin point paris point fr. The full program of the garden festival is available at WWW point jardin point paris point fr.",
+      "spokenQuestion": "De quoi parle le journaliste? What is the journalist talking about?",
+      "spokenQuestionEn": "What is the journalist talking about? What is the journalist talking about?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De l’annonce de l’amélioration de la qualité de l’air.",
+          "en": "From the announcement of the improvement in air quality."
+        },
+        {
+          "key": "B",
+          "fr": "De la mise en place de l’interdiction de circuler en ville.",
+          "en": "The implementation of the ban on driving in the city."
+        },
+        {
+          "key": "C",
+          "fr": "De la baisse du nombre de participants à l’événement.",
+          "en": "The drop in the number of participants in the event."
+        },
+        {
+          "key": "D",
+          "fr": "De l’installation d’activités en plein air.",
+          "en": "Installation of outdoor activities."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "FREE2-Q26",
+      "num": 26,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Which sentence best matches the situation? Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q26.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonjour monsieur, je recherche un appartement à louer dans le 4e. Good morning sir, I am looking for an apartment to rent in the 4th arrondissement. Qu'est-ce que vous What do you pouvez me proposer? have to offer me? Il vous faut combien de pièces? How many rooms do you need? Au moins un f 4 ou f 5, 80 mètres carrés minimum, bien situé, calme, en étage élevé et avec ascenseur. At least a 4 or 5-room apartment, minimum 80 square meters, well located, quiet, on a high floor and with an elevator. Pas facile à trouver dans ce quartier. Not easy to find in this neighborhood. J'ai très peu d'annonces surtout pour cette catégorie de logements. I have very few listings, especially for this type of accommodation. En revanche à la vente, j'ai plusieurs biens à vous proposer. On the other hand, for sale, I have several properties to offer you. Ce sont des immeubles neufs où les charges sont réduites. These are new buildings where the charges are lower. Ce n'est pas exactement ce que je prévoyais, mais on peut creuser la question. That's not exactly what I had in mind, but we can look into it. C'est où exactement? Where exactly is it? Oh, vous allez voir, je pense justement à un superbe 5 pièces sur l'île Saint-Louis. Oh, you'll see, I'm thinking of a superb 5-room apartment on the Île Saint-Louis. C'est au 5e étage sans vis-à-vis sur la Seine avec une vue splendide sur Paris. It's on the 5th floor, with no neighbors overlooking it, on the Seine with a splendid view of Paris. L'appartement a vraiment beaucoup de cachet. The apartment really has a lot of character. Tenez, voici sa fiche descriptive. Here, this is its description sheet. Vous souhaitez visiter? Would you like to visit? En bas à droite, c'est le prix l'appartement? Bottom right, is that the price of the apartment? Oui, mais c'est le prix demandé. Yes, but that's the asking price. Le propriétaire est sans doute prêt à négocier. The owner is probably ready to negotiate. Bon écoutez, je vais réfléchir. Well, listen, I'll think about it. J'en parle à mon mari et je vous recontacte si nous sommes intéressés. I'll talk to my husband and get back to you if we're interested. C'est parfait. On That's perfect. fait comme ça. Let's do it that way. À bientôt alors. See you soon, then.",
+      "transcriptEn": "Hello sir, I am looking for an apartment to rent in the 4th. Good morning sir, I am looking for an apartment to rent in the 4th arrondissement. What can you offer me? have to offer me? How many pieces do you need? How many rooms do you need? At least one f 4 or f 5, 80 square meters minimum, well located, quiet, on a high floor and with elevator. At least a 4 or 5-room apartment, minimum 80 square meters, well located, quiet, on a high floor and with an elevator. Not easy to find in this area. Not easy to find in this neighborhood. I have very few ads, especially for this category of accommodation. I have very few listings, especially for this type of accommodation. On the other hand, for sale, I have several properties to offer you. On the other hand, for sale, I have several properties to offer you. These are new buildings where the costs are reduced. These are new buildings where the charges are lower. This is not exactly what I expected, but we can explore the question. That's not exactly what I had in mind, but we can look into it. Where is it exactly? Where exactly is it? Oh, you'll see, I'm just thinking of a superb 5-room apartment on Île Saint-Louis. Oh, you'll see, I'm thinking of a superb 5-room apartment on the Île Saint-Louis. It is on the 5th floor not overlooked by the Seine with a splendid view of Paris. It's on the 5th floor, with no neighbors overlooking it, on the Seine with a splendid view of Paris. The apartment really has a lot of character. The apartment really has a lot of character. Here is its description sheet. Here, this is its description sheet. Would you like to visit? Would you like to visit? At the bottom right, is the price of the apartment? Bottom right, is that the price of the apartment? Yes, but that's the asking price. Yes, but that's the asking price. The owner is probably ready to negotiate. The owner is probably ready to negotiate. Okay, listen, I'll think about it. Well, listen, I'll think about it. I'm talking to my husband about it and I'll get back to you if we're interested. I'll talk to my husband and get back to you if we're interested. It's perfect. On That's perfect. done like this. Let's do it that way. See you soon then. See you soon, then.",
+      "spokenQuestion": "Quelle phrase correspond le mieux à la situation? Which sentence best matches the situation?",
+      "spokenQuestionEn": "Which sentence best fits the situation? Which sentence best matches the situation?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La cliente est locataire et veut devenir propriétaire.",
+          "en": "The client is a tenant and wants to become an owner."
+        },
+        {
+          "key": "B",
+          "fr": "La cliente est locataire et cherche un appartement à louer.",
+          "en": "The client is a tenant and is looking for an apartment to rent."
+        },
+        {
+          "key": "C",
+          "fr": "La cliente souhaite acheter un appartement de 80 m² minimum.",
+          "en": "The client wishes to buy an apartment of at least 80 m²."
+        },
+        {
+          "key": "D",
+          "fr": "La cliente souhaite louer son appartement F5 sur l’île Saint-Louis.",
+          "en": "The client wishes to rent her F5 apartment on Île Saint-Louis."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "FREE2-Q27",
+      "num": 27,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "According to Mme Lalonde, what is the main problem with blended families (recomposition familiale)?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q27.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Alors madame Lalonde, vous êtes psychothérapeute et venez de terminer un ouvrage sur les nouvelles familles. So Ms. Lalonde, you are a psychotherapist and have just finished a book about new families. Alors dites-nous, quels sont pour vous les enjeux de la recomposition familiale? So tell us, what are the main challenges for you in blended family life? Bien la la plus grande difficulté consiste à définir les rôles de chacun. Well, the greatest difficulty is defining each person's role. Si je vous demandais me définir le beau parent, quelle serait votre réponse? If I asked you to define the stepparent, what would your answer be? Est-ce celui ou celle qui s'investit dans la discipline de tous les enfants du foyer? Is it the one who takes part in disciplining all the children in the household? À partir de quel moment suivant la vie commune, le nouveau conjoint peut-il porter le qualificatif de beau parent? From what point after living together can the new partner be called a stepparent? Qu'est-ce qui détermine l'entrée dans ce rôle? What determines the entry into this role? On comprendra que la composition d'une nouvelle famille est un processus qui exige temps et adaptation aussi bien pour le parent naturel, le beau parent que pour les enfants. We can understand that forming a new family is a process that requires time and adaptation, both for the natural parent, the stepparent, and the children. La famille recomposée n'a pas modèle. Les The blended family has no model. nouveaux conjoints devront définir le fonctionnement et le partage des rôles. The new partners will have to define how the family functions and how roles are shared. Les chercheurs l'ont dit et redit, la recomposition familiale est un défi car le pourcentage de rupture est plus élevé que lors d'une 1re union. Researchers have said it again and again: blended family life is a challenge because the rate of separation is higher than in a first union. Dans tous les cas, elle requiert beaucoup d'amour et de patience. In any case, it requires a lot of love and patience.",
+      "transcriptEn": "So Ms. Lalonde, you are a psychotherapist and have just finished a book on new families. So Ms. Lalonde, you are a psychotherapist and have just finished a book about new families. So tell us, what are the challenges of family recomposition for you? So tell us, what are the main challenges for you in blended family life? Well the biggest difficulty is defining everyone's roles. Well, the greatest difficulty is defining each person's role. If I asked you to define a stepparent, what would your answer be? If I asked you to define the stepparent, what would your answer be? Is it the one who invests in the discipline of all the children in the home? Is it the one who takes part in disciplining all the children in the household? From what point after living together can the new spouse be called a step-parent? From what point after living together can the new partner be called a stepparent? What determines entry into this role? What determines the entry into this role? We will understand that the composition of a new family is a process which requires time and adaptation both for the natural parent, the step-parent and for the children. We can understand that forming a new family is a process that requires time and adaptation, both for the natural parent, the stepparent, and the children. The blended family has no model. The The blended family has no model. new spouses will have to define the functioning and sharing of roles. The new partners will have to define how the family functions and how roles are shared. Researchers have said it again and again, family reconstitution is a challenge because the percentage of breakdown is higher than in a first union. Researchers have said it again and again: blended family life is a challenge because the rate of separation is higher than in a first union. In any case, it requires a lot of love and patience. In any case, it requires a lot of love and patience.",
+      "spokenQuestion": "Selon madame Lalonde, quel problème principal se pose face à la recomposition familiale? According to Ms. Lalonde, what is the main problem faced by blended families?",
+      "spokenQuestionEn": "According to Ms. Lalonde, what main problem arises when faced with family reconstitution? According to Ms. Lalonde, what is the main problem faced by blended families?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La définition du « beau-parent » n’est pas claire.",
+          "en": "The definition of “step-parent” is unclear."
+        },
+        {
+          "key": "B",
+          "fr": "Le beau-parent doit être en charge de la discipline.",
+          "en": "The stepparent should be in charge of discipline."
+        },
+        {
+          "key": "C",
+          "fr": "Le beau-parent doit s’adapter au partage des rôles.",
+          "en": "The step-parent must adapt to sharing roles."
+        },
+        {
+          "key": "D",
+          "fr": "Le beau-parent doit prendre pour modèle les parents naturels.",
+          "en": "The step-parent must take the natural parents as a model."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "FREE2-Q28",
+      "num": 28,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "What is the objective of the Zambezi expedition?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q28.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Priorité santé, Claire Hédon. Health priority, Claire Hédon. Bonjour à tous, aujourd'hui priorité santé vous emmène au Mozambique suivre la fin de l'expédition Zambaise. Hello everyone, today Health Priority takes you to Mozambique to follow the end of the Zambezi expedition. Depuis le mois de mars, 4 zodiaques descendent les 2500 kilomètres du Zambaise à travers 6 pays de la source du fleuve en Angola jusqu'à l'embouchure au Mozambique. Since the month of March, 4 zodiacs have been descending the 2,500 kilometers of the Zambezi through 6 countries, from the river's source in Angola to its mouth in Mozambique. Une expédition patronnée par le Rollback Malaria est financée par des entreprises privées. An expedition sponsored by Roll Back Malaria is funded by private companies. À bord, une dizaine de personnes dont des journalistes et du personnel médical local avec un objectif, sensibiliser les populations à la lutte contre le paludisme, distribution de moustiquaires imprégnées, tests de dépistage et conseils de prévention. On board are about ten people, including journalists and local medical staff, with one goal: raising awareness among the population about the fight against malaria, distributing impregnated mosquito nets, screening tests and prevention advice.",
+      "transcriptEn": "Health priority, Claire Hédon. Health priority, Claire Hédon. Hello everyone, today priority health takes you to Mozambique to follow the end of the Zambian expedition. Hello everyone, today Health Priority takes you to Mozambique to follow the end of the Zambezi expedition. Since March, 4 zodiacs have descended the 2,500 kilometers of the Zambaise through 6 countries from the source of the river in Angola to the mouth in Mozambique. Since the month of March, 4 zodiacs have been descending the 2,500 kilometers of the Zambezi through 6 countries, from the river's source in Angola to its mouth in Mozambique. An expedition sponsored by Rollback Malaria is financed by private companies. An expedition sponsored by Roll Back Malaria is funded by private companies. On board, around ten people including journalists and local medical staff with the objective of raising awareness among populations about the fight against malaria, distribution of impregnated mosquito nets, screening tests and prevention advice. On board are about ten people, including journalists and local medical staff, with one goal: raising awareness among the population about the fight against malaria, distributing impregnated mosquito nets, screening tests and prevention advice.",
+      "spokenQuestion": "Quel est l'objectif de l'expédition Zambaise? What is the goal of the Zambezi expedition?",
+      "spokenQuestionEn": "What is the objective of the Zambian expedition? What is the goal of the Zambezi expedition?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Lutter contre une maladie par l’information et la prévention.",
+          "en": "Fight against disease through information and prevention."
+        },
+        {
+          "key": "B",
+          "fr": "Mener des compagnes de médicalisation dans 6 pays africains.",
+          "en": "Lead medicalization campaigns in 6 African countries."
+        },
+        {
+          "key": "C",
+          "fr": "Proposer des dépistages et vaccinations aux populations isolées.",
+          "en": "Offer screenings and vaccinations to isolated populations."
+        },
+        {
+          "key": "D",
+          "fr": "Faire un reportage sur les conditions sanitaires le long du fleuve Zambèze.",
+          "en": "Report on sanitary conditions along the Zambezi River."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "FREE2-Q29",
+      "num": 29,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. According to the author of this article, is video surveillance effective?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q29.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Peu d'études existent en France pour confirmer l'effet dissuasif de la vidéo dans les lieux publics. Few studies exist in France to confirm the deterrent effect of video surveillance in public places. Sauf pour les lieux clos comme les parkings ou les zones de fret. Except for enclosed places such as car parks or freight areas. La seule efficacité, c'est pour l'enquête judiciaire. Its only effectiveness is for criminal investigations. L'usage principal est dans l'effet d'affichage pour rassurer les populations. Its main use lies in the display effect, to reassure the public. La caméra se voit. The camera is visible. Il est possible qu'elle rassure les citoyens, mais aussi qu'elle les agace tout autant. It is possible that it reassures citizens, but also that it irritates them just as much. Mais elle permet aux hommes politiques de montrer qu'ils font quelque chose. But it allows politicians to show that they are doing something. Pour lutter contre la petite délinquance, ne vaudrait-il pas mieux embaucher des médiateurs, des éducateurs? To fight petty crime, wouldn't it be better to hire mediators and educators?",
+      "transcriptEn": "Few studies exist in France to confirm the deterrent effect of video in public places. Few studies exist in France to confirm the terrestrial effect of video surveillance in public places. Except for enclosed places such as parking lots or freight areas. Except for enclosed places such as car parks or freight areas. The only effectiveness is for the judicial investigation. Its only effectiveness is for criminal investigations. The main use is in the display effect to reassure populations. Its main use lies in the display effect, to reassure the public. The camera is visible. The camera is visible. It is possible that it will reassure citizens, but also that it will annoy them just as much. It is possible that it reassures citizens, but also that it irritates them just as much. But it allows politicians to show that they are doing something. But it allows politicians to show that they are doing something. To fight against petty crime, wouldn't it be better to hire mediators and educators? To fight petty crime, wouldn't it be better to hire mediators and educators?",
+      "spokenQuestion": "D'après l'auteur de cet article, la vidéo surveillance est-elle efficace? According to the author of this article, is video surveillance effective?",
+      "spokenQuestionEn": "According to the author of this article, is video surveillance effective? According to the author of this article, is video surveillance effective?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Non, c’est prouvé qu’elle ne l’est d’aucune façon.",
+          "en": "No, it is proven that it is not in any way."
+        },
+        {
+          "key": "B",
+          "fr": "Non, c’est un instrument inutile et dangereux.",
+          "en": "No, it is a useless and dangerous instrument."
+        },
+        {
+          "key": "C",
+          "fr": "Oui, elle est très efficace, car elle est dissuasive.",
+          "en": "Yes, it is very effective, because it is a deterrent."
+        },
+        {
+          "key": "D",
+          "fr": "Oui, mais son usage est limité et peu convaincant.",
+          "en": "Yes, but its use is limited and unconvincing."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "FREE2-Q30",
+      "num": 30,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "What must one do when one finds the fève?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q30.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Le 6 janvier, fête de l'Épiphanie ou des rois mages, on partage la galette ou la couronne. Cette tradition très ancienne est restée très vivace en France. On découpe le gâteau des rois en autant de parts qu'il y a de convives, plus une supplémentaire. On l'appelle part du bon Dieu ou part de la Vierge et elle est traditionnellement destinée à l'homme absent, parti en mer ou à la guerre, ou aux pauvres qui pourraient venir frapper à votre porte. La célébration de l'épiphanie, c'est aussi le rituel de la fève glissée dans la pâte. Celui qui trouve la fève et couronner roi ou reine de la fête est gentiment convié à régaler les autres d'une nouvelle galette.",
+      "transcriptEn": "On January 6, the feast of the Epiphany or the Three Wise Men, we share the cake or the crown. This very old tradition has remained very alive in France. The king cake is cut into as many pieces as there are guests, plus one extra. It is called part of the good Lord or part of the Virgin and it is traditionally intended for the absent man, gone to sea or to war, or to the poor who could come knocking at your door. The celebration of the epiphany is also the ritual of the bean slipped into the dough. Whoever finds the bean and crowns it king or queen of the party is kindly invited to treat the others to a new cake.",
+      "spokenQuestion": "Que doit-on faire lorsqu'on trouve la fève?",
+      "spokenQuestionEn": "What should we do when we find the bean?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Offrir un nouveau gâteau des Rois.",
+          "en": "Offer a new king cake."
+        },
+        {
+          "key": "B",
+          "fr": "Cuisiner soi-même une nouvelle galette.",
+          "en": "Cook a new pancake yourself."
+        },
+        {
+          "key": "C",
+          "fr": "Trouver la fève dans une autre galette.",
+          "en": "Find the bean in another pancake."
+        },
+        {
+          "key": "D",
+          "fr": "Organiser une fête pour son couronnement.",
+          "en": "Organize a party for his coronation."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "FREE2-Q31",
+      "num": 31,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q31.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Aujourd'hui dans notre émission l'actualité en question, nous avons invité madame Mi-temps, représentante de l'association Nature en danger. Agir pour la protection de l'environnement n'est pas une contrainte insurmontable. Il suffit de faire attention aux déchets. Les médicaments périmés peuvent être déposés chez le pharmacien pour être ensuite recyclés. Utilisons les poubelles sélectives pour le tri des déchets. Quelques conseils pour les automobilistes, arrêtez votre moteur au feu rouge, préférez l'essence sans plomb et limitez votre vitesse.",
+      "transcriptEn": "Today in our program the news in question, we invited Ms. Mi-temps, representative of the Nature en danger association. Acting to protect the environment is not an insurmountable constraint. Just be careful with waste. Expired medications can be taken to the pharmacist to be recycled. Let's use selective bins for sorting waste. Some advice for motorists, stop your engine at a red light, use unleaded gasoline and limit your speed.",
+      "spokenQuestion": "Protégez l'environnement et l'affaire de chacun pour laisser une planète propre aux générations futures.",
+      "spokenQuestionEn": "Protect the environment and everyone's business to leave a clean planet for future generations.",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Limiter la surconsommation.",
+          "en": "Limit overconsumption."
+        },
+        {
+          "key": "B",
+          "fr": "Améliorer la qualité de l’eau.",
+          "en": "Improve water quality."
+        },
+        {
+          "key": "C",
+          "fr": "Préserver l’environnement.",
+          "en": "Preserve the environment."
+        },
+        {
+          "key": "D",
+          "fr": "Réduire la circulation.",
+          "en": "Reduce traffic."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "FREE2-Q32",
+      "num": 32,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "What complicates the European debate on the e-cigarette?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q32.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "La cigarette électronique va-t-elle devenir un médicament? Les députés européens doivent voter aujourd'hui pour répondre à cette question, et c'est l'objet de notre rendez-vous santé avec Brigitte Fannie-Cohen. Bonjour Brigitte. Bonjour Agnès. Alors pourquoi ce vote suscite-t-il une telle polémique? La cigarette électronique est tout simplement victime de son succès. Il y aurait plus d'un 1000000 d'adeptes en France, plus de 4000000 en Europe et il faut trancher. Est-ce que la cigarette électronique est un produit dérivé du tabac ou un produit de consommation courante qui restera en vente libre? Ou est-elle, comme le patch à la nicotine, un médicament qui aide les fumeurs à s'arrêter? Dans ce cas-là, sa fabrication serait très contrôlée et dans notre pays, elle serait vendue uniquement en pharmacie.",
+      "transcriptEn": "Will the electronic cigarette become a medicine? MEPs must vote today to answer this question, and this is the subject of our health meeting with Brigitte Fannie-Cohen. Hello Brigitte. Hello Agnes. So why is this vote causing such controversy? The electronic cigarette is quite simply a victim of its success. There are more than 1,000,000 followers in France, more than 4,000,000 in Europe and we have to decide. Is the electronic cigarette a tobacco-derived product or a common consumer product that will remain over the counter? Or is it, like the nicotine patch, a medication that helps smokers quit? In this case, its manufacturing would be very controlled and in our country, it would only be sold in pharmacies.",
+      "spokenQuestion": "Quel élément complique le débat européen autour de la cigarette électronique?",
+      "spokenQuestionEn": "What element complicates the European debate around electronic cigarettes?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’engouement des Français pour ce produit est unique en Europe.",
+          "en": "The French enthusiasm for this product is unique in Europe."
+        },
+        {
+          "key": "B",
+          "fr": "Les enjeux sanitaires et commerciaux sont très importants.",
+          "en": "The health and commercial issues are very important."
+        },
+        {
+          "key": "C",
+          "fr": "Les laboratoires pharmaceutiques souhaitent en interdire la vente.",
+          "en": "Pharmaceutical laboratories want to ban its sale."
+        },
+        {
+          "key": "D",
+          "fr": "Son utilisation est déjà encadrée par la loi dans certains pays européens.",
+          "en": "Its use is already regulated by law in certain European countries."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "FREE2-Q33",
+      "num": 33,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer. What is the role of the nautical sports school?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q33.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonjour à tous. Bienvenue dans votre quotidien de la mer. Vous voulez apprendre à voguer sur un voilier ou tout simplement vous perfectionner? Aujourd'hui, nous sommes avec Arnaud, stagiaire à l'école des sports nautiques. Arnaud, 1re question, comment différencie-t-on le stagiaire du moniteur dans votre école? Quelqu'un qui est moniteur, c'est quelqu'un qui a déjà la vocation de travailler pour l'école, même si c'est du bénévolat. C'est vrai que moi pour l'instant même si je connais bien le milieu de la voile, c'est plus un loisir à côté de mon activité professionnelle. Ce qui veut dire que quand on est stagiaire, on enseigne aussi, on encadre. Non du tout, le stagiaire est juste là pour apprendre. Par contre, après sur un bateau, chacun peut apporter ses compétences, ce qu'il sait et c'est ça aussi qui fait la richesse des stages.",
+      "transcriptEn": "Hello everyone. Welcome to your daily life at sea. Do you want to learn to sail on a sailboat or simply improve your skills? Today, we are with Arnaud, intern at the water sports school. Arnaud, 1st question, how do we differentiate the trainee from the instructor in your school? Someone who is an instructor is someone who already has the vocation to work for the school, even if it is voluntary. It's true that for the moment, even if I know the sailing world well, it's more of a hobby alongside my professional activity. Which means that when you are a trainee, you also teach and supervise. No at all, the intern is just there to learn. On the other hand, afterwards on a boat, everyone can bring their skills, what they know and that is also what makes the courses so rich.",
+      "spokenQuestion": "Quel est le rôle de l'école des sports nautiques?",
+      "spokenQuestionEn": "What is the role of the water sports school?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Proposer des cours pour apprendre à naviguer.",
+          "en": "Offer courses to learn to sail."
+        },
+        {
+          "key": "B",
+          "fr": "Former de futurs capitaines de la marine.",
+          "en": "Train future naval captains."
+        },
+        {
+          "key": "C",
+          "fr": "Initier à la construction sur les chantiers navals.",
+          "en": "Introduction to construction on shipyards."
+        },
+        {
+          "key": "D",
+          "fr": "Préparer aux compétitions nautiques de haut niveau.",
+          "en": "Prepare for high-level nautical competitions."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "FREE2-Q34",
+      "num": 34,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "According to the interviewee, what is the main reason the bac should be reformed? Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q34.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Effectivement le bac a énormément évolué et il ne correspond plus du tout à ce pourquoi il avait été fondé. Donc aujourd'hui effectivement on peut tout à fait je pense le supprimer et le le en tout cas le le réformer profondément. Vous dites même carrément dans votre ouvrage que les bacs professionnels par exemple empêchent de de empêchent l'ascenseur social pour les jeunes, les élèves qui sont brillants et qui sont de catégories modestes. Si vous regardez effectivement par rapport à ce qui se passait il y dans les années 50, dans les années 50 effectivement il y avait peu de bacheliers, c'est le moins qu'on puisse dire, parce qu'on était encore à 5 6 pour 100 de d'élèves d'une génération qui arrivait au baccalauréat, donc ça fait quand même franchement pas beaucoup par rapport à maintenant où on est à 63 64 pour 100. Mais surtout, vous avez, ce moment-là, vous aviez une sorte de discrimination positive avant l'heure qui faisait que les élèves vraiment dont on sentait qu'ils avaient un réel potentiel intellectuel, on arrivait à les pousser et Dans le monde général. Vers le bac général, voilà. Et puis sur les filières après le baccalauréat et à cette époque-là on avait à peu près un peu moins de 30 pour 100 ce qui n'est quand même pas rien des élèves venant des milieux défavorisés qui étaient dans les grandes écoles et aujourd'hui on en est à moins de 5 pour 100.",
+      "transcriptEn": "Indeed, the baccalaureate has evolved enormously and it no longer corresponds at all to what it was founded for. So today we can indeed, I think, eliminate it and in any case profoundly reform it. You even say outright in your work that professional baccalaureates, for example, prevent social advancement for young people, students who are brilliant and who are from modest categories. If you actually look at what was happening in the 1950s, in the 1950s there were actually few baccalaureate graduates, that's the least we can say, because we were still at 5 to 6 per cent of students from a generation who reached the baccalaureate, so that's still frankly not much compared to now where we are at 63 to 64 per 100. But above all, you have, at that moment, you had a kind of positive discrimination before its time which meant that the students who we really felt had real intellectual potential, we managed to push them and into the general world. Towards the general bin, that's it. And then on the courses after the baccalaureate and at that time we had roughly a little less than 30 per 100 which is still not nothing of the students coming from disadvantaged backgrounds who were in the grandes écoles and today we are less than 5 per 100.",
+      "spokenQuestion": "D'après la personne interviewée, pour quelle raison principale faut-il réformer le bac?",
+      "spokenQuestionEn": "According to the person interviewed, what is the main reason for reforming the baccalaureate?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il est devenu socialement discriminatoire.",
+          "en": "It has become socially discriminatory."
+        },
+        {
+          "key": "B",
+          "fr": "Il ne prépare plus aux Grandes Écoles.",
+          "en": "He no longer prepares for the Grandes Écoles."
+        },
+        {
+          "key": "C",
+          "fr": "Il est devenu trop accessible et n’a donc plus de valeur.",
+          "en": "It has become too accessible and therefore no longer has value."
+        },
+        {
+          "key": "D",
+          "fr": "Il n’est pas adapté pour un avenir professionnel.",
+          "en": "It is not suitable for a professional future."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "FREE2-Q35",
+      "num": 35,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q35.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Alors qu'est-ce au juste que la contrefaçon? Est-ce qu'il suffit de fabriquer un produit qui imite l'apparence d'un autre dans le but de tromper le consommateur ou est-ce que ce mot recouvre autre chose? Non le mot contrefaçon recouvre quelle qu'en soit la forme et les modalités, le fait de copier un produit alors dans sa forme, dans ses caractéristiques, dans son apparence et de prétendre tromper et de vouloir pas prétendre, de vouloir tromper le consommateur en lui offrant un produit qui n'est pas le produit original. Donc ça peut être des contrefaçons de brevets, des contrefaçons de marques, des contrefaçons de dessins. Bref, c'est l'ensemble de la propriété industrielle qui est concernée par la contrefaçon. Alors le mot contrefaçon a une connotation péjorative sous-entendant un produit de mauvaise qualité. Est-ce qu'il y des contrefaçons de qualité Benoît Baptiste Ellie? Je crois que la contrefaçon d'abord il faut bien voir que c'est un vol. C'est le vol de ce qui appartient à quelqu'un d'autre qui a investi de l'argent, qui a développé, qui a eu des idées, qui a innové. Donc par définition la contrefaçon est quelque chose de négatif. Alors il y a des contrefaçons plus ou moins réussies entre guillemets, plus ou moins proches du modèle, mais ça ne change pas ce qui est fondamental à savoir que c'est d'abord un produit copié donc un produit volé.",
+      "transcriptEn": "So what exactly is counterfeiting? Is it enough to manufacture a product that imitates the appearance of another in order to deceive the consumer or does this word cover something else? No, the word counterfeiting covers whatever the form and modalities, the fact of copying a product then in its form, in its characteristics, in its appearance and of pretending to deceive and of wanting not to pretend, of wanting to deceive the consumer by offering him a product which is not the original product. So it could be patent counterfeiting, trademark counterfeiting, design counterfeiting. In short, all industrial property is affected by counterfeiting. So the word counterfeit has a pejorative connotation implying a product of poor quality. Are there any quality counterfeits Benoît Baptiste Ellie? I believe that counterfeiting must first be clear that it is theft. It is the theft of what belongs to someone else who invested money, who developed, who had ideas, who innovated. So by definition counterfeiting is something negative. So there are more or less successful counterfeits in quotes, more or less close to the model, but that does not change what is fundamental, namely that it is first of all a copied product and therefore a stolen product.",
+      "spokenQuestion": "D'après cet échange, quelle est la position de l'homme sur la question abordée?",
+      "spokenQuestionEn": "Based on this exchange, what is the man's position on the issue discussed?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il est nuancé et pense qu’il faut faire preuve de souplesse.",
+          "en": "He is nuanced and believes in being flexible."
+        },
+        {
+          "key": "B",
+          "fr": "Il est catégorique : c’est un phénomène condamnable.",
+          "en": "He is categorical: this is a reprehensible phenomenon."
+        },
+        {
+          "key": "C",
+          "fr": "Il explique que ce phénomène est crucial pour l’industrie.",
+          "en": "He explains that this phenomenon is crucial for the industry."
+        },
+        {
+          "key": "D",
+          "fr": "Il n’a pas d’opinion et souhaite comprendre ce phénomène.",
+          "en": "He has no opinion and wants to understand this phenomenon."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "FREE2-Q36",
+      "num": 36,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer. What did France decide in order to stay in line with the European average?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q36.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Face à la multiplication des accidents de la route dû à des infractions, le gouvernement français a décidé de lutter contre l'insécurité routière en modifiant le permis actuel. Le nouveau titulaire d'un permis partira avec un capital de 6 points. Si sa conduite a été exemplaire pendant 3 ans, il atteindra alors les 12 points maximum du permis définitif. Autre nouveauté, la durée de l'examen de conduite passera de 22 à 35 minutes. La France se mettra ainsi au diapason de l'Union européenne. À noter encore des questions supplémentaires sur la sécurité routière et un certificat médical d'aptitude à la conduite obligatoire pour tout candidat au permis.",
+      "transcriptEn": "Faced with the increase in road accidents due to infractions, the French government has decided to fight against road insecurity by modifying the current permit. The new license holder will leave with a capital of 6 points. If his conduct has been exemplary for 3 years, he will then reach the maximum 12 points for the final license. Another new feature is that the duration of the driving test will increase from 22 to 35 minutes. France will thus put itself in tune with the European Union. Please note that there are additional questions on road safety and a medical certificate of fitness to drive is compulsory for all license applicants.",
+      "spokenQuestion": "Qu'a décidé la France pour rester dans la moyenne européenne?",
+      "spokenQuestionEn": "What has France decided to stay within the European average?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Faire passer une visite médicale avant l’examen de conduite.",
+          "en": "Have a medical examination before the driving test."
+        },
+        {
+          "key": "B",
+          "fr": "Rallonger la durée de l’examen de conduite.",
+          "en": "Extend the duration of the driving test."
+        },
+        {
+          "key": "C",
+          "fr": "Compléter l’examen de conduite avec des questions spécifiques.",
+          "en": "Complete the driving test with specific questions."
+        },
+        {
+          "key": "D",
+          "fr": "Rester à 22 minutes de conduite pendant l’examen.",
+          "en": "Stay within 22 minutes of driving during the test."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "FREE2-Q37",
+      "num": 37,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "What risk does the young woman face in her new contract?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q37.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Pour l'instant, je travaille à temps complet dans une pharmacie, mais je souhaite changer mes horaires, être plus disponible pour m'occuper de mes enfants. J'ai demandé à mon employeur un poste à temps partiel. Quels sont vos conseils? Ce genre de modification rend obligatoire la rédaction d'un nouveau contrat de travail. Faites bien attention aux éléments suivants. Dans votre cas, à un temps partiel annualisé, votre employeur doit bien préciser la durée annuelle du travail, la répartition des périodes travaillées et non travaillées. Enfin, vérifiez la répartition du salaire sur l'année, car vous risquez d'avoir de grands écarts selon les mois. Merci.",
+      "transcriptEn": "For the moment, I work full time in a pharmacy, but I would like to change my hours, to be more available to take care of my children. I asked my employer for a part-time position. What are your tips? This type of modification makes it mandatory to draw up a new employment contract. Pay close attention to the following items. In your case, for annualized part-time work, your employer must clearly specify the annual duration of work and the distribution of worked and non-worked periods. Finally, check the distribution of salary over the year, because you risk having large differences depending on the month. THANKS.",
+      "spokenQuestion": "Que risque la jeune femme dans son nouveau contrat?",
+      "spokenQuestionEn": "What does the young woman risk in her new contract?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Une baisse de salaire.",
+          "en": "A pay cut."
+        },
+        {
+          "key": "B",
+          "fr": "Des payes variables.",
+          "en": "Variable pay."
+        },
+        {
+          "key": "C",
+          "fr": "Une augmentation de salaire.",
+          "en": "A salary increase."
+        },
+        {
+          "key": "D",
+          "fr": "Des congés non payés.",
+          "en": "Unpaid leave."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "FREE2-Q38",
+      "num": 38,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "What is one of the conditions for an economic agreement between Japan and the European Union to succeed?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q38.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Le président de la République s'est engagé samedi 8 juin à Tokyo à agir activement pour qu'aboutissent les discussions en vue d'un accord économique entre le Japon et l'Union européenne et n'a pas ménagé ses efforts pour renforcer la relation franco-japonaise. L'Europe exige du Japon, très pointilleux et attaché à protéger son économie, la réciprocité pour la levée des barrières tarifaires et réglementaires qui entravent les échanges. Pour le président, un partenariat Japon-Europe serait bon économiquement pour l'Europe et excellent pour le Japon. Chante de la diplomatie économique, le président a aussi vanté les partenariats entre les entreprises des 2 pays et promis de les accélérer.",
+      "transcriptEn": "The President of the Republic pledged on Saturday, June 8 in Tokyo to take active action to ensure that discussions for an economic agreement between Japan and the European Union are concluded and spared no effort to strengthen the Franco-Japanese relationship. Europe demands reciprocity from Japan, very picky and committed to protecting its economy, for the lifting of tariff and regulatory barriers that hinder trade. For the president, a Japan-Europe partnership would be good economically for Europe and excellent for Japan. Singing of economic diplomacy, the president also praised the partnerships between businesses from the two countries and promised to accelerate them.",
+      "spokenQuestion": "Quelle est l'une des conditions pour qu'un accord économique entre le Japon et l'Union européenne puisse aboutir?",
+      "spokenQuestionEn": "What is one of the conditions for an economic agreement between Japan and the European Union to be successful?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’Europe doit être plus exigeante en matière de taxes douanières vis-à-vis du Japon.",
+          "en": "Europe must be more demanding in terms of customs taxes vis-à-vis Japan."
+        },
+        {
+          "key": "B",
+          "fr": "L’Europe doit encore prouver au Japon que cet accord sera économiquement favorable.",
+          "en": "Europe must still prove to Japan that this agreement will be economically favorable."
+        },
+        {
+          "key": "C",
+          "fr": "Le Japon doit accepter d’accélérer les partenariats avec les entreprises européennes.",
+          "en": "Japan must agree to accelerate partnerships with European companies."
+        },
+        {
+          "key": "D",
+          "fr": "Le Japon doit ajuster ses contraintes administratives douanières sur celles de l’Europe.",
+          "en": "Japan must adjust its customs administrative constraints to those of Europe."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "FREE2-Q39",
+      "num": 39,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Why is this new regulation important for the consumer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-2/Test-05-Q39.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Monique Goïens, bonjour. Bonjour. Vous êtes directrice générale du bureau européen des unions de consommateurs. Très concrètement, que doit changer cette nouvelle réglementation? La réglementation européenne si elle est bien confirmée par le comité du parlement européen va devoir permettre aux consommateurs d'avoir des informations plus lisibles, des caractères un peu moins petits, des contrastes un peu plus clairs pour pouvoir lire effectivement convenablement les informations nutritionnelles sur les emballages alimentaires. C'est très important pour les consommateurs. Donc il n'y aura pas forcément plus d'informations, mais des informations plus claires et plus compréhensibles par tout le monde. C'est ça, car le consommateur n'a pas toujours beaucoup de temps quand il fait ses courses, donc il faut que les informations dont il a besoin pour s'alimenter de manière saine puissent être facilement accessibles décodable par lui.",
+      "transcriptEn": "Monique Goïens, hello. Good morning. You are director general of the European Consumer Unions Bureau. Very concretely, what should this new regulation change? European regulations, if confirmed by the European Parliament committee, will have to allow consumers to have more readable information, slightly smaller characters, slightly clearer contrasts to be able to properly read the nutritional information on food packaging. This is very important for consumers. So there will not necessarily be more information, but information that is clearer and more understandable to everyone. That's right, because consumers don't always have a lot of time when they go shopping, so the information they need to eat healthily must be easily accessible and decodable by them.",
+      "spokenQuestion": "Pourquoi cette nouvelle réglementation est-elle importante pour le consommateur?",
+      "spokenQuestionEn": "Why is this new regulation important for the consumer?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle doit lui fournir une indication des meilleurs tarifs du produit commercialisé.",
+          "en": "It must provide him with an indication of the best prices for the product marketed."
+        },
+        {
+          "key": "B",
+          "fr": "Elle doit lui indiquer clairement les renseignements pour une alimentation équilibrée.",
+          "en": "She must clearly indicate the information for a balanced diet."
+        },
+        {
+          "key": "C",
+          "fr": "Elle doit lui présenter des emballages confectionnés de manière écologique.",
+          "en": "She must present packaging made in an ecological manner."
+        },
+        {
+          "key": "D",
+          "fr": "Elle doit lui permettre de visualiser les différentes possibilités de recyclage du produit.",
+          "en": "It must allow him to visualize the different possibilities for recycling the product."
+        }
+      ],
+      "correct": "B"
+    }
+  ]
+}

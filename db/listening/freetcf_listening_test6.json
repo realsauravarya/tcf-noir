@@ -1,0 +1,1579 @@
+{
+  "id": "freetcf_listening_test6",
+  "section": "listening",
+  "title": "FreeTCF — Test 6",
+  "code": "OP-FREETCF-T6",
+  "sourcePdf": "",
+  "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test6&qnumber=1",
+  "questionCount": 39,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "questions": [
+    {
+      "id": "TEST6-Q1",
+      "num": 1,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez les 4 propositions. Choisissez celle qui correspond à l’image.",
+      "promptEn": "Listen to the 4 suggestions. Choose the one that matches the image.",
+      "scene": "",
+      "imageUrl": "https://r2.freetcf.com/questions/image/listening/S%C3%A9rie_150_quizId_18/1-3-1208x800.jpeg.webp",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q1.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "A. Je peux m'asseoir ici. B. Mon chien peut venir avec moi. C. Quand passe le prochain bus. D. Vous me donnez un ticket.",
+      "transcriptEn": "A. I can sit here. B. My dog ​​can come with me. C. When does the next bus come? D. You give me a ticket.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST6-Q2",
+      "num": 2,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez les 4 propositions. Choisissez celle qui correspond à l’image.",
+      "promptEn": "Listen to the 4 suggestions. Choose the one that matches the image.",
+      "scene": "",
+      "imageUrl": "https://r2.freetcf.com/questions/image/listening/S%C3%A9rie_150_quizId_18/2-3-1261x800.jpeg.webp",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q2.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "A. Bravo aux cuisiniers, c'est délicieux. B. Je voudrais une table près de la fenêtre. C. Un autre café, s'il vous plaît. D. Vous pouvez garder la monnaie.",
+      "transcriptEn": "A. Bravo to the cooks, it’s delicious. B. I would like a table near the window. C. Another coffee, please. D. You can keep the change.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST6-Q3",
+      "num": 3,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q3.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Vous pouvez fermer la porte, s'il vous plaît A. Bien sûr. B. C'est vrai. C. Très souvent. D. Merci bien.",
+      "transcriptEn": "You can close the door, please A. Of course. B. That’s true. C. Very often. D. Thank you very much.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST6-Q4",
+      "num": 4,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q4.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Excusez moi, je suis perdu. Je veux aller à la mairie. A. Oui, allez y, c'est ouvert maintenant. B. Oui, attendez, elle va bientôt arriver. C. Oui, chercher dans la bibliothèque. D. Oui, prenez la première rue à droite.",
+      "transcriptEn": "Excuse me, I'm lost. I want to go to the town hall. A. Yes, go there, it's open now. B. Yes, wait, she will arrive soon. C. Yes, search the library. D. Yes, take the first street on the right.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST6-Q5",
+      "num": 5,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q5.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonjour docteur. Bonjour monsieur Moulin. Asseyez-vous. Quel est le problème A. Il fait très chaud. B J'ai mal au ventre. C Je cherche mes clés. D Mon téléphone est cassé.",
+      "transcriptEn": "Hello doctor. Hello Mr. Moulin. Sit down. What's the problem A. It's very hot. B My stomach hurts. C I'm looking for my keys. D My phone is broken.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST6-Q6",
+      "num": 6,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q6.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "J'ai trouvé un nouveau restaurant. On réserve une table pour 2 à midi. Tu es d'accord A. Désolé, je mange avec mes collègues. B Désolé, je ne peux pas t'aider. C Désolé, je préfère le menu à 18 euros. D. Désolé, je te réponds dans la soirée.",
+      "transcriptEn": "I found a new restaurant. We reserve a table for 2 at midday. You agree A. Sorry, I'm eating with my colleagues. B Sorry, I can't help you. C Sorry, I prefer the 18 euro menu. D. Sorry, I'll get back to you in the evening.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST6-Q7",
+      "num": 7,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q7.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Mon neveu vient d'avoir 5 ans. Quel cadeau est-ce que je peux lui offrir A. Ce jouet est beaucoup trop cher. B. C'est un très joli prénom. C. Pose la question à ses parents. D. Pourquoi pas C'est une bonne idée.",
+      "transcriptEn": "My nephew just turned 5. What gift can I give him A. This toy is way too expensive. B. It’s a very pretty name. C. Ask his parents. D. Why not It's a good idea.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST6-Q8",
+      "num": 8,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q8.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Dimanche, il fera beau. J'aimerais bien faire un peu de sport. Tu veux faire du vélo avec moi A. Attends, je prends mes lunettes de soleil. B. Bonne idée, on pourra aller en forêt. C. C'est d'accord, j'arrive tout de suite. D. Quel dommage. Demain, c'est fermé.",
+      "transcriptEn": "Sunday will be fine. I would like to do a little sport. Do you want to ride a bike with me A. Wait, I'll take my sunglasses. B. Good idea, we can go to the forest. C. It's okay, I'll be there right away. D. What a shame. Tomorrow it's closed.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST6-Q9",
+      "num": 9,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q9.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Salut Sylvie, ça va T'as l'air fatigué. Quand est-ce que tu pars en vacances A. J'ai mon vol mardi prochain. B, je reste 5 jours sur place. C, je vais visiter l'Italie.",
+      "transcriptEn": "Hi Sylvie, are you okay? You look tired. When are you going on vacation A. I have my flight next Tuesday. B, I stay there for 5 days. C, I'm going to visit Italy.",
+      "spokenQuestion": "D, je voyage avec mes collègues.",
+      "spokenQuestionEn": "D, I travel with my colleagues.",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST6-Q10",
+      "num": 10,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q10.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonjour Yacine, tu manges au lycée aujourd'hui A. Oui, j'adore les légumes. B. Oui, je peux dîner avec toi. C. Oui, je préfère manger chez moi. D.",
+      "transcriptEn": "Hello Yacine, are you eating at school today A. Yes, I love vegetables. B. Yes, I can have dinner with you. C. Yes, I prefer to eat at home. D.",
+      "spokenQuestion": "Oui, je vais à la cantine.",
+      "spokenQuestionEn": "Yes, I'm going to the canteen.",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST6-Q11",
+      "num": 11,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q11.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonjour, je voudrais réserver 2 places pour le film Neige éternelle à 20 h.",
+      "transcriptEn": "Hello, I would like to reserve 2 tickets for the film Eternal Snow at 8 p.m.",
+      "spokenQuestion": "Où va la femme",
+      "spokenQuestionEn": "Where is the woman going?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "À l’opéra.",
+          "en": "At the opera."
+        },
+        {
+          "key": "B",
+          "fr": "Au cabaret.",
+          "en": "At the cabaret."
+        },
+        {
+          "key": "C",
+          "fr": "Au cinéma.",
+          "en": "At the cinema."
+        },
+        {
+          "key": "D",
+          "fr": "Au théâtre.",
+          "en": "At the theater."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST6-Q12",
+      "num": 12,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q12.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Je voudrais des informations sur le carnaval d'hiver, s'il vous plaît. Oui, madame. Que proposez-vous pour de jeunes enfants Il y a des animations, des défilés, un concours de sculpture sur neige, En réalité, beaucoup de choses à faire. D'accord. Voici la brochure avec toutes les informations, mais il faut s'inscrire vite à certaines activités. Les places sont limitées et il y a déjà beaucoup de participants.",
+      "transcriptEn": "I would like information on the winter carnival, please. Yes, ma'am. What do you offer for young children? There are activities, parades, a snow sculpture competition. In reality, lots of things to do. All right. Here is the brochure with all the information, but you have to register quickly for certain activities. Places are limited and there are already many participants.",
+      "spokenQuestion": "Quels conseils donne-t-on à cette personne",
+      "spokenQuestionEn": "What advice do we give to this person?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’acheter le programme.",
+          "en": "To purchase the program."
+        },
+        {
+          "key": "B",
+          "fr": "De réserver rapidement.",
+          "en": "To book quickly."
+        },
+        {
+          "key": "C",
+          "fr": "De venir en famille.",
+          "en": "To come with family."
+        },
+        {
+          "key": "D",
+          "fr": "D’être déguisé.",
+          "en": "To be disguised."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST6-Q13",
+      "num": 13,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q13.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Ses patients sont des girafes, des pandas ou des tigres. S'ils sont malades, c'est elle que l'on appelle. Florence est la seule vétérinaire en France capable de tous les aider. Florence, pourquoi avoir choisi de vous occuper de ces animaux en particulier Toute petite, j'apprenais les noms des animaux africains et je rêvais de soigner des lions. Ce rêve est devenu réalité. Dans quels endroits travaillez vous J'interviens dans les zoos, les cirques ou les parcs animaliers.",
+      "transcriptEn": "His patients are giraffes, pandas and tigers. If they're sick, she's the one we call. Florence is the only veterinarian in France capable of helping them all. Florence, why did you choose to take care of these animals in particular When I was little, I learned the names of African animals and I dreamed of caring for lions. This dream has come true. Where do you work? I work in zoos, circuses or animal parks.",
+      "spokenQuestion": "Quelle est la particularité de Florence",
+      "spokenQuestionEn": "What is special about Florence",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle accueille chez elle des lions malades.",
+          "en": "She welcomes sick lions into her home."
+        },
+        {
+          "key": "B",
+          "fr": "Elle est la plus jeune vétérinaire de France.",
+          "en": "She is the youngest veterinarian in France."
+        },
+        {
+          "key": "C",
+          "fr": "Elle sait soigner les animaux sauvages.",
+          "en": "She knows how to care for wild animals."
+        },
+        {
+          "key": "D",
+          "fr": "Elle travaille dans des endroits dangereux.",
+          "en": "She works in dangerous places."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST6-Q14",
+      "num": 14,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q14.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Merci d'accueillir John Free. Il s'est fait connaître du public international dans les années 80. John, vous étiez un très jeune saxophoniste à l'époque. Oui, J'avais appris le piano et la trompette, puis finalement le saxophone grâce à mon père, Alfri. C'était un grand, une légende du jazz de Chicago. Chez mes parents, il y avait un piano au milieu du salon et j'ai grandi en observant mon père Hal et ses 2 frères répéter pour leur groupe.",
+      "transcriptEn": "Thank you for welcoming John Free. He came to international attention in the 1980s. John, you were a very young saxophonist at the time. Yes, I had learned the piano and the trumpet, then finally the saxophone thanks to my father, Alfri. He was a great, a Chicago jazz legend. At my parents' house, there was a piano in the middle of the living room and I grew up watching my father Hal and his 2 brothers rehearse for their band.",
+      "spokenQuestion": "Comment John Free a t il eu envie de devenir musicien",
+      "spokenQuestionEn": "How did John Free want to become a musician?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "En assistant à des concerts.",
+          "en": "By attending concerts."
+        },
+        {
+          "key": "B",
+          "fr": "En écoutant des disques.",
+          "en": "By listening to records."
+        },
+        {
+          "key": "C",
+          "fr": "En regardant jouer ses proches.",
+          "en": "Watching his loved ones play."
+        },
+        {
+          "key": "D",
+          "fr": "En travaillant dans un club.",
+          "en": "While working in a club."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST6-Q15",
+      "num": 15,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q15.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "François, souvenez-vous que l'informaticien passera cet après-midi au service comptabilité Oui, je sais. Pour les 2 ordinateurs en panne. Oui, appelez la comptable pour vérifier qu'elle a bien noté le rendez-vous. Elle est en formation jusqu'à la fin de la semaine sur le nouveau logiciel de comptabilité justement. Elle revient lundi. Demandez à notre stagiaire d'être présent alors. Je m'en occupe tout de suite.",
+      "transcriptEn": "François, remember that the IT specialist will be visiting the accounting department this afternoon Yes, I know. For the 2 broken computers. Yes, call the accountant to check that she has noted the appointment correctly. She is in training until the end of the week on the new accounting software. She comes back Monday. Ask our intern to be present then. I'll take care of it right away.",
+      "spokenQuestion": "Pourquoi l'informaticien vient-il",
+      "spokenQuestionEn": "Why does the computer scientist come",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour contrôler l’état des machines en service.",
+          "en": "To check the condition of machines in service."
+        },
+        {
+          "key": "B",
+          "fr": "Pour donner une formation aux employés.",
+          "en": "To provide training to employees."
+        },
+        {
+          "key": "C",
+          "fr": "Pour mettre à jour toutes les applications.",
+          "en": "To update all applications."
+        },
+        {
+          "key": "D",
+          "fr": "Pour réparer des équipements informatiques.",
+          "en": "To repair computer equipment."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST6-Q16",
+      "num": 16,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q16.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Tiens, Julie, qu'est ce que tu fais là Je viens pour le test de biologie. Tu ne sais pas qu'il a été annulé Non, j'étais absente au dernier cours. Pourquoi ce changement À cause de la grippe. Il y a eu beaucoup d'absences cette semaine. Le prof préfère le faire dans 2 semaines. Mais puisque tu es là, accompagne moi en salle B 14. Il y a une conférence intéressante.",
+      "transcriptEn": "Hey, Julie, what are you doing here? I'm here for the biology test. You don't know it was canceled No, I was absent from the last class. Why this change? Because of the flu. There have been a lot of absences this week. The teacher prefers to do it in 2 weeks. But since you're here, come with me to room B 14. There's an interesting conference.",
+      "spokenQuestion": "Qu'apprend on à propos du test de Julie",
+      "spokenQuestionEn": "What do we learn about Julie's test?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il aura lieu plus tard dans le semestre.",
+          "en": "It will take place later in the semester."
+        },
+        {
+          "key": "B",
+          "fr": "Il évaluera le chapitre des maladies.",
+          "en": "He will evaluate the diseases chapter."
+        },
+        {
+          "key": "C",
+          "fr": "Il se fera dans le grand amphithéâtre.",
+          "en": "It will take place in the large amphitheater."
+        },
+        {
+          "key": "D",
+          "fr": "Il sera corrigé par un enseignant extérieur.",
+          "en": "It will be corrected by an external teacher."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST6-Q17",
+      "num": 17,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q17.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Allô, pourrais je parler au directeur des ressources humaines Le directeur est actuellement en réunion, mais je peux lui transmettre un message. Je souhaite savoir s'il a bien reçu ma candidature pour le poste d'ingénieur. Je lui ai envoyé mon CV et ma lettre de motivation il y a 2 semaines et je n'ai pas reçu de réponse. Donnez moi votre nom, s'il vous plaît, et je lui dirai de vous recontacter.",
+      "transcriptEn": "Hello, could I speak to the director of human resources The director is currently in a meeting, but I can pass on a message to him. I would like to know if he received my application for the engineering position. I sent him my CV and cover letter 2 weeks ago and have not received a response. Give me your name, please, and I'll tell him to get back to you.",
+      "spokenQuestion": "Quel est l'objet de cet appel",
+      "spokenQuestionEn": "What is the purpose of this call?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Confirmer la date d’un entretien d’embauche.",
+          "en": "Confirm the date of a job interview."
+        },
+        {
+          "key": "B",
+          "fr": "Se renseigner sur les conditions de travail.",
+          "en": "Find out about working conditions."
+        },
+        {
+          "key": "C",
+          "fr": "S’informer sur une formation professionnelle.",
+          "en": "Find out about professional training."
+        },
+        {
+          "key": "D",
+          "fr": "Vérifier si un courrier est bien arrivé.",
+          "en": "Check if a letter has arrived."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST6-Q18",
+      "num": 18,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q18.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Madame. Bonjour monsieur, on m'a volé mon sac hier dans le métro à la station Mont Royal. Quelles sont les démarches à suivre pour obtenir un autre passeport rapidement bien, tout d'abord, nous allons enregistrer votre déclaration et ensuite il vous faudra aller à l'ambassade de France de Montréal pour leur signaler. D'accord, merci monsieur.",
+      "transcriptEn": "Madam. Hello sir, my bag was stolen yesterday on the metro at Mont Royal station. What are the steps to follow to obtain another passport quickly? First of all, we will record your declaration and then you will have to go to the French embassy in Montreal to report it to them. Okay, thank you sir.",
+      "spokenQuestion": "Quel est le problème de cette femme",
+      "spokenQuestionEn": "What's wrong with this woman?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle a été victime d’un vol.",
+          "en": "She was the victim of a theft."
+        },
+        {
+          "key": "B",
+          "fr": "Elle a oublié son passeport.",
+          "en": "She forgot her passport."
+        },
+        {
+          "key": "C",
+          "fr": "Elle a perdu son sac à main.",
+          "en": "She lost her purse."
+        },
+        {
+          "key": "D",
+          "fr": "Elle est tombée dans le métro.",
+          "en": "She fell on the subway."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST6-Q19",
+      "num": 19,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q19.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonjour à tous. Voici des informations sur la circulation et les premiers problèmes ce matin sur les routes de France. Pour le premier week-end des vacances scolaires, il y a beaucoup de monde sur les routes, donc faites très attention quand vous êtes en voiture. Et n'oubliez pas de vous arrêter toutes les 2 heures pour faire une pause.",
+      "transcriptEn": "Hello everyone. Here is information on traffic and the first problems this morning on the roads of France. For the first weekend of the school holidays, there are a lot of people on the roads, so be very careful when you are in the car. And don't forget to stop every 2 hours for a break.",
+      "spokenQuestion": "Quelle information donne le journaliste",
+      "spokenQuestionEn": "What information does the journalist give",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les accidents sont importants.",
+          "en": "Accidents are important."
+        },
+        {
+          "key": "B",
+          "fr": "Les arrêts sont interdits.",
+          "en": "Stops are prohibited."
+        },
+        {
+          "key": "C",
+          "fr": "Les départs sont nombreux.",
+          "en": "There are many departures."
+        },
+        {
+          "key": "D",
+          "fr": "Les embouteillages sont finis.",
+          "en": "The traffic jams are over."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST6-Q20",
+      "num": 20,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q20.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Hélène Carrer-Dancos, votre article nous informe du danger qui menace l'existence et le développement des lycées français de l'étranger. Oui, ces lycées étaient payants. Ils sont devenus gratuits en 2007. Cette décision au départ généreuse se retourne finalement contre les lycées, car les entreprises qui payaient ne le font plus. C'est l'État seul qui soutient les lycées. Donc, quand cela deviendra trop lourd pour l'État, il risque de vouloir en fermer certains.",
+      "transcriptEn": "Hélène Carrer-Dancos, your article informs us of the danger which threatens the existence and development of French high schools abroad. Yes, these high schools were fee-paying. They became free in 2007. This initially generous decision ultimately turned against high schools, because the companies that paid no longer do so. It is the State alone which supports high schools. So, when it becomes too burdensome for the State, it may want to close some of them.",
+      "spokenQuestion": "Pour Hélène Carrer d'Encausse, quels sont les problèmes des lycées français de l'étranger",
+      "spokenQuestionEn": "For Hélène Carrer d'Encausse, what are the problems of French high schools abroad",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Le nombre d’élèves est en baisse.",
+          "en": "The number of students is decreasing."
+        },
+        {
+          "key": "B",
+          "fr": "Les frais de scolarité sont élevés.",
+          "en": "Tuition fees are high."
+        },
+        {
+          "key": "C",
+          "fr": "Leurs programmes sont inadaptés.",
+          "en": "Their programs are inadequate."
+        },
+        {
+          "key": "D",
+          "fr": "Leurs financements sont fragilisés.",
+          "en": "Their funding is weakened."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST6-Q21",
+      "num": 21,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q21.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Quel froid ce matin. Oui, mais au moins il y a du soleil. C'est sûr. À côté d'hier, la pluie toute la journée, c'était l'horreur. Ah oui, j'aime mieux ce froid sec.",
+      "transcriptEn": "How cold this morning. Yes, but at least there is sunshine. That's for sure. Compared to yesterday, the rain all day, it was horrible. Ah yes, I like this dry cold better.",
+      "spokenQuestion": "Quel temps fait-il aujourd'hui",
+      "spokenQuestionEn": "What is the weather like today",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il fait plus beau qu’hier.",
+          "en": "The weather is nicer than yesterday."
+        },
+        {
+          "key": "B",
+          "fr": "Il fait plus mauvais qu’hier.",
+          "en": "The weather is worse than yesterday."
+        },
+        {
+          "key": "C",
+          "fr": "Il pleut plus qu’hier.",
+          "en": "It's raining more than yesterday."
+        },
+        {
+          "key": "D",
+          "fr": "Il y a moins de soleil qu’hier.",
+          "en": "There is less sunshine than yesterday."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST6-Q22",
+      "num": 22,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q22.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Quand j'étais adolescent, j'avais écrit un long poème à Georges Brassens. J'avais fini de le recopier. Enfin, c'était une espèce de chanson que j'avais fini de recopier dans le bistrot en face de l'impasse Florimont où il habitait et j'étais allé lui porter. Sauf qu'il n'habitait plus là depuis des années et que j'étais assez rassuré qu'il n'habite plus là parce que je ne sais pas ce que je lui aurais raconté. Mais je l'avais écrite et je me dis que si un jour j'avais reçu un petit mot de Brassens me disant j'ai lu vos chansons et j'aimerais bien vous en parler, ça m'aurait intéressé.",
+      "transcriptEn": "When I was a teenager, I wrote a long poem to Georges Brassens. I had finished copying it. Finally, it was a kind of song that I had finished copying out in the bistro opposite Impasse Florimont where he lived and I had gone to take it to him. Except that he hadn't lived there for years and I was quite reassured that he no longer lived there because I don't know what I would have told him. But I had written it and I told myself that if one day I had received a little note from Brassens telling me I read your songs and I would like to talk to you about them, that would have interested me.",
+      "spokenQuestion": "Qu'aurait souhaité cette personne en allant chez Georges Brassens",
+      "spokenQuestionEn": "What would this person have wanted by going to Georges Brassens?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Lui apporter un livre.",
+          "en": "Bring him a book."
+        },
+        {
+          "key": "B",
+          "fr": "Lui demande conseil.",
+          "en": "Ask him for advice."
+        },
+        {
+          "key": "C",
+          "fr": "Lui présenter son travail.",
+          "en": "Show him his work."
+        },
+        {
+          "key": "D",
+          "fr": "Lui proposer une interview.",
+          "en": "Offer him an interview."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST6-Q23",
+      "num": 23,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q23.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Isabelle Olivier, en tant que directrice d'une agence de voyage, en quoi votre agence est elle différente des autres Tout d'abord, je travaille toujours avec des gens qui garantissent le respect des partenaires locaux. Ensuite, je cherche à définir les motivations des personnes qui viennent me voir afin de les orienter vers des formules auxquelles ils n'ont pas forcément pensé. En général, après une discussion avec ces personnes sur la destination souhaitée, ils s'aperçoivent qu'un séjour classique ne coûte pas moins cher qu'un séjour sur mesure.",
+      "transcriptEn": "Isabelle Olivier, as director of a travel agency, how is your agency different from others? First of all, I always work with people who guarantee respect for local partners. Then, I try to define the motivations of the people who come to see me in order to direct them towards formulas that they have not necessarily thought of. In general, after a discussion with these people about the desired destination, they realize that a classic stay does not cost less than a tailor-made stay.",
+      "spokenQuestion": "Que propose cette agence de voyage",
+      "spokenQuestionEn": "What does this travel agency offer?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des circuits respectueux de l’environnement.",
+          "en": "Eco-friendly tours."
+        },
+        {
+          "key": "B",
+          "fr": "Des formules adaptées à chaque client.",
+          "en": "Formulas adapted to each client."
+        },
+        {
+          "key": "C",
+          "fr": "Des tarifs plus bas que la concurrence.",
+          "en": "Lower prices than the competition."
+        },
+        {
+          "key": "D",
+          "fr": "Des voyages à caractère humanitaire.",
+          "en": "Humanitarian trips."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST6-Q24",
+      "num": 24,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q24.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Jusqu'en mille-neuf-cent-soixante-quatorze, l'année où Annie Fratellini et Pierrettex ont créé la première école de cirque en Europe, il fallait être né dans une famille pour apprendre ce métier. C'était obligatoire. C'était obligatoire. Mais eux ont voulu justement créer une école pour permettre aux jeunes qui n'étaient pas issus des familles de cirque, d'apprendre ce métier du cirque. Depuis ça s'est énormément professionnalisé.",
+      "transcriptEn": "Until nineteen seventy-four, the year when Annie Fratellini and Pierrettex created the first circus school in Europe, you had to be born into a family to learn this profession. It was obligatory. It was obligatory. But they wanted to create a school to allow young people who did not come from circus families to learn this circus profession. Since then it has become enormously professional.",
+      "spokenQuestion": "De quelle évolution du monde du cirque parlent les intervenants",
+      "spokenQuestionEn": "What evolution of the circus world do the speakers talk about?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La création de numéros innovants.",
+          "en": "The creation of innovative numbers."
+        },
+        {
+          "key": "B",
+          "fr": "La renaissance des traditions oubliées.",
+          "en": "The revival of forgotten traditions."
+        },
+        {
+          "key": "C",
+          "fr": "L’introduction des animaux sauvages.",
+          "en": "The introduction of wild animals."
+        },
+        {
+          "key": "D",
+          "fr": "L’ouverture de formations artistiques.",
+          "en": "The opening of artistic training."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST6-Q25",
+      "num": 25,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q25.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Les agronomes travaillent beaucoup sur l'agroécologie, notre modèle est très dépendant du pétrole et du gaz pour les engrais, le transport des denrées, l'énergie pour l'irrigation et avec un pétrole qui devient plus rare et plus cher, il s'agit donc de trouver des techniques moins gourmandes comme l'explique Olivier Descuteur rapporteur spécial des Nations Unies pour l'alimentation. Dans beaucoup de zones qui ne sont pas encore développées selon les méthodes agro-industrielles de production, il faut effectivement mettre l'accent sur des pratiques agroécologiques, qui par exemple permettent de recycler les déchets dans le champ pour fertiliser le champ ou qui permettent de combiner l'agroforesterie avec des cultures alimentaires, pour économiser les engrais chimiques grâce à la fertilisation des sols par les arbres.",
+      "transcriptEn": "Agronomists work a lot on agroecology, our model is very dependent on oil and gas for fertilizers, the transport of foodstuffs, energy for irrigation and with oil which is becoming rarer and more expensive, it is therefore a question of finding less greedy techniques as Olivier Descuteur, United Nations special rapporteur for food, explains. In many areas which are not yet developed according to agro-industrial production methods, we must indeed place emphasis on agroecological practices, which for example make it possible to recycle waste in the field to fertilize the field or which make it possible to combine agroforestry with food crops, to save chemical fertilizers thanks to the fertilization of the soil by trees.",
+      "spokenQuestion": "Quelle piste est envisagée pour améliorer la production agricole",
+      "spokenQuestionEn": "What avenue is envisaged to improve agricultural production?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Augmenter les espaces se terres cultivables.",
+          "en": "Increase the space for cultivable land."
+        },
+        {
+          "key": "B",
+          "fr": "Moderniser les machines de production agricole.",
+          "en": "Modernize agricultural production machinery."
+        },
+        {
+          "key": "C",
+          "fr": "Privilégier une agriculture sans produit chimique.",
+          "en": "Favor agriculture without chemicals."
+        },
+        {
+          "key": "D",
+          "fr": "Utiliser des semences génétiquement modifiées.",
+          "en": "Use genetically modified seeds."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST6-Q26",
+      "num": 26,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q26.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "À peine a-t-on le temps de s'habituer à être parents que l'on doit préparer nos enfants à devenir autonomes, puis à partir. Ce moment où le jeune adulte quitte la maison est difficile affectivement. Ce moment est difficile tant pour le parent que pour l'enfant. Les adolescents qui ont attendu parfois très longtemps ce temps de liberté, eux-mêmes peuvent se retrouver démunis au moment de franchir la porte de la maison. Aujourd'hui, les jeunes adultes vivent de plus en plus longtemps chez leurs parents. Tout à fait, on invoque des raisons économiques pour rester à la maison plus longtemps. Ceci est parfois lié aussi à une question d'immaturité. On est bien à la maison, maman et papa prennent soin de tout. Tactique quand même, l'origine",
+      "transcriptEn": "We barely have time to get used to being parents before we have to prepare our children to become independent, then leave. This moment when the young adult leaves home is emotionally difficult. This moment is difficult for both the parent and the child. Adolescents who have sometimes waited a very long time for this time of freedom can themselves find themselves helpless when they walk through the door of the house. Today, young adults are living longer and longer with their parents. Absolutely, there are economic reasons for staying at home longer. This is sometimes also linked to a question of immaturity. We are at home, mom and dad take care of everything. Tactical all the same, the origin",
+      "spokenQuestion": "Selon la personne interrogée, qu'est -ce qui retient les jeunes adultes chez leurs parents",
+      "spokenQuestionEn": "According to the person interviewed, what keeps young adults with their parents?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La peur de faire de la peine à leur entourage familial.",
+          "en": "The fear of hurting their family circle."
+        },
+        {
+          "key": "B",
+          "fr": "Le confort que leur procure leur structure familiale.",
+          "en": "The comfort that their family structure provides them."
+        },
+        {
+          "key": "C",
+          "fr": "Le plaisir de voir leur famille comme ils le souhaitent.",
+          "en": "The pleasure of seeing their family as they wish."
+        },
+        {
+          "key": "D",
+          "fr": "L’obligation de soutenir financièrement leur famille.",
+          "en": "The obligation to financially support their family."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST6-Q27",
+      "num": 27,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q27.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Comment les jeunes français envisagent-ils leur avenir La réponse est à lire dans le sondage publié aujourd'hui par le tout nouvel observatoire des jeunes et des familles, 1000 jeunes de dix-huit à vingt-cinq ans et 1000 familles ont été interrogées. Première surprise, les jeunes ont plutôt confiance en l'avenir à cinquante-deux pour 100 et même si les difficultés économiques les angoissent, 8 sur 10 estiment qu'ils obtiendront ce qu'ils veulent, mais les principaux obstacles seront le travail et le logement.",
+      "transcriptEn": "How do young French people see their future The answer can be read in the survey published today by the brand new observatory of young people and families, 1000 young people aged eighteen to twenty-five and 1000 families were questioned. First surprise, young people have rather confidence in the future at fifty-two percent and even if economic difficulties worry them, 8 out of 10 believe that they will obtain what they want, but the main obstacles will be work and housing.",
+      "spokenQuestion": "Qu'apprend-on sur l'attitude des jeunes Français face à leur avenir",
+      "spokenQuestionEn": "What do we learn about the attitude of young French people towards their future?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils espèrent obtenir une allocation de l’État.",
+          "en": "They hope to obtain an allocation from the state."
+        },
+        {
+          "key": "B",
+          "fr": "Ils voient leur futur de manière positive.",
+          "en": "They see their future in a positive way."
+        },
+        {
+          "key": "C",
+          "fr": "Ils comptent sur le soutien de leurs proches.",
+          "en": "They rely on the support of their loved ones."
+        },
+        {
+          "key": "D",
+          "fr": "Ils refusent d’habiter chez leurs parents.",
+          "en": "They refuse to live with their parents."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST6-Q28",
+      "num": 28,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q28.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Léonard reçoit une éducation relativement libre, comme l'était celle de la plupart des villageois de son de son âge. On imagine Léonard aujourd'hui comme un puits de science, sorte de grand sage qui très jeune aurait été formé à la culture humaniste traditionnelle, évidemment ça n'est pas le cas. C'est un enfant qui s'est mis en quelque sorte à l'école de la nature qui scrute, qui observe tout. Il est passionné par tout ce qui l'entoure et il s'aperçoit vite que le sens de l'observation est peut-être le meilleur des enseignements.",
+      "transcriptEn": "Leonardo received a relatively free education, as was that of most villagers of his age. We imagine Leonardo today as a well of science, a sort of great sage who at a very young age would have been trained in traditional humanist culture, obviously this is not the case. He is a child who has, as it were, put himself to the school of nature which scrutinizes, which observes everything. He is passionate about everything around him and he quickly realizes that the sense of observation is perhaps the best teaching.",
+      "spokenQuestion": "Qu'est-ce que Léonard a de particulier",
+      "spokenQuestionEn": "What is special about Leonardo?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Sa mémoire exceptionnelle.",
+          "en": "His exceptional memory."
+        },
+        {
+          "key": "B",
+          "fr": "Ses aptitudes au jardinage.",
+          "en": "His gardening skills."
+        },
+        {
+          "key": "C",
+          "fr": "Ses origines sociales modestes.",
+          "en": "His modest social origins."
+        },
+        {
+          "key": "D",
+          "fr": "Son parcours d’apprentissage.",
+          "en": "His learning journey."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST6-Q29",
+      "num": 29,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q29.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Quand un Français s'aperçoit que ses compétences ne sont pas en adéquation avec le marché du travail québécois, il commet généralement la même erreur. Plutôt que d'aller chercher une autre expérience en se disant, ce n'est pas grave, je vais peut-être obtenir un poste avec moins de responsabilités, mais je vais chercher à développer de nouvelles compétences en occupant un nouvel emploi dans un secteur différent. Il essaie de retourner à l'université et refait un certificat. Que conseillez-vous alors En tant qu'enseignant à l'université, je lui dis tu pourrais trouver un emploi demain matin si tu misais sur le développement de tes compétences plutôt que sur ton bout de papier.",
+      "transcriptEn": "When a French person realizes that his skills are not in line with the Quebec job market, he generally makes the same mistake. Rather than looking for another experience and saying to yourself, it doesn't matter, maybe I'll get a position with less responsibilities, but I'll look to develop new skills by taking a new job in a different sector. He's trying to go back to college and re-certify. What do you advise then? As a university teacher, I told him you could find a job tomorrow morning if you focused on developing your skills rather than your piece of paper.",
+      "spokenQuestion": "Que recommande cet universitaire pour trouver un travail au Québec",
+      "spokenQuestionEn": "What does this academic recommend for finding a job in Quebec?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De devenir entrepreneur en créant son entreprise.",
+          "en": "To become an entrepreneur by creating your own business."
+        },
+        {
+          "key": "B",
+          "fr": "De s’informer sur les secteurs porteurs d’emplois.",
+          "en": "To find out about job-promoting sectors."
+        },
+        {
+          "key": "C",
+          "fr": "De suivre une formation diplômante à l’université.",
+          "en": "To follow a diploma course at university."
+        },
+        {
+          "key": "D",
+          "fr": "D’élargir sa recherche d’emploi à d’autres domaines.",
+          "en": "To broaden your job search to other areas."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST6-Q30",
+      "num": 30,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q30.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "La vieille dame de fer dans tous ses états ou comment les jeunes sont complexes se sont mesurés à cette forme unique qu'est la tour Eiffel. Pour ce concours organisé par la fondation Eiffel, adressé aux élèves des écoles d'architecture, la consigne était de rêver concevoir un édifice de très grande hauteur sur le champ de Mars à Paris, à distance, accolé ou à la place de la Tour Eiffel. 3 étudiants suppriment donc carrément la tour. À la place, ils y construisent un aéroport vertical ou creuse un puits de lumière avec de vastes plateaux. D'autres choisissent de la rendre habitable en comblant ses vides par des baies de couleur ou la dot d'un jardin suspendu.",
+      "transcriptEn": "The old iron lady in all her forms or how young people are complex measured themselves against this unique shape that is the Eiffel Tower. For this competition organized by the Eiffel Foundation, addressed to students of architecture schools, the instructions were to dream of designing a very tall building on the Champ de Mars in Paris, at a distance, attached to or in place of the Eiffel Tower. 3 students therefore completely remove the tower. Instead, they build a vertical airport there or dig a skylight with vast platforms. Others choose to make it habitable by filling its gaps with colored berries or the dowry of a hanging garden.",
+      "spokenQuestion": "De quoi traite ce reportage",
+      "spokenQuestionEn": "What is this report about?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’un appel à projets imaginaires.",
+          "en": "From a call for imaginary projects."
+        },
+        {
+          "key": "B",
+          "fr": "D’un examen de fin d’études.",
+          "en": "An end-of-studies exam."
+        },
+        {
+          "key": "C",
+          "fr": "D’un nouveau plan d’urbanisme.",
+          "en": "A new urban plan."
+        },
+        {
+          "key": "D",
+          "fr": "D’une rénovation d’un monument.",
+          "en": "A renovation of a monument."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST6-Q31",
+      "num": 31,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q31.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "On fait un petit tour de France, c'est-à-dire qu'on est parti vers le sud et on s'est arrêté à La Rochelle parce que nos ancêtres viennent de La Rochelle. Ils sont partis au dix-septième siècle pour le Québec du port de La Rochelle. Donc on est venu voir le port et essayer de trouver une trace de nos ancêtres. Ce qu'on a commencé par trouver, c'est que c'était plutôt compliqué d'avoir des traces écrites, surtout quand notre ancêtre n'était pas un capitaine de bateau ou quelque chose comme ça.",
+      "transcriptEn": "We took a little tour of France, that is to say we went south and stopped in La Rochelle because our ancestors came from La Rochelle. They left in the seventeenth century for Quebec from the port of La Rochelle. So we came to see the port and try to find a trace of our ancestors. What we started to find was that it was quite complicated to have written records, especially when our ancestor wasn't a ship captain or anything like that.",
+      "spokenQuestion": "De quoi parle cet intervenant",
+      "spokenQuestionEn": "What is this speaker talking about?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’une compétition sportive.",
+          "en": "Of a sporting competition."
+        },
+        {
+          "key": "B",
+          "fr": "D’une croisière maritime.",
+          "en": "From a sea cruise."
+        },
+        {
+          "key": "C",
+          "fr": "D’une histoire familiale.",
+          "en": "From a family story."
+        },
+        {
+          "key": "D",
+          "fr": "D’une rencontre amoureuse.",
+          "en": "Of a romantic encounter."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST6-Q32",
+      "num": 32,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q32.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "En fait, comme on habite tous le dix-neuvième arrondissement de Paris, le canal de l'eau qui est devenu notre notre espace de baignade quotidienne. Après une journée de travail, généralement, on se retrouve au bord du canal tous ensemble et on se baigne. Aujourd'hui, on est entre 15 et 20 à se baigner régulièrement dans le canal de l'eau. On est des jeunes étudiants fauchés qui ont envie de s'amuser, qui n'ont pas forcément les moyens aussi de partir de Paris.",
+      "transcriptEn": "In fact, as we all live in the nineteenth arrondissement of Paris, the water canal which has become our daily swimming space. After a day of work, we generally meet at the edge of the canal together and go swimming. Today, there are between 15 and 20 of us swimming regularly in the water canal. We are young, broke students who want to have fun, who don't necessarily have the means to leave Paris.",
+      "spokenQuestion": "Que font les jeunes parisiens dont parle ce reportage",
+      "spokenQuestionEn": "What are the young Parisians doing that this report talks about?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils nagent en plein air dans la capitale.",
+          "en": "They swim outdoors in the capital."
+        },
+        {
+          "key": "B",
+          "fr": "Ils s’amusent dans un parc d’attractions.",
+          "en": "They are having fun in an amusement park."
+        },
+        {
+          "key": "C",
+          "fr": "Ils se retrouvent à la piscine municipale.",
+          "en": "They meet at the municipal swimming pool."
+        },
+        {
+          "key": "D",
+          "fr": "Ils sont en vacances au bord de la mer.",
+          "en": "They are on vacation by the sea."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST6-Q33",
+      "num": 33,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q33.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "C'est une des plus grandes chansons qui a été faite dans toute l'histoire de la chanson francophone. C'est, on a accès à un court métrage, fait c'est même un long métrage en quelques minutes. Et d'arriver à dépeindre tout un univers où on comprend la complexité du personnage, où on peut le mettre dans un contexte social, où on peut, on a même presque des parfums, on a on a tout dans cette chanson-là. Donc c'est c'est oui, c'est pour moi, c'est c'est comme si je j'avais chanté un un grand maître. Si j'étais un classique, j'aurais we back, ben là j'ai chanté Asnavo, j'ai chanté cette chanson-là Asnavo.",
+      "transcriptEn": "It is one of the greatest songs that has been made in the entire history of French song. That's, we have access to a short film, it's even a feature film in a few minutes. And to be able to depict an entire universe where we understand the complexity of the character, where we can put him in a social context, where we can, we even almost have scents, we have everything in this song. So it's it's yes, it's for me, it's it's as if I had sung a great master. If I were a classic, I would have we back, well there I sang Asnavo, I sang that song Asnavo.",
+      "spokenQuestion": "De quoi parle cet artiste",
+      "spokenQuestionEn": "What is this artist about?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De la particularité de sa voix.",
+          "en": "Of the particularity of his voice."
+        },
+        {
+          "key": "B",
+          "fr": "De la reprise d’une œuvre.",
+          "en": "The resumption of a work."
+        },
+        {
+          "key": "C",
+          "fr": "De sa nouvelle tournée.",
+          "en": "From his new tour."
+        },
+        {
+          "key": "D",
+          "fr": "De son dernier rôle au cinéma.",
+          "en": "From his last film role."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST6-Q34",
+      "num": 34,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q34.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Les plus de 60 ans, ils sont près d'un 1000000000 sur la planète, 15000000 en France et ce nombre a vocation à grossir. Aujourd'hui les seniors c'est vingt-trois pour 100 de la population française, bientôt ce sera 30 pour 100, des seniors qui voyagent, qui consomment, qui s'équipent, des seniors dont la santé vacille aussi et qui entrent dans la dépendance, un marché juteux pour les entreprises et un formidable gisement de croissance et d'emplois qui n'a pas échappé à Michel Delonet, la ministre déléguée aux personnes âgées. Dans le secteur de l'aide à domicile, on considère qu'il faut deux-cent-vingt-mille emplois de plus d'ici deux-mille-vingt. Incroyable, aucun autre ministère ne peut proposer autant de champs de croissance.",
+      "transcriptEn": "There are nearly 1000000000 people over 60 on the planet, 15000000 in France and this number is set to grow. Today, seniors make up twenty-three percent of the French population, soon it will be 30 percent, seniors who travel, who consume, who equip themselves, seniors whose health is also failing and who are becoming dependent, a juicy market for businesses and a formidable source of growth and jobs which has not escaped Michel Delonet, the minister responsible for the elderly. In the home help sector, it is estimated that two hundred and twenty thousand more jobs are needed by two thousand and twenty. Incredible, no other ministry can offer so many areas for growth.",
+      "spokenQuestion": "Dans ce reportage, qu'apprend-on sur les seniors",
+      "spokenQuestionEn": "In this report, what do we learn about seniors",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils consomment plus que la jeune génération.",
+          "en": "They consume more than the younger generation."
+        },
+        {
+          "key": "B",
+          "fr": "Ils dépensent beaucoup pour leur santé.",
+          "en": "They spend a lot on their health."
+        },
+        {
+          "key": "C",
+          "fr": "Ils profitent peu des effets de la croissance.",
+          "en": "They benefit little from the effects of growth."
+        },
+        {
+          "key": "D",
+          "fr": "Ils sont à l’origine de créations d’emplois.",
+          "en": "They are at the origin of job creation."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST6-Q35",
+      "num": 35,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q35.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "20 pour 100 du bassin arctique canadien est devenu corrosif pour certains de ses habitants. On s'inquiète beaucoup ainsi de l'élargissement de ces fameuses zones mortes dans les océans, là où l'oxygène et la vie se sont retirées. Elles sont particulièrement nombreuses le long de la troisième côte océanique canadienne, donc le long de la province de la Colombie-Britannique. Denis Gilbert est chercheur scientifique au ministère canadien de pêche et océan Canada. Selon lui, il faut savoir dépasser les simples manchettes alarmistes des journaux basés souvent sur les cris d'alarme des environnementalistes. Le phénomène des zones mortes ou de l'hypoxie n'est pas nouveau et ce n'est pas obligatoirement une mauvaise chose. La preuve en tout cas reste à faire.",
+      "transcriptEn": "20 percent of the Canadian Arctic basin has become corrosive for some of its inhabitants. We are very concerned about the expansion of these famous dead zones in the oceans, where oxygen and life have withdrawn. They are particularly numerous along the third Canadian ocean coast, therefore along the province of British Columbia. Denis Gilbert is a scientific researcher at the Canadian Department of Fisheries and Oceans Canada. According to him, we must know how to go beyond the simple alarmist headlines in newspapers often based on the cries of alarm from environmentalists. The phenomenon of dead zones or hypoxia is not new and it is not necessarily a bad thing. In any case, the proof remains to be done.",
+      "spokenQuestion": "Quelle est la position du chercheur Denis Gilbert",
+      "spokenQuestionEn": "What is the position of researcher Denis Gilbert",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il considère que le phénomène doit être analysé.",
+          "en": "He considers that the phenomenon must be analyzed."
+        },
+        {
+          "key": "B",
+          "fr": "Il conteste les méthodes de collecte des données.",
+          "en": "He challenges the methods of data collection."
+        },
+        {
+          "key": "C",
+          "fr": "Il partage la vision catastrophiste des écologistes.",
+          "en": "He shares the catastrophic vision of environmentalists."
+        },
+        {
+          "key": "D",
+          "fr": "Il s’oppose aux décisions du gouvernement.",
+          "en": "He opposes government decisions."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST6-Q36",
+      "num": 36,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q36.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Les nouveaux outils aujourd'hui que nous utilisons au quotidien, est-ce qu'ils ont stimulé de nouvelles intelligences ou est-ce qu'elles en ont et est-ce qu'ils ont amoindri d'autres capacités Alors on peut considérer qu'en effet les nouveaux outils numériques par exemple ordinateurs, robots, font qu'on va déléguer aux machines certaines tâches asservissantes pour l'homme. On voit pour la mémoire, par exemple le calcul C'est un autre aspect la mémoire. La mémoire c'est le second, c'est que la mémoire est devenue plutôt externe. La mémoire étant externe et finalement les tâches qui nécessitaient beaucoup de temps, de concentration, de labeur plus automatique peuvent être déléguée aux machines. Donc il y là un espace de nouveauté.",
+      "transcriptEn": "The new tools today that we use on a daily basis, have they stimulated new intelligences or do they have them and have they reduced other capacities? So we can consider that in fact the new digital tools, for example computers, robots, mean that we will delegate to machines certain tasks that are enslaving for humans. We see for memory, for example calculation. This is another aspect of memory. Memory is the second, is that memory has become rather external. The memory being external and finally the tasks which required a lot of time, concentration, more automatic labor can be delegated to machines. So there is a space for novelty there.",
+      "spokenQuestion": "Explique l'intervenant à propos des nouveaux outils numériques.",
+      "spokenQuestionEn": "Explains the speaker about new digital tools.",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils améliorent les facultés d’attention.",
+          "en": "They improve attention skills."
+        },
+        {
+          "key": "B",
+          "fr": "Ils entravent la liberté de penser.",
+          "en": "They hinder freedom of thought."
+        },
+        {
+          "key": "C",
+          "fr": "Ils assurent les travaux fastidieux.",
+          "en": "They carry out tedious work."
+        },
+        {
+          "key": "D",
+          "fr": "Ils diminuent les aptitudes cognitives.",
+          "en": "They reduce cognitive skills."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST6-Q37",
+      "num": 37,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q37.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Effectivement la loi de deux-mille-un fait obligation aux banques de désigner un médiateur qui est là pour justement tenter de régler les problèmes et la FUB a fait voter à l'époque que les modalités pour saisir le médiateur doivent être précisées dans le relevé de banque et dans le contrat donc pour savoir comment saisir le médiateur il faut lire le relevé de banque ou le contrat on doit y avoir toutes les précisions le médiateur à 2 mois pour rendre un avis ce n'est qu'un avis entendons nous bien et là disons qu'il y a parfois un petit problème c'est d'abord peu de clients ont recours aux médiateurs, il faudrait être beaucoup plus disons nombreux et deuxièmement ce sont parfois des renvoieurs de base, c'est-à-dire ceux qui s'adressent à eux ont le sentiment qu'ils n'ont pas été compris ni entendus.",
+      "transcriptEn": "Indeed, the law of two thousand and one requires banks to appoint a mediator who is there precisely to try to resolve the problems and the FUB voted at the time that the modalities for contacting the mediator must be specified in the bank statement and in the contract so to know how to contact the mediator you must read the bank statement or the contract there must be all the details the mediator within 2 months to give an opinion it is only an opinion let's hear each other clearly and say there is sometimes a small problem is firstly few clients use mediators, there should be many more, let's say numerous, and secondly they are sometimes basic referrers, that is to say those who contact them have the feeling that they have not been understood or heard.",
+      "spokenQuestion": "Quelles sont les limites du recours au médiateur lors d'un conflit avec sa banque",
+      "spokenQuestionEn": "What are the limits of using a mediator during a conflict with your bank?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Le nombre de médiateurs est insuffisant pour répondre à la demande.",
+          "en": "The number of mediators is insufficient to meet demand."
+        },
+        {
+          "key": "B",
+          "fr": "Les banques influencent les décisions prises par les médiateurs.",
+          "en": "Banks influence the decisions made by mediators."
+        },
+        {
+          "key": "C",
+          "fr": "Les demandeurs trouvent que la procédure est trop longue et compliquée.",
+          "en": "Applicants find the procedure too long and complicated."
+        },
+        {
+          "key": "D",
+          "fr": "Quelle que soit la nature du litige, le médiateur n’a qu’un pouvoir consultatif.",
+          "en": "Whatever the nature of the dispute, the mediator only has advisory power."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST6-Q38",
+      "num": 38,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q38.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Gérard Nora, vous vous occupez de la restauration de monuments historiques. Comment s'y prend on lorsqu'il faut refaire des éléments dont il ne reste quasiment aucune trace Nécessité fait loi en la matière. Lorsqu'une peinture ou un vitrail, par exemple, ont complètement disparu dans une église, nous n'avons pas d'autre choix que de concevoir une œuvre moderne. Selon les standards actuels, on ne fait pas un pastiche ou une imitation. Ce serait la pire des choses à faire à un monument. On sait que le faux contamine le vrai et aujourd'hui, il règne une suspicion sur certains monuments parce qu'on a voulu faire du faux à mauvais escient, sans avoir le talent de ceux qui créaient les originaux aux périodes antérieures.",
+      "transcriptEn": "Gérard Nora, you take care of the restoration of historical monuments. How do we go about it when we have to redo elements of which almost no trace remains? Necessity is the law in this matter. When a painting or stained glass window, for example, has completely disappeared in a church, we have no choice but to design a modern work. By today's standards, we are not making a pastiche or an imitation. That would be the worst thing to do to a monument. We know that the false contaminates the true and today, there is suspicion about certain monuments because people wanted to create false objects inappropriately, without having the talent of those who created the originals in previous periods.",
+      "spokenQuestion": "Quelles solutions l'expert juge t il préférable concernant les éléments architecturaux que le temps a détruits",
+      "spokenQuestionEn": "What solutions does the expert consider preferable regarding architectural elements that time has destroyed?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les remplacer par des copies de qualité.",
+          "en": "Replace them with quality copies."
+        },
+        {
+          "key": "B",
+          "fr": "Les rénover selon les techniques originales.",
+          "en": "Renovate them using original techniques."
+        },
+        {
+          "key": "C",
+          "fr": "Les reproduire avec des matériaux identiques.",
+          "en": "Reproduce them with identical materials."
+        },
+        {
+          "key": "D",
+          "fr": "Leur substituer des créations contemporaines.",
+          "en": "Replace them with contemporary creations."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST6-Q39",
+      "num": 39,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_150_quizId_18/Test-6-%E2%80%93-Q39.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Dans les relations d'amitié virtuelle, bien souvent les liens se créent d'un clic, se défont d'un clic. Il y a une précarité de la relation humaine dans dans ces réseaux-là. Puis même aussi dans les rencontres, on est appelé à faire sur le mode de l'instantanéité, dans le speed dating ou toutes les formes de speed meet meeting, qui fait qu'on cède à l'affect du moment pour décider si on maintient une relation ou pas. Et tout le caractère durable et vertueux de des amitiés à l'échelle d'une vie, on peut se poser la question de leur existence à l'avenir.",
+      "transcriptEn": "In virtual friendships, links are often created with a click and broken with a click. There is a precariousness of human relationships in these networks. Then even in meetings, we are called to act in the mode of immediacy, in speed dating or all forms of speed meet meeting, which means that we give in to the affect of the moment to decide whether we maintain a relationship or not. And all the lasting and virtuous nature of friendships on a lifetime scale, we can ask ourselves the question of their existence in the future.",
+      "spokenQuestion": "Que regrette l'intervenant dans ce type de relation",
+      "spokenQuestionEn": "What does the speaker regret in this type of relationship?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La fragilité de l’engagement.",
+          "en": "The fragility of commitment."
+        },
+        {
+          "key": "B",
+          "fr": "La multiplicité des contacts.",
+          "en": "The multiplicity of contacts."
+        },
+        {
+          "key": "C",
+          "fr": "La pauvreté des échanges.",
+          "en": "Poverty of trade."
+        },
+        {
+          "key": "D",
+          "fr": "L’absence du face-à-face.",
+          "en": "The absence of face-to-face."
+        }
+      ],
+      "correct": "A"
+    }
+  ]
+}

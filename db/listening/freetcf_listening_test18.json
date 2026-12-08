@@ -1,0 +1,1579 @@
+{
+  "id": "freetcf_listening_test18",
+  "section": "listening",
+  "title": "FreeTCF — Test 18",
+  "code": "OP-FREETCF-T18",
+  "sourcePdf": "",
+  "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test18&qnumber=1",
+  "questionCount": 39,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "questions": [
+    {
+      "id": "TEST18-Q1",
+      "num": 1,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez les 4 propositions. Choisissez celle qui correspond à l’image.",
+      "promptEn": "Listen to the 4 suggestions. Choose the one that matches the image.",
+      "scene": "",
+      "imageUrl": "https://r2.freetcf.com/questions/image/listening/S%C3%A9rie_154_quizId_53/1q14.jpg.webp",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q1.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Écoutez les quatre propositions. Choisissez celles qui correspondent à l'image. Regardez l'image 1. A. Il est beau ce danseur. B. J'adore cette chanson. C. La radio est trop forte. D. C'est juste bien de le dire.",
+      "transcriptEn": "Listen to the four propositions. Choose the ones that match the image. Look at image 1. A. This dancer is beautiful. B. I love this song. C. The radio is too loud. D. It's just nice to say it.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST18-Q2",
+      "num": 2,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez les 4 propositions. Choisissez celle qui correspond à l’image.",
+      "promptEn": "Listen to the 4 suggestions. Choose the one that matches the image.",
+      "scene": "",
+      "imageUrl": "https://r2.freetcf.com/questions/image/listening/S%C3%A9rie_154_quizId_53/test-10-Q2.jpeg.webp",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q2.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Regardez l'image de, a, tu aimes le boeuf à la québécoise B, tu connais là du prochain film C, tu sais où est la station de métro Tu vois où j'habite sur ce plan",
+      "transcriptEn": "Look at the image of, a, you like Quebec beef B, you know it from the next film C, you know where the metro station is You see where I live on this map",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST18-Q3",
+      "num": 3,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q3.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Écoutez l'extrait sonore et les 4 propositions. Choisissez la bonne réponse. Question Bonjour madame, qu'est-ce qu'il vous arrive Bonjour, j'ai très mal à la gorge. Est-ce que vous avez quelque chose pour moi Oui, c'est plus difficile. Oui, je suis malade aussi. Oui, prenez ce médicament. Oui, voici votre facture.",
+      "transcriptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer. Question Hello ma'am, what's happening to you Hello, my throat is very sore. Do you have anything for me Yes, it's more difficult. Yes, I'm sick too. Yes, take this medicine. Yes, here is your invoice.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST18-Q4",
+      "num": 4,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q4.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Question 4. Où est-ce que je peux prendre un café pendant la pause a, 2 euros,",
+      "transcriptEn": "Question 4. Where can I have a coffee during the break a, 2 euros,",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST18-Q5",
+      "num": 5,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q5.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Question 5. Madame, je réserve vos billets. Comment voulez-vous voyager a, je parle le 12 mars. B, je préfère l'avion. C, je reste 2 jours. D, je vais à Paris.",
+      "transcriptEn": "Question 5. Madam, I reserve your tickets. How do you want to travel a, I'm talking March 12th. B, I prefer the plane. C, I'm staying 2 days. D, I'm going to Paris.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST18-Q6",
+      "num": 6,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q6.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Question à deux-vingts vingt-deux heures trente-sept. C le jour de 20. D pour dix-sept heures.",
+      "transcriptEn": "Question at eight twenty-two thirty-seven p.m. C on the day of 20. D for five p.m.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST18-Q7",
+      "num": 7,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q7.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Question 5. Je peux revenir échanger ce pull si ça ne va pas. Aujourd'hui, tout est à 50 pour 100. B, bien sûr, mais seulement avec le ticket d'achat. C, désolé, je n'ai pas votre taille. Regardez, le rayon homme est juste en face.",
+      "transcriptEn": "Question 5. I can come back and exchange this sweater if it doesn't fit. Today, everything is 50 percent off. B, of course, but only with the purchase receipt. C, sorry, I don't have your size. Look, the men's department is right across the street.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST18-Q8",
+      "num": 8,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q8.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Question 8. Bonjour, j'ai très mal à la gorge. Est-ce que vous pouvez me donner quelque chose Je vous conseille ces comprimés qui sont très efficaces. Je dois les prendre pendant combien de temps a, au milieu du repas. B, 2 fois par jour. C, seulement le matin. D, une semaine.",
+      "transcriptEn": "Question 8. Hello, my throat is very sore. Can you give me something? I recommend these tablets which are very effective. How long should I take them for, in the middle of the meal. B, 2 times a day. C, only in the morning. D, a week.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST18-Q9",
+      "num": 9,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q9.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Question. Pourquoi b, moi non plus, je ne suis pas occupé. Si, je ne sais pas, je n'étais pas là.",
+      "transcriptEn": "Question. Why b, I'm not busy either. Yes, I don't know, I wasn't there.",
+      "spokenQuestion": "B, si, mais je n'ai pas eu le temps.",
+      "spokenQuestionEn": "B, yes, but I didn't have time.",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST18-Q10",
+      "num": 10,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q10.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Écoutez le document sonore et la question. Choisissez la bonne réponse. Ça ne va pas ? Non, Nathalie, j'ai la grippe. Je n'ai pas eu le temps d'aller voir le docteur. Il ne faut pas attendre. Appelle-le.  Quel conseil donne Nathalie à son amie ?",
+      "transcriptEn": "Listen to the audio and the question. Choose the correct answer. Isn't that okay? No, Nathalie, I have the flu. I didn't have time to go see the doctor. You don't have to wait. Call him.  What advice does Nathalie give to her friend?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Prendre des médicaments.",
+          "en": "Take medication."
+        },
+        {
+          "key": "B",
+          "fr": "Rentrer chez elle se coucher.",
+          "en": "Go home to bed."
+        },
+        {
+          "key": "C",
+          "fr": "Se rendre à la pharmacie.",
+          "en": "Go to the pharmacy."
+        },
+        {
+          "key": "D",
+          "fr": "Téléphoner au médecin.",
+          "en": "Call the doctor."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST18-Q11",
+      "num": 11,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q11.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Les passagers du vol Air France 275 sont invités à se présenter porte 2 c pour un embarquement immédiat.",
+      "transcriptEn": "Passengers on Air France flight 275 are invited to report to door 2c for immediate boarding.",
+      "spokenQuestion": "Question 11, qu'est-ce que le message annonce",
+      "spokenQuestionEn": "Question 11, what does the message announce",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’arrivée d’un vol.",
+          "en": "The arrival of a flight."
+        },
+        {
+          "key": "B",
+          "fr": "Le retard d’un vol.",
+          "en": "A flight delay."
+        },
+        {
+          "key": "C",
+          "fr": "Le départ d’un vol.",
+          "en": "The departure of a flight."
+        },
+        {
+          "key": "D",
+          "fr": "L’annulation d’un vol.",
+          "en": "Canceling a flight."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST18-Q12",
+      "num": 12,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/CO18Q12.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Alors madame, que pensez-vous de cet appartement avec vue sur le parc Spacieux, mais trop sombre à mon goût. J'en ai un autre plus lumineux, mais plus cher. Voulez-vous le visiter Oui, bien sûr. Le prix m'aborde peu.",
+      "transcriptEn": "So ma'am, what do you think of this apartment with a view of the park Spacious, but too dark for my taste. I have another one that's brighter, but more expensive. Do you want to visit it Yes, of course. The price doesn't bother me much.",
+      "spokenQuestion": "Question gnose, tu en prends compte sur la cliente",
+      "spokenQuestionEn": "Question gnosis, you take it into account on the client",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle cherche un grand logement.",
+          "en": "She is looking for a large accommodation."
+        },
+        {
+          "key": "B",
+          "fr": "Elle doit respecter un budget.",
+          "en": "She has to stick to a budget."
+        },
+        {
+          "key": "C",
+          "fr": "Elle souhaite avoir une belle vue.",
+          "en": "She wants to have a nice view."
+        },
+        {
+          "key": "D",
+          "fr": "Elle va voir un autre appartement.",
+          "en": "She is going to look at another apartment."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST18-Q13",
+      "num": 13,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q13.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Allô, bonjour. Je vous appelle pour savoir quand je pourrais récupérer ma voiture, une Peugeot verte. Elle est chez vous depuis une semaine. Un instant s'il vous plaît madame, je me renseigne. La pièce qui manque pour la boîte de vitesse devrait être livrée ce matin. La réparation devrait être terminée en fin d'après-midi. Pourriez-vous nous rappeler vers dix-sept heures? Volontiers! Pourriez-vous m'indiquer à ce moment-là la somme à payer? À tout à l'heure. Question 13.",
+      "transcriptEn": "Hello, hello. I'm calling to find out when I can pick up my car, a green Peugeot. She has been with you for a week. One moment please ma'am, I'll find out. The missing part for the gearbox should be delivered this morning. The repair should be completed by late afternoon. Could you call us back around 5 p.m.? Gladly! Could you tell me at this time the amount to be paid? See you later. Question 13.",
+      "spokenQuestion": "Que veut cette dame?",
+      "spokenQuestionEn": "What does this lady want?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Demander une facture détaillée.",
+          "en": "Request a detailed invoice."
+        },
+        {
+          "key": "B",
+          "fr": "Faire repeindre son automobile.",
+          "en": "Have your car repainted."
+        },
+        {
+          "key": "C",
+          "fr": "Prendre rendez-vous au garage.",
+          "en": "Make an appointment at the garage."
+        },
+        {
+          "key": "D",
+          "fr": "Savoir si son véhicule est prêt.",
+          "en": "Find out if your vehicle is ready."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST18-Q14",
+      "num": 14,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q14.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonjour madame, je viens de voir l'affichage que le train Port-Londres a une heure de retard. Pourquoi C'est encore des cheminots qui ne sont pas contents. Mais malheureusement, je n'en sais pas plus que vous. Alors là, c'est un comble. Pour une fois que ce n'est pas un arrêt de travail, il n'y a personne qui puisse nous renseigner. Non, c'est peut-être une panne. Je ne sais pas non plus. Il faut attendre et continuer à consulter le panneau, c'est tout. Question 14.",
+      "transcriptEn": "Hello ma'am, I have just seen the notice that the Port-London train is one hour late. Why It's still railway workers who are not happy. But unfortunately, I don't know any more than you. So that's the height. For once it's not a work stoppage, there's no one who can give us any information. No, maybe it's a problem. I don't know either. You just have to wait and keep checking the panel, that's all. Question 14.",
+      "spokenQuestion": "Pourquoi le voyageur est-il en colère",
+      "spokenQuestionEn": "Why is the traveler angry",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Parce que la file d’attente est très longue.",
+          "en": "Because the queue is very long."
+        },
+        {
+          "key": "B",
+          "fr": "Parce qu’il manque d’information.",
+          "en": "Because there is a lack of information."
+        },
+        {
+          "key": "C",
+          "fr": "Parce que les conducteurs sont en grève.",
+          "en": "Because the drivers are on strike."
+        },
+        {
+          "key": "D",
+          "fr": "Parce que les guichets sont fermés.",
+          "en": "Because the counters are closed."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST18-Q15",
+      "num": 15,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q15.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Je m'appelle Pascal. Ça fait 4 ans que je travaille dans une école maternelle. Je suis chargée d'aider les enseignants dans la classe. Alors, le plus dans le métier pour moi, c'est les relations avec les enseignants et les enfants. Ça, on a vraiment beaucoup de chance à ce niveau-là, surtout avec les enfants. Les côtés négatifs du métier, je dirais peut-être les journées un peu longues, dans le bruit, parce que les enfants sont quand même en général bruyants. Question 15.",
+      "transcriptEn": "My name is Pascal. I have been working in a nursery school for 4 years. I am responsible for helping teachers in the classroom. So, the best part of the job for me is the relationships with teachers and children. We are really very lucky in that regard, especially with the children. The negative sides of the job, I would perhaps say the days are a little long, in the noise, because the children are generally noisy. Question 15.",
+      "spokenQuestion": "Quelques aussi Pascal dans son métier.",
+      "spokenQuestionEn": "Some also Pascal in his profession.",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La répartition des horaires.",
+          "en": "The distribution of schedules."
+        },
+        {
+          "key": "B",
+          "fr": "Le contact avec les élèves.",
+          "en": "Contact with students."
+        },
+        {
+          "key": "C",
+          "fr": "Les activités pédagogiques.",
+          "en": "Educational activities."
+        },
+        {
+          "key": "D",
+          "fr": "L’organisation des leçons.",
+          "en": "Organization of lessons."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST18-Q16",
+      "num": 16,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q16.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Et Sofia, elle vient Non, elle ne pourra pas venir avec nous, c'est vain. Elle m'a demandé de vous prévenir. Pourquoi Elle a une sortie avec ses collègues. Ils ont réservé une table pour dix-neuf heures. C'est dommage, peut-être qu'elle pourra nous rejoindre plus tard.",
+      "transcriptEn": "And Sofia, she's coming No, she won't be able to come with us, it's useless. She asked me to warn you. Why She has an outing with her colleagues. They reserved a table for 7 p.m. It's a shame, maybe she can join us later.",
+      "spokenQuestion": "Question 16, où sera Sofia à dix-neuf heures",
+      "spokenQuestionEn": "Question 16, where will Sofia be at 7 p.m.",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Au bureau.",
+          "en": "At the office."
+        },
+        {
+          "key": "B",
+          "fr": "Au cinéma.",
+          "en": "At the cinema."
+        },
+        {
+          "key": "C",
+          "fr": "Au restaurant.",
+          "en": "At the restaurant."
+        },
+        {
+          "key": "D",
+          "fr": "Au théâtre.",
+          "en": "At the theater."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST18-Q17",
+      "num": 17,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q17.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Ami auditeur, voici une idée de lecture originale. Les éditions ont publié un ouvrage intitulé Paris et ses alentours au temps de Napoléon, histoire de nous faire découvrir les lieux qui ont compté au cours de cette période, mais aussi les principaux travaux, les constructions les plus emblématiques et les transformations les plus remarquables voulues par Napoléon. Car quand il n'est pas à la guerre, il nourrit de grands dessins pour la capitale, l'âme de triomphe, la colonne bandeau.",
+      "transcriptEn": "Listener friend, here is an original reading idea. The editions have published a work entitled Paris and its surroundings in the time of Napoleon, to help us discover the places that mattered during this period, but also the main works, the most emblematic constructions and the most remarkable transformations desired by Napoleon. Because when he is not at war, he harbors great designs for the capital, the soul of triumph, the banner column.",
+      "spokenQuestion": "Question 17, quel est le sujet du livre",
+      "spokenQuestionEn": "Question 17, what is the subject of the book",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La découverte des palais de l’empereur.",
+          "en": "The discovery of the emperor's palaces."
+        },
+        {
+          "key": "B",
+          "fr": "L’élargissement de Paris à ses environs.",
+          "en": "The enlargement of Paris to its surroundings."
+        },
+        {
+          "key": "C",
+          "fr": "Les lieux qui ont changé sous Napoléon.",
+          "en": "Places that changed under Napoleon."
+        },
+        {
+          "key": "D",
+          "fr": "Les traces des batailles napoléoniennes.",
+          "en": "Traces of Napoleonic battles."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST18-Q18",
+      "num": 18,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q18.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Centre d'affaires de la cité, bonjour. Bonjour madame, je voudrais louer une salle de conférence. Quels sont vos tarifs et services proposés C'est ma collègue madame Martino qui s'occupe de la réservation d'Isabelle. Je vous le passe, ne quittez pas. Merci madame, au revoir. Question dix-huit.",
+      "transcriptEn": "City business center, hello. Hello ma'am, I would like to rent a conference room. What are your rates and services offered It is my colleague Mrs Martino who takes care of Isabelle's reservation. I'll pass it on to you, don't leave. Thank you ma'am, goodbye. Question eighteen.",
+      "spokenQuestion": "Pourquoi cet homme-t-il",
+      "spokenQuestionEn": "Why does this man",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il veut obtenir des renseignements.",
+          "en": "He wants to get information."
+        },
+        {
+          "key": "B",
+          "fr": "Il cherche à joindre la directrice.",
+          "en": "He tries to contact the director."
+        },
+        {
+          "key": "C",
+          "fr": "ll désire visiter les locaux disponibles.",
+          "en": "He would like to visit the available premises."
+        },
+        {
+          "key": "D",
+          "fr": "II souhaite participer à un congrès.",
+          "en": "He wants to participate in a conference."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST18-Q19",
+      "num": 19,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q19.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Alors, ça t'a plu Oui, j'ai trouvé le scénario original et la fin surprenante, mais je ne suis pas très fan de la terre principale. Je trouve qu'ils auraient pu choisir quelqu'un d'autre pour ce rôle. Et la musique était insupportable.",
+      "transcriptEn": "So, did you like it? Yes, I found the original storyline and the ending surprising, but I'm not a big fan of the main land. I think they could have chosen someone else for this role. And the music was unbearable.",
+      "spokenQuestion": "Question dix-neuf, qu'ont fait ces personnes",
+      "spokenQuestionEn": "Question nineteen, what did these people do?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elles ont assisté à un concert.",
+          "en": "They attended a concert."
+        },
+        {
+          "key": "B",
+          "fr": "Elles ont lu le même livre.",
+          "en": "They read the same book."
+        },
+        {
+          "key": "C",
+          "fr": "Elles ont rencontré une célébrité.",
+          "en": "They met a celebrity."
+        },
+        {
+          "key": "D",
+          "fr": "Elles ont vu un film au cinéma.",
+          "en": "They saw a film at the cinema."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST18-Q20",
+      "num": 20,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q20.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Les avancées des sciences et des techniques se lèvent des questions qui touchent à la vie de chacun et font débat. Le projet n'est plus d'une évidence. Les citoyens veulent comprendre ce que la recherche rend possible. Le collège de la cité des sciences et de l'industrie organise tout au long de l'année, des cycles de conférences et de débats où des chercheurs viennent à la rencontre du public. Leur mission est de permettre à chacun d'acquérir des connaissances connaissances fondamentales, de s'informer des développements récents, de se former une opinion éclairée, pour que la science devienne une composante de la culture.",
+      "transcriptEn": "Advances in science and technology raise questions that affect everyone's lives and spark debate. The project is no longer obvious. Citizens want to understand what research makes possible. The college of the city of sciences and industry organizes cycles of conferences and debates throughout the year where researchers come to meet the public. Their mission is to enable everyone to acquire fundamental knowledge, to learn about recent developments, to form an informed opinion, so that science becomes a component of culture.",
+      "spokenQuestion": "Question 20, quel est le but du collège de la cité des sciences et de l'industrie",
+      "spokenQuestionEn": "Question 20, what is the purpose of the college of the city of science and industry",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Délivrer des diplômes à ceux qui suivent ses cours.",
+          "en": "Deliver diplomas to those who follow its courses."
+        },
+        {
+          "key": "B",
+          "fr": "Élargir les connaissances scientifiques des participants.",
+          "en": "Expand participants’ scientific knowledge."
+        },
+        {
+          "key": "C",
+          "fr": "Faire progresser la recherche scientifique en France.",
+          "en": "Advancing scientific research in France."
+        },
+        {
+          "key": "D",
+          "fr": "Recueillir des fonds pour les laboratoires français.",
+          "en": "Raise funds for French laboratories."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST18-Q21",
+      "num": 21,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q21.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Mathieu, je vous félicite. Vous avez fait un très bon travail de recherche. C'est vrai, je ne pensais pas avoir réussi, j'ai mis beaucoup de temps, ça n'a pas été facile. En tout cas, c'est une excellente copie. Vous avez la meilleure note du groupe. Ça alors, je ne peux pas le croire.",
+      "transcriptEn": "Mathieu, I congratulate you. You did a very good job of research. It's true, I didn't think I had succeeded, it took me a long time, it wasn't easy. In any case, it's an excellent copy. You have the best grade in the group. Gosh, I can't believe it.",
+      "spokenQuestion": "Question 21, exprime le jeune homme.",
+      "spokenQuestionEn": "Question 21, expresses the young man.",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De l’enthousiasme.",
+          "en": "Enthusiasm."
+        },
+        {
+          "key": "B",
+          "fr": "De l’étonnement.",
+          "en": "Astonishment."
+        },
+        {
+          "key": "C",
+          "fr": "De l’admiration.",
+          "en": "Admiration."
+        },
+        {
+          "key": "D",
+          "fr": "De l’intérêt.",
+          "en": "Interest."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST18-Q22",
+      "num": 22,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q22.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Est-ce que c'est toujours compatible ça, d'avoir beaucoup d'heures de sport comme ça et pouvoir concilier les études aussi ? Non, spontanément ce n'est pas toujours compatible et puis c'est un grand paradoxe qui s'est interprété parce qu'on fait faire du sport à nos enfants pour développer des valeurs, des valeurs de rigueur, de celles, d'astuces de vie, de qualité de vie et puis on se retrouve à devoir composer avec des astuces qui ne sont pas très très de grande qualité. On va faire manger les enfants dans les voitures, on va faire des devoirs 2-3 fois plus parce qu'on sait que tel ou tel jour on n'aura pas le temps de départ, donc on fait plusieurs ententes à l'échec parfois pour réussir à rencontrer les gens. Qu'est-ce qui inquiète cette mère de famille ?",
+      "transcriptEn": "Is that always compatible, having a lot of hours of sport like that and being able to combine studies too? No, spontaneously it is not always compatible and then it is a great paradox which is interpreted because we make our children play sports to develop values, values ​​of rigor, of life tips, of quality of life and then we find ourselves having to deal with tips which are not very very high quality. We're going to make the children eat in the cars, we're going to do homework 2-3 times more because we know that on such or such a day we won't have time to leave, so we make several agreements that sometimes fail to succeed in meeting people. What is worrying this mother?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La fréquence des compétitions sportives.",
+          "en": "The frequency of sports competitions."
+        },
+        {
+          "key": "B",
+          "fr": "Le contenu des programmes sportifs.",
+          "en": "The content of sports programs."
+        },
+        {
+          "key": "C",
+          "fr": "Les contraintes liées aux pratiques sportives.",
+          "en": "Constraints linked to sporting practices."
+        },
+        {
+          "key": "D",
+          "fr": "L’insuffisance des résultats sportifs.",
+          "en": "Inadequate sporting results."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST18-Q23",
+      "num": 23,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q23.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonjour monsieur, madame de la direction des ressources humaines de la société RG pro. Je vous appelle au sujet de votre candidature pour le poste de graphiste. Votre CV a été présélectionné par la directrice des ressources humaines. Si ce poste vous intéresse toujours, nous aimerions vous rencontrer dans les prochains jours. Merci de me rappeler au 0 un 25 38 67 54. Au revoir. Question 23.",
+      "transcriptEn": "Hello sir, madam from the human resources department of the company RG pro. I'm calling about your application for the graphic designer position. Your CV has been pre-selected by the Human Resources Director. If you are still interested in this position, we would like to meet with you in the coming days. Please call me back at 0 a 25 38 67 54. Goodbye. Question 23.",
+      "spokenQuestion": "Pourquoi madame Lefebvre a-t-elle appelé monsieur Bouguet",
+      "spokenQuestionEn": "Why did Madame Lefebvre call Monsieur Bouguet",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour lui annoncer le rejet de sa proposition.",
+          "en": "To announce the rejection of his proposal."
+        },
+        {
+          "key": "B",
+          "fr": "Pour lui confirmer un rendez-vous de travail.",
+          "en": "To confirm a work appointment."
+        },
+        {
+          "key": "C",
+          "fr": "Pour lui demander des documents supplémentaires.",
+          "en": "To request additional documents."
+        },
+        {
+          "key": "D",
+          "fr": "Pour lui fixer un entretien d’embauche.",
+          "en": "To set up a job interview for him."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST18-Q24",
+      "num": 24,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q24.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Les français sont de plus en plus nombreux à rechercher les loisirs de plein air. Et le camping n'est plus seulement choisi pour de simples raisons économiques puisque l'on trouve des terrains 5 étoiles proposent même des restaurants gastronomiques et des salles de bars privés. Le mot camping commence d'ailleurs à laisser la place à hôtellerie de pépère. Question vingt-quatre.",
+      "transcriptEn": "More and more French people are looking for outdoor leisure activities. And camping is no longer just chosen for simple economic reasons since there are 5-star sites that even offer gourmet restaurants and private bar rooms. The word camping is also starting to give way to cushy hotels. Question twenty-four.",
+      "spokenQuestion": "Qu'apprend-on sur le camping",
+      "spokenQuestionEn": "What do we learn about camping",
+      "options": [
+        {
+          "key": "A",
+          "fr": "ll intéresse très peu les vacanciers.",
+          "en": "It is of very little interest to vacationers."
+        },
+        {
+          "key": "B",
+          "fr": "Il offre des services de qualité supérieure.",
+          "en": "It offers superior quality services."
+        },
+        {
+          "key": "C",
+          "fr": "Il permet le développement des campagnes.",
+          "en": "It allows the development of campaigns."
+        },
+        {
+          "key": "D",
+          "fr": "II souffre d’une augmentation des tarifs.",
+          "en": "It is suffering from an increase in prices."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST18-Q25",
+      "num": 25,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q25.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Et celle-là, qu'est-ce que tu en penses Ouais, pas mal. J'ai vu la forme des manches. On doit un peu pour voir. Ce sera parfait pour la montagne. Bon, je sais encore ces 3 paires et je me décide. Moi, je préfère celle-là. Elles vont très bien avec la couleur de tes cheveux et elles sont très élégantes. Bon, pareil. D'accord.",
+      "transcriptEn": "And this one, what do you think? Yeah, not bad. I saw the shape of the sleeves. We need a little to see. It will be perfect for the mountains. Well, I still know these 3 pairs and I'm making up my mind. I prefer this one. They go very well with the color of your hair and they are very elegant. Okay, same thing. All right.",
+      "spokenQuestion": "Qu'est-ce que la fille achète",
+      "spokenQuestionEn": "What does the girl buy",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Une paire de boucles d’oreille.",
+          "en": "A pair of earrings."
+        },
+        {
+          "key": "B",
+          "fr": "Une paire de chaussures.",
+          "en": "A pair of shoes."
+        },
+        {
+          "key": "C",
+          "fr": "Une paire de lunettes.",
+          "en": "A pair of glasses."
+        },
+        {
+          "key": "D",
+          "fr": "Une paire de skis.",
+          "en": "A pair of skis."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST18-Q26",
+      "num": 26,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q26.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "L'institut des langues et civilisations orientales, c'est-à-dire l'INALCO, a été fondé par Colbert au dix-septième siècle à Istanbul. Aujourd'hui encore, même si l'école est à Paris, les professeurs sont soit des autochtones originaires du pays comme ils enseignent la langue, soit des français qui ont vécu dans ce pays. Les professeurs étrangers ont souvent acquis la nationalité française par la suite. Ils sont tous des spécialistes de leur domaine linguistique ou culturel et un certain nombre d'entre eux ont fait leurs études à l'institut. Question vingt-six.",
+      "transcriptEn": "The Institute of Oriental Languages and Civilizations, i.e. INALCO, was founded by Colbert in the seventeenth century in Istanbul. Even today, even if the school is in Paris, the teachers are either natives from the country as they teach the language, or French people who have lived in this country. Foreign teachers often acquired French nationality subsequently. They are all specialists in their linguistic or cultural field and a number of them studied at the institute. Question twenty-six.",
+      "spokenQuestion": "Quels sont les critères de recrutement des professeurs de Hinalbo",
+      "spokenQuestionEn": "What are the recruitment criteria for Hinalbo teachers?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Avoir effectué de nombreux séjours à l’étranger.",
+          "en": "Have made numerous trips abroad."
+        },
+        {
+          "key": "B",
+          "fr": "Avoir été eux-mêmes formés à l’école Colbert.",
+          "en": "Having themselves been trained at the Colbert school."
+        },
+        {
+          "key": "C",
+          "fr": "Avoir obtenu la nationalité française.",
+          "en": "Have obtained French nationality."
+        },
+        {
+          "key": "D",
+          "fr": "Avoir vécu dans le pays de la langue qu’ils enseignent.",
+          "en": "Have lived in the country of the language they teach."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST18-Q27",
+      "num": 27,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q27.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonjour madame, j'habite en France depuis 6 mois seulement dans un studio. J'ai reçu une feuille d'aide beaucoup bizarre à payer avant le 15 octobre prochain. Pourquoi Oui, c'est normal. Il y a le loyer et une fois par an, il y a des impôts locaux. Ils sont basés sur la superficie de votre studio et sur une résidence. Quoi Il faut que je paie le loyer et sa facture locale. Mais dans mon pays, ça n'existe pas ça. Désolé, mais chaque pays a ses droits. Si vous étiez propriétaire, vous payeriez aussi la taxe foncière, mais pas le loyer bien sûr. Question 27.",
+      "transcriptEn": "Hello ma'am, I have been living in France for only 6 months in a studio. I received a very strange help sheet to pay before October 15th. Why Yes, it's normal. There is rent and once a year, there are local taxes. They are based on the size of your studio and a residence. What I have to pay the rent and his local bill. But in my country, that doesn't exist. Sorry, but every country has its rights. If you were an owner, you would also pay property tax, but not the rent of course. Question 27.",
+      "spokenQuestion": "De quoi s'étonne un jeune homme",
+      "spokenQuestionEn": "What is a young man surprised at?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des différences entre la taxe locative et la taxe foncière.",
+          "en": "Differences between rental tax and property tax."
+        },
+        {
+          "key": "B",
+          "fr": "Du délai accordé pour le paiement des taxes.",
+          "en": "The time allowed for payment of taxes."
+        },
+        {
+          "key": "C",
+          "fr": "Du mode de calcul de la taxe locative.",
+          "en": "The method of calculating rental tax."
+        },
+        {
+          "key": "D",
+          "fr": "Du système français de taxe d’habitation.",
+          "en": "From the French housing tax system."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST18-Q28",
+      "num": 28,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q28.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Mesdames, messieurs, bienvenue sur le bateau de la société Sartine au service de notre clientèle gagnante. Nous allons découvrir ensemble Paris au gré de la Salie. Enfin, nous arriverons au Trocanéou. Pour vous remettre de toute cette émotion, un déjeuner est prévu ici même à 12 heures 30.",
+      "transcriptEn": "Ladies and gentlemen, welcome to the Sartine company boat serving our winning customers. We will discover Paris together through Salie. Finally, we will arrive at Trocanéou. To recover from all this emotion, a lunch is planned here at 12:30 p.m.",
+      "spokenQuestion": "Que propose la guide aux touristes",
+      "spokenQuestionEn": "What does the guide offer to tourists?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un tour de la capitale en bus découvert.",
+          "en": "A tour of the capital in an open bus."
+        },
+        {
+          "key": "B",
+          "fr": "Un parcours à pied le long des quais.",
+          "en": "A walking route along the quays."
+        },
+        {
+          "key": "C",
+          "fr": "Une visite guidée du Musée du Louvre.",
+          "en": "A guided tour of the Louvre Museum."
+        },
+        {
+          "key": "D",
+          "fr": "Une croisière-promenade sur la Seine.",
+          "en": "A cruise on the Seine."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST18-Q29",
+      "num": 29,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q29.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Mesdames, messieurs, suite à un incident technique, notre train arrive en gare de Valence, digérée avec un retard de 45 minutes. Nous invitons tous les voyageurs qui descendent à se rapprocher du personnel de gare, nous ne vous prions de bien vouloir vous excuser pour la gêne occasionnée. Rassurez-vous de n'avoir rien oublié à vos places. Bonne fin de journée. Question 29.",
+      "transcriptEn": "Ladies and gentlemen, following a technical incident, our train arrives at Valence station, digested with a delay of 45 minutes. We invite all travelers who get off to contact the station staff, we apologize for the inconvenience caused. Make sure you haven't forgotten anything in your seats. Have a good end of the day. Question 29.",
+      "spokenQuestion": "Quelle information le chef de train donne-t-il aux voyageurs",
+      "spokenQuestionEn": "What information does the conductor give to passengers",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils devront demander le remboursement de leur billet par écrit.",
+          "en": "They must request a refund of their ticket in writing."
+        },
+        {
+          "key": "B",
+          "fr": "Ils devront descendre en gare de Valence suite à une panne.",
+          "en": "They will have to get off at Valence station following a breakdown."
+        },
+        {
+          "key": "C",
+          "fr": "lls devront patienter à leur place jusqu’à l’arrêt complet du train.",
+          "en": "They will have to wait in their place until the train comes to a complete stop."
+        },
+        {
+          "key": "D",
+          "fr": "lls devront présenter leur billet à leur descente du train.",
+          "en": "They will have to present their ticket when they get off the train."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST18-Q30",
+      "num": 30,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q30.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "L'idée reçue selon laquelle les filles sont moins douées pour les mathématiques que les garçons est tellement ancrée dans la tête des filles ou des femmes qu'elle vient perturber les résultats des tests et du coup elle auto entretient cette idée reçue. Alors a-t-on eu une idée de ce qui alimente cette idée reçue dans notre société. Alors c'est vraiment insidieux, on peut entretenir ce stéréotype sans même s'en rendre compte. Par exemple, les enseignants en mathématiques eux-mêmes, en tout cas certains d'entre eux, auraient leur part de responsabilité. Les chercheurs ont mené des études dans des classes, ils ont observé que dans cette discipline, statistiquement, les enseignants interrogent un petit peu moins les filles que les garçons et que lorsque les filles prennent la parole, ils les incitent un peu moins à parler, et à parler un peu moins longtemps.",
+      "transcriptEn": "The preconceived idea that girls are less gifted at mathematics than boys is so anchored in the heads of girls or women that it disrupts test results and therefore self-perpetuates this preconceived idea. So have we had an idea of ​​what fuels this preconceived idea in our society. So it's really insidious, we can maintain this stereotype without even realizing it. For example, mathematics teachers themselves, at least some of them, would have their share of responsibility. The researchers carried out studies in classes, they observed that in this discipline, statistically, teachers question girls a little less than boys and that when girls speak, they encourage them a little less to speak, and to speak for a little less time.",
+      "spokenQuestion": "Question 30, quelle hypothèse expliquerait les meilleurs résultats des garçons en mathématiques",
+      "spokenQuestionEn": "Question 30, what hypothesis would explain the better results of boys in mathematics",
+      "options": [
+        {
+          "key": "A",
+          "fr": "lls bénéficient d’enseignements adaptés.",
+          "en": "They benefit from adapted teaching."
+        },
+        {
+          "key": "B",
+          "fr": "Ils se consacrent peu aux matières littéraires.",
+          "en": "They devote little time to literary subjects."
+        },
+        {
+          "key": "C",
+          "fr": "Ils sont dotés d’un esprit plus scientifique.",
+          "en": "They have a more scientific mind."
+        },
+        {
+          "key": "D",
+          "fr": "Ils sont encouragés lors de leur apprentissage.",
+          "en": "They are encouraged during their learning."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST18-Q31",
+      "num": 31,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q31.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Si on n'en croit ce que dit certains sociologues, je crois qu'on peut oublier les immenses familles l'hiver au bois du feu. Dans 10 ans, les parents auront de grandes chances de se rencontrer à l'étranger. Du coup, les enfants auront des grands-parents de pays différents, ils voyageront plus souvent, plus jeunes et tout ça le résultat d'une plus grande mobilité dans le travail. La possibilité de se réunir devra être diminuée par le coût des transports. Alors les familles auront sûrement un réseau internet très développé, mais d'une certaine manière, ça va les éloigner. On peut imaginer qu'il y aura une tension entre la valorisation de la famille en tant que groupe et le désir de s'investir dans son travail. Question trente-et-un.",
+      "transcriptEn": "If we do not believe what some sociologists say, I believe that we can forget the huge families in the winter by the firewood. In 10 years, parents will have a good chance of meeting abroad. As a result, children will have grandparents from different countries, they will travel more often, at a younger age and all this is the result of greater mobility in work. The possibility of meeting must be reduced by the cost of transport. So families will surely have a very developed internet network, but in a way, it will alienate them. We can imagine that there will be a tension between valuing the family as a group and the desire to invest in one's work. Question thirty-one.",
+      "spokenQuestion": "À quoi sera confrontée la famille dans le futur",
+      "spokenQuestionEn": "What will the family face in the future?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "À baisse de l’intérêt manifesté pour le mariage.",
+          "en": "Reduced interest in marriage."
+        },
+        {
+          "key": "B",
+          "fr": "À la difficulté de se retrouver dans un même lieu.",
+          "en": "The difficulty of finding yourself in the same place."
+        },
+        {
+          "key": "C",
+          "fr": "À l’augmentation des tarifs des transports aériens.",
+          "en": "The increase in air transport prices."
+        },
+        {
+          "key": "D",
+          "fr": "Aux problèmes relationnels rencontrés par les enfants.",
+          "en": "Relational problems encountered by children."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST18-Q32",
+      "num": 32,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q32.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Les articles de journaux, en tant qu'objet d'étude dans les manuels scolaires existent depuis le 10 neuvième siècle. En revanche, l'actualité des journaux, est restée très longtemps interdite d'entrée dans les écoles. Ce n'est qu'en mille-neuf-cent-cinquante-sept, que le gouvernement confère aux journaux quotidiens, le droit de pénétrer tel quel, dans les établissements scolaires. Ainsi, l'idée que la presse et l'école avaient quelque chose à faire ensemble, que la presse pouvait constituer un objet pédagogique, faisait son choix. Il est fallu attendre 1983, pour que le ministère de l'éducation nationale, ne se décide à administrer l'enseignement de la presse à l'école. C'est la création du CREMI, le centre de liaison pour l'enseignement des moyens de la formation. Question 32.",
+      "transcriptEn": "Newspaper articles, as an object of study in school textbooks, have existed since the 10th century. On the other hand, newspaper news remained banned from entering schools for a very long time. It was only in 1957 that the government gave daily newspapers the right to enter educational establishments as is. Thus, the idea that the press and the school had something to do together, that the press could constitute an educational object, made its choice. It was not until 1983 that the Ministry of National Education decided to administer press teaching in schools. This is the creation of CREMI, the liaison center for the teaching of training resources. Question 32.",
+      "spokenQuestion": "Quelle mesure a pris état dans les années 80",
+      "spokenQuestionEn": "What measure took state in the 80s",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il a accepté les articles de presse dans les livres scolaires.",
+          "en": "He accepted press articles in school books."
+        },
+        {
+          "key": "B",
+          "fr": "Il a créé un journal quotidien dédié à l’éducation publique.",
+          "en": "He created a daily newspaper dedicated to public education."
+        },
+        {
+          "key": "C",
+          "fr": "ll a distribué des journaux aux établissements scolaires.",
+          "en": "He distributed newspapers to schools."
+        },
+        {
+          "key": "D",
+          "fr": "Il a intégré l’étude de la presse à ses programmes.",
+          "en": "He integrated the study of the press into his programs."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST18-Q33",
+      "num": 33,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q33.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "La marque Agnès b., que nous connaissons tous, est-elle encore fabriquée dans notre pays ? Et dans quelle proportion ? Oui, on continue à fabriquer en France. J'ai commencé il y a très longtemps, je continue autant que je peux. On en est entre 40 et 50 % fabriqués en France, avec des usines avec lesquelles on travaille depuis très longtemps. On travaille ensemble, on leur donne des quantités à l'avance, enfin on travaille d'une façon très, très proche. Et vous avez vu disparaître vos prestataires ? En France ? Tellement de choses depuis que j'ai commencé ! C'est terrible. Tous les trois jours, on entend que quelque chose a fermé : quelqu'un qui faisait de la dentelle, des boutons, des ateliers…",
+      "transcriptEn": "Is the Agnès b. brand, which we all know, still made in our country? And in what proportion? Yes, we continue to manufacture in France. I started a long time ago, I continue as much as I can. Between 40 and 50% of them are made in France, with factories that we have worked with for a very long time. We work together, we give them quantities in advance, finally we work in a very, very close way. And have you seen your service providers disappear? In France ? So much has happened since I started! It's terrible. Every three days, we hear that something has closed: someone who made lace, buttons, workshops...",
+      "spokenQuestion": "Qu'explique la créatrice Agnès b. ?",
+      "spokenQuestionEn": "What does designer Agnès b. explain? ?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle cherche à privilégier le travail avec des entreprises françaises.",
+          "en": "She seeks to favor work with French companies."
+        },
+        {
+          "key": "B",
+          "fr": "Elle organise régulièrement des réunions avec ses couturiers.",
+          "en": "She regularly organizes meetings with her designers."
+        },
+        {
+          "key": "C",
+          "fr": "Elle s’apprête à signer un nouveau contrat avec un atelier de dentellerie.",
+          "en": "She is preparing to sign a new contract with a lacemaking workshop."
+        },
+        {
+          "key": "D",
+          "fr": "Elle souhaite modifier ses commandes avec les usines partenaires.",
+          "en": "She wishes to modify her orders with partner factories."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST18-Q34",
+      "num": 34,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q34.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Le deuxième de France Info consacré ce matin au péril de l'industrie pharmaceutique ou comment inventer de nouvelles maladies pour recycler d'anciennes nourritures. Le mal de dos est devenu une spondylarthrite ankylosante. Une période de tristesse se cache forcément une dépression. Aujourd'hui, a l'impression, philippepeven, que tout est maladie. Oui, ça fait maintenant 15 ans que ça dure. Vous savez quand qu'une industrie comme celle-là qui avons reporté exceptionnelle. Mais deuxièmement, malheureusement, on n'a aucun moyen d'aguerrir. Question trente-quatre.",
+      "transcriptEn": "The second from France Info devoted this morning to the peril of the pharmaceutical industry or how to invent new diseases to recycle old foods. The back pain became ankylosing spondylitis. A period of sadness necessarily hides depression. Today, Philippepeven has the impression that everything is illness. Yes, it's been going on for 15 years now. You know when an industry like this has reported exceptional. But secondly, unfortunately, we have no way of getting tougher. Question thirty-four.",
+      "spokenQuestion": "Quelle est l'accusation de porter contre l'industrie pharmaceutique",
+      "spokenQuestionEn": "What is the accusation against the pharmaceutical industry?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle commercialise des produits dangereux pour la santé.",
+          "en": "It sells products that are dangerous to health."
+        },
+        {
+          "key": "B",
+          "fr": "Elle crée des besoins pour réutiliser de vieux remèdes.",
+          "en": "It creates a need to reuse old remedies."
+        },
+        {
+          "key": "C",
+          "fr": "Elle fait des profits grâce à la vente de traitements périmés.",
+          "en": "She makes profits from the sale of expired treatments."
+        },
+        {
+          "key": "D",
+          "fr": "Elle limite la recherche consacrée aux pathologies rares.",
+          "en": "It limits research devoted to rare pathologies."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST18-Q35",
+      "num": 35,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q35.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Ce sont les entreprises à elle-même qui veillent la société une boîte à livres pour être acquittée et à chaque fois entre 200 et 800 salariés sont consultés. Réaction de Marie Alice Bellafondrieux, responsable du dialogue social au sein du syndicat force ou prière. Quand une entreprise force ses salariés à être interrogés dans la structure extérieure, forcément, vous allez vanter les qualités de votre entreprise et vous allez répondre favorablement. Les problèmes internes de l'entreprise ne seront pas du tout dévoilés. On sait ce que c'est le sondage, la façon dont on regarde les questions. Qui plus est, il s'agit aussi d'une procédure qui consiste à permettre l'entreprise d'améliorer son image à l'extérieur. Donc forcément, la réalité est aisée. Question 35.",
+      "transcriptEn": "It is the companies themselves which provide the company with a book box to be paid and each time between 200 and 800 employees are consulted. Reaction from Marie Alice Bellafondrieux, responsible for social dialogue within the Force ou Prayer union. When a company forces its employees to be interviewed in the external structure, inevitably, you will praise the qualities of your company and you will respond favorably. The company's internal problems will not be revealed at all. We know what the survey is, the way we look at the questions. What's more, it is also a procedure which allows the company to improve its image externally. So obviously, the reality is easy. Question 35.",
+      "spokenQuestion": "Quelle est la position de cette syndicaliste sur les audits au travail",
+      "spokenQuestionEn": "What is this unionist's position on workplace audits?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle critique la fiabilité des méthodes d’investigation utilisées.",
+          "en": "She criticizes the reliability of the investigation methods used."
+        },
+        {
+          "key": "B",
+          "fr": "Elle déplore leur manque d’impact au sein des entreprises.",
+          "en": "She deplores their lack of impact within companies."
+        },
+        {
+          "key": "C",
+          "fr": "Elle doute de la qualité de l’interprétation des données collectées.",
+          "en": "She doubts the quality of the interpretation of the data collected."
+        },
+        {
+          "key": "D",
+          "fr": "Elle met en question la représentativité des échantillons.",
+          "en": "It calls into question the representativeness of the samples."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST18-Q36",
+      "num": 36,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q36.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Et sur leur activité responsable. On a une agence par exemple, qui est montée en orphelinat, une agence au dépannage qui reforest une partie de l'Everest. Beaucoup d'agences essayent de développer très fortement la spécificité locale.",
+      "transcriptEn": "And on their responsible activity. We have an agency for example, which has set up an orphanage, a relief agency which reforests part of Everest. Many agencies try to strongly develop local specificity.",
+      "spokenQuestion": "Question trente-six, qu'explique ce voyagiste sur sa façon de travailler",
+      "spokenQuestionEn": "Question thirty-six, what does this tour operator explain about his way of working?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il privilégie des partenaires impliqués dans la vie de leur région.",
+          "en": "It favors partners involved in the life of their region."
+        },
+        {
+          "key": "B",
+          "fr": "Il favorise des hôtels qui répondent aux exigences occidentales.",
+          "en": "It favors hotels that meet Western requirements."
+        },
+        {
+          "key": "C",
+          "fr": "Il préfère les conseils des populations autochtones à ceux des fournisseurs.",
+          "en": "He prefers the advice of indigenous populations to that of suppliers."
+        },
+        {
+          "key": "D",
+          "fr": "II propose des prestations qui contribuent au développement humanitaire.",
+          "en": "It offers services that contribute to humanitarian development."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST18-Q37",
+      "num": 37,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q37.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Pour commencer, vous signez donc pour le magazine des sources humaines un article qui s'intitule Faut-il vraiment manger de la viande Et vous écrivez, vous écrivez qu'il est nécessaire de diminuer fortement notre consommation sans pour autant devenir végétarien. C'est la condition animale qui nous intéresse principalement sur cette question. Oui, c'est une question d'éthique animale. Moi, je pense qu'il y a une grande évolution de la société. La notion de cruauté envers les animaux a de plus en plus de mal à être accepté. Or on a assisté depuis les 50 dernières années, à une mise en place d'une industrie de la viande qui fait terriblement souffrir les animaux. Question 37.",
+      "transcriptEn": "To begin with, you wrote an article for the Human Sources magazine entitled Should we really eat meat? And you write that it is necessary to significantly reduce our consumption without becoming vegetarian. It is the animal condition that mainly interests us on this question. Yes, it's a question of animal ethics. I think there is a big evolution in society. The notion of cruelty towards animals is finding it increasingly difficult to be accepted. However, over the last 50 years we have witnessed the establishment of a meat industry which causes animals to suffer terribly. Question 37.",
+      "spokenQuestion": "Sur quoi s'appuient les recommandations de Thomas Lepeltier",
+      "spokenQuestionEn": "What are Thomas Lepeltier's recommendations based on?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Sur des considérations morales.",
+          "en": "On moral considerations."
+        },
+        {
+          "key": "B",
+          "fr": "Sur des convictions écologiques.",
+          "en": "On ecological beliefs."
+        },
+        {
+          "key": "C",
+          "fr": "Sur des certitudes économiques,",
+          "en": "On economic certainties,"
+        },
+        {
+          "key": "D",
+          "fr": "Sur des prescriptions diététiques.",
+          "en": "On dietary prescriptions."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST18-Q38",
+      "num": 38,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q38.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "J'ai entendu à la radio que le chômage avait reculé1 en février selon le ministère du travail. Ce n'est pas l'analyse du bureau international du travail pour que le taux de chômage en France n'a pas varié. Je t'assure que, comparant avec les pays voisins, le chômage a baissé en France pour tout le monde, femmes, femmes, jeunes. Oui, c'est vrai. Ça devient un petit régal chez certains voisins. Ce qui est préoccupant, c'est que la situation s'aggrave davantage pour les femmes et les jeunes. Sur l'année, ça devrait s'allonger. Le gouvernement a fait de l'action pour l'emploi sa priorité. Les promesses. Pour les 12 derniers mois, le nombre de demandeurs d'emploi a augmenté de plus de 3 pour 100. Question trente-huit.",
+      "transcriptEn": "I heard on the radio that unemployment had fallen1 in February according to the Ministry of Labor. It is not the analysis of the International Labor Office that the unemployment rate in France has not changed. I assure you that, comparing with neighboring countries, unemployment has fallen in France for everyone, women, young people. Yes, it's true. It becomes a little treat for some neighbors. What is worrying is that the situation is getting worse for women and young people. Over the year, it should get longer. The government has made action for employment its priority. The promises. For the last 12 months, the number of job seekers has increased by more than 3 percent. Question thirty-eight.",
+      "spokenQuestion": "Sur quel point l'homme et la femme sont-ils d'accord",
+      "spokenQuestionEn": "On what point do the man and woman agree",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La situation de l’emploi ne s’améliore pas cette année en France.",
+          "en": "The employment situation is not improving this year in France."
+        },
+        {
+          "key": "B",
+          "fr": "La France n’est pas le pays européen le plus frappé par le chômage.",
+          "en": "France is not the European country most affected by unemployment."
+        },
+        {
+          "key": "C",
+          "fr": "Le chômage a reculé pour tous, sans distinction d’âge ou de sexe.",
+          "en": "Unemployment has fallen for everyone, regardless of age or gender."
+        },
+        {
+          "key": "D",
+          "fr": "L’action engagée par le gouvernement permettra une amélioration.",
+          "en": "The action taken by the government will allow for improvement."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST18-Q39",
+      "num": 39,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écouter le document sonore et la question. Choisissez la bonne réponse :",
+      "promptEn": "Listen to the audio document and the question. Choose the correct answer:",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_154_quizId_53/18Q39.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "D'après les chercheurs, plus nous manifestons d'amabilité et plus nous ne s'évitons de 0 demi-même, leur mode de la bonne humeur, de plus l'incruisme aurait des effets positifs sur le cerveau en activant des Question 39.",
+      "transcriptEn": "According to the researchers, the more we show friendliness and the more we avoid 0 half even, their mode of good humor, the more incruism would have positive effects on the brain by activating Question 39.",
+      "spokenQuestion": "D'après les chercheurs dont parle la journaliste, qu'est-ce qui est bénéfique pour la santé",
+      "spokenQuestionEn": "According to the researchers the journalist speaks about, what is beneficial for health",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pratiquer des exercices mentaux.",
+          "en": "Practice mental exercises."
+        },
+        {
+          "key": "B",
+          "fr": "Exprimer ses sentiments.",
+          "en": "Express your feelings."
+        },
+        {
+          "key": "C",
+          "fr": "Se montrer chaleureux.",
+          "en": "Be warm."
+        },
+        {
+          "key": "D",
+          "fr": "Se retirer régulièrement au calme.",
+          "en": "Regularly retreat to peace and quiet."
+        }
+      ],
+      "correct": "C"
+    }
+  ]
+}

@@ -1,0 +1,1579 @@
+{
+  "id": "freetcf_listening_test30",
+  "section": "listening",
+  "title": "FreeTCF — Test 30",
+  "code": "OP-FREETCF-T30",
+  "sourcePdf": "",
+  "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test30&qnumber=1",
+  "questionCount": 39,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "questions": [
+    {
+      "id": "TEST30-Q1",
+      "num": 1,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez les 4 propositions, choisissez celle qui correspond à l’image.",
+      "promptEn": "Listen to the 4 suggestions, choose the one that matches the image.",
+      "scene": "",
+      "imageUrl": "https://r2.freetcf.com/questions/image/listening/S%C3%A9rie_169_quizId_78/CO28-2-1-1024x704-2.webp",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q1_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Regardez l'image 2.\nA.\nDonne-moi un verre de lait.\nB.\nElle est belle votre viande.\nC.\nJe voudrais un kilo de tomates.\nD.\nPardon, cherche le marché.",
+      "transcriptEn": "Look at picture 2.\nA.\nGive me a glass of milk.\nb.\nYour meat is beautiful.\nc.\nI would like a kilo of tomatoes.\nD.\nSorry, look for the market.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST30-Q2",
+      "num": 2,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q2_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonjour, je voudrais un rendez-vous avec le docteur Savin, s'il vous plaît.\nA.\nOui, à 10 heures aujourd'hui.\nB.\nOui, c'est à quelle adresse C.\nOui, pour combien de personnes D.\nOui, Qu'est-ce que vous cherchez",
+      "transcriptEn": "Hello, I would like an appointment with Doctor Savin, please.\nA.\nYes, at 10 a.m. today.\nb.\nYes, that's the C address.\nYes, for how many people D.\nYes, what are you looking for",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST30-Q3",
+      "num": 3,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q3.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Question 3.\nQu'est-ce que tu as pensé du match de football hier A, ils préfèrent faire de la natation.\nD, je ne peux pas, j'ai perdu mon ballon.\nC, les 2 équipes ont très bien joué.\nD, on peut le regarder ensemble.",
+      "transcriptEn": "Question 3.\nWhat did you think of the football match yesterday A, they prefer to go swimming.\nD, I can't, I lost my ball.\nC, both teams played very well.\nD, we can watch it together.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST30-Q4",
+      "num": 4,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q4.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Question 4.\nOù habite ta famille A, à Montpellier.\nB, en vacances.\nC, ma grande soeur.\nD, samedi prochain.",
+      "transcriptEn": "Question 4.\nWhere does your family live A, in Montpellier.\nB, on vacation.\nC, my big sister.\nD, next Saturday.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST30-Q5",
+      "num": 5,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q5.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Question 5.\nJ'ai rencontré mon mari quand je travaillais à l'étranger.\nOn prenait des cours dans la même école de langue.\nAh oui, et vous vivez à Toulouse depuis longtemps a.\nNon, ça fait 2 ans.\nB.\nNon, j'ai changé de métier.\nC.\nNon, je parle français.\nD.\nNon, nous voulons déménager.",
+      "transcriptEn": "Question 5.\nI met my husband when I was working abroad.\nWe took lessons at the same language school.\nOh yes, and you have lived in Toulouse for a long time.\nNo, it's been 2 years.\nb.\nNo, I changed jobs.\nc.\nNo, I speak French.\nD.\nNo, we want to move.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST30-Q6",
+      "num": 6,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q6.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Question 6.\nBonjour monsieur.\n2 places pour le film Nima s'il vous plaît.\nC'est combien pour les enfants Un.\nC'est passionnant, ils vont adorer.\nB.\nC'est possible, la séance est à 16 heures.\nC.\nC'est gratuit jusqu'à 8 ans.\nD.\nC'est la première salle sur votre droite.",
+      "transcriptEn": "Question 6.\nHello sir.\n2 tickets for the film Nima please.\nHow much is it for children One?\nIt's exciting, they'll love it.\nb.\nIt's possible, the session is at 4 p.m.\nc.\nIt's free up to 8 years old.\nD.\nThis is the first room on your right.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST30-Q7",
+      "num": 7,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q7.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Question 7.\nSalut, on ne se connaît pas.\nJe m'appelle Bertrand, je suis à Québec depuis 3 mois seulement.\nJe suis informaticien.\nEt toi, tu fais quoi A, je joue au tennis le dimanche.\nB, je suis toujours célibataire.\nC.\nJe travaille dans une école.\nD.\nJe vis à Montréal maintenant.",
+      "transcriptEn": "Question 7.\nHi, we don't know each other.\nMy name is Bertrand, I have been in Quebec for only 3 months.\nI am a computer scientist.\nAnd what do you do? A, I play tennis on Sundays.\nB, I'm still single.\nc.\nI work in a school.\nD.\nI live in Montreal now.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST30-Q8",
+      "num": 8,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q8.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Question 8.\nC'est bientôt l'heure de monter dans le train, mais est-ce que tu penses que j'ai le temps d'acheter un journal Ah, Non, le train est annulé.\nD.\nNon, le train est complet.\nF.\nNon, le train est déjà là.\nEt Non, le train est en retard.",
+      "transcriptEn": "Question 8.\nIt's almost time to board the train, but do you think I have time to buy a newspaper Ah, No, the train is canceled.\nD.\nNo, the train is full.\nf.\nNo, the train is already here.\nAnd no, the train is late.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST30-Q9",
+      "num": 9,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q9.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Question 9.\nMaxime propose de faire du camping dans le sud de la France pour les prochaines vacances.\nEst-ce que tu en penses a.\nBien sûr, je réserve l'hôtel.\nD.\nD'accord, on reste à la maison.\nSi.\nNon, l'appartement est trop cher.\nEt Pourquoi pas Les enfants vont adorer.",
+      "transcriptEn": "Question 9.\nMaxime suggests going camping in the south of France for the next vacation.\nDo you think about it?\nOf course I book the hotel.\nD.\nOkay, we'll stay home.\nYes.\nNo, the apartment is too expensive.\nAnd why not? The children will love it.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST30-Q10",
+      "num": 10,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q10.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Léo, comment ça va depuis que tu es dans ta nouvelle maison Ça va, ça va, mais je n'ai pas encore internet.\nMince alors.\nEt est-ce que ton téléphone fixe marche au moins Oui, mais je n'en ai pas vraiment besoin.\nJe viens de m'acheter un ordinateur tout 9, mais sans internet.\nJe ne peux pas travailler et contacter mes clients.\nJe comprends.\nTu as vu quelqu'un pour arranger ça Question 10.\nQu'est-ce qui est difficile pour Léo",
+      "transcriptEn": "Leo, how have you been since you moved into your new house? It's okay, it's okay, but I don't have internet yet.\nDamn then.\nAnd does your landline phone at least work? Yes, but I don't really need it.\nI just bought a 9 computer, but without internet.\nI cannot work and contact my clients.\nI understand.\nHave you seen someone to fix this Question 10.\nWhat is difficult for Leo",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La communication avec ses clients.",
+          "en": "Communication with its customers."
+        },
+        {
+          "key": "B",
+          "fr": "La recherche d’un nouveau travail.",
+          "en": "Looking for a new job."
+        },
+        {
+          "key": "C",
+          "fr": "L’achat d’un nouveau téléphone fixe.",
+          "en": "Buying a new landline phone."
+        },
+        {
+          "key": "D",
+          "fr": "L’utilisation de son ordinateur portable.",
+          "en": "Using your laptop."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST30-Q11",
+      "num": 11,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q11.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Salut Ayat.\nWaouh, il est beau ton manteau.\nMerci.\nIl est parfait pour l'automne et le froid qui arrive.\nOui, moi, j'adore cette époque.\nLes couleurs des arbres sont magnifiques.\nC'est super pour se promener en forêt, et on peut sortir son beau manteau, comme toi.\nMais moi, en fait, je préfère l'été, les vêtements légers, être dehors.\nBien, on n'a pas les mêmes goûts, mais bon, c'est vrai qu'il fait un peu froid dehors.\nOn va boire un café Question 11.\nSur quoi est-ce que ces 2 personnes ont des goûts différents",
+      "transcriptEn": "Hi Ayat.\nWow, your coat is beautiful.\nTHANKS.\nIt is perfect for fall and the coming cold.\nYes, I love this era.\nThe colors of the trees are magnificent.\nIt's great for walking in the forest, and you can take out your nice coat, like you.\nBut I actually prefer summer, light clothes, being outside.\nWell, we don't have the same tastes, but hey, it's true that it's a little cold outside.\nLet's have a coffee Question 11.\nWhat do these 2 people have different tastes on?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La mode.",
+          "en": "Fashion."
+        },
+        {
+          "key": "B",
+          "fr": "La nature.",
+          "en": "Nature."
+        },
+        {
+          "key": "C",
+          "fr": "Les saisons.",
+          "en": "The seasons."
+        },
+        {
+          "key": "D",
+          "fr": "Les vacances.",
+          "en": "The holidays."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST30-Q12",
+      "num": 12,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q12.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Les examens universitaires sont finis.\nQu'est-ce que tu veux faire Je voudrais faire un stage devant l'espagnol pendant un mois.\nPas d'idée.\nJ'en ai fait dernière en argentine.\nC'était super.\nTu devrais aller dans le sud.\nÀ Civil, c'est une ville magnifique.\nPourquoi pas Et c'est un petit budget.\nVoir si je peux trouver un logement pas trop cher.",
+      "transcriptEn": "University exams are over.\nWhat do you want to do I would like to do an internship in Spanish for a month.\nNo idea.\nI did the last one in Argentina.\nIt was great.\nYou should go south.\nIn Civil, it's a beautiful city.\nWhy not And it's a small budget.\nSee if I can find cheap accommodation.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De leur voyage en Argentine.",
+          "en": "From their trip to Argentina."
+        },
+        {
+          "key": "B",
+          "fr": "Des résultats des examens.",
+          "en": "Exam results."
+        },
+        {
+          "key": "C",
+          "fr": "Du cout de la vie en ville.",
+          "en": "On the cost of living in the city."
+        },
+        {
+          "key": "D",
+          "fr": "D’un séjour linguistique.",
+          "en": "A language stay."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST30-Q13",
+      "num": 13,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q13_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Alors, comment s'est passée cette première journée dans la vie active Plutôt bien.\nLes collègues ont été très accueillants.\nEt avec ton chef, tu m'avais dit qu'il était un peu froid En fait, il a été très sympa.\nIl m'a présenté à toute l'équipe, fait visiter les locaux et montré mon bureau, qui est très grand.\nJe n'en venais pas.\nBienvenue dans le monde professionnel, Alex.\nTu n'es pas au bout de tes découvertes.\nQuel bilan Alex tire-t-il de sa première journée de travail",
+      "transcriptEn": "So, how did this first day in working life go? Pretty good.\nThe colleagues were very welcoming.\nAnd with your boss, you told me that he was a little cold. In fact, he was very nice.\nHe introduced me to the whole team, showed me around the premises and showed me my office, which is very large.\nI wasn't coming.\nWelcome to the professional world, Alex.\nYou are not at the end of your discoveries.\nHow does Alex feel about his first day on the job?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "II a été très agréablement surpris.",
+          "en": "He was very pleasantly surprised."
+        },
+        {
+          "key": "B",
+          "fr": "II préfère attendre pour se prononcer.",
+          "en": "He prefers to wait to decide."
+        },
+        {
+          "key": "C",
+          "fr": "Il aurait aimé se mettre déjà au travail.",
+          "en": "He would have liked to get to work already."
+        },
+        {
+          "key": "D",
+          "fr": "Il a trouvé son supérieur peu disponible.",
+          "en": "He found his superior unavailable."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST30-Q14",
+      "num": 14,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q14_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Où pars-tu en vacances cet été Sûrement dans le sud.\nJ'aime la pêche et mes amis de Marseille m'ont proposé leur appartement.\nMoi, je supporte très mal les fortes chaleurs.\nÇa me rend malade.\nDommage.\nTu aurais pu venir avec moi.\nIl y a de la place chez mes amis.\nEt si c'était toi qui venais avec moi en Irlande C'est beau l'Irlande.\nLà-bas aussi, on peut pêcher.\nOui, tiens, c'est une idée.\nJe ne connais pas du tout ce pays.\nPourquoi pas Que décident de faire les 2 amis pour leurs vacances",
+      "transcriptEn": "Where are you going on vacation this summer Probably in the south.\nI like fishing and my friends from Marseille offered me their apartment.\nI don't tolerate extreme heat very well.\nIt makes me sick.\nDamage.\nYou could have come with me.\nThere's room at my friends' house.\nWhat if it was you who came with me to Ireland Ireland is beautiful.\nYou can also fish there.\nYes, that's an idea.\nI don't know this country at all.\nWhy not What do the 2 friends decide to do for their vacation?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De visiter le sud de la France.",
+          "en": "To visit the south of France."
+        },
+        {
+          "key": "B",
+          "fr": "De partir ensemble à l’étranger.",
+          "en": "To go abroad together."
+        },
+        {
+          "key": "C",
+          "fr": "De partir chacun de leur côté.",
+          "en": "To go their separate ways."
+        },
+        {
+          "key": "D",
+          "fr": "D’aller pêcher avec d’autres amis.",
+          "en": "To go fishing with other friends."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST30-Q15",
+      "num": 15,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q15.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Raffika de Buffalo, bienvenue dans La terre est belle.\nBonjour Marc.\nAlors, nous sommes ravis de vous avoir à l'antenne parce qu'on n'a jamais eu personne de Buffalo.\nVous allez nous apprendre des choses.\nÇa se trouve où déjà Totalement à l'ouest de l'État de New York.\nC'est limitrophe du Canada.\nC'est drôle comme nom. Il\nn'y a pas spécialement de buffle ou de choses comme ça Non.\nD'après la légende, ça vient de Beaufleuve, un nom donné par les explorateurs français.\nEnfin, c'est l'histoire qu'on raconte.\nQuestion 15.\nPour quelle raison Raffika intervient-elle",
+      "transcriptEn": "Raffika from Buffalo, welcome to The Earth is Beautiful.\nHello Marc.\nSo, we're excited to have you on the air because we've never had anyone from Buffalo.\nYou will teach us things.\nIt's located or already Totally in Western New York State.\nIt borders Canada.\nIt's a funny name. He\nisn't particularly buffalo or things like that. No.\nAccording to legend, it comes from Beaufleuve, a name given by French explorers.\nWell, that's the story we're telling.\nQuestion 15.\nWhy does Raffika intervene?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour conseiller un livre.",
+          "en": "To recommend a book."
+        },
+        {
+          "key": "B",
+          "fr": "Pour discuter d’écologie.",
+          "en": "To discuss ecology."
+        },
+        {
+          "key": "C",
+          "fr": "Pour parler de sa ville.",
+          "en": "To talk about his city."
+        },
+        {
+          "key": "D",
+          "fr": "Pour raconter un voyage.",
+          "en": "To tell the story of a journey."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST30-Q16",
+      "num": 16,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q16.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Pourquoi en si peu de temps on est venu à 7000000000 sur terre Parce que la mortalité a diminué, notamment la mortalité des enfants grâce aux progrès de l'hygiène de la médecine, aux progrès économiques.\nRésultat, les décès sont devenus moins nombreux, est apparu un excédent des naissances sur les décès qui a entraîné une augmentation de la population.\nQuestion 16.\nQu'explique cet homme",
+      "transcriptEn": "Why in such a short time we came to 7000000000 on earth? Because mortality has decreased, particularly child mortality thanks to progress in medical hygiene and economic progress.\nAs a result, deaths became fewer and there appeared an excess of births over deaths which led to an increase in the population.\nQuestion 16.\nWhat does this man explain?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La crise de l’économie mondiale.",
+          "en": "The crisis of the world economy."
+        },
+        {
+          "key": "B",
+          "fr": "L’accroissement de la population.",
+          "en": "Population growth."
+        },
+        {
+          "key": "C",
+          "fr": "Les nouvelles règles d’hygiène.",
+          "en": "The new hygiene rules."
+        },
+        {
+          "key": "D",
+          "fr": "Les récentes découvertes médicales.",
+          "en": "Recent medical discoveries."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST30-Q17",
+      "num": 17,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q17.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Ça fait 3 ans que je vis à Laval.\nAprès avoir habité une chambre en cité universitaire, j'ai voulu vivre dans mon propre appartement.\nMais trouver de l'espace pour un loyer modéré, ce n'est pas facile.\nFinalement, j'ai opté pour la colocation.\nNous sommes 2 colocataires.\nAu début, la vie en colocation n'est pas simple, surtout quand on ne se connaît pas.\nIl faut savoir faire des compromis et s'organiser.\nQuestion 17.\nPourquoi cette personne a-t-elle choisi la colocation",
+      "transcriptEn": "I've been living in Laval for 3 years.\nAfter living in a room in a university hall, I wanted to live in my own apartment.\nBut finding space for a low rent is not easy.\nFinally, I opted for shared accommodation.\nWe are 2 roommates.\nAt the beginning, living in a shared apartment is not easy, especially when you don't know each other.\nYou have to know how to compromise and organize yourself.\nQuestion 17.\nWhy did this person choose shared accommodation?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour avoir un logement plus grand et peu cher.",
+          "en": "To have larger and inexpensive accommodation."
+        },
+        {
+          "key": "B",
+          "fr": "Pour louer des chambres à des étudiants.",
+          "en": "To rent rooms to students."
+        },
+        {
+          "key": "C",
+          "fr": "Pour partager les tâches ménagères.",
+          "en": "To share household chores."
+        },
+        {
+          "key": "D",
+          "fr": "Pour rencontrer de nouvelles personnes.",
+          "en": "To meet new people."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST30-Q18",
+      "num": 18,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q18_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Et maintenant, les annonces de Radio Saint-Onge.\nVous faites du sport dans un club et avez toujours rêvé de faire de votre passion votre métier Les magasins, portez-vous bien, recherchent des vendeurs qui soient en même temps des sportifs pour l'ouverture de leur nouvelle boutique à Santon-les-Tonges.\nSi vous êtes intéressé, veuillez déposer votre CV et votre lettre de motivation dans la boutique la plus proche de chez vous ou en ligne sur notre site internet.\nQuelle est la condition pour répondre à cette annonce",
+      "transcriptEn": "And now, the announcements from Radio Saint-Onge.\nYou play sports in a club and have always dreamed of making your passion your profession. The stores, take care, are looking for salespeople who are also athletes for the opening of their new store in Santon-les-Tonges.\nIf you are interested, please submit your CV and cover letter to the store nearest to you or online on our website.\nWhat is the condition to respond to this ad?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Avoir de l’expérience dans la vente.",
+          "en": "Have experience in sales."
+        },
+        {
+          "key": "B",
+          "fr": "Habiter près de Sainton-les-Tonges.",
+          "en": "Live near Sainton-les-Tonges."
+        },
+        {
+          "key": "C",
+          "fr": "Pratiquer régulièrement un sport.",
+          "en": "Practice a sport regularly."
+        },
+        {
+          "key": "D",
+          "fr": "Savoir gérer un site internet.",
+          "en": "Know how to manage a website."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST30-Q19",
+      "num": 19,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q19_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Alors Clément, ta recherche d'emploi, ça avance\nPas vraiment, et ce n'est pas faute de chercher.\nMais attends, avec ta formation d'architecte décorateur et tous tes stages, c'est incroyable.\nJ'avais une piste dans un cabinet de Montréal, mais ils m'ont répondu qu'ils cherchaient un professionnel confirmé.\nAh, et qu'il soit au moins bilingue comme toi, j'espère\nÇa, ce n'est pas le problème.\nMais à 25 ans, je ne peux pas avoir travaillé 10 ans dans la même entreprise.\nQuel est le problème de Clément dans sa recherche d'un emploi",
+      "transcriptEn": "So Clément, your job search is progressing\nNot really, and it's not for lack of looking.\nBut wait, with your training as a decorator architect and all your internships, it's incredible.\nI had a lead in a Montreal office, but they told me that they were looking for an experienced professional.\nAh, and that he is at least bilingual like you, I hope\nThat's not the problem.\nBut at 25, I can't have worked 10 years in the same company.\nWhat is Clément's problem in his job search?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il a peu de diplômes.",
+          "en": "He has few diplomas."
+        },
+        {
+          "key": "B",
+          "fr": "Il est déjà trop âgé.",
+          "en": "He is already too old."
+        },
+        {
+          "key": "C",
+          "fr": "Il est mauvais en langues.",
+          "en": "He is bad at languages."
+        },
+        {
+          "key": "D",
+          "fr": "Il manque d’expérience.",
+          "en": "He lacks experience."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST30-Q20",
+      "num": 20,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q20_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "On dit souvent qu'à Londres, on peut changer de job quasiment comme de chemise.\nEst-ce que c'est toujours vrai\nIl est toujours facile de passer d'un job à l'autre.\nLe diplôme a beaucoup moins d'importance.\nOn va surtout regarder les postes que vous avez déjà occupés.\nOn va aussi tenir compte de vos motivations.\nC'est vrai qu'on vous donne aussi la possibilité d'augmenter assez, enfin, comment dire, de franchir les étapes beaucoup plus rapidement.\nOn retrouve assez régulièrement des personnes vers 22, 23 ans et déjà managers, tandis qu'en France, c'est quand même un petit peu plus compliqué.\nQue dit cette intervenante au sujet du travail à l'ombre",
+      "transcriptEn": "It is often said that in London, you can change jobs almost like changing your shirt.\nIs it still true\nIt's always easy to move from one job to another.\nThe diploma is much less important.\nWe will mainly look at the positions you have already held.\nWe will also take your motivations into account.\nIt's true that we also give you the possibility of increasing enough, well, how to put it, of going through the stages much more quickly.\nWe quite regularly find people around 22, 23 years old and already managers, while in France, it is still a little more complicated.\nWhat does this speaker say about shadow work?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Le recrutement se fonde sur l’expérience.",
+          "en": "Recruitment is based on experience."
+        },
+        {
+          "key": "B",
+          "fr": "Les salaires à l’embauche sont très élevés.",
+          "en": "Hiring salaries are very high."
+        },
+        {
+          "key": "C",
+          "fr": "L’évolution professionnelle est très lente.",
+          "en": "Professional development is very slow."
+        },
+        {
+          "key": "D",
+          "fr": "L’obtention d’un premier emploi est aisée.",
+          "en": "Getting your first job is easy."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST30-Q21",
+      "num": 21,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q21_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Vous venez On va faire un volet et après on ira nager.\nTu y as un verrou Mais ce n'est pas possible par ce temps.\nVous avez vu ce vent Vous n'attraperez jamais le ballon.\nN'exagère pas, ce n'est pas grave.\nAllez, viens, tu adores ça.\nNon, allez-y sans moi.\nJ'aime mieux aller me baigner.\nQuestion 20.\nPour quelle raison la fille refuse-t-elle de jouer au volley",
+      "transcriptEn": "You come, we're going to do a section and then we're going to go swimming.\nYou have a lock there But it's not possible in this weather.\nYou saw this wind You'll never catch the ball.\nDon't exaggerate, it doesn't matter.\nCome on, you love it.\nNo, go without me.\nI prefer to go swimming.\nQuestion 20.\nFor what reason does the girl refuse to play volleyball",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle veut faire du vélo.",
+          "en": "She wants to ride a bike."
+        },
+        {
+          "key": "B",
+          "fr": "Elle a horreur du volley.",
+          "en": "She hates volleyball."
+        },
+        {
+          "key": "C",
+          "fr": "Elle trouve le vent trop fort.",
+          "en": "She finds the wind too strong."
+        },
+        {
+          "key": "D",
+          "fr": "Elle se sent fatiguée.",
+          "en": "She feels tired."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST30-Q22",
+      "num": 22,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q22_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Tu as entendu les informations Il paraît que le maire veut faire construire une autoroute qui passe par la réserve naturelle de la région.\nAh bon Et il va vraiment le faire Pour l'instant, il est obligé d'affronter les écologistes et même l'Union européenne.\nQue se passe-t-il dans la région",
+      "transcriptEn": "You heard the news It seems that the mayor wants to build a highway that passes through the region's nature reserve.\nOh good And he's really going to do it For now, he's forced to confront environmentalists and even the European Union.\nWhat is happening in the region",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des habitants ont voté pour un maire écologiste.",
+          "en": "Residents voted for an environmentalist mayor."
+        },
+        {
+          "key": "B",
+          "fr": "Les écologistes refusent la construction d’une autoroute.",
+          "en": "Environmentalists refuse the construction of a highway."
+        },
+        {
+          "key": "C",
+          "fr": "L’Union européenne veut faire construire une autoroute.",
+          "en": "The European Union wants to build a highway."
+        },
+        {
+          "key": "D",
+          "fr": "Un maire propose d’ouvrir une réserve naturelle.",
+          "en": "A mayor proposes opening a nature reserve."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST30-Q23",
+      "num": 23,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q23.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Malheureusement, je n'ai pas de vacances.\nJe viens de changer de travail.\nAh bon Tu ne te plaisais pas là où tu étais Si, l'ambiance était vraiment bonne et j'avais un bon emploi du temps.\nOui, je me souviens Et tu as trouvé encore mieux En fait, c'était sympa, mais je n'avais pas de possibilité d'évolution.\nAlors que là, les perspectives sont bonnes.\nEnfin, si je survis aux horaires imposés.\nEt l'ambiance est aussi bonne qu'avant Oui, je pense que ça va aller, mais je ne connais pas encore beaucoup de monde.\nIl faut du temps.\nQuestion 23.\nQu'apprécie la femme dans son nouveau travail",
+      "transcriptEn": "Unfortunately, I don't have any vacation.\nI just changed jobs.\nOh well, you didn't like where you were. Yes, the atmosphere was really good and I had a good schedule.\nYes, I remember And you found even better In fact, it was nice, but I had no possibility of advancement.\nWhile there, the prospects are good.\nThat is, if I survive the imposed hours.\nAnd the atmosphere is as good as before Yes, I think it will be okay, but I don't know many people yet.\nIt takes time.\nQuestion 23.\nWhat does the woman like about her new job?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’atmosphère détendue.",
+          "en": "The relaxed atmosphere."
+        },
+        {
+          "key": "B",
+          "fr": "La souplesse des horaires.",
+          "en": "Flexibility of schedules."
+        },
+        {
+          "key": "C",
+          "fr": "L’efficacité de son équipe.",
+          "en": "The efficiency of his team."
+        },
+        {
+          "key": "D",
+          "fr": "Les opportunités de carrière.",
+          "en": "Career opportunities."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST30-Q24",
+      "num": 24,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_166_quizId_64/224q24.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Dis-moi Paul.\nC'est quoi la pêche blanche au Québec On l'appelle blanche parce qu'on pêche l'hiver à la ligne en creusant des trous dans la glace des lacs et des litières gelées.\nMais vous, vous devez geler et attendre le poisson sans bouger.\nNon, car chaque pêcheur se protège du froid en installant une cabane en bas au-dessus des trous.\nC'est une pêche d'intérieur Ok que ça.\nEn tout cas, le poisson est bien frais.\nQuestion vingt-quatre.\nPourquoi les pêcheurs king-style ou cabane",
+      "transcriptEn": "Tell me Paul.\nWhat is ice fishing in Quebec We call it white because we fish in winter by angling by digging holes in the ice of lakes and frozen beds.\nBut you have to freeze and wait for the fish without moving.\nNo, because each fisherman protects himself from the cold by installing a hut below above the holes.\nIt's an indoor fishing Ok, that's it.\nIn any case, the fish is very fresh.\nQuestion twenty-four.\nWhy fishermen king-style or cabin",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour conserver le poisson.",
+          "en": "To preserve fish."
+        },
+        {
+          "key": "B",
+          "fr": "Pour ranger leur matériel.",
+          "en": "To store their equipment."
+        },
+        {
+          "key": "C",
+          "fr": "Pour se réchauffer.",
+          "en": "To warm up."
+        },
+        {
+          "key": "D",
+          "fr": "Pour se reposer.",
+          "en": "To rest."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST30-Q25",
+      "num": 25,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q25_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Gros plan sur les Français qui partent pour réussir. Oui, tous ces Français que l'on dit nuls en anglais, bien ils n'ont plus peur de partir à la conquête du monde. En fait, il est toujours un peu difficile de cerner leur motivation profonde entre ceux qui franchissent les frontières pour monter un business, ceux qui cherchent un job, ceux qui s'exilent pour fuir une fiscalité asphyxiante ou bien ceux qui veulent tout simplement profiter d'une retraite au soleil. Les journalistes évoquent une tendance qui concerne les Français. Laquelle",
+      "transcriptEn": "Close-up on the French who set out to succeed. Yes, all these French people who are said to be bad at English, well they are no longer afraid of setting out to conquer the world. In fact, it is always a little difficult to identify their deep motivation between those who cross borders to start a business, those who are looking for a job, those who go into exile to escape suffocating taxation or those who simply want to enjoy a retirement in the sun. Journalists discuss a trend that concerns the French. Which",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils aiment passer leurs vieux jours dans le sud de la France.",
+          "en": "They like to spend their old days in the south of France."
+        },
+        {
+          "key": "B",
+          "fr": "Ils osent davantage partir à l’étranger qu’auparavant.",
+          "en": "They are more daring to go abroad than before."
+        },
+        {
+          "key": "C",
+          "fr": "Ils payent plus d’impôts que les autres citoyens européens.",
+          "en": "They pay more taxes than other European citizens."
+        },
+        {
+          "key": "D",
+          "fr": "Ils prennent des cours de langue pour améliorer leur niveau.",
+          "en": "They take language lessons to improve their level."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST30-Q26",
+      "num": 26,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q26_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Cette semaine, très chaud, la chaleur va de nouveau être difficile à supporter. Et cette situation fait les affaires des professionnels du touriste de la montagne. Là-bas, pendant la nuit, les températures vont de 12 à 15 degrés, ce qui permet de mieux se reposer. Pendant la journée, il est possible de faire des activités d'otic dans de l'eau bien fraîche et c'est ce dont tout le monde rêve actuellement. Question 26. Selon le reportage, que font les touristes pendant les grandes chaleurs",
+      "transcriptEn": "This week, very hot, the heat will again be difficult to bear. And this situation is good for mountain tourist professionals. There, during the night, temperatures range from 12 to 15 degrees, which allows you to rest better. During the day, it is possible to do otic activities in very cool water and that is what everyone dreams of these days. Question 26. According to the report, what do tourists do during the hot weather?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils annulent leurs activités.",
+          "en": "They cancel their activities."
+        },
+        {
+          "key": "B",
+          "fr": "IIs partent à la montagne.",
+          "en": "They go to the mountains."
+        },
+        {
+          "key": "C",
+          "fr": "Ils préfèrent sortir la nuit.",
+          "en": "They prefer to go out at night."
+        },
+        {
+          "key": "D",
+          "fr": "Ils restent au frais à l’intérieur.",
+          "en": "They stay cool inside."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST30-Q27",
+      "num": 27,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q27_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Comment les jeunes français envisagent-ils leur avenir La réponse est à lire dans le sondage publié aujourd'hui par le tout nouvel observatoire des jeunes et des familles, 1000 jeunes de dix-huit à vingt-cinq ans et 1000 familles ont été interrogées. Première surprise, les jeunes ont plutôt confiance en l'avenir à cinquante-deux pour 100 et même si les difficultés économiques les angoissent, 8 sur 10 estiment qu'ils obtiendront ce qu'ils veulent, les principaux obstacles seront le travail et le logement. Qu'apprend-on sur l'attitude des jeunes Français face à leur avenir",
+      "transcriptEn": "How do young French people see their future The answer can be read in the survey published today by the brand new observatory of young people and families, 1000 young people aged eighteen to twenty-five and 1000 families were questioned. First surprise, young people have rather confidence in the future at fifty-two percent and even if economic difficulties worry them, 8 out of 10 believe that they will obtain what they want, the main obstacles will be work and housing. What do we learn about the attitude of young French people towards their future?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils espèrent obtenir une allocation de l’État.",
+          "en": "They hope to obtain an allocation from the state."
+        },
+        {
+          "key": "B",
+          "fr": "IIs voient leur futur de manière positive.",
+          "en": "They see their future in a positive way."
+        },
+        {
+          "key": "C",
+          "fr": "Ils comptent sur le soutien de leurs proches.",
+          "en": "They rely on the support of their loved ones."
+        },
+        {
+          "key": "D",
+          "fr": "IIs refusent d’habiter chez leurs parents.",
+          "en": "They refuse to live with their parents."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST30-Q28",
+      "num": 28,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q28_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Mesdames, messieurs, suite à un incident technique, notre train arrive en gare de Valence TGV avec un retard de 45 minutes. Nous invitons tous les voyageurs qui descendent à se rapprocher du personnel de gare. Il vous remettra une enveloppe et un document à remplir et à retourner à l'adresse indiquée pour que la SNCF puisse vous virer la somme correspondant au prix de votre billet de train à titre de dédommagement. Nous vous prions de bien vouloir nous excuser pour la gêne occasionnée. Assurez-vous de n'avoir rien oublié à vos places. Bonne fin de journée. Quelle information le chef de train donne-t-il aux voyageurs",
+      "transcriptEn": "Ladies and gentlemen, following a technical incident, our train arrives at Valence TGV station with a delay of 45 minutes. We invite all travelers who get off to contact the station staff. He will give you an envelope and a document to fill out and return to the address indicated so that the SNCF can transfer you the sum corresponding to the price of your train ticket as compensation. We apologize for any inconvenience caused. Make sure you haven't forgotten anything in your seats. Have a good end of the day. What information does the conductor give to passengers",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils devront demander le remboursement de leur billet par écrit.",
+          "en": "They must request a refund of their ticket in writing."
+        },
+        {
+          "key": "B",
+          "fr": "IIs devront descendre en gare de Valence suite à une panne.",
+          "en": "They will have to get off at Valence station following a breakdown."
+        },
+        {
+          "key": "C",
+          "fr": "Ils devront patienter à leur place jusqu’à l’arrêt complet du train.",
+          "en": "They will have to wait in their place until the train comes to a complete stop."
+        },
+        {
+          "key": "D",
+          "fr": "Ils devront présenter leur billet à leur descente du train.",
+          "en": "They will have to present their ticket when they get off the train."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST30-Q29",
+      "num": 29,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q29_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Et on termine avec vous, Jean-Luc, qui posait une grande question existentielle, marcher ou courir Ça dépend. C'est ce qui ressort de quelques études récentes qui ont opposé les 2 exercices et mesurer leurs effets. L'une d'elles a été publiée le mois dernier dans la revue Medicine and Science and Sports and Exercise. Conclusion, en ce qui concerne la perte de poids, c'est la course qui l'emporte haut la main. Les coureurs sont plus minces, moins de surcharge pondérale que les marcheurs. Et passé l'âge de 55 ans, c'est encore plus vrai, même si le nombre de kilomètres parcourus à la course par semaine est minime. Il y une différence entre les coureurs et les marcheurs, et la cause pourrait être l'effet de la course sur l'appétit. Selon le chroniqueur, que permet la course par rapport à la marche",
+      "transcriptEn": "And we end with you, Jean-Luc, who asked a big existential question, walking or running. It depends. This is what emerges from some recent studies which contrasted the 2 exercises and measured their effects. One of them was published last month in the journal Medicine and Science and Sports and Exercise. Conclusion, when it comes to weight loss, running wins hands down. Runners are thinner, less overweight than walkers. And after the age of 55, this is even more true, even if the number of kilometers covered per week is minimal. There is a difference between runners and walkers, and the cause could be the effect of running on appetite. According to the columnist, what does running allow compared to walking?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De maigrir plus rapidement.",
+          "en": "To lose weight faster."
+        },
+        {
+          "key": "B",
+          "fr": "De manger sans compter.",
+          "en": "To eat without counting."
+        },
+        {
+          "key": "C",
+          "fr": "De s’entraîner moins souvent.",
+          "en": "To train less often."
+        },
+        {
+          "key": "D",
+          "fr": "De vivre plus longtemps.",
+          "en": "To live longer."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST30-Q30",
+      "num": 30,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q30_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Apprendre à gérer son argent n'est pas une priorité éducative alors que l'argent nous accompagne toute notre vie. Construire un budget, ça s'apprend, mais trop souvent le sujet est considéré tabou par les adultes, donc pas question d'en parler avec les enfants. Dans la sphère de l'école, aucune séance de travail n'est dédiée à cette question. Pourtant chacun est concerné dans sa vie professionnelle et personnelle par les principales notions que sont les coûts, les crédits, les prêts, les taux d'intérêt, l'endettement, l'économie à l'échelle de l'individu, voilà un domaine qui touche chaque français sans que jamais celui-ci y soit vraiment initié. Que dénonce cette journaliste",
+      "transcriptEn": "Learning to manage your money is not an educational priority even though money accompanies us throughout our lives. Building a budget can be learned, but too often the subject is considered taboo by adults, so there is no question of talking about it with children. In the school sphere, no working session is dedicated to this question. However, everyone is concerned in their professional and personal life by the main notions of costs, credits, loans, interest rates, debt, the economy at the individual level, this is an area that affects every French person without ever really being introduced to it. What does this journalist denounce?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’absence de formation sur l’élaboration d’un budget.",
+          "en": "Lack of training on developing a budget."
+        },
+        {
+          "key": "B",
+          "fr": "Le désintérêt des jeunes pour les questions financières.",
+          "en": "Young people's disinterest in financial matters."
+        },
+        {
+          "key": "C",
+          "fr": "Le manque de cours d’économie à l’université.",
+          "en": "The lack of economics courses at university."
+        },
+        {
+          "key": "D",
+          "fr": "Le peu d’informations des banques sur les crédits.",
+          "en": "The lack of information from banks on credits."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST30-Q31",
+      "num": 31,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q31_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "C'est le plus grand site archéologique du monde. Sur une superficie de quarante-quatre hectares, il accueille chaque année 2000000 et demi de visiteurs. C'est sa chance, mais c'est aussi son malheur, car ton pays, à une vingtaine de kilomètres de nappes, est en péril. L'Italie qui se présente comme l'héritière du plus grand patrimoine de l'humanité a bien tenté d'en prendre soin mais ces dernières années des effondrements à répétition nous montrent que l'on a franchi la frontière de l'urgence. C'est l'Europe qui s'émeut de l'état de quasi-abandon dans lequel se retrouve le site. Tout concourt à un laisser-aller dramatique, sans oublier l'inconscience des visiteurs qui se conduisent souvent dans ces ruines millénaires comme dans un vulgaire parc d'attraction. Qu'apprend-on sur le site historique de Pompéi",
+      "transcriptEn": "It is the largest archaeological site in the world. Covering an area of ​​forty-four hectares, it welcomes 2,000,000 and a half visitors each year. It's his luck, but it's also his misfortune, because your country, about twenty kilometers from the waters, is in danger. Italy, which presents itself as the heir to the greatest heritage of humanity, has tried to take care of it but in recent years, repeated collapses show us that we have crossed the border of emergency. It is Europe which is moved by the state of near abandonment in which the site finds itself. Everything contributes to a dramatic carelessness, without forgetting the unconsciousness of the visitors who often behave in these thousand-year-old ruins as in a common amusement park. What can we learn about the historic site of Pompeii",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’attitude des touristes accélère sa dégradation.",
+          "en": "The attitude of tourists accelerates its deterioration."
+        },
+        {
+          "key": "B",
+          "fr": "Le financement des travaux d’entretien est menacé.",
+          "en": "Funding for maintenance work is under threat."
+        },
+        {
+          "key": "C",
+          "fr": "Les autorités restaurent actuellement les vestiges.",
+          "en": "The authorities are currently restoring the remains."
+        },
+        {
+          "key": "D",
+          "fr": "L’intérêt pour l’architecture des lieux est en déclin.",
+          "en": "Interest in the architecture of places is declining."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST30-Q32",
+      "num": 32,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q32_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Encore une question qui est liée au temps. Pauline habite dans le sud et la neige est tombée en grosse quantité. Elle a peur que son poids ne casse les branches de ses arbres et de ses arbustes. Elle voudrait savoir donc s'il est conseillé de les agiter pour faire tomber la neige. À une condition, une seule qu'ils ne gèlent pas. C'est-à-dire que si vraiment la température demain, dehors était est un petit peu comme ce matin, le bois est extrêmement cassant, on attend donc le redoux des températures et là on peut effectivement agiter pour laisser tomber la neige et éviter que le poids ne casse les branches. Malheureusement, quantité de plantes, je pense aux grosses cèdres, vont souffrir du poids de la neige, car la neige représente un un poids énorme qui risque de causer quantité de de de dommages. Question trente-cinq. Selon ce journaliste, quel risque peut avoir la neige pour les plantes",
+      "transcriptEn": "Another question related to time. Pauline lives in the south and the snow fell in large quantities. She is afraid that her weight will break the branches of her trees and shrubs. She would therefore like to know if it is advisable to shake them to make the snow fall. On one condition, only one, that they don't freeze. That is to say that if the temperature really is tomorrow outside, it is a little bit like this morning, the wood is extremely brittle, so we wait for the temperatures to warm up and then we can actually shake to let the snow fall and prevent the weight from breaking the branches. Unfortunately, many plants, I am thinking of large cedars, will suffer from the weight of the snow, because the snow represents an enormous weight which risks causing a lot of damage. Question thirty-five. According to this journalist, what risk can snow have for plants?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle peut rompre les branches.",
+          "en": "It can break branches."
+        },
+        {
+          "key": "B",
+          "fr": "Elle peut geler les racines.",
+          "en": "It can freeze the roots."
+        },
+        {
+          "key": "C",
+          "fr": "Elle peut surchager les branches.",
+          "en": "It can overload the branches."
+        },
+        {
+          "key": "D",
+          "fr": "Elle peut empêcher la lumière du soleil.",
+          "en": "It can block sunlight."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST30-Q33",
+      "num": 33,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q33_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "En fait, comme on invite tous le dix-neuvième arrondissement de Paris, le canal de l'Ourc est devenu notre notre espace de baignade quotidien. Après une journée de travail, généralement, on se retrouve au bord du canal, tous ensemble et on se baigne. Aujourd'hui, on est entre 15 et 20 à se baigner régulièrement dans le canal de Lourdes. On est des jeunes étudiants fauchés qui ont envie de s'amuser, qui n'ont pas forcément les moyens aussi de partir de Paris. Que font les jeunes parisiens dont parle ce reportage",
+      "transcriptEn": "In fact, as we all invite the nineteenth arrondissement of Paris, the Ourc canal has become our daily swimming area. After a day of work, we generally meet at the edge of the canal, all together and go swimming. Today, there are between 15 and 20 of us swimming regularly in the Lourdes canal. We are young, broke students who want to have fun, who don't necessarily have the means to leave Paris. What are the young Parisians doing that this report talks about?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils nagent en plein air dans la capitale.",
+          "en": "They swim outdoors in the capital."
+        },
+        {
+          "key": "B",
+          "fr": "IIs s’amusent dans un parc d’attractions.",
+          "en": "They are having fun in an amusement park."
+        },
+        {
+          "key": "C",
+          "fr": "Ils se retrouvent à la piscine municipale.",
+          "en": "They meet at the municipal swimming pool."
+        },
+        {
+          "key": "D",
+          "fr": "Ils sont en vacances au bord de la mer.",
+          "en": "They are on vacation by the sea."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST30-Q34",
+      "num": 34,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q34_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "C'est une des plus grandes chansons qui a été faite dans toute l'histoire de la chanson francophone. C'est un court métrage, en fait c'est même un long métrage en quelques minutes et d'arriver à dépeindre tout un univers où on comprend la complexité du personnage où on peut mettre dans un contexte social où on peut on a même presque des parfums on a on a tout dans cette chanson là donc c'est c'est oui c'est un c'est pour moi, c'est c'est comme si je j'avais chanté un un grand maître. Si j'étais en classique, j'aurais way back, là j'ai chanté Asnov, j'ai chanté cette chanson d'Asnov. De quoi parle cet artiste",
+      "transcriptEn": "It is one of the greatest songs that has been made in the entire history of French song. It's a short film, in fact it's even a feature film in a few minutes and to manage to depict an entire universe where we understand the complexity of the character where we can put in a social context where we can we even almost have perfumes we have we have everything in this song there so it's it's yes it's a it's for me, it's it's as if I had sung a a great master. If I was in classical, I would have way back, there I sang Asnov, I sang this song by Asnov. What is this artist about?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De la particularité de sa voix.",
+          "en": "Of the particularity of his voice."
+        },
+        {
+          "key": "B",
+          "fr": "De la reprise d’une œuvre.",
+          "en": "The resumption of a work."
+        },
+        {
+          "key": "C",
+          "fr": "De sa nouvelle tournée.",
+          "en": "From his new tour."
+        },
+        {
+          "key": "D",
+          "fr": "De son dernier rôle au cinéma.",
+          "en": "From his last film role."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST30-Q35",
+      "num": 35,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q35.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Quand vous revenez de Chicago, vous fondez d'abord Héritage Montréal. Pourquoi Vous savez, quand je suis revenue de Chicago, j'étais là pendant des quelques années à prendre des photographies des bâtiments pierre grise. À Montréal. Oui, parce que j'ai pu trouvé ça formidable et ça délimitait. C'était une façon de marquer chaque quartier de Montréal. Alors, j'ai fait ça avec un photographe, très bien. Et puis, quand nous étions dans, par exemple, un écouvrant, on nous a dit, mais pourquoi est-ce que vous êtes dans cette bâtiment C'est vêtu, on va des monnaies restées comme ça partout. Alors finalement, on a compris qu'il fallait vraiment s'incarner ça, surtout que tu venais de Chicago et puis toutes les villes autour des 3, c'est un peu partout. Il y avait peut-être un bâtiment qui est resté debout, un bâtiment vectoriel, et puis tout s'est aplati, c'était une période féroce. Question 34. Dans quel but a été fait ce reportage photo",
+      "transcriptEn": "When you returned from Chicago, you first founded Héritage Montréal. Why You know, when I came back from Chicago, I was there for a few years taking photographs of the gray stone buildings. In Montreal. Yes, because I found it wonderful and it delimited. It was a way of marking each neighborhood of Montreal. So, I did that with a photographer, very good. And then, when we were in, for example, a shelter, we were told, but why are you in this building? It's dressed, we're going to see coins left like that everywhere. So finally, we understood that we really had to embody that, especially since you came from Chicago and then all the cities around the 3, it's a bit everywhere. There was maybe a building that stayed standing, a vector building, and then everything flattened out, it was a fierce time. Question 34. For what purpose was this photo report made?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour accélérer la rénovation d’anciennes constructions.",
+          "en": "To speed up the renovation of old buildings."
+        },
+        {
+          "key": "B",
+          "fr": "Pour comparer les styles des maisons nord-américaines.",
+          "en": "To compare the styles of North American houses."
+        },
+        {
+          "key": "C",
+          "fr": "Pour conserver la trace du patrimoine architectural.",
+          "en": "To preserve the trace of architectural heritage."
+        },
+        {
+          "key": "D",
+          "fr": "Pour dénoncer la dégradation des logements urbains.",
+          "en": "To denounce the deterioration of urban housing."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST30-Q36",
+      "num": 36,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q36_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Petit dicton au rayon du bon sens près de chez nous, quand on a un problème, et bien dormons dessus. Rien de tel qu'une bonne nuit de sommeil pour y voir clair. Bien, cette vérité, sachez-le, les chercheurs américains de l'université de Californie l'ont démontré scientifiquement. Le sommeil permet de résoudre des problèmes sans que vous fassiez quoi que ce soit. Quand on dort, vous le savez, on alterne les périodes de sommeil profond et de sommeil paradoxal. Bien, cette phase paradoxale riche en rêves jouerait un rôle essentiel dans l'inventivité et dans la résolution des problèmes. Vous avez donc compris le message, il faut dormir. Question 36. Qu'a-t-on découvert sur le sommeil",
+      "transcriptEn": "Little saying in the common sense section near us, when we have a problem, let's sleep on it. Nothing like a good night's sleep to see things clearly. Well, this truth, know that American researchers from the University of California have scientifically demonstrated it. Sleep allows you to solve problems without you doing anything. When we sleep, as you know, we alternate between periods of deep sleep and paradoxical sleep. Well, this dream-rich paradoxical phase would play an essential role in inventiveness and problem-solving. So you got the message, you need to sleep. Question 36. What was discovered about sleep",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il conditionne l’humeur",
+          "en": "It conditions the mood"
+        },
+        {
+          "key": "B",
+          "fr": "Il dope l’énergie",
+          "en": "It boosts energy"
+        },
+        {
+          "key": "C",
+          "fr": "Il minimise l’angoisse",
+          "en": "It minimizes anxiety"
+        },
+        {
+          "key": "D",
+          "fr": "Il stimule la créativité",
+          "en": "It stimulates creativity"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST30-Q37",
+      "num": 37,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q37_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Camille Claudel restera pour la postérité une élève de Rodin, elle est exposée dans le musée Auguste Rodin, elle est connue comme telle, elle a beaucoup reçu de Rodin mais elle s'en est servie pour créer une oeuvre totalement différente. On connaît évidemment la fameuse phrase, je lui ai montré où trouver de l'or, mais l'or qu'elle trouvait bien à elle. C'est très flagrant quand on compare plusieurs oeuvres. À côté du penseur qui est, c'est vrai, d'une puissance ramassée, tout en muscles et qui dégage une force presque brute. L'homme penché, lui, est construit comme presque un arbre dont on voit les nervures, dont on saisit les muscles, les nerfs, l'attitude et presque plus la pensée que que chez le penseur. Sur quoi porte l'intervention",
+      "transcriptEn": "Camille Claudel will remain for posterity a student of Rodin, she is exhibited in the Auguste Rodin museum, she is known as such, she received a lot from Rodin but she used it to create a totally different work. We obviously know the famous phrase, I showed her where to find gold, but the gold she found was her own. This is very obvious when we compare several works. Next to the thinker who is, it is true, of concentrated power, all muscles and who exudes almost raw strength. The leaning man, for his part, is constructed almost like a tree whose veins we see, whose muscles, nerves, attitude and thought we can grasp almost more than in the thinker. What is the intervention about?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La relation liant Camille Claudel et Rodin.",
+          "en": "The relationship between Camille Claudel and Rodin."
+        },
+        {
+          "key": "B",
+          "fr": "La richesse du musée Auguste Rodin.",
+          "en": "The wealth of the Auguste Rodin museum."
+        },
+        {
+          "key": "C",
+          "fr": "Les difficultés rencontrées par Rodin.",
+          "en": "The difficulties encountered by Rodin."
+        },
+        {
+          "key": "D",
+          "fr": "Les sources d’inspiration de Rodin.",
+          "en": "Rodin's sources of inspiration."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST30-Q38",
+      "num": 38,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q38_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Alors aussi bien dans le public que dans le privé, cette, ce mal-être au travail résulte selon vous d'une mutation sociale profonde et structurelle du marché du travail de notre rapport au travail Ce que l'on constate, c'est que, pour essayer de résumer ça, le travail était issu, étymologiquement, du trivial 9, le poteau de torture. Tu gagneras ta vie à la sueur de ton front, et caetera, c'est-à-dire la pénibilité physique. Or, on constate, et c'est le paradoxe, qu'en fait, le temps de travail dans la vie a plutôt diminué, et la pénibilité physique a considérablement diminué dans la plupart des métiers. Mais ça a été compensé par, ou transformé par une charge psychique, une mobilisation psychique et une pénibilité subjective, et donc le malaise s'est placé. Question trente-huit. Explique l'intervenant à propos de la pénibilité au travail.",
+      "transcriptEn": "So both in the public and in the private sector, this, this unhappiness at work results, according to you, from a profound and structural social change in the labor market and our relationship to work. What we see is that, to try to summarize this, work came, etymologically, from the trivial 9, the torture post. You will earn your living by the sweat of your brow, et cetera, that is to say physical hardship. However, we see, and this is the paradox, that in fact, working time in life has rather decreased, and physical arduousness has considerably decreased in most professions. But this was compensated for, or transformed by a psychic load, a psychic mobilization and a subjective difficulty, and therefore the discomfort took place. Question thirty-eight. Explains the speaker about arduousness at work.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La pénibilité au travail est d’ordre physique.",
+          "en": "The difficulty at work is physical."
+        },
+        {
+          "key": "B",
+          "fr": "Moins de travail physique, plus de stress explique le malaise.",
+          "en": "Less physical work, more stress explains the discomfort."
+        },
+        {
+          "key": "C",
+          "fr": "Augmentation de la pénibilité physique et psychique.",
+          "en": "Increased physical and psychological hardship."
+        },
+        {
+          "key": "D",
+          "fr": "Le malaise vient de plus de travail dans le privé.",
+          "en": "The discomfort comes from more work in the private sector."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST30-Q39",
+      "num": 39,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_169_quizId_78/30q39.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "D'après les hackers, plus nous ne résistons d'annabilité et plus nous ne s'arrêtons de sérotonine, de leur manque d'avéhumeurs. De plus, la pluie aurait des effets positifs sur le cerveau en activant des connexions qui sont moins vivaces quand la compassion est atteinte. Pensées hostiles, migraines augmentent le rythme cardiaque et la pression artérielle alors que la gentillesse abaisse le niveau de stress et appelle de n'importe qui. On a vu les gens vous plaire de méchanceté. L'agressivité de pratiquer au quotidien augmente les risques cardiaques et conduit à une solitude qui aggrave tous les problèmes. Question 39 D'après les chercheurs comme le journaliste, qu'est-ce qui est bénéfique pour la santé",
+      "transcriptEn": "According to hackers, the more we resist annability and the more we stop serotonin, their lack of moods. In addition, rain would have positive effects on the brain by activating connections that are less vivid when compassion is achieved. Hostile thoughts, migraines increase heart rate and blood pressure while kindness lowers stress levels and calls from anyone. We have seen people please you with malice. The aggressiveness of practicing on a daily basis increases heart risks and leads to loneliness which aggravates all problems. Question 39 According to researchers like the journalist, what is beneficial for health",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pratiquer des exercices mentaux.",
+          "en": "Practice mental exercises."
+        },
+        {
+          "key": "B",
+          "fr": "Exprimer ses sentiments.",
+          "en": "Express your feelings."
+        },
+        {
+          "key": "C",
+          "fr": "Se montrer chaleureux.",
+          "en": "Be warm."
+        },
+        {
+          "key": "D",
+          "fr": "Se retirer régulièrement au calme.",
+          "en": "Regularly retreat to peace and quiet."
+        }
+      ],
+      "correct": "C"
+    }
+  ]
+}

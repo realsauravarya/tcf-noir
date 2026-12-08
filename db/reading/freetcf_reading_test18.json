@@ -1,0 +1,1579 @@
+{
+  "id": "freetcf_reading_test18",
+  "section": "reading",
+  "title": "FreeTCF — Test 18",
+  "code": "OP-FREETCF-R-T18",
+  "sourcePdf": "",
+  "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test18&qnumber=1",
+  "questionCount": 39,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "questions": [
+    {
+      "id": "CE-TEST18-Q1",
+      "num": 1,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Qu’est-ce que la bibliothèque de Chatou organise ?",
+      "promptEn": "What does the Chatou library organize?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La bibliothèque de Chatou vous invite à passer un moment parent-enfant mercredi prochain.\nVenez avec votre enfant écrire une histoire avec des dessins.\nÀ la fin de la journée, nous imprimerons ces histoires et vous pourrez repartir avec un petit livre !",
+      "passageEn": "The Chatou library invites you to spend some parent-child time next Wednesday.\nCome with your child to write a story with drawings.\nAt the end of the day, we will print these stories and you can leave with a little book!",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La décoration de ses salles.",
+          "en": "The decoration of its rooms."
+        },
+        {
+          "key": "B",
+          "fr": "La lecture d’un roman jeunesse.",
+          "en": "Reading a children's novel."
+        },
+        {
+          "key": "C",
+          "fr": "Une activité à faire en famille.",
+          "en": "An activity to do as a family."
+        },
+        {
+          "key": "D",
+          "fr": "Une rencontre avec un auteur.",
+          "en": "A meeting with an author."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST18-Q2",
+      "num": 2,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Quel transport circule après 23h ?",
+      "promptEn": "What transport runs after 11 p.m.?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La société des transports T2C offre plusieurs moyens de transport publics : trente-quatre stations de tramway, de train et de métro en journée, 23 lignes de bus, dont une de nuit.\nPlus de renseignements sur notre site www.t2c.fr !",
+      "passageEn": "The T2C transport company offers several means of public transport: thirty-four tram, train and metro stations during the day, 23 bus lines, including one at night.\nMore information on our website www.t2c.fr!",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Le bus.",
+          "en": "The bus."
+        },
+        {
+          "key": "B",
+          "fr": "Le métro.",
+          "en": "The metro."
+        },
+        {
+          "key": "C",
+          "fr": "Le train.",
+          "en": "The train."
+        },
+        {
+          "key": "D",
+          "fr": "Le tramway.",
+          "en": "The tram."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST18-Q3",
+      "num": 3,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Qu’est-ce que Simon va faire ?",
+      "promptEn": "What will Simon do?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Salut Anthony,\nJe t’annonce une bonne nouvelle : j’ai trouvé un poste de vendeur pour cet été !\nC’est dans une boutique du centre-ville de Bordeaux.\nC’est un peu loin de la maison, mais en voiture j’y serai en 20 minutes.\nOn fêtera ça samedi !\nSimon",
+      "passageEn": "Hi Anthony,\nI have good news for you: I found a sales position for this summer!\nIt’s in a store in downtown Bordeaux.\nIt's a little far from the house, but by car I'll be there in 20 minutes.\nWe'll celebrate on Saturday!\nSimon",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Acheter une voiture.",
+          "en": "Buy a car."
+        },
+        {
+          "key": "B",
+          "fr": "Aller chez Anthony.",
+          "en": "Go to Anthony's."
+        },
+        {
+          "key": "C",
+          "fr": "Faire des courses samedi.",
+          "en": "Go shopping on Saturday."
+        },
+        {
+          "key": "D",
+          "fr": "Travailler à Bordeaux.",
+          "en": "Work in Bordeaux."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST18-Q4",
+      "num": 4,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Que propose le club « Images » ?",
+      "promptEn": "What does the “Images” club offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "IMAGES\nVous êtes passionné de photographie et vous voulez partager vos créations ?\nInscrivez-vous au prix du « Petit Reporter » : envoyez une photo sur le thème de l’amitié au club « Images » !\nUn appareil photo à gagner !\nInscription : www.clubImages.fr/PrixPetitReporter",
+      "passageEn": "PICTURES\nAre you passionate about photography and want to share your creations?\nRegister for the “Little Reporter” prize: send a photo on the theme of friendship to the “Images” club!\nA camera to win!\nRegistration: www.clubImages.fr/PrixPetitReporter",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’acheter du matériel en soldes.",
+          "en": "To buy equipment on sale."
+        },
+        {
+          "key": "B",
+          "fr": "De participer à un concours.",
+          "en": "To participate in a competition."
+        },
+        {
+          "key": "C",
+          "fr": "De rencontre des professionnels.",
+          "en": "Meeting professionals."
+        },
+        {
+          "key": "D",
+          "fr": "De suivre des cours débutants.",
+          "en": "To take beginner courses."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST18-Q5",
+      "num": 5,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Qu’est-ce que cette annonce propose ?",
+      "promptEn": "What does this ad offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "SAMEDI 29 JUIN,\nVENEZ COURIR 10KM POUR AIDER L’ASSOCIATION « TOUT ENSEMBLE POUR LA PAIX ».\nRENDEZ-VOUS À 10H, AU PARC DE VINCENNES.\nAMBIANCE SYMPATHIQUE ET REPAS OFFERT POUR LES SPORTIFS.\nVENEZ NOMBREUX !",
+      "passageEn": "SATURDAY JUNE 29,\nCOME RUN 10KM TO HELP THE “ALL TOGETHER FOR PEACE” ASSOCIATION.\nMEET AT 10 A.M. AT VINCENNES PARK.\nFRIENDLY ATMOSPHERE AND FREE MEAL FOR ATHLETES.\nCOME IN MANY!",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’aider à organiser une fête.",
+          "en": "To help organize a party."
+        },
+        {
+          "key": "B",
+          "fr": "De devenir membre d’une association.",
+          "en": "To become a member of an association."
+        },
+        {
+          "key": "C",
+          "fr": "De distribuer des repas gratuits.",
+          "en": "To distribute free meals."
+        },
+        {
+          "key": "D",
+          "fr": "De participer à un événement sportif.",
+          "en": "To participate in a sporting event."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST18-Q6",
+      "num": 6,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que demande Cannelle à son amie ?",
+      "promptEn": "What does Cinnamon ask her friend?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "De : cannelle@lilo.com\nÀ : Elke@mail.com\nSalut Elke,\nC’est bientôt la fête de nos 20 ans de mariage !\nBeaucoup d’invités viendront avec leurs enfants.\nComme tu adores les petits, pourrais-tu t’occuper d’eux en journée ?\nQuand ils seront couchés, nous pourrons danser tous ensemble.\nMerci, bisous.\nCannelle",
+      "passageEn": "From: cinnamon@lilo.com\nTo: Elke@mail.com\nHi Elke,\nIt's almost our 20th wedding anniversary!\nMany guests will come with their children.\nAs you love little ones, could you take care of them during the day?\nWhen they are in bed, we can all dance together.\nThank you, kisses.\nCinnamon",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’écrire aux invités.",
+          "en": "To write to guests."
+        },
+        {
+          "key": "B",
+          "fr": "D’organiser la fête.",
+          "en": "To organize the party."
+        },
+        {
+          "key": "C",
+          "fr": "De garder des enfants.",
+          "en": "To look after children."
+        },
+        {
+          "key": "D",
+          "fr": "De préparer des danses.",
+          "en": "To prepare dances."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST18-Q7",
+      "num": 7,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Pourquoi Madame Lebon écrit-elle cette annonce ?",
+      "promptEn": "Why is Madame Lebon writing this ad?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Chers professeurs,\nChers étudiants,\nVenez rencontrer les nouveaux étudiants de la semaine!\nCe mardi, de 8 h 30 à 10 h 30.\nRendez-vous salle « Les Mimosas ».\nJ. Lebon, directrice École de langues ABC.",
+      "passageEn": "Dear teachers,\nDear students,\nCome meet the new students of the week!\nThis Tuesday, from 8:30 a.m. to 10:30 a.m.\nMeet in the “Les Mimosas” room.\nJ. Lebon, director ABC Language School.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour changer un horaire.",
+          "en": "To change a schedule."
+        },
+        {
+          "key": "B",
+          "fr": "Pour organiser une fête.",
+          "en": "To organize a party."
+        },
+        {
+          "key": "C",
+          "fr": "Pour présenter des élèves.",
+          "en": "To introduce students."
+        },
+        {
+          "key": "D",
+          "fr": "Pour proposer une sortie.",
+          "en": "To suggest an outing."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST18-Q8",
+      "num": 8,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que doit faire Madame Chanmont ?",
+      "promptEn": "What should Madame Chanmont do?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Madame Chanmont,\nVous avez participé à notre concours et vous avez gagné un séjour d’une semaine tout compris (transport, hébergement, restauration) pour deux personnes en Italie.\nPrenez contact par courriel avec notre service clientèle pour avoir toutes les informations.\nLe service commercial.",
+      "passageEn": "Mrs Chanmont,\nYou participated in our competition and you won an all-inclusive one-week stay (transport, accommodation, catering) for two people in Italy.\nContact our customer service by email for all the information.\nThe sales department.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Écrire un message.",
+          "en": "Write a message."
+        },
+        {
+          "key": "B",
+          "fr": "Prendre un billet d’avion.",
+          "en": "Get a plane ticket."
+        },
+        {
+          "key": "C",
+          "fr": "Réserver un hôtel.",
+          "en": "Book a hotel."
+        },
+        {
+          "key": "D",
+          "fr": "S’inscrire à un jeu.",
+          "en": "Register for a game."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST18-Q9",
+      "num": 9,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Qu’est-ce que cette annonce propose ?",
+      "promptEn": "What does this ad offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Vous avez une expérience dans l’éducation ?\nVous avez du temps libre et vous avez envie d’aider des élèves en difficulté ?\nOffrez vos services de soutien scolaire dans notre association de quartier.\nÉcrivez-nous à : avotreservice@mandarine.fr",
+      "passageEn": "Do you have experience in education?\nDo you have free time and want to help students in difficulty?\nOffer your academic support services in our neighborhood association.\nWrite to us at: avotreservice@mandarine.fr",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De donner des cours.",
+          "en": "To give lessons."
+        },
+        {
+          "key": "B",
+          "fr": "De garder des enfants.",
+          "en": "To look after children."
+        },
+        {
+          "key": "C",
+          "fr": "De rencontre des voisins.",
+          "en": "Meeting neighbors."
+        },
+        {
+          "key": "D",
+          "fr": "De suivre des formations.",
+          "en": "To follow training."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST18-Q10",
+      "num": 10,
+      "level": "A2",
+      "points": 9,
+      "prompt": "À quoi sert cette application ?",
+      "promptEn": "What is this app for?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Marché facile est une application pour téléphone portable qui vous conseille les bons fruits et légumes de saison dans les supermarchés.\nElle donne aussi des informations sur le fromage, la viande et le poisson.",
+      "passageEn": "Easy Market is a mobile phone application that advises you on the right seasonal fruits and vegetables in supermarkets.\nIt also gives information on cheese, meat and fish.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "À acheter sur internet.",
+          "en": "To buy on the internet."
+        },
+        {
+          "key": "B",
+          "fr": "À choisir ses produits.",
+          "en": "To choose your products."
+        },
+        {
+          "key": "C",
+          "fr": "À noter les magasins.",
+          "en": "Note the stores."
+        },
+        {
+          "key": "D",
+          "fr": "À trouver des recettes.",
+          "en": "To find recipes."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST18-Q11",
+      "num": 11,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Pourquoi cette ville est-elle particulière ?",
+      "promptEn": "Why is this city special?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Montréal, la plus grande ville du Québec, figure en tête de liste des métropoles francophones.\nPartons à la découverte de ce morceau du Vieux Continent intégré au Nouveau Monde !\nOn la décrit comme la cité la plus européenne d’Amérique, mais surtout comme la plus américaine des francophones.\nEt c’est d’abord cet aspect-là qui surprend les Européens tout juste arrivés dans cette ville pleine d’énergie et de caractère.",
+      "passageEn": "Montreal, the largest city in Quebec, tops the list of French-speaking metropolises.\nLet’s set off to discover this piece of the Old Continent integrated into the New World!\nIt is described as the most European city in America, but above all as the most American of French speakers.\nAnd it is first of all this aspect which surprises Europeans who have just arrived in this city full of energy and character.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "C’est la destination préférée des touristes français.",
+          "en": "It is the favorite destination for French tourists."
+        },
+        {
+          "key": "B",
+          "fr": "De plus en plus de jeunes souhaitent s’y installer.",
+          "en": "More and more young people want to settle there."
+        },
+        {
+          "key": "C",
+          "fr": "Elle réunit les caractéristiques de deux continents.",
+          "en": "It brings together the characteristics of two continents."
+        },
+        {
+          "key": "D",
+          "fr": "On y entend des langues du monde entier.",
+          "en": "We hear languages from all over the world."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST18-Q12",
+      "num": 12,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que propose cette annonce ?",
+      "promptEn": "What does this ad offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "SAUVEZ DES VIES\nTous les samedis pendant l’été, vous pouvez donner votre sang pour les malades et les blessés.\nOù ?\nDans un camion spécialisé garé devant la mairie.\nNOUS AVONS BESOIN DE VOUS !",
+      "passageEn": "SAVE LIVES\nEvery Saturday during the summer you can donate blood for the sick and injured.\nOr ?\nIn a specialized truck parked in front of the town hall.\nWE NEED YOU!",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’aider des malades.",
+          "en": "To help sick people."
+        },
+        {
+          "key": "B",
+          "fr": "De faire un don.",
+          "en": "To make a donation."
+        },
+        {
+          "key": "C",
+          "fr": "De s’informer à la mairie.",
+          "en": "Get information at the town hall."
+        },
+        {
+          "key": "D",
+          "fr": "De travailler l’été.",
+          "en": "To work in the summer."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST18-Q13",
+      "num": 13,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quelle activité est proposée dans cette annonce ?",
+      "promptEn": "What activity is offered in this ad?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Nous cherchons des acteurs sportifs entre 18 et 45 ans.\nExpérience comme chanteur et danseur souhaitée.\nLe tournage se fera à Limoges.\nSi vous êtes intéressé(e), envoyez votre CV à casting@art.com.",
+      "passageEn": "We are looking for sports actors between 18 and 45 years old.\nExperience as a singer and dancer desired.\nFilming will take place in Limoges.\nIf you are interested, send your CV to casting@art.com.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Écrire une pièce.",
+          "en": "Write a play."
+        },
+        {
+          "key": "B",
+          "fr": "Jouer dans un film.",
+          "en": "Act in a movie."
+        },
+        {
+          "key": "C",
+          "fr": "Organiser un concert.",
+          "en": "Organize a concert."
+        },
+        {
+          "key": "D",
+          "fr": "Participer à une course.",
+          "en": "Participate in a race."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST18-Q14",
+      "num": 14,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que propose ce concours ?",
+      "promptEn": "What does this competition offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "VOUS MANGEZ ITALIEN, DANSEZ LE FLAMENCO OU APPRENEZ LE SUÉDOIS ?\nPartagez vos images qui montrent que l’Europe fait partie de votre vie.\nParticipez au concours « Fenêtres sur l’Europe ».\nÀ gagner : un séjour à Bruxelles ou un atelier cuisine.",
+      "passageEn": "DO YOU EAT ITALIAN, DANCE FLAMENCO OR LEARN SWEDISH?\nShare your images that show that Europe is part of your life.\nTake part in the “Windows on Europe” competition.\nTo be won: a stay in Brussels or a cooking workshop.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De découvrir une langue.",
+          "en": "To discover a language."
+        },
+        {
+          "key": "B",
+          "fr": "De faire un spectacle.",
+          "en": "To put on a show."
+        },
+        {
+          "key": "C",
+          "fr": "D’envoyer des photos.",
+          "en": "To send photos."
+        },
+        {
+          "key": "D",
+          "fr": "D’inventer une recette.",
+          "en": "To invent a recipe."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST18-Q15",
+      "num": 15,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que pourra-t-on faire aux soirées du livre de jeunesse ?",
+      "promptEn": "What can we do at children's book evenings?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Lundi prochain, en France, les librairies organisent une soirée du livre de jeunesse.\nAu programme, des activités pour enfants et des dégustations de desserts.\nOn pourra aussi voir sur grand écran les princes et princesses du cinéma.",
+      "passageEn": "Next Monday, in France, bookstores are organizing a children's book evening.\nOn the program, activities for children and dessert tastings.\nWe will also be able to see the princes and princesses of cinema on the big screen.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Écouter des chansons.",
+          "en": "Listen to songs."
+        },
+        {
+          "key": "B",
+          "fr": "Gagner des cadeaux.",
+          "en": "Win gifts."
+        },
+        {
+          "key": "C",
+          "fr": "Goûter des recettes.",
+          "en": "Taste recipes."
+        },
+        {
+          "key": "D",
+          "fr": "Jouer dans un film.",
+          "en": "Act in a movie."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST18-Q16",
+      "num": 16,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Selon cet article, à quelle condition les gens quitteraient la ville ?",
+      "promptEn": "According to this article, under what condition would people leave the city?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Et si on partait vivre à la campagne ?\nBeaucoup d’habitants de la ville rêvent d’une maison, d’un jardin potager.\nEn justement, de plus en plus de régions et de villes s’organisent pour attirer ces candidats et leur famille au départ.\nUn salon est organisé sur cette question aujourd’hui à Paris.\nSelon un sondage, 30% des habitants de l’agglomération parisienne seraient prêts à partir.\nS’ils pouvaient pratiquer une activité professionnelle qui leur plaît, ils partiraient sans hésiter.",
+      "passageEn": "What if we went to live in the countryside?\nMany city residents dream of a house, a vegetable garden.\nIn fact, more and more regions and cities are organizing themselves to attract these candidates and their families initially.\nA fair is being organized on this issue today in Paris.\nAccording to a survey, 30% of residents of the Paris metropolitan area would be ready to leave.\nIf they could practice a professional activity that they liked, they would leave without hesitation.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Avoir un logement spacieux.",
+          "en": "Have spacious accommodation."
+        },
+        {
+          "key": "B",
+          "fr": "Exercer un travail satisfaisant.",
+          "en": "Do a satisfying job."
+        },
+        {
+          "key": "C",
+          "fr": "Modifier le rythme quotidien.",
+          "en": "Change the daily rhythm."
+        },
+        {
+          "key": "D",
+          "fr": "Se rapprocher du monde agricole.",
+          "en": "Get closer to the agricultural world."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST18-Q17",
+      "num": 17,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Qu’est-ce qui attire les gens à Nantes ?",
+      "promptEn": "What attracts people to Nantes?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La ville de Nantes a de quoi séduire grâce à son dynamisme culturel.\nSon renouveau, débuté il y a plus de deux décennies, est exceptionnel.\nElle a retrouvé le goût du risque, un grain de folie et un peu de naïveté.\nNantes, la bourgeoise cité des ducs de Bretagne est une vraie boîte à idées, toujours en quête de nouvelles manières de conjuguer le « vivre ensemble ».\nPas étonnant qu’elle connaisse une des plus fortes croissances des métropoles de France.",
+      "passageEn": "The city of Nantes has something to seduce with its cultural dynamism.\nIts revival, which began more than two decades ago, is exceptional.\nShe has rediscovered a taste for risk, a touch of madness and a little naivety.\nNantes, the bourgeois city of the Dukes of Brittany, is a real box of ideas, always looking for new ways to combine “living together”.\nNo wonder it is experiencing one of the strongest growth rates among French metropolises.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Sa position géographique.",
+          "en": "Its geographical position."
+        },
+        {
+          "key": "B",
+          "fr": "Ses traditions régionales.",
+          "en": "Its regional traditions."
+        },
+        {
+          "key": "C",
+          "fr": "Son ambiance créative.",
+          "en": "Its creative atmosphere."
+        },
+        {
+          "key": "D",
+          "fr": "Son économie stable.",
+          "en": "Its stable economy."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST18-Q18",
+      "num": 18,
+      "level": "B1",
+      "points": 15,
+      "prompt": "D’après cet article, qu’apporte l’utilisation de Twitter aux élèves ?",
+      "promptEn": "According to this article, what does using Twitter bring to students?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "PEDAGOGIE\nTwitter dès l’école primaire, pour donner le goût d’écrire, de lire et de l’orthographe.\nUn instituteur raconte: « J’utilise Twitter dans ma classe depuis un an. Les productions d’élèves sont de plus en plus intéressantes. Grâce à Twitter, je peux approfondir les notions de façon concrète.\nLes activités scolaires paraissent artificielles, hors contexte voire dénuées de sens. Pourquoi essayer de maîtriser l’écriture ? Les enfants n’y songent même pas, car leurs travaux sont cantonnés à des cahiers, eux-mêmes enfermés dans des casiers ou des cartables.\nIls n’ont pas l’occasion de partager leurs productions, de les confronter, d’argumenter leurs choix. »",
+      "passageEn": "PEDAGOGY\nTwitter from primary school, to give people a taste for writing, reading and spelling.\nA teacher says: “I have been using Twitter in my class for a year. Student productions are becoming more and more interesting. Thanks to Twitter, I can deepen the concepts in a concrete way.\nSchool activities seem artificial, out of context or even meaningless. Why try to master writing? The children don't even think about it, because their work is confined to notebooks, themselves locked in lockers or school bags.\nThey do not have the opportunity to share their productions, to compare them, to argue their choices. »",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils apprennent à se servir correctement des réseaux sociaux.",
+          "en": "They learn how to use social networks correctly."
+        },
+        {
+          "key": "B",
+          "fr": "Ils communiquent plus facilement avec l’instituteur.",
+          "en": "They communicate more easily with the teacher."
+        },
+        {
+          "key": "C",
+          "fr": "Ils comprennent mieux l’intérêt des apprentissages proposés.",
+          "en": "They better understand the benefits of the learning offered."
+        },
+        {
+          "key": "D",
+          "fr": "Ils sont attentifs après un moment de détente.",
+          "en": "They are attentive after a moment of relaxation."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST18-Q19",
+      "num": 19,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Qu’explique ce texte au sujet des outils numériques ?",
+      "promptEn": "What does this text explain about digital tools?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les recherches sur le cerveau et le numérique n’en sont qu’à leurs débuts.\nSi le cerveau reste génétiquement constant, il s’adapte culturellement aux innovations de l’époque.\nAinsi, depuis que nous utilisons les objets connectés, notre rapport à la mémoire a changé.\nQuant à la concentration, trois facteurs perturbent son fonctionnement : le fait de tenter de faire plusieurs tâches à la fois, celui d’être bombardé d’informations, et enfin celui d’être interrompu fréquemment par des notifications.\nPar conséquent, les apprentissages, l’assimilation des informations et la capacité d’enchaîner les tâches s’en trouvent ralentis.",
+      "passageEn": "Research on the brain and digital technology is only just beginning.\nIf the brain remains genetically constant, it adapts culturally to the innovations of the time.\nSo, since we started using connected objects, our relationship with memory has changed.\nAs for concentration, three factors disrupt its functioning: trying to do several tasks at once, being bombarded with information, and finally being frequently interrupted by notifications.\nConsequently, learning, the assimilation of information and the ability to sequence tasks are slowed down.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils améliorent l’efficacité au travail.",
+          "en": "They improve work efficiency."
+        },
+        {
+          "key": "B",
+          "fr": "Ils dérèglent les rythmes biologiques.",
+          "en": "They disrupt biological rhythms."
+        },
+        {
+          "key": "C",
+          "fr": "Ils fluidifient les relations sociales.",
+          "en": "They make social relations more fluid."
+        },
+        {
+          "key": "D",
+          "fr": "Ils modifient les aptitudes mentales.",
+          "en": "They modify mental abilities."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST18-Q20",
+      "num": 20,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quelle est l’opinion du journaliste sur le film « Normandie nue » ?",
+      "promptEn": "What is the journalist’s opinion on the film “Nude Normandy”?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Il y a quelque chose de rare dans « Normandie nue » : ce film est résolument léger, tout en ayant du fond.\nÀ travers une histoire qui sert de fil conducteur cocasse et insolite - celle d’un artiste américain qui veut photographier des paysans dévêtus -, « Normandie nue » aborde la crise des éleveurs avec beaucoup d’humanité, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète.\nParfois un peu maladroite, cette comédie amuse en caricaturant gentiment les médias, les artistes et les bobos parisiens en mal de verdure.",
+      "passageEn": "There is something rare in “Naked Normandy”: this film is resolutely light, while having substance.\nThrough a story which serves as a comical and unusual thread - that of an American artist who wants to photograph undressed peasants - \"Nude Normandy\" addresses the breeders' crisis with great humanity, in particular thanks to the mayor of the village who sees in the photographer's arrival an opportunity to assert his cause in the eyes of the planet.\nSometimes a little clumsy, this comedy amuses by gently caricaturing the media, artists and Parisian bobos in need of greenery.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il est facile de s’identifier aux personnages.",
+          "en": "It is easy to identify with the characters."
+        },
+        {
+          "key": "B",
+          "fr": "Les lieux de tournage sont authentiques.",
+          "en": "The filming locations are authentic."
+        },
+        {
+          "key": "C",
+          "fr": "On y dresse un portrait juste de la société.",
+          "en": "It paints a fair portrait of society."
+        },
+        {
+          "key": "D",
+          "fr": "Son humour fait passer un message sérieux.",
+          "en": "His humor conveys a serious message."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST18-Q21",
+      "num": 21,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel était l’objectif de Mathieu et Élodie ?",
+      "promptEn": "What was Mathieu and Élodie’s objective?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Mathieu Lagouanère et Élodie Calas, deux journalistes, ont fait un tour du monde avec une idée originale : provoquer des rencontres en faisant goûter le roquefort, un fromage traditionnel, fabriqué dans leur région.\n« Le roquefort était simplement un moyen de faire connaissance avec les habitants. Ses principales caractéristiques, les taches de moisissure et l’odeur, peuvent faire réagir », explique Mathieu.\nLa société Roquefort leur a fourni les fromages. Ils ont raconté leurs aventures dans un blog de voyage.",
+      "passageEn": "Mathieu Lagouanère and Élodie Calas, two journalists, traveled the world with an original idea: to provoke people to meet people by tasting Roquefort, a traditional cheese, made in their region.\n“Roquefort was simply a way to get to know the locals. Its main characteristics, mold stains and odor, can cause people to react,” explains Mathieu.\nThe Roquefort company supplied them with the cheeses. They wrote about their adventures in a travel blog.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Découvrir des recettes locales.",
+          "en": "Discover local recipes."
+        },
+        {
+          "key": "B",
+          "fr": "Entrer en contact avec les gens.",
+          "en": "Connect with people."
+        },
+        {
+          "key": "C",
+          "fr": "Réaliser une opération publicitaire.",
+          "en": "Carry out an advertising operation."
+        },
+        {
+          "key": "D",
+          "fr": "Vendre des spécialités françaises.",
+          "en": "Sell French specialties."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST18-Q22",
+      "num": 22,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Que reproche l’auteur du texte à la mode du ludique ?",
+      "promptEn": "What does the author of the text criticize about the playful fashion?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Dans le monde de l’éducation, la mode est au « ludique ».\nPas une description d’un nouveau matériel informatique sans l’utilisation de cet adjectif miraculeux.\nN’ayant rien de mieux à offrir, les publicitaires insistent sur le côté « ludique » et neutre de leur matériel, sous-entendant ainsi que les difficultés des enfants sont liées uniquement au côté poussiéreux de la présentation d’exercices et à l’ennui qu’ils suscitent.\nEn changeant l’apparence, on suscitera l’intérêt et la réussite sera assurée.\nLa rééducation risque d’être perçue comme la modernisation de la pédagogie sans autre questionnement sur l’échec de la pédagogie traditionnelle.",
+      "passageEn": "In the world of education, “fun” is the fashion.\nNot a description of new computer hardware without the use of this miraculous adjective.\nHaving nothing better to offer, advertisers insist on the “fun” and neutral side of their material, thus implying that children’s difficulties are linked solely to the dusty side of the presentation of exercises and the boredom they generate.\nBy changing the appearance, interest will be generated and success will be assured.\nReeducation risks being perceived as the modernization of pedagogy without further questioning the failure of traditional pedagogy.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle demande des connaissances techniques poussées.",
+          "en": "It requires advanced technical knowledge."
+        },
+        {
+          "key": "B",
+          "fr": "Elle empêche les jeunes utilisateurs de se concentrer.",
+          "en": "It prevents young users from concentrating."
+        },
+        {
+          "key": "C",
+          "fr": "Elle masque les problèmes pédagogiques essentiels.",
+          "en": "It masks essential pedagogical problems."
+        },
+        {
+          "key": "D",
+          "fr": "Elle sert sans succès d’argument commercial.",
+          "en": "It serves unsuccessfully as a commercial argument."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST18-Q23",
+      "num": 23,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Selon cet article, quelle décision a été prise ?",
+      "promptEn": "According to this article, what decision was made?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Elle devait être démolie et un nouveau lieu de culte reconstruit à l’arrière de l’église actuelle, le long du boulevard.\nLe projet, qui prévoyait la restructuration complète de l’îlot avec la création de logements sociaux, ne verra finalement pas le jour.\nLa Ville et le diocèse ont pris la décision de conserver l’église Sainte-Madeleine considérant avec certains experts que sa démolition aurait causé la perte regrettable d’un élément important du patrimoine nantais.\nDes travaux d’urgence vont être réalisés avant le lancement d’un véritable programme de restauration et de mise en valeur du bâtiment.",
+      "passageEn": "It was to be demolished and a new place of worship rebuilt at the rear of the current church, along the boulevard.\nThe project, which provided for the complete restructuring of the block with the creation of social housing, will ultimately not see the light of day.\nThe City and the diocese took the decision to preserve the Sainte-Madeleine church considering with certain experts that its demolition would have caused the regrettable loss of an important element of Nantes heritage.\nEmergency work will be carried out before the launch of a real program of restoration and enhancement of the building.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Bâtir une église identique dans le quartier.",
+          "en": "Build an identical church in the neighborhood."
+        },
+        {
+          "key": "B",
+          "fr": "Débuter le réaménagement du boulevard.",
+          "en": "Begin the redevelopment of the boulevard."
+        },
+        {
+          "key": "C",
+          "fr": "Entreprendre une rénovation du lieu.",
+          "en": "Undertake a renovation of the place."
+        },
+        {
+          "key": "D",
+          "fr": "Réhabiliter les logements sociaux existants.",
+          "en": "Rehabilitate existing social housing."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST18-Q24",
+      "num": 24,
+      "level": "B2",
+      "points": 21,
+      "prompt": "À quel constat a abouti l’enquête sur la place de la francophonie dans le mouvement sportif mondial ?",
+      "promptEn": "What findings did the investigation lead to on the place of the French-speaking world in the global sports movement?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La charte des Jeux olympiques est sans ambiguïté : les deux langues officielles du comité international olympique sont le français et l’anglais.\nUne étude permettant d’identifier la place et le statut de la langue française dans les organisations sportives internationales a été lancée en 2008.\nLes francophones sont présents dans les instances des fédérations sportives internationales, mais en nombre insuffisant aux postes de décision.\nLes documents officiels étant rarement rédigés en français, priorité a donc été accordée à l’aide à la traduction des textes et à la mobilisation des francophones dans leur ensemble, afin qu’ils s’entraident à accéder aux postes décisionnels.",
+      "passageEn": "The charter of the Olympic Games is unambiguous: the two official languages of the International Olympic Committee are French and English.\nA study to identify the place and status of the French language in international sports organizations was launched in 2008.\nFrench speakers are present in the bodies of international sports federations, but in insufficient numbers in decision-making positions.\nAs official documents are rarely written in French, priority was therefore given to helping translate texts and mobilizing French speakers as a whole, so that they help each other access decision-making positions.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La langue française et l’anglais jouissent d’un statut équitable.",
+          "en": "The French language and English enjoy equitable status."
+        },
+        {
+          "key": "B",
+          "fr": "Les ligues sportives internationales comptent peu de francophones.",
+          "en": "International sports leagues have few French speakers."
+        },
+        {
+          "key": "C",
+          "fr": "Les textes officiels et les règlements sont traduits en langue française.",
+          "en": "The official texts and regulations are translated into French."
+        },
+        {
+          "key": "D",
+          "fr": "Très peu de francophones occupent des fonctions à responsabilité.",
+          "en": "Very few French speakers hold positions of responsibility."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST18-Q25",
+      "num": 25,
+      "level": "B2",
+      "points": 21,
+      "prompt": "À quelle condition les arbres peuvent-ils aider à combattre la pollution urbaine ?",
+      "promptEn": "Under what conditions can trees help combat urban pollution?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les villes se montrent soucieuses d’améliorer leur qualité de l’air. Une solution : la plantation d’arbres.\nEn effet, les arbres filtrent les particules contenues dans l’atmosphère.\nMais la plantation d’arbres doit être réfléchie.\nIl est pertinent de mettre des arbres le long des axes de circulation pour protéger les habitations des polluants, mais aussi dans les zones piétonnes.\nLe choix des arbres a aussi son importance.\nLes espèces d’arbres plantées il y a 50 ans ne répondent pas aux besoins d’aujourd’hui, car elles forment un couvercle retenant au sol la pollution.\nEn revanche, les arbres aux feuilles poilues sont, eux, efficaces.",
+      "passageEn": "Cities are keen to improve their air quality. One solution: planting trees.\nIn fact, trees filter particles contained in the atmosphere.\nBut tree planting must be considered.\nIt is relevant to put trees along traffic routes to protect homes from pollutants, but also in pedestrian areas.\nThe choice of trees is also important.\nTree species planted 50 years ago do not meet today's needs, because they form a cover keeping pollution on the ground.\nOn the other hand, trees with hairy leaves are effective.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "S’ils appartiennent à une espèce adéquate.",
+          "en": "If they belong to a suitable species."
+        },
+        {
+          "key": "B",
+          "fr": "S’ils ont des feuilles persistantes en hiver.",
+          "en": "If they have evergreen leaves in winter."
+        },
+        {
+          "key": "C",
+          "fr": "S’ils ont été plantés il y a longtemps.",
+          "en": "If they were planted a long time ago."
+        },
+        {
+          "key": "D",
+          "fr": "S’ils se trouvent loin des zones de logement.",
+          "en": "If they are far from housing areas."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST18-Q26",
+      "num": 26,
+      "level": "B2",
+      "points": 21,
+      "prompt": "De quel défi est-il question ?",
+      "promptEn": "What challenge is this?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les bénéfices du bio pour la santé et pour l’environnement sont aujourd’hui prouvés.\nMais pour ses détracteurs, ce type de production ne serait pas viable, faute de rendements suffisants pour subvenir aux besoins d’une planète à la démographie galopante.\nUne idée répandue que réfutent des chercheurs européens qui affirment qu’il est possible de nourrir plus de 9 milliards d’êtres humains en 2050 avec 100% d’agriculture biologique, à deux conditions : réduire le gaspillage alimentaire et limiter la consommation de produits d’origine animale.\nUn défi de taille, alors que le bio ne représente que 1% de la surface agricole utile dans le monde.",
+      "passageEn": "The benefits of organic for health and the environment are now proven.\nBut for its detractors, this type of production would not be viable, due to a lack of sufficient yields to meet the needs of a planet with galloping demographics.\nA widespread idea refuted by European researchers who affirm that it is possible to feed more than 9 billion human beings in 2050 with 100% organic farming, under two conditions: reducing food waste and limiting the consumption of products of animal origin.\nA major challenge, when organic only represents 1% of the usable agricultural area in the world.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Augmenter la surface des terres agricoles.",
+          "en": "Increase the surface area of agricultural land."
+        },
+        {
+          "key": "B",
+          "fr": "Garantir la qualité des aliments pour animaux.",
+          "en": "Guarantee the quality of animal feed."
+        },
+        {
+          "key": "C",
+          "fr": "Généraliser l’agriculture biologique.",
+          "en": "Generalize organic farming."
+        },
+        {
+          "key": "D",
+          "fr": "Lutter contre la démographie galopante.",
+          "en": "Fight against galloping demographics."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST18-Q27",
+      "num": 27,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel est l’objectif de la ville de Paris ?",
+      "promptEn": "What is the objective of the city of Paris?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Paris veut réduire de 30% l’exposition aux ondes des antennes-relais pour devenir la métropole la plus protectrice d’Europe.\nMaîtriser l’exposition des Parisiens aux ondes, tout en continuant à faire de Paris une capitale numérique, c’est le double objectif de la nouvelle charte de téléphonie mobile que la maire soumettra fin mars au Conseil de Paris.\nIl s’agit de trouver un équilibre entre préoccupations de santé publique et bonne qualité du service de téléphonie mobile.",
+      "passageEn": "Paris wants to reduce exposure to waves from relay antennas by 30% to become the most protective metropolis in Europe.\nControlling the exposure of Parisians to the waves, while continuing to make Paris a digital capital, is the dual objective of the new mobile telephony charter that the mayor will submit to the Paris Council at the end of March.\nIt is about finding a balance between public health concerns and good quality of mobile telephone service.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Améliorer la puissance de la réception.",
+          "en": "Improve reception power."
+        },
+        {
+          "key": "B",
+          "fr": "Diminuer les risques sanitaires.",
+          "en": "Reduce health risks."
+        },
+        {
+          "key": "C",
+          "fr": "Limiter les dépenses de la ville.",
+          "en": "Limit city spending."
+        },
+        {
+          "key": "D",
+          "fr": "Respecter les normes internationales.",
+          "en": "Respect international standards."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST18-Q28",
+      "num": 28,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Selon ce texte, que favorise le respect du droit à l’éducation ?",
+      "promptEn": "According to this text, what does respect for the right to education promote?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les conséquences de l’analphabétisme sont profondes, au point qu’elles peuvent mettre la vie en danger.\nElles s’enracinent dans le refus d’un droit humain fondamental : le droit à l’éducation.\nÀ l’échelle de la société, dénier le droit à l’éducation, c’est hypothéquer le progrès démocratique et social – et par conséquent, la paix et la sécurité internationales.\nEn empêchant les enfants de se développer pleinement, l’analphabétisme sème d’embûches leur chemin vers l’âge adulte et rend encore plus difficile leur compréhension du monde dans sa diversité aussi bien que des valeurs de paix et d’égalité entre les personnes.\nL’analphabétisme prive également l’individu d’autres joies, comme celles de la culture et de l’art en général.",
+      "passageEn": "The consequences of illiteracy are profound, to the point that they can be life-threatening.\nThey are rooted in the refusal of a fundamental human right: the right to education.\nAt the societal level, denying the right to education is a threat to democratic and social progress – and therefore, to international peace and security.\nBy preventing children from developing fully, illiteracy sows obstacles in their path to adulthood and makes it even more difficult for them to understand the world in its diversity as well as the values ​​of peace and equality between people.\nIlliteracy also deprives the individual of other joys, such as those of culture and art in general.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La constitution d’une culture nationale.",
+          "en": "The creation of a national culture."
+        },
+        {
+          "key": "B",
+          "fr": "La stimulation de la croissance économique.",
+          "en": "Stimulating economic growth."
+        },
+        {
+          "key": "C",
+          "fr": "L’amélioration des comportements sanitaires.",
+          "en": "Improving health behaviors."
+        },
+        {
+          "key": "D",
+          "fr": "Le développement d’une conscience civique.",
+          "en": "The development of civic awareness."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST18-Q29",
+      "num": 29,
+      "level": "B2",
+      "points": 21,
+      "prompt": "D’après l’article, qu’est-ce qui est à l’origine de la disparition des insectes ?",
+      "promptEn": "According to the article, what is causing the disappearance of insects?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Plus de 40% des espèces d’insectes sont en déclin et un tiers sont menacés.\nLeur taux de mortalité est huit fois plus rapide que celui des mammifères.\nÀ ce rythme, s’inquiètent les scientifiques, les insectes pourraient disparaître d’ici un siècle.\nCette prévision est préoccupante, car ils sont essentiels au bon fonctionnement de tous les écosystèmes.\nIls pollinisent les plantes, recyclent les nutriments et servent de nourriture aux autres animaux.\nLeur disparition « aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l’humanité ».\n« Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s’engageront sur la voie de l’extinction dans quelques décennies », écrivent les chercheurs.",
+      "passageEn": "More than 40% of insect species are in decline and a third are threatened.\nTheir mortality rate is eight times faster than that of mammals.\nAt this rate, scientists worry, insects could disappear within a century.\nThis prediction is concerning, because they are essential for the proper functioning of all ecosystems.\nThey pollinate plants, recycle nutrients and serve as food for other animals.\nTheir disappearance “will have catastrophic consequences both for the planet’s ecosystems and for the survival of humanity”.\n“If food production methods do not change, insects as a whole will be heading towards extinction within a few decades,” the researchers write.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les changements de climat.",
+          "en": "Climate changes."
+        },
+        {
+          "key": "B",
+          "fr": "Les méthodes de culture.",
+          "en": "Cultivation methods."
+        },
+        {
+          "key": "C",
+          "fr": "Les oiseaux prédateurs.",
+          "en": "Predatory birds."
+        },
+        {
+          "key": "D",
+          "fr": "Les politiques publiques.",
+          "en": "Public policies."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST18-Q30",
+      "num": 30,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Que défend le journaliste ?",
+      "promptEn": "What is the journalist defending?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Deux mondes s’affrontent : ceux de l’ancienne agriculture et de la nouvelle.\nLe productivisme soutenu par la chimie a fait progresser comme jamais les rendements agricoles, nourri la planète et abaissé le prix des denrées.\nMais il fait son temps.\nLes tenants du passé, dont on peut comprendre les motivations, tant les agriculteurs travaillent sous la pression éreintante de la compétitivité, soutiennent qu’il n’existe pas d’autre solution.\nNotre enquête montre le contraire : l’alliance de la technologie et de l’écologie pour remplacer des substances nocives par une panoplie de techniques inédites offre une alternative originale, crédible et soutenable à la dispersion incontrôlée de composants chimiques nuisibles à tous.\nC’est la voie de la sagesse autant que de la modernité.",
+      "passageEn": "Two worlds collide: those of the old agriculture and the new.\nProductivism supported by chemistry has increased agricultural yields like never before, fed the planet and lowered the price of foodstuffs.\nBut it has had its day.\nThe proponents of the past, whose motivations can be understood as farmers work under the grueling pressure of competitiveness, maintain that there is no other solution.\nOur investigation shows the opposite: the alliance of technology and ecology to replace harmful substances with a range of new techniques offers an original, credible and sustainable alternative to the uncontrolled dispersion of chemical components harmful to everyone.\nIt is the path of wisdom as much as of modernity.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’accès universel à des aliments bon marché.",
+          "en": "Universal access to cheap food."
+        },
+        {
+          "key": "B",
+          "fr": "L’innovation des procédés de production.",
+          "en": "Innovation in production processes."
+        },
+        {
+          "key": "C",
+          "fr": "Le développement du commerce équitable.",
+          "en": "The development of fair trade."
+        },
+        {
+          "key": "D",
+          "fr": "Le partage d’expériences traditionnelles.",
+          "en": "Sharing traditional experiences."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST18-Q31",
+      "num": 31,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Que permet l’utilisation d’une langue autre que la langue maternelle ?",
+      "promptEn": "What does the use of a language other than the mother tongue allow?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "« Il faut te le dire en quelle langue ? »\nCette question, que des milliers de mères posent à leur enfant lorsqu’elles veulent se faire écouter, est en fait très sensée (comme tout ce que disent les mères).\nDes travaux scientifiques récents ont en effet démontré une réalité étonnante : nous réfléchissons et prenons des décisions différemment lorsque nous traitons l’information dans une autre langue que notre langue maternelle.\nNous comprenons tout aussi bien l’idée ou le problème, mais lorsque nous utilisons une autre langue, le résultat est plus réfléchi, moins dicté par les émotions, plus orienté vers l’utilité.",
+      "passageEn": "“What language should I tell you in?” »\nThis question, which thousands of mothers ask their children when they want to be listened to, is actually very sensible (like everything mothers say).\nRecent scientific work has indeed demonstrated an astonishing reality: we think and make decisions differently when we process information in a language other than our mother tongue.\nWe understand the idea or problem just as well, but when we use another language, the result is more thoughtful, less emotionally driven, more utility-oriented.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’attirer l’attention de l’interlocuteur.",
+          "en": "To attract the attention of the interlocutor."
+        },
+        {
+          "key": "B",
+          "fr": "D’imaginer des solutions originales.",
+          "en": "To imagine original solutions."
+        },
+        {
+          "key": "C",
+          "fr": "De solliciter davantage la raison.",
+          "en": "To appeal more to reason."
+        },
+        {
+          "key": "D",
+          "fr": "De trouver des réponses rapides.",
+          "en": "To find quick answers."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST18-Q32",
+      "num": 32,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quel objectif poursuit cette association avec ce projet ?",
+      "promptEn": "What objective does this association pursue with this project?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Depuis un an, l’association du Théâtre de la poudrerie, située à Sevran, à quelques kilomètres de Paris, organise des représentations gratuites à domicile d’une pièce inédite.\nPour cela, l’association a convié une auteure professionnelle à venir en résidence pour l’écrire.\nElle a recueilli le témoignage d’une trentaine d’habitantes sur le thème du pouvoir féminin, puis écrit son texte à partir de cette matière première.\nL’enjeu pour cette association est que les spectateurs s’approprient la pièce : quand il y a un phénomène d’identification, la parole se libère lors de la rencontre qui suit la représentation.\nCe phénomène est amplifié par ce cadre intimiste qui favorise le rapprochement des spectateurs et des comédiens.",
+      "passageEn": "For the past year, the Théâtre de la Poudrie association, located in Sevran, a few kilometers from Paris, has been organizing free home performances of a new play.\nFor this, the association invited a professional author to come in residence to write it.\nShe collected the testimony of around thirty residents on the theme of feminine power, then wrote her text based on this raw material.\nThe challenge for this association is that the spectators appropriate the piece: when there is a phenomenon of identification, speech is freed during the meeting which follows the performance.\nThis phenomenon is amplified by this intimate setting which encourages the rapprochement of spectators and actors.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Encourager le dialogue avec le public.",
+          "en": "Encourage dialogue with the public."
+        },
+        {
+          "key": "B",
+          "fr": "Former des acteurs en banlieue.",
+          "en": "Train actors in the suburbs."
+        },
+        {
+          "key": "C",
+          "fr": "Réaliser une œuvre à plusieurs mains.",
+          "en": "Create a work with several hands."
+        },
+        {
+          "key": "D",
+          "fr": "Sensibiliser à l’égalité des sexes.",
+          "en": "Raise awareness about gender equality."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST18-Q33",
+      "num": 33,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Qu’apprend-on sur le stress dans cet article ?",
+      "promptEn": "What do we learn about stress from this article?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le stress est l’ennemi numéro 1 du bien-être.\nQuand il prend le dessus, on perd sa motivation et on manque continuellement d’énergie.\nLes médecins sont formels : le stress est souvent à l’origine de dysfonctionnements physiques.\nC’est aussi une cause directe du vieillissement prématuré.\nUne personne stressée se replie sur elle-même et renonce progressivement à profiter de certaines de ses capacités mentales.\nVoici comment canaliser ce stress pour le transformer en énergie positive : apprendre à bien respirer, ne plus gaspiller ses forces à réfléchir aux actions du passé, changer les mauvaises habitudes et finalement savoir se ménager au quotidien.",
+      "passageEn": "Stress is the number 1 enemy of well-being.\nWhen it takes over, we lose motivation and continually lack energy.\nDoctors are clear: stress is often the cause of physical dysfunctions.\nIt is also a direct cause of premature aging.\nA stressed person withdraws into himself and gradually gives up taking advantage of some of his mental abilities.\nHere's how to channel this stress to transform it into positive energy: learn to breathe well, no longer waste your strength thinking about past actions, change bad habits and finally know how to take care of yourself on a daily basis.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "C’est un handicap qui peut se transformer en atout.",
+          "en": "It’s a handicap that can turn into an asset."
+        },
+        {
+          "key": "B",
+          "fr": "Il décuple l’ensemble des aptitudes cérébrales.",
+          "en": "It increases all brain abilities tenfold."
+        },
+        {
+          "key": "C",
+          "fr": "Il est officiellement reconnu comme une maladie.",
+          "en": "It is officially recognized as a disease."
+        },
+        {
+          "key": "D",
+          "fr": "Ses effets touchent plus particulièrement les seniors.",
+          "en": "Its effects particularly affect seniors."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST18-Q34",
+      "num": 34,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quel est l’objectif de la société berlinoise des transports ?",
+      "promptEn": "What is the goal of the Berlin Transport Company?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Souvent critiquée pour la qualité de son service, la société berlinoise des transports en commun a fait parler d’elle en proposant 500 paires de « chaussures-billets » aux couleurs des banquettes du métro berlinois.\nVendues 180 euros, ces baskets incluent un abonnement annuel métro-bus-tram (hors trains de banlieue), contre 761 euros pour un forfait classique.\nLes consommateurs séduits par ce concept commercial qui permet de voyager presque gratuitement sur une partie du réseau ont formé une longue file d’attente.\nCertains ont même tenté de revendre en ligne leur paire « collector », à un tarif de base quintuplé.",
+      "passageEn": "Often criticized for the quality of its service, the Berlin public transport company made headlines by offering 500 pairs of “ticket shoes” in the colors of the Berlin metro benches.\nSold for 180 euros, these sneakers include an annual metro-bus-tram subscription (excluding commuter trains), compared to 761 euros for a classic package.\nConsumers attracted by this commercial concept which allows travel almost free on part of the network have formed a long queue.\nSome have even tried to resell their “collector” pair online, at a five-fold base price.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Attirer l’attention grâce à un coup de publicité.",
+          "en": "Attract attention with a publicity stunt."
+        },
+        {
+          "key": "B",
+          "fr": "Concurrencer les autres moyens de locomotion.",
+          "en": "Compete with other means of transport."
+        },
+        {
+          "key": "C",
+          "fr": "Multiplier le nombre de souscripteurs par internet.",
+          "en": "Multiply the number of subscribers online."
+        },
+        {
+          "key": "D",
+          "fr": "Permettre de voyager extramuros à moindres frais.",
+          "en": "Allowing you to travel extramural at lower costs."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST18-Q35",
+      "num": 35,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Que constate ce journaliste à propos des articles proposés par les fabricants ?",
+      "promptEn": "What does this journalist observe about the items offered by manufacturers?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "« Un produit qui ne s’userait pas serait une tragédie pour les affaires », lisait-on dans une ancienne revue américaine.\nDes années plus tard, le concept d’obsolescence programmée n’a pas pris une ride !\nIl s’agit pour les fabricants de réduire volontairement la durée de vie ou d’emploi d’un produit afin d’en augmenter le taux de remplacement.\nIci se cache le cœur de la course à la consommation.\nLe bilan écologique est également sans appel : les matières que contiennent nos appareils finissent en grande partie en déchets incinérés ou enfouis.\nL’exemple du téléphone portable en dit long : dans un rapport, une sénatrice souligne que « la conception des téléphones est délibérément défavorable au réemploi et au recyclage ».",
+      "passageEn": "“A product that did not wear out would be a tragedy for business,” we read in an old American magazine.\nYears later, the concept of planned obsolescence has not aged a bit!\nFor manufacturers, this involves voluntarily reducing the lifespan or use of a product in order to increase its replacement rate.\nHere lies the heart of the race for consumption.\nThe ecological balance sheet is also clear: the materials contained in our devices largely end up as incinerated or buried waste.\nThe example of the cell phone says a lot: in a report, a senator underlines that “the design of telephones is deliberately unfavorable to reuse and recycling”.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils se détériorent après un certain temps.",
+          "en": "They deteriorate after a while."
+        },
+        {
+          "key": "B",
+          "fr": "Ils sont dangereux pour la santé.",
+          "en": "They are dangerous for health."
+        },
+        {
+          "key": "C",
+          "fr": "Ils sont nuisibles pour l’environnement.",
+          "en": "They are harmful to the environment."
+        },
+        {
+          "key": "D",
+          "fr": "Ils sont vendus à des prix élevés.",
+          "en": "They are sold at high prices."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST18-Q36",
+      "num": 36,
+      "level": "C2",
+      "points": 33,
+      "prompt": "D’après cet article, quel est l’objectif de cette loi ?",
+      "promptEn": "According to this article, what is the objective of this law?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le Sénat a adopté une proposition de loi visant à lutter contre l’exposition précoce des enfants aux écrans.\nElle prévoit qu’un message avertissant des dangers des écrans chez les enfants de moins de 3 ans devra apparaître sur les emballages des outils et jeux numériques.\nCette initiative salutaire n’a rien d’un gadget : de nombreux psychologues et pédopsychiatres considèrent que l’exposition aux écrans avant 3 ans peut être nocive pour un cerveau en construction, notamment parce qu’elle parasite l’interaction avec autrui.\nVerra-t-on bientôt un autocollant « à utiliser avec modération » ?\nSur les consoles de jeu et les tablettes ?",
+      "passageEn": "The Senate adopted a bill aimed at combating children's early exposure to screens.\nIt provides that a message warning of the dangers of screens for children under 3 years old must appear on the packaging of digital tools and games.\nThis beneficial initiative is not a gadget: many psychologists and child psychiatrists consider that exposure to screens before the age of 3 can be harmful to a developing brain, in particular because it interferes with interaction with others.\nWill we soon see a “use with moderation” sticker?\nOn game consoles and tablets?",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Encadrer le marché du numérique.",
+          "en": "Supervise the digital market."
+        },
+        {
+          "key": "B",
+          "fr": "Prévenir l’addiction aux jeux vidéo.",
+          "en": "Preventing video game addiction."
+        },
+        {
+          "key": "C",
+          "fr": "Protéger les enfants des ondes.",
+          "en": "Protect children from waves."
+        },
+        {
+          "key": "D",
+          "fr": "Restreindre l’impact des écrans.",
+          "en": "Restrict the impact of screens."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST18-Q37",
+      "num": 37,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Quelle phrase résume exactement cet extrait de roman ?",
+      "promptEn": "What sentence exactly summarizes this extract from the novel?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Maintenant elles étaient là.\nNon plus en éveil, en méfiance, et rassemblées sous l’influence de la crainte par troupes, hardes, files et bandes, selon la race, la tribu, la famille, mais confondues et mêlées au sein d’une sécurité ineffable dans la trêve de l’eau.\nEn paix avec la brousse, elles-mêmes et l’aurore.\nÀ la distance où je me trouvais, il n’était pas possible de distinguer l’inflexion des mouvements, ou l’harmonie des couleurs.\nMais cette distance ne m’empêchait pas de voir que les bêtes se comptaient par centaines et centaines, que toutes les espèces voisinaient, et que cet instant de leur vie ne connaissait pas la peur ou la hâte.\nGazelles, antilopes, girafes, gnous, zèbres, rhinocéros, buffles, éléphants - les animaux s’arrêtaient ou se déplaçaient au pas du loisir au gré de la soif, au goût du hasard.",
+      "passageEn": "Now they were here.\nNo longer alert, in distrust, and gathered under the influence of fear in troops, herds, files and bands, according to race, tribe, family, but confused and mixed within an ineffable security in the truce of the water.\nAt peace with the bush, themselves and the dawn.\nAt the distance where I was, it was not possible to distinguish the inflection of the movements, or the harmony of the colors.\nBut this distance did not prevent me from seeing that the animals numbered in the hundreds and hundreds, that all the species were close by, and that this moment in their lives knew no fear or haste.\nGazelles, antelopes, giraffes, wildebeests, zebras, rhinos, buffaloes, elephants - the animals stopped or moved at leisure according to thirst, to the taste of chance.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Je ressentais pleinement l’anxiété des bêtes.",
+          "en": "I fully felt the anxiety of the animals."
+        },
+        {
+          "key": "B",
+          "fr": "Je percevais parfaitement la quiétude de cet instant.",
+          "en": "I perfectly perceived the tranquility of this moment."
+        },
+        {
+          "key": "C",
+          "fr": "Je découvrais inopinément un spectacle effrayant et inquiétant.",
+          "en": "I unexpectedly discovered a frightening and disturbing sight."
+        },
+        {
+          "key": "D",
+          "fr": "J’éprouvais un sentiment de crainte face à ces troupeaux d’animaux sauvages.",
+          "en": "I felt a sense of fear facing these herds of wild animals."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST18-Q38",
+      "num": 38,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Qu’apprend-on sur la pause-déjeuner au travail ?",
+      "promptEn": "What do we learn about the lunch break at work?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les études le montrent : loin de disparaître, la pause-déjeuner reste un moment sacré pour une très grande majorité du personnel.\nEt pas seulement pour se restaurer et recharger ses batteries.\nCette coupure rituelle est aussi l’occasion de partager un moment avec ses collègues, d’échanger, de nouer des liens de convivialité.\nImmuable, la pause-déjeuner connaît pourtant depuis quelques années d’importantes mutations.\nLa crise économique a évidemment eu ses effets, en pesant sur le budget du consommateur.\nMais les bouleversements vont au-delà de ces aspects purement financiers et s’étendent au domaine alimentaire.\nAutrefois prépondérant, le souci de quantité a laissé la place à la sélection, gage selon les consommateurs de plus de qualité.\nDans les restaurants d’entreprises, les salariés vont privilégier une offre moins large, mais mieux choisie.",
+      "passageEn": "Studies show it: far from disappearing, the lunch break remains a sacred time for the vast majority of staff.\nAnd not just to eat and recharge your batteries.\nThis ritual break is also an opportunity to share a moment with colleagues, to exchange ideas, to form friendly bonds.\nUnchangeable, the lunch break has nevertheless undergone significant changes in recent years.\nThe economic crisis has obviously had its effects, weighing on the consumer's budget.\nBut the upheavals go beyond these purely financial aspects and extend to the food sector.\nOnce predominant, the concern for quantity has given way to selection, a guarantee, according to consumers, of greater quality.\nIn company restaurants, employees will favor a narrower, but better chosen, offering.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle engendre une baisse du rendement du personnel.",
+          "en": "It leads to a reduction in staff performance."
+        },
+        {
+          "key": "B",
+          "fr": "Elle est en partie prise en charge par les entreprises.",
+          "en": "It is partly supported by companies."
+        },
+        {
+          "key": "C",
+          "fr": "Les employés sont attachés à l’origine des aliments.",
+          "en": "Employees are attached to the origin of the food."
+        },
+        {
+          "key": "D",
+          "fr": "Les salariés ont tendance à la prendre à l’extérieur.",
+          "en": "Employees tend to take it externally."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST18-Q39",
+      "num": 39,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Que souligne ce journaliste à propos du processus de création musicale ?",
+      "promptEn": "What does this journalist emphasize about the process of creating music?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La créativité instinctive, qui serait naturelle, est souvent opposée à la créativité plus rationalisée, cérébrale et éduquée, notamment en musique.\nLes musiciens ont tendance à surestimer la première, avec l’idée que moins on en sait, mieux c’est.\nComme si la connaissance risquait de mettre des œillères et d’enfermer la créativité dans un cadre, à la manière d’un adulte qui s’autoriserait moins à imaginer des choses fantaisistes qu’un enfant.\nCe n’est pas impossible, mais la créativité est la capacité du cerveau à faire des associations mentales originales et cohérentes.\nUne éducation musicale, associée à l’intelligence, peut faciliter ces associations puisqu’elle nourrit le cerveau d’expériences, notamment esthétiques pour les artistes, et d’idées que l’on peut ensuite lier.",
+      "passageEn": "Instinctive creativity, which would be natural, is often opposed to more rationalized, cerebral and educated creativity, particularly in music.\nMusicians tend to overestimate the former, with the idea that the less you know, the better.\nAs if knowledge risks putting blinders on and locking creativity into a framework, like an adult who would allow himself less to imagine fanciful things than a child.\nIt's not impossible, but creativity is the brain's ability to make original and coherent mental associations.\nA musical education, associated with intelligence, can facilitate these associations since it feeds the brain with experiences, particularly aesthetic ones for artists, and with ideas that can then be linked.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il mobilise une zone spécifique du cerveau.",
+          "en": "It mobilizes a specific area of the brain."
+        },
+        {
+          "key": "B",
+          "fr": "Il s’avère plus spontané chez les enfants.",
+          "en": "It appears more spontaneous in children."
+        },
+        {
+          "key": "C",
+          "fr": "Il s’enrichit des connaissances théoriques.",
+          "en": "It is enriched with theoretical knowledge."
+        },
+        {
+          "key": "D",
+          "fr": "Il semble réservé aux esprits imaginatifs.",
+          "en": "It seems reserved for imaginative minds."
+        }
+      ],
+      "correct": "C"
+    }
+  ]
+}

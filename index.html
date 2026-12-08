@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOIR // TCF Tactical Quiz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css?v=14" />
+</head>
+<body>
+  <div class="rain-backdrop" aria-hidden="true"></div>
+  <div class="halftone-overlay" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <!-- Top Navigation Bar -->
+    <nav class="top-navbar" aria-label="Primary sections">
+      <div class="nav-brand">
+        <span class="pulse-dot"></span>
+        <span class="brand-name">SHADOW PROTOCOL</span>
+        <span class="brand-sub">// TCF ARCHIVE</span>
+      </div>
+
+      <div class="nav-sections" role="tablist" aria-label="Test categories">
+        <button
+          type="button"
+          class="nav-section-btn active"
+          id="nav-listening-btn"
+          data-nav-section="listening"
+          role="tab"
+          aria-selected="true"
+        >
+          <span>LISTENING</span>
+          <span class="nav-count" id="nav-listening-count">0</span>
+        </button>
+
+        <button
+          type="button"
+          class="nav-section-btn"
+          id="nav-reading-btn"
+          data-nav-section="reading"
+          role="tab"
+          aria-selected="false"
+        >
+          <span>READING</span>
+          <span class="nav-count" id="nav-reading-count">0</span>
+        </button>
+
+        <button
+          type="button"
+          class="nav-section-btn"
+          id="nav-writing-btn"
+          data-nav-section="writing"
+          role="tab"
+          aria-selected="false"
+        >
+          <span>WRITING</span>
+          <span class="nav-count" id="nav-writing-count">0</span>
+        </button>
+
+        <button
+          type="button"
+          class="nav-section-btn"
+          id="nav-speaking-btn"
+          data-nav-section="speaking"
+          role="tab"
+          aria-selected="false"
+        >
+          <span>SPEAKING</span>
+          <span class="nav-count" id="nav-speaking-count">0</span>
+        </button>
+      </div>
+
+      <div class="nav-right-actions">
+        <label class="hud-btn import-label" title="Load a converted JSON test file from disk">
+          <span class="hud-btn-icon">+</span>
+          <span>Import JSON</span>
+          <input type="file" id="import-json-input" accept=".json,application/json" hidden />
+        </label>
+      </div>
+    </nav>
+
+    <!-- Hero Dossier Banner -->
+    <header class="hero-dossier">
+      <div class="hero-art-wrap">
+        <img
+          src="./assets/noir-protagonist.jpg"
+          alt="Neo-noir detective standing on a rain-slicked rooftop overlooking the city"
+          class="hero-art"
+        />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-top-row">
+          <span class="mission-tag" id="hero-section-tag">
+            LISTENING DIVISION // COMPRÉHENSION ORALE
+          </span>
+          <span class="source-pill" id="active-dossier-code">OP-FREETCF-F1</span>
+        </div>
+
+        <h1 class="hero-title" id="hero-test-title">FreeTCF — Free Test 1</h1>
+        <p class="hero-subtitle">
+          Practice individual FreeTCF exams or drill standalone CEFR levels (A1–C2) pooled across all
+          46 tests in either section, with English translations under every French prompt and passage.
+        </p>
+
+        <div class="hero-controls">
+          <div class="compact-picker-row">
+            <select id="test-picker-select" class="hud-select" aria-label="Select test"></select>
+            <button type="button" class="hud-btn" id="toggle-library-btn" aria-pressed="false">
+              <span class="hud-btn-icon">&#9783;</span>
+              <span id="toggle-library-label">Browse All (46)</span>
+            </button>
+          </div>
+
+          <div class="utility-actions">
+            <button type="button" class="hud-btn" id="toggle-en-btn" aria-pressed="true">
+              <span class="hud-btn-icon">EN</span>
+              <span id="toggle-en-label">Translations: ON</span>
+            </button>
+            <button type="button" class="hud-btn" id="toggle-transcript-btn" aria-pressed="true" title="Show or hide audio transcripts in Listening">
+              <span class="hud-btn-icon">&#9835;</span>
+              <span id="toggle-transcript-label">Transcript: ON</span>
+            </button>
+            <button type="button" class="hud-btn" id="toggle-dedupe-btn" aria-pressed="false" title="Skip repeated questions across tests">
+              <span class="hud-btn-icon">&#8855;</span>
+              <span id="toggle-dedupe-label">Dedupe: OFF</span>
+            </button>
+            <button type="button" class="hud-btn" id="toggle-view-btn" aria-pressed="false">
+              <span class="hud-btn-icon">&#9776;</span>
+              <span id="toggle-view-label">View: Focus</span>
+            </button>
+            <button type="button" class="hud-btn" id="shuffle-btn">
+              <span class="hud-btn-icon">&#8645;</span>
+              <span>Shuffle</span>
+            </button>
+            <button type="button" class="hud-btn hud-btn-danger" id="reset-btn">
+              <span class="hud-btn-icon">&#8635;</span>
+              <span>Reset Run</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Compact Searchable Test Library Drawer (Collapsed by default) -->
+    <section class="library-panel collapsed" id="library-panel" aria-label="Available tests in selected section">
+      <div class="library-head">
+        <div>
+          <span class="filter-kicker" id="library-kicker">LISTENING TEST DATABASE</span>
+          <h2 class="filter-title" id="library-heading">AVAILABLE LISTENING TESTS</h2>
+        </div>
+
+        <div class="library-tools">
+          <input
+            type="search"
+            id="library-search-input"
+            class="library-search"
+            placeholder="Filter by # or title..."
+            aria-label="Filter tests"
+          />
+          <div class="range-pills" id="library-range-pills">
+            <button type="button" class="preset-btn active" data-range="all">All</button>
+            <button type="button" class="preset-btn" data-range="free">Free</button>
+            <button type="button" class="preset-btn" data-range="1-15">1–15</button>
+            <button type="button" class="preset-btn" data-range="16-30">16–30</button>
+            <button type="button" class="preset-btn" data-range="31-44">31–44</button>
+          </div>
+          <button type="button" class="hud-btn" id="close-library-btn" aria-label="Close test browser">
+            <span>Close &times;</span>
+          </button>
+        </div>
+      </div>
+      <div class="library-grid" id="library-grid"></div>
+    </section>
+
+    <!-- Mode & CEFR Level Filter Bar (Single Test vs All-Tests Standalone by Level) -->
+    <section class="filter-panel" aria-label="Practice mode and CEFR filter">
+      <div class="mode-switcher-row">
+        <div class="mode-actions-left">
+          <div class="mode-tabs" role="tablist" aria-label="Practice mode">
+            <button type="button" class="mode-tab-btn active" id="mode-test-btn" data-practice-mode="test" role="tab" aria-selected="true">
+              Single Test
+            </button>
+            <button type="button" class="mode-tab-btn" id="mode-level-btn" data-practice-mode="level" role="tab" aria-selected="false">
+              Standalone by Level (All 46 Tests)
+            </button>
+          </div>
+          <button type="button" class="hud-btn filter-dedupe-btn" id="filter-dedupe-btn" aria-pressed="false" title="Toggle deduplication of repeated or near-duplicate questions">
+            <span class="hud-btn-icon">&#8855;</span>
+            <span id="filter-dedupe-label">Deduplicate: OFF</span>
+          </button>
+        </div>
+
+        <div class="standalone-level-bar" aria-label="Jump directly to standalone CEFR level across all 46 tests">
+          <span class="standalone-label" id="standalone-label">ALL-TEST LEVEL DRILL:</span>
+          <div class="standalone-pills" id="standalone-pills">
+            <button type="button" class="standalone-pill" data-standalone-level="A1">A1 Only</button>
+            <button type="button" class="standalone-pill" data-standalone-level="A2">A2 Only</button>
+            <button type="button" class="standalone-pill" data-standalone-level="B1">B1 Only</button>
+            <button type="button" class="standalone-pill" data-standalone-level="B2">B2 Only</button>
+            <button type="button" class="standalone-pill" data-standalone-level="C1">C1 Only</button>
+            <button type="button" class="standalone-pill" data-standalone-level="C2">C2 Only</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-header">
+        <div class="filter-title-wrap">
+          <span class="filter-kicker" id="filter-kicker">CLEARANCE FILTER</span>
+          <h2 class="filter-title" id="filter-heading">TOGGLE LEVELS (A1 &ndash; C2)</h2>
+        </div>
+        <div class="quick-presets">
+          <button type="button" class="preset-btn" data-preset="all">All (A1–C2)</button>
+          <button type="button" class="preset-btn" data-preset="basic">Foundations (A1–A2)</button>
+          <button type="button" class="preset-btn" data-preset="mid">Intermediate (B1–B2)</button>
+          <button type="button" class="preset-btn" data-preset="elite">Mastery (C1–C2)</button>
+          <span class="filtered-count" id="filtered-count">39 Q &middot; 699 pts</span>
+          <span class="dedupe-status-pill hidden" id="dedupe-status-pill"></span>
+        </div>
+      </div>
+
+      <div class="level-toggles" id="level-toggles"></div>
+    </section>
+
+    <!-- Telemetry & Score HUD -->
+    <section class="telemetry-strip" aria-label="Session telemetry">
+      <div class="stat-tile">
+        <span class="stat-label" id="stat-label-1">PROGRESS</span>
+        <span class="stat-value" id="stat-progress">0 / 39</span>
+      </div>
+      <div class="stat-tile">
+        <span class="stat-label" id="stat-label-2">ACCURACY</span>
+        <span class="stat-value stat-green" id="stat-accuracy">—</span>
+      </div>
+      <div class="stat-tile">
+        <span class="stat-label" id="stat-label-3">STREAK</span>
+        <span class="stat-value stat-amber" id="stat-streak">0</span>
+      </div>
+      <div class="stat-tile">
+        <span class="stat-label" id="stat-label-4">TCF SCORE</span>
+        <span class="stat-value" id="stat-score">0 / 699</span>
+      </div>
+      <div class="stat-tile stat-tile-wide">
+        <span class="stat-label" id="stat-label-5">CLEARANCE RANK</span>
+        <span class="stat-value stat-rank" id="stat-rank">UNRANKED</span>
+      </div>
+    </section>
+
+    <!-- Main Quiz Workspace -->
+    <main class="workspace">
+      <section class="quiz-stage" id="quiz-stage" aria-live="polite"></section>
+
+      <aside class="case-sidebar" id="case-sidebar" aria-label="Question navigator">
+        <div class="sidebar-head">
+          <button type="button" class="sidebar-toggle-btn" id="toggle-case-grid-btn" aria-expanded="false">
+            <span class="sidebar-title">CASE INDEX</span>
+            <span class="sidebar-count-pill" id="sidebar-count-pill">39</span>
+          </button>
+          <button type="button" class="mini-link" id="open-debrief-btn">Debrief &rarr;</button>
+        </div>
+        <div class="case-grid" id="case-grid"></div>
+        <div class="legend">
+          <span><i class="dot dot-active"></i> Active</span>
+          <span><i class="dot dot-correct"></i> Verified</span>
+          <span><i class="dot dot-wrong"></i> Missed</span>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script type="module" src="./app.js?v=14"></script>
+</body>
+</html>

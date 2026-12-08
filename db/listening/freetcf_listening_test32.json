@@ -1,0 +1,1579 @@
+{
+  "id": "freetcf_listening_test32",
+  "section": "listening",
+  "title": "FreeTCF — Test 32",
+  "code": "OP-FREETCF-T32",
+  "sourcePdf": "",
+  "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test32&qnumber=1",
+  "questionCount": 39,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "questions": [
+    {
+      "id": "TEST32-Q1",
+      "num": 1,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Ecoutez les 4 propositions. Choisissez celle qui correspond à l’image.",
+      "promptEn": "Listen to the 4 propositions. Choose the one that matches the image.",
+      "scene": "",
+      "imageUrl": "https://r2.freetcf.com/questions/image/listening/S%C3%A9rie_153_quizId_82/Capture-decran-2024-07-01-144326.png.webp",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q1_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Regardez l'image 1.\nA.\nAttention, votre valise est ouverte.\nB.\nCe modèle de valise coûte 69 euros.\nC.\nPosez votre valise ici, s'il vous plaît.\nD.\nVoilà, votre valise est prête.",
+      "transcriptEn": "Look at picture 1.\nA.\nBe careful, your suitcase is open.\nb.\nThis suitcase model costs 69 euros.\nc.\nPut your suitcase here, please.\nD.\nThere you go, your suitcase is ready.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST32-Q2",
+      "num": 2,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Ecoutez les 4 propositions. Choisissez celle qui correspond à l’image.",
+      "promptEn": "Listen to the 4 propositions. Choose the one that matches the image.",
+      "scene": "",
+      "imageUrl": "https://r2.freetcf.com/questions/image/listening/S%C3%A9rie_153_quizId_82/Capture-decran-2024-07-01-144355.png.webp",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q2_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Rebanquer image 2.\nA, bonjour, s'il vous plaît.\nD, bonsoir, il ne perd de quoi qu'autre personne.\nC, monsieur, un kilo de tomates, je m'en connais.\nD, connecte, où vous pouvez garder la manivelle.",
+      "transcriptEn": "Rebank image 2.\nA, hello, please.\nD, good evening, he doesn't lose anything like anyone else.\nC, sir, a kilo of tomatoes, I know some.\nD, connects, where you can keep the crank.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST32-Q3",
+      "num": 3,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Ecoutez les 4 propositions. Choisissez celle qui correspond à l’image.",
+      "promptEn": "Listen to the 4 propositions. Choose the one that matches the image.",
+      "scene": "",
+      "imageUrl": "https://r2.freetcf.com/questions/image/listening/S%C3%A9rie_153_quizId_82/Capture-decran-2024-07-01-144420.png.webp",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q3_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Regardez, n'a pas.\nA.\nQuel modèle vous mouddez B.\nQuel coût vous le cocherez C.\nQuelle est votre pointure B.\nQuelle taille de la poussette",
+      "transcriptEn": "Look, didn't.\nA.\nWhat model are you grinding B.\nWhat cost you will check it C.\nWhat is your size B.\nWhat size stroller",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST32-Q4",
+      "num": 4,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Ecoutez les 4 propositions. Choisissez celle qui correspond à l’image.",
+      "promptEn": "Listen to the 4 propositions. Choose the one that matches the image.",
+      "scene": "",
+      "imageUrl": "https://r2.freetcf.com/questions/image/listening/S%C3%A9rie_153_quizId_82/Capture-decran-2024-07-01-144456.png.webp",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q4_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Regardez image 4.\nA.\nAttention, elle est très bourbée.\nB.\nJe voudrais un billet pour Strasbourg.\nC.\nLe plein de.\nB.\nMettez votre ceinture, monsieur.",
+      "transcriptEn": "Look at image 4.\nA.\nBe careful, it is very muddy.\nb.\nI would like a ticket to Strasbourg.\nc.\nFull of.\nb.\nPut on your seat belt, sir.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST32-Q5",
+      "num": 5,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Ecoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q5_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Question 5.\nSophia, est-ce que tu pars en vacances cet été A, oui, je peux te conseiller un hôtel.\nB, oui, je préfère prendre le train.\nC, oui, je retourne au Maroc.\nD, oui, je vais rester chez moi.",
+      "transcriptEn": "Question 5.\nSophia, are you going on vacation this summer A, yes, I can recommend a hotel.\nB, yes, I prefer to take the train.\nC, yes, I'm going back to Morocco.\nD, yes, I will stay at home.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST32-Q6",
+      "num": 6,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Ecoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q6_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Pension 6.\nAllô, bonjour.\nEst-ce que je pourrais vous parler à madame Girard, s'il vous plaît\nAh, oui, jusqu'à quelle adresse Oui, mais de ma part qui Oui, elle arrive à quelle heure Oui, vous avez le cerveau",
+      "transcriptEn": "Pension 6.\nHello, hello.\nCould I speak to Ms. Girard, please\nAh, yes, to what address Yes, but from me who Yes, she arrives at what time Yes, you have the brain",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST32-Q7",
+      "num": 7,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Ecoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q7_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Question 7.\nBonjour, vous êtes ici pour visiter l'appartement Non, monsieur, on n'est pas ici.\nAh, Pardon, j'ai déménagé.\nD, pardon, j'ai fait une erreur.\nC, pardon, j'ai perdu les clés.\nD, Pardon, je dois revenir demain.",
+      "transcriptEn": "Question 7.\nHello, you are here to visit the apartment No, sir, we are not here.\nAh, sorry, I moved.\nD, sorry, I made a mistake.\nC, sorry, I lost the keys.\nD, Sorry, I have to come back tomorrow.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST32-Q8",
+      "num": 8,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Ecoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q8_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Mon neveu vient d'avoir 5 ans.\nQuel cadeau est-ce que je peux lui offrir A.\nCe jouet est beaucoup trop cher.\nB.\nC'est un très joli prénom.\nC, pose la question à ses parents.\nD, pourquoi pas C'est une bonne idée.",
+      "transcriptEn": "My nephew just turned 5.\nWhat gift can I give him A.\nThis toy is way too expensive.\nb.\nIt's a very pretty name.\nC, asks his parents.\nD, why not It's a good idea.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST32-Q9",
+      "num": 9,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Ecoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q9_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Dimanche, il fera beau.\nJ'aimerais bien faire un peu de sport.\nTu veux faire du vélo avec moi\nA.\nAttends, je prends mes lunettes de soleil.\nB.\nBonne idée, on pourra aller en forêt.\nC.\nC'est d'accord, j'arrive tout de suite.\nD.\nQuel dommage.\nDemain, c'est fermé.",
+      "transcriptEn": "Sunday will be fine.\nI would like to do a little sport.\nDo you want to ride a bike with me?\nA.\nWait, I'll take my sunglasses.\nb.\nGood idea, we can go to the forest.\nc.\nOkay, I'll be there right away.\nD.\nWhat a shame.\nTomorrow it's closed.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST32-Q10",
+      "num": 10,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Ecoutez l’extrait sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound clip and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q10_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Salut Yann, je fais une fête samedi, tu viens\nOui, super, avec plaisir.\nComment on fait pour aller chez toi\nA.\nTu apportes quelque chose à boire.\nB.\nTu arrives à 20 heures 30.\nC.\nTu descends au dernier arrêt du bus soixante-dix-huit.\nD.\nTu peux venir avec ta soeur si tu veux.",
+      "transcriptEn": "Hi Yann, I'm having a party on Saturday, you come\nYes, great, with pleasure.\nHow do we get to your house?\nA.\nYou bring something to drink.\nb.\nYou arrive at 8:30 p.m.\nc.\nYou get off at the last stop of bus seventy-eight.\nD.\nYou can come with your sister if you want.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "A",
+          "en": "A"
+        },
+        {
+          "key": "B",
+          "fr": "B",
+          "en": "B"
+        },
+        {
+          "key": "C",
+          "fr": "C",
+          "en": "C"
+        },
+        {
+          "key": "D",
+          "fr": "D",
+          "en": "D"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST32-Q11",
+      "num": 11,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q11_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Allô, Pierre ?\nOui ?\nBonjour, c'est Jacqueline.\nPierre, peux-tu me donner l'adresse de ton docteur ?\nCelui dont tu m'as parlé l'été dernier.\nAh, mais il a déménagé.\nQuel dommage.\nMais il y a un cabinet qui a ouvert entre le garage et le salon de coiffure.\nTu pourrais essayer ?\nAh oui ?\nBonne idée, je vais essayer.\nMerci, Pierre.\nDe rien.\nÀ bientôt.\nQuestion 11.\nQue cherche Jacqueline ?",
+      "transcriptEn": "Hello, Pierre?\nYes ?\nHello, it's Jacqueline.\nPierre, can you give me the address of your doctor?\nThe one you told me about last summer.\nAh, but he moved.\nWhat a pity.\nBut there is a practice that has opened between the garage and the hair salon.\nCould you try?\nOh yes ?\nGood idea, I'll try.\nThank you, Peter.\nIt was nothing.\nSee you soon.\nQuestion 11.\nWhat is Jacqueline looking for?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un coiffeur.",
+          "en": "A hairdresser."
+        },
+        {
+          "key": "B",
+          "fr": "Un déménageur.",
+          "en": "A mover."
+        },
+        {
+          "key": "C",
+          "fr": "Un garagiste.",
+          "en": "A mechanic."
+        },
+        {
+          "key": "D",
+          "fr": "Un médecin.",
+          "en": "A doctor."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST32-Q12",
+      "num": 12,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q12_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonjour.\nTu as pris tes congés ?\nOui, pour une fois, je pars la première quinzaine d'août.\nEt toi ?\nMoi, j'attends le mois de septembre.\nAvec mon mari, nous partons à Rome.\nLes billets sont moins chers à cette période de l'année.\nRome ? Quelle chance !\nMoi, comme tous les ans, je pars en Bretagne, dans la maison de mon père.\nQuestion 12.\nDe quoi parlent ces deux femmes ?",
+      "transcriptEn": "Hello.\nHave you taken your leave?\nYes, for once, I'm leaving the first half of August.\nAnd you ?\nI'm waiting for September.\nWith my husband, we are going to Rome.\nTickets are cheaper this time of year.\nRome? What luck!\nI, like every year, go to Brittany, to my father's house.\nQuestion 12.\nWhat are these two women talking about?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De leurs derniers voyages.",
+          "en": "From their last travels."
+        },
+        {
+          "key": "B",
+          "fr": "De leurs destinations préférées.",
+          "en": "Of their favorite destinations."
+        },
+        {
+          "key": "C",
+          "fr": "De leurs prochaines vacances.",
+          "en": "Of their next vacation."
+        },
+        {
+          "key": "D",
+          "fr": "De leurs traditions familiales.",
+          "en": "Of their family traditions."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST32-Q13",
+      "num": 13,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q13_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "J'ai adoré cette expo.\nC'était fantastique, non Oui, sauf que comme tu n'avais pas acheté les billets en avance, on a dû faire la queue pendant 3 heures pour entrer.\nÇa en valait la peine.\nBon, il y avait tellement de monde.\nJe ne voyais pas les oeuvres.\nJe n'ai pas profité de la visite.\nTu as pris le catalogue au moins Non, je ne l'ai pas trouvé.\nQuestion 14.\nQue critique cet homme",
+      "transcriptEn": "I loved this exhibition.\nIt was fantastic, no yes, except that since you didn't buy the tickets in advance, we had to queue for 3 hours to get in.\nIt was worth it.\nWell, there were so many people.\nI didn't see the works.\nI didn't take advantage of the visit.\nAt least you took the catalog. No, I didn't find it.\nQuestion 14.\nWhat is this man criticizing?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La qualité du catalogue.",
+          "en": "The quality of the catalog."
+        },
+        {
+          "key": "B",
+          "fr": "Le prix des entrées.",
+          "en": "The price of entries."
+        },
+        {
+          "key": "C",
+          "fr": "Les conditions de visite.",
+          "en": "Visit conditions."
+        },
+        {
+          "key": "D",
+          "fr": "Les œuvres présentées.",
+          "en": "The works presented."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST32-Q14",
+      "num": 14,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q14_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Assistance mondiale, bonjour.\nBonjour monsieur.\nJe suis monsieur André Berthon.\nJe vous appelle d'Adelaïde en Australie.\nJe ne retrouve plus ma carte bancaire.\nQu'est-ce que je dois faire Vous téléphonez tout de suite à votre banque en France et vous faites opposition.\nVous nous faxez la déclaration de perte et nous allons vous envoyer 1000 dollars en chèque de voyage à Adélaïde en poste restante.\nVous les retirerez avec une pièce d'identité.\nQuestion 14.\nQue doit faire monsieur Berthon?",
+      "transcriptEn": "Worldwide support, hello.\nHello Sir.\nI am Mr. André Berthon.\nI'm calling from Adelaide, Australia.\nI can't find my bank card anymore.\nWhat should I do? You immediately call your bank in France and object.\nYou fax us the declaration of loss and we will send you $1000 traveler's check to Adelaide by postage.\nYou will collect them with an identity document.\nQuestion 14.\nWhat should Mr. Berthon do?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Rentrer en France.",
+          "en": "Return to France."
+        },
+        {
+          "key": "B",
+          "fr": "Remplir un dossier.",
+          "en": "Complete a file."
+        },
+        {
+          "key": "C",
+          "fr": "Se rendre à l’ambassade.",
+          "en": "Go to the embassy."
+        },
+        {
+          "key": "D",
+          "fr": "Prendre contact avec sa banque.",
+          "en": "Contact your bank."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST32-Q15",
+      "num": 15,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q15_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Qu'est-ce qu'il t'a dit toi? Tu as l'air triste. Bon, il ne m'a pas téléphoné pendant la révélation. J'ai entendu son appel toute la nuit. Par contre, il va peut-être venir ce soir. Ne t'inquiètes pas. Qu'est-ce qu'on fait maintenant? Qu'en est-il à la salle?",
+      "transcriptEn": "What did he say to you? You look sad. Well, he didn't call me during the reveal. I heard his call all night. On the other hand, he might come this evening. Don't worry. What do we do now? What about in the room?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle a cassé son téléphone.",
+          "en": "She broke her phone."
+        },
+        {
+          "key": "B",
+          "fr": "Elle a raté un appel important.",
+          "en": "She missed an important call."
+        },
+        {
+          "key": "C",
+          "fr": "Elle n’a pas été invitée à un anniversaire.",
+          "en": "She wasn't invited to a birthday party."
+        },
+        {
+          "key": "D",
+          "fr": "Elle n’a pas eu l’appel espéré.",
+          "en": "She didn't get the call she was hoping for."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST32-Q16",
+      "num": 16,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q16_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Audrey, nous allons grimper samedi prochain sur le site du verre.\nVous venez Ah non, je n'ai jamais fait d'escalade et j'ai peur du vide.\nRassurez-vous, tout est sécurisé.\nIl n'y a vraiment aucun risque.\nEn plus, je serai là pour vous guider.\nD'accord, mais si j'ai peur, vous me ferez descendre.\nEntendu.\nPourquoi Audrey accepte-t-elle de faire de l'escalade",
+      "transcriptEn": "Audrey, we are going to climb next Saturday on the glass site.\nYou come Oh no, I've never climbed and I'm afraid of heights.\nRest assured, everything is secure.\nThere is really no risk.\nPlus, I'll be there to guide you.\nOkay, but if I'm scared, you'll take me down.\nHeard.\nWhy does Audrey agree to go climbing?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle aime être en altitude.",
+          "en": "She likes to be at altitude."
+        },
+        {
+          "key": "B",
+          "fr": "Elle désire accompagner un ami.",
+          "en": "She wants to accompany a friend."
+        },
+        {
+          "key": "C",
+          "fr": "Elle fait confiance à son guide.",
+          "en": "She trusts her guide."
+        },
+        {
+          "key": "D",
+          "fr": "Elle veut prendre des risques.",
+          "en": "She wants to take risks."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST32-Q17",
+      "num": 17,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q17_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Ça y est, j'ai trouvé un stage pour cet été dans une société de transport.\nC'est assez loin de chez moi, mais je suis super content.\nTu seras payé.\nPas beaucoup, mais ce sera une bonne expérience.\nEt tu vas faire quoi\nDes statistiques sur la circulation des bus.\nToi qui adore les chiffres, c'est super.\nComment tu as trouvé ce stage\nParents d'amis de mon père.\nIls travaillent là-bas.\nQuestion 17.\nPourquoi ce stage intéresse-t-il la jeune femme",
+      "transcriptEn": "That's it, I found an internship for this summer in a transport company.\nIt's quite far from my house, but I'm super happy.\nYou will be paid.\nNot much, but it will be a good experience.\nAnd what are you going to do?\nStatistics on bus traffic.\nYou who love numbers, that's great.\nHow did you find this internship?\nParents of friends of my father.\nThey work there.\nQuestion 17.\nWhy does this internship interest the young woman?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il correspond à ses attentes.",
+          "en": "It meets his expectations."
+        },
+        {
+          "key": "B",
+          "fr": "Il dure six mois au total.",
+          "en": "It lasts six months in total."
+        },
+        {
+          "key": "C",
+          "fr": "Il est proche de son domicile.",
+          "en": "It is close to his home."
+        },
+        {
+          "key": "D",
+          "fr": "Il offre un très bon salaire.",
+          "en": "He offers a very good salary."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST32-Q18",
+      "num": 18,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q18_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Lorsque nous nous sommes installés loin de chez nos parents, nous nous sommes aperçus que le magasin le plus proche de chez nous pour laver nos vêtements était à plus de 2 kilomètres.\nOn s'est dit que ce serait vraiment sympa si notre voisine pouvait nous prêter sa machine à laver.\nNous avons donc créé un site internet.\nIl met en relation ceux qui ont une machine à laver et leurs voisins qui n'en ont pas, contre quelques euros.\nQuestion 18.\nQue propose le site internet présenté",
+      "transcriptEn": "When we moved away from our parents, we realized that the closest store to wash our clothes was more than 2 kilometers away.\nWe thought it would be really nice if our neighbor could lend us her washing machine.\nSo we created a website.\nIt connects those who have a washing machine and their neighbors who do not, in exchange for a few euros.\nQuestion 18.\nWhat does the presented website offer?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De créer un réseau étudiant pour échanger des services.",
+          "en": "To create a student network to exchange services."
+        },
+        {
+          "key": "B",
+          "fr": "De mettre en contact des personnes pour partager du matériel.",
+          "en": "To put people in contact to share material."
+        },
+        {
+          "key": "C",
+          "fr": "De trouver une voiture pour transporter des affaires lourdes.",
+          "en": "To find a car to transport heavy belongings."
+        },
+        {
+          "key": "D",
+          "fr": "D’employer des jeunes pour réparer de vieux objets.",
+          "en": "To employ young people to repair old objects."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST32-Q19",
+      "num": 19,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q19_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "La rencontre avec les représentants du personnel et.\nOui monsieur, à dans la feuille de rez-de-chaussée.\nIl faut les tenir, que tu ne sais pas à l'heure.\nD'accord, un accueil très important au bord de mes importateurs.\nD'accord, mais je ne rien y habiter armé hier.\nNon, Que demande-je",
+      "transcriptEn": "The meeting with staff representatives and.\nYes sir, see you in the downstairs sheet.\nYou have to hold them, that you don't know at the time.\nOkay, a very important welcome to the edge of my importers.\nOkay, but I didn't live there armed yesterday.\nNo, what am I asking?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’annuler une réunion.",
+          "en": "To cancel a meeting."
+        },
+        {
+          "key": "B",
+          "fr": "D’informer de son retard.",
+          "en": "To inform you of your delay."
+        },
+        {
+          "key": "C",
+          "fr": "De recevoir un client.",
+          "en": "To receive a client."
+        },
+        {
+          "key": "D",
+          "fr": "De reporter un entretien.",
+          "en": "To postpone an interview."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST32-Q20",
+      "num": 20,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q20_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Mon rôle à moi, je suis agent de recrutement.\nEn fait, je suis chargée du projet de démarchage en francisation.\nCe projet vise à contacter les immigrants qui sont installés ici au Québec depuis 3 ans ou plus et qui ont besoin de connaître la langue pour faciliter leur vie quotidienne.\nDes programmes de cours de français existent déjà, mais nous, notre rôle, c'est de contacter les personnes isolées, par exemple les femmes qui, à cause des charges familiales, une grossesse ou les enfants à garder, n'ont pas eu l'occasion d'apprendre le français dès leur arrivée.\nQuel est l'objectif de ce programme",
+      "transcriptEn": "My role is that I am a recruitment agent.\nIn fact, I am in charge of the francization canvassing project.\nThis project aims to contact immigrants who have been settled here in Quebec for 3 years or more and who need to know the language to make their daily lives easier.\nFrench course programs already exist, but our role is to contact isolated people, for example women who, because of family responsibilities, pregnancy or children to look after, did not have the opportunity to learn French upon their arrival.\nWhat is the objective of this program",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Encourager la mobilité des étudiants.",
+          "en": "Encourage student mobility."
+        },
+        {
+          "key": "B",
+          "fr": "Favoriser l’intégration des étrangers.",
+          "en": "Promote the integration of foreigners."
+        },
+        {
+          "key": "C",
+          "fr": "Mettre en relation des francophones.",
+          "en": "Connect French speakers."
+        },
+        {
+          "key": "D",
+          "fr": "Offrir des emplois aux mères de famille.",
+          "en": "Offer jobs to mothers."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST32-Q21",
+      "num": 21,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q21_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Allô, bonjour.\nOui, on allonge chez l'hôtesse.\nJe veux juste vous rappeler que les sites de fête des connaisseurs doivent être faites pour demain.\nOui, j'ai contrôlé les heures de tous les connaisseurs.\nJ'attends 2 confirmations ce matin et je vais pouvoir finir cet après-midi.\nBon, très bien.\nJe compte sur vous pour respecter les délais imposés par le service comptabilité alors.\nOui, vous pouvez compter de serveur un.\nQuestions 20 pour un.\nQue demande le directeur",
+      "transcriptEn": "Hello, hello.\nYes, we're sleeping with the hostess.\nI just want to remind you that geek party sites need to be done for tomorrow.\nYes, I checked the hours of all the geeks.\nI'm waiting for 2 confirmations this morning and I will be able to finish this afternoon.\nOkay, very good.\nI am counting on you to meet the deadlines imposed by the accounting department then.\nYes, you can count on server one.\nQuestions 20 for one.\nWhat does the director ask?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De fixer les horaires de travail du comptable.",
+          "en": "To set the accountant's working hours."
+        },
+        {
+          "key": "B",
+          "fr": "De prendre rendez-vous avec le comptable.",
+          "en": "To make an appointment with the accountant."
+        },
+        {
+          "key": "C",
+          "fr": "De préparer des documents pour le comptable.",
+          "en": "Prepare documents for the accountant."
+        },
+        {
+          "key": "D",
+          "fr": "De remplir la fiche de salaire du comptable.",
+          "en": "To complete the accountant's salary slip."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST32-Q22",
+      "num": 22,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q22_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonjour.\nJe suis bien au service à paiement de meubles modernes.\nBonjour.\nEt c'est qu'au sujet de la bibliothèque que j'ai achetée chez vous.\nDepuis 2 jours, j'essaie de la monter, mais hélas, je n'ai pas dû comprendre comment remboîter les parties bip-feu sur les panneaux en voie.\nIl me semble qu'il n'y a pas assez.\nÉcoutez, ne pas le côté technique.\nJe vais donc vous mettre en communication avec une telle compétence qui vous permettra par l'oreille et l'apporquage.\nQuestion, que demande le client",
+      "transcriptEn": "Hello.\nI am good at the payment service for modern furniture.\nGood morning.\nAnd that's just about the bookcase I bought from you.\nFor 2 days, I've been trying to assemble it, but unfortunately, I couldn't figure out how to refit the beeper parts on the track panels.\nIt seems to me that there is not enough.\nLook, don't get the technical side.\nSo I will put you in communication with such skill that will enable you by ear and hearing.\nQuestion, what is the customer asking?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La visite d’un technicien.",
+          "en": "A visit from a technician."
+        },
+        {
+          "key": "B",
+          "fr": "L’échange d’un article abîmé.",
+          "en": "Exchange of a damaged item."
+        },
+        {
+          "key": "C",
+          "fr": "Le conseil d’un professionnel.",
+          "en": "Advice from a professional."
+        },
+        {
+          "key": "D",
+          "fr": "Le remboursement d’un produit.",
+          "en": "Reimbursement of a product."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST32-Q23",
+      "num": 23,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q23_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bienvenue à tous.\nEt ce colloque est intitulé Travail et modernité, car nous devons changer notre manière d'appréhender le travail au sein des sociétés en méditation.\nNous entrons en effet dans l'aire de communication interprenétaire.\nNul ne peut se comporter d'évoluer à l'intérieur des competiers de son pays.\nIl faut étudier, voyager, communiquer et surtout savoir changer de métier, de famille avec souplesse.",
+      "transcriptEn": "Welcome everyone.\nAnd this conference is entitled Work and modernity, because we must change our way of understanding work within societies in meditation.\nWe are indeed entering the area of ​​interpreneurial communication.\nNo one can behave to evolve within the competitors of their country.\nYou have to study, travel, communicate and above all know how to change jobs and families flexibly.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La créativité.",
+          "en": "Creativity."
+        },
+        {
+          "key": "B",
+          "fr": "La disponibilité.",
+          "en": "Availability."
+        },
+        {
+          "key": "C",
+          "fr": "La mobilité.",
+          "en": "Mobility."
+        },
+        {
+          "key": "D",
+          "fr": "La persuasion.",
+          "en": "Persuasion."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST32-Q24",
+      "num": 24,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q24_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Dis-moi, Paul, c'est quoi la pêche blanche ou au Québec On l'appelle Blanche par son pêche hiver à la ligne en creusant des trous dans la blague des lattes et des rivières pelées.\nMais vous, vous vous débechelez et attendre le poisson sans le jouir.\nNon, car chaque pêcheur se protège du poids en installant une cabane en gaule sous des pots.\nEt ce type d'intérieur,",
+      "transcriptEn": "Tell me, Paul, what is ice fishing or in Quebec It is called White by its winter fishing by digging holes in the joke of the slats and peeled rivers.\nBut you, you unravel and wait for the fish without enjoying it.\nNo, because each fisherman protects himself from the weight by installing a sapling hut under pots.\nAnd this type of interior,",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour conserver le poisson.",
+          "en": "To preserve fish."
+        },
+        {
+          "key": "B",
+          "fr": "Pour ranger leur matériel.",
+          "en": "To store their equipment."
+        },
+        {
+          "key": "C",
+          "fr": "Pour se réchauffer.",
+          "en": "To warm up."
+        },
+        {
+          "key": "D",
+          "fr": "Pour se reposer.",
+          "en": "To rest."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST32-Q25",
+      "num": 25,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q25_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Autoriser les magasins à ouvrir le dimanche en France, serait-ce la solution pour développer la croissance et l'emploi Le directeur de la revue 60000000 de consommateurs s'explique au micro d'Emmanuel Kessler.\nLe secrétaire d'État à la consommation relevait en visitant un dimanche un centre commercial de la région parisienne, que les boutiques y réalisent sur ce seul jour plus du tiers du chiffre d'affaires de toute la semaine.\nOui, mais voilà, ce qu'on achète le dimanche, on ne l'achète pas les autres jours et vice versa.\nAttention aux illusions d'optique.\nLes consommateurs dépensent d'abord en fonction de leurs revenus et non en fonction des jours d'ouverture des magasins.\nC'est simplement une autre répartition du temps d'achat.\nDonc, quel impact pour la croissance et l'emploi en général Je crains que ça ne change pratiquement rien.\nD'après le directeur de la revue, pourquoi l'ouverture des magasins le dimanche aurait-elle peu d'influence sur l'économie française",
+      "transcriptEn": "Authorizing stores to open on Sundays in France, would this be the solution to develop growth and employment The director of the consumer magazine 60000000 explains himself at Emmanuel Kessler's microphone.\nThe Secretary of State for Consumer Affairs noted, while visiting a shopping center in the Paris region on a Sunday, that the stores there achieve on this single day more than a third of the turnover for the entire week.\nYes, but here it is, what we buy on Sunday, we don't buy on other days and vice versa.\nBeware of optical illusions.\nConsumers spend primarily based on their income and not based on the days stores are open.\nIt's simply another allocation of shopping time.\nSo, what impact for growth and employment in general? I fear that it will hardly change anything.\nAccording to the director of the magazine, why would opening stores on Sunday have little influence on the French economy?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Parce que la consommation dépend avant tout du pouvoir d’achat.",
+          "en": "Because consumption depends above all on purchasing power."
+        },
+        {
+          "key": "B",
+          "fr": "Parce que la création d’emploi restera rare dans ce secteur d’activité.",
+          "en": "Because job creation will remain rare in this sector of activity."
+        },
+        {
+          "key": "C",
+          "fr": "Parce que les commerces font des bénéfices sur les ventes en semaine.",
+          "en": "Because businesses make profits on sales during the week."
+        },
+        {
+          "key": "D",
+          "fr": "Parce que les Français ne sont pas habitués à consommer le dimanche.",
+          "en": "Because the French are not used to consuming on Sundays."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST32-Q26",
+      "num": 26,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q26_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Tu te rends compte Il m'a convoqué dans son bureau dès que je suis à Remy.\nTiens trop bien.\nIl m'a dit, monsieur Bodo, ce mois-ci, vous ne devez pas réaliser votre.\nVous devez atteindre les 150 kilos, et le plus haut maintenant, il va falloir être plein d'implants.\nEt alors, tu diames où quoi D'abord que depuis que je travaille ici, j'ai rarement beaucoup de progrès.\nEn plus, comme j'essaye de redire les frais de déplacement, je fais un poumon de ventre, mais plus de pépites.\nAprès ça, il t'a laissé tranquille Oui, il m'a affirmé qu'il ne fallait pas prendre mal.\nIl faisait penser à la coller en pomme.\nOn verra bien nous reprochons.\nQuestion 26.\nQue reprocher non cloyeur à monsieur Goudaud.",
+      "transcriptEn": "You realize he called me into his office as soon as I got to Remy.\nHold on too well.\nHe told me, Mr. Bodo, this month, you must not realize your.\nYou have to reach 150 kilos, and the higher now, you're going to have to be full of implants.\nAnd so, where do you go? First of all, since I've been working here, I've rarely made much progress.\nIn addition, as I try to repeat the travel costs, I make a belly lung, but no more nuggets.\nAfter that, he left you alone. Yes, he told me that I shouldn't take it seriously.\nIt was reminiscent of sticking it into an apple.\nWe'll see what we blame.\nQuestion 26.\nWhat can we blame Mr. Goudaud for?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Sa mauvaise gestion du temps.",
+          "en": "His poor time management."
+        },
+        {
+          "key": "B",
+          "fr": "Ses dépenses excessives.",
+          "en": "His excessive spending."
+        },
+        {
+          "key": "C",
+          "fr": "Ses absences répétées.",
+          "en": "His repeated absences."
+        },
+        {
+          "key": "D",
+          "fr": "Ses résultats insuffisants.",
+          "en": "Its insufficient results."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST32-Q27",
+      "num": 27,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q27_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Les entreprises qui déconcent beaucoup pour intégration des immigrés, mais les aide-toi acteurs davantage.\nJe pense qu'on peut toujours épargner, on a encore de moins d'être sensibilisés, d'être mal.\nJe pense que c'est un équilibre innébore.\nSi on ne peut pas, on nous perd parce qu'il y aucun mois de gains et de migrations.\nOn n'a pas parlé de s'ouvrir vers d'autres petites sûres, on y gagne.\nOn apprend sur la nôtre, on apprend sur les autres, et pour les milieux du travail et d'ailleurs, toute la richesse, la diversité que l'autre culture soit nous apporter.\nTant qu'on parle d'un contexte de, on travaille à.\nIl peut avoir un variable beaucoup plus large.\nQuestion 27, soumise la personne interrogée, pour quelles raisons nos entreprises québécoises, doivent-elles continuer dans ce fort pour l'intervention des immigrés.",
+      "transcriptEn": "Companies that do a lot of work to integrate immigrants, but help them more.\nI think we can always save, we still have less to be aware of, to be hurt.\nI think it's an innate balance.\nIf we can't, we are lost because there are no months of earnings and migrations.\nWe didn't talk about opening up to other small businesses, we gain from that.\nWe learn about ours, we learn about others, and for the workplace and elsewhere, all the richness, the diversity that the other culture brings us.\nAs long as we are talking about a context of, we are working towards.\nIt can have a much wider variable.\nQuestion 27, submitted by the interviewee, for what reasons should our Quebec companies continue in this fort for the intervention of immigrants.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Parce qu’elles ont beaucoup à apprendre d’eux.",
+          "en": "Because they have a lot to learn from them."
+        },
+        {
+          "key": "B",
+          "fr": "Parce qu’elles s’implanteront mieux ensuite à l’étranger.",
+          "en": "Because they will then establish themselves better abroad."
+        },
+        {
+          "key": "C",
+          "fr": "Parce qu’elles sont en manque de main-d’oeuvre.",
+          "en": "Because they are short of labor."
+        },
+        {
+          "key": "D",
+          "fr": "Parce qu’elles y sont contraintes par la mondialisation.",
+          "en": "Because they are forced to do so by globalization."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST32-Q28",
+      "num": 28,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q28_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "En tant que directeur de l'Institut pour l'innovation et la compétitivité, pensez-vous que tout le monde peut être innovant On croit souvent que l'innovation sur l'IA par hasard et qu'il s'agit d'un don individuel.\nLes êtres innovants et créatifs, ça, ça de quoi Alors, comment rend-on un étudiant innovant par exemple Il faut différencier l'innovation individuelle et la capacité à être innovant correctement.\nNous avons donc mis en place des programmes pour prendre aux jeunes, ou lire des projets innovants dans le corps de l'équipe diversifiée.\nQuestion.\nFavoriser l'innovation chinoise dans ces parties qui",
+      "transcriptEn": "As the director of the Institute for Innovation and Competitiveness, do you think that everyone can be innovative? It is often believed that innovation on AI happens by chance and that it is an individual gift.\nInnovative and creative beings, that's what So, how do we make a student innovative for example? We must differentiate between individual innovation and the ability to be innovative correctly.\nWe have therefore set up programs to take young people, or read innovative projects into the body of the diverse team.\nQuestion.\nPromote Chinese innovation in these parts which",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "En les incitant à travailler de manière collaborative.",
+          "en": "By encouraging them to work collaboratively."
+        },
+        {
+          "key": "B",
+          "fr": "En les poussant à prendre des risques importants.",
+          "en": "By pushing them to take significant risks."
+        },
+        {
+          "key": "C",
+          "fr": "En leur offrant des formations personnalisées.",
+          "en": "By offering them personalized training."
+        },
+        {
+          "key": "D",
+          "fr": "En leur proposant de participer à des compétitions.",
+          "en": "By offering them the opportunity to participate in competitions."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST32-Q29",
+      "num": 29,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q29_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Il est indispensable pour réussir un challenge, concours, autre bénéfice d'asile justement le bac, votre société passe son temps à vouloir un tout peu.\nBon, c'est donc un excès stress, ça emblème la contre-productivité, la frustration, les petites doses, le stress, c'est les sources de motivation et c'est la condition qu'on vous met en maison.\nMais comment nous, ouvre d'entretien dans le lot, y a plein de situations comme ça.\nEt si le stress est le but dans nos défis à à souligner, ils deviennent puissamment.\nLes sportifs de nouveau d'ailleurs le savent parce que c'est sur performance grâce à ce stress qu'ils arrêtent d'être de façon positive.\nNos stress ça peut dire même parfois mauvaise mauvaise, manque de motivation, un certain nombre d'intérêt pour les.\nQu'est-ce que en vois Pour quand ils ont le stress, le qui bénéfique.",
+      "transcriptEn": "It is essential to succeed in a challenge, competition, other asylum benefit precisely the baccalaureate, your company spends its time wanting a little bit.\nOkay, so it's excess stress, it symbolizes counter-productivity, frustration, small doses, stress, it's the sources of motivation and it's the condition that we put you in the house.\nBut how do we, open maintenance in the lot, there are lots of situations like that.\nAnd if stress is the goal in our challenges to emphasize, they become powerful.\nNew athletes know this because it is on performance thanks to this stress that they stop being positive.\nOur stress can sometimes even mean bad things, lack of motivation, a certain amount of interest in them.\nWhat do you see for when they have stress, which is beneficial.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il améliore significativement la condition physique.",
+          "en": "It significantly improves physical condition."
+        },
+        {
+          "key": "B",
+          "fr": "Il donne de l’énergie pour faire face aux épreuves.",
+          "en": "It gives energy to face trials."
+        },
+        {
+          "key": "C",
+          "fr": "Il fait naître un fort sentiment de confiance en soi.",
+          "en": "It gives rise to a strong feeling of self-confidence."
+        },
+        {
+          "key": "D",
+          "fr": "Il renforce les compétences professionnelles.",
+          "en": "It strengthens professional skills."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST32-Q30",
+      "num": 30,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q30_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Je n'ai pas cherché honnêtement, les qui sont encore, le savent, ça met pour détruire, pour un petit bizarre, ou qu'elle ne tienne pas suffisamment, j'ai pour haïr, enfié pas mal d'être un éditeur obscur, servant des plus grands pour moi, des interviews à l'époque Roland Barth, Michel Puppo, Moiro pour un grand hebdomadaire, Non non, la célébrité, il n'a jamais pour moi aidé à vie, à l'époque, Voilà, c'est comme ça.\nQuel repère porte cet homme sur sa série de pieds",
+      "transcriptEn": "I haven't looked honestly, those who are still, know it, it puts to destroy, for a little weird, or that it does not hold enough, I have to hate, entrusted quite a lot of being an obscure publisher, serving the greatest for me, interviews at the time Roland Barth, Michel Puppo, Moiro for a big weekly, No no, fame, it never helped me for life, at the time, That's it, that's how it is.\nWhat mark does this man have on his set of feet?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle l’a beaucoup fasciné à ses débuts.",
+          "en": "She fascinated him a lot in the beginning."
+        },
+        {
+          "key": "B",
+          "fr": "Elle l’a conduit à la tête d’un grand magazine.",
+          "en": "It led him to the head of a major magazine."
+        },
+        {
+          "key": "C",
+          "fr": "Elle l’a laissé complètement indifférent.",
+          "en": "She left him completely indifferent."
+        },
+        {
+          "key": "D",
+          "fr": "Elle l’a mis en danger pendant sa carrière.",
+          "en": "She put him in danger during his career."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST32-Q31",
+      "num": 31,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q31_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "On fait un petit tour de France, c'est-à-dire qu'on est parti vers je me suis dit, et on s'est arrêté à La Rochelle, parce que nos ancêtres viennent de La Rochelle.\nIls sont partis au dix-septième siècle pour le pédestre du port de La Rochelle.\nDonc on est gouvoire dans le port et c'est nous de couvrir les phrases de nos ancêtres.\nCe qu'on a commencé par trouver, c'est que c'était plutôt compliqué d'avoir des passes épiques surtout, dont le cancer n'était pas pécan de wagons ou quelque chose comme ça.\nQu'est-ce qu'on tremble De quoi parle ce comptoir blanc",
+      "transcriptEn": "We're doing a little tour of France, that is to say we left towards I told myself, and we stopped in La Rochelle, because our ancestors come from La Rochelle.\nThey left in the seventeenth century for the pedestrian route from the port of La Rochelle.\nSo we are in control of the port and it is up to us to cover the sentences of our ancestors.\nWhat we started by finding was that it was rather complicated to have epic bouts especially, where the cancer wasn't a car pecan or something like that.\nWhat are we trembling about? What is this white counter talking about?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’une compétition sportive.",
+          "en": "Of a sporting competition."
+        },
+        {
+          "key": "B",
+          "fr": "D’une croisière maritime.",
+          "en": "From a sea cruise."
+        },
+        {
+          "key": "C",
+          "fr": "D’une histoire familiale.",
+          "en": "From a family story."
+        },
+        {
+          "key": "D",
+          "fr": "D’une rencontre amoureuse.",
+          "en": "Of a romantic encounter."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST32-Q32",
+      "num": 32,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q32_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Alors, est-ce que vous pouvez nous vendre un peu plus sur votre établissement Quand j'ai été à Ottawa, il s'agissait d'un lieu qui était ancien à Montréal.\nEt depuis 10 neuvième siècle, J'ai donc berbiste qui était à l'époque et j'ai rajouté une bouche moderne, une un espace ou une.\nComme je suis un passionné de la design, j'ai acheté des pièces qui me plaît et en plus d'y manger, on peut assister, les soirées musicales.\nOn a un budget très peu moins internationalement dans le domaine de la musique électronique.\nAprès, étant donné qu'on est dans un lieu très haut platon, j'ai accroché les tableaux, les oeuvres contemporaines, mais on organise aussi des échos temporaires.\nToutes mes formes d'expression nous intègrent.\nQuestion 32.\nQuelle est la particularité de l'établissement des",
+      "transcriptEn": "So, can you tell us a little more about your establishment? When I was in Ottawa, it was a place that was old in Montreal.\nAnd since the 10th century, I have therefore Berbiste who was at the time and I added a modern mouth, a space or a.\nAs I am passionate about design, I bought pieces that I like and in addition to eating there, we can attend musical evenings.\nWe have a very little less budget internationally in the field of electronic music.\nAfterwards, given that we are in a very high Platonic place, I hung the paintings, the contemporary works, but we also organize temporary echoes.\nAll my forms of expression integrate us.\nQuestion 32.\nWhat is the particularity of the establishment of",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "C’est la reproduction d’un café du siècle dernier.",
+          "en": "It is a reproduction of a café from the last century."
+        },
+        {
+          "key": "B",
+          "fr": "Il contient un dépôt-vente de meubles design.",
+          "en": "It contains a designer furniture consignment store."
+        },
+        {
+          "key": "C",
+          "fr": "C’est à la fois un restaurant et une galerie d’art.",
+          "en": "It is both a restaurant and an art gallery."
+        },
+        {
+          "key": "D",
+          "fr": "Il y organise un festival de musique électronique.",
+          "en": "He organizes an electronic music festival there."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST32-Q33",
+      "num": 33,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q33_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonjour. Alors, j'étais en France, je préparais mon meeting pour vérifier quelle était la proposition du produit. C'était marqué le plan d'énergie naturelle, j'étais en train de regarder un petit peu, et là j'ai remarqué une petite mention sur les niveaux en animaux, qui parlaient de femmes enceintes. J'ai cherché en français, ça fait un peu de confiance, mais c'est mentionné. Là, je me suis surpris, il y a tellement d'études en français, même en regardant tous les aspects du paquet. Alors en fait, moi j'ai compris ce que ça voulait dire, c'est qu'on n'est pas ensemble, c'est pas une idée qu'on s'élève, c'est un produit qui peut pas bien l'indiquer pour ces personnes-là.  Pourquoi ces jeunes femmes attendent le petit sourire ?",
+      "transcriptEn": "Hello. So, I was in France, I was preparing my meeting to check what the product proposition was. It was marked the natural energy plan, I was looking a little bit, and there I noticed a little mention on animal levels, which talked about pregnant women. I searched in French, it's a bit confusing, but it's mentioned. There, I was surprised, there are so many studies in French, even looking at all aspects of the package. So in fact, I understood what that meant, it's that we're not together, it's not an idea that we rise, it's a product that can't indicate it well for these people.  Why do these young women wait for the little smile?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La notice était impossible à lire.",
+          "en": "The instructions were impossible to read."
+        },
+        {
+          "key": "B",
+          "fr": "La traduction était partielle.",
+          "en": "The translation was partial."
+        },
+        {
+          "key": "C",
+          "fr": "L’emballage était défectueux.",
+          "en": "The packaging was defective."
+        },
+        {
+          "key": "D",
+          "fr": "Les céréales étaient périmées.",
+          "en": "The cereal was expired."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST32-Q34",
+      "num": 34,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q34_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Alors Jean, cette décès au journal, qu'est-ce qui s'est arrivé\nC'était passionnant, épuisant parce qu'on ne compte pas ces heures.\nIl y a énormément de déplacements, ça, c'est on peut dire agréable, mais il faut gérer intelligemment par rapport à la lutte.\nC'est un travail très valorisant non\nC'est vrai, délivre ici d'une configuration exceptionnelle, mais ça aussi quoi je dirais.\nLe c'est que le garde un brin de regard sur le papier.\nEt tant que de proba de l'épée soit copornoté, ils ont des d'appoint en sorte avec certains élus.\nMême si le lit, elle n'est pas sans conséquence.\nEt sa mère pourra peut-être te perdre de la distance.\nLa déontologie et bois, ça fait 2 lits.\nQuestion très simple.\nQu'en dites Jean à propos de cet encore",
+      "transcriptEn": "So Jean, this death in the newspaper, what happened\nIt was fascinating, exhausting because we don't count these hours.\nThere is a lot of travel, that can be said to be pleasant, but you have to manage it intelligently in relation to the fight.\nIt's a very rewarding job, isn't it?\nIt's true, delivers an exceptional configuration here, but that too what I would say.\nThe thing is that it keeps a bit of a look on the paper.\nAnd as long as the proba of the sword is copornoted, they have extra in some way with certain elected officials.\nEven if the bed, it is not without consequences.\nAnd his mother might be able to lose some distance from you.\nEthics and wood, that makes 2 beds.\nVery simple question.\nWhat do Jean say about this again?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La perte de sa liberté intellectuelle.",
+          "en": "The loss of one's intellectual freedom."
+        },
+        {
+          "key": "B",
+          "fr": "Les nombreux voyages à l’étranger.",
+          "en": "The numerous trips abroad."
+        },
+        {
+          "key": "C",
+          "fr": "Un manque de reconnaissance.",
+          "en": "A lack of recognition."
+        },
+        {
+          "key": "D",
+          "fr": "Une rémunération insuffisante.",
+          "en": "Insufficient remuneration."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST32-Q35",
+      "num": 35,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q35_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Cousin des poivrons, le piment de sellette a été rapporté d'année rédigée par.\nAujourd'hui, il naît la syndicale conseil disposant d'une appellation d'origine contrôlée, étonnée pour l'été, a largement dépassé les pontières ou palis basques dentelées à mastod.\nMais comment les piments sont-ils répétés Comment fast-t-on à la poudre Et comment les diminuer au quotidien Pour recevoir vos actions Espelette, le village d'où le piment tient son nom dans les Pyrénées Atlantiques.\nChez Ji, la récolte a commencé par et sa schéma par novembre.\nEt attention, pour avoir droit à la prestigieuse appellation, pour te récolter à un stade de.\nQuestion 35.\nQuelle est la particularité du piment d'Espere-t-on",
+      "transcriptEn": "Cousin of peppers, the hot pepper was reported in a year written by.\nToday, it is born the union council with a controlled designation of origin, surprised for the summer, has largely exceeded the pontières or Basque palis serrated with mastod.\nBut how are the peppers repeated How do we use powder And how to reduce them on a daily basis To receive your actions Espelette, the village from which the pepper takes its name in the Pyrenees Atlantiques.\nAt Ji's, the harvest began in November.\nAnd be careful, to be entitled to the prestigious appellation, to harvest yourself at a stage of.\nQuestion 35.\nWhat is special about Espere-on pepper?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il a été découvert en Amérique avant d’être introduit en France.",
+          "en": "It was discovered in America before being introduced to France."
+        },
+        {
+          "key": "B",
+          "fr": "Il est cueilli uniquement en été pour être conforme aux normes.",
+          "en": "It is only picked in summer to comply with standards."
+        },
+        {
+          "key": "C",
+          "fr": "Il est utilisé dans de nombreux plats de la cuisine basque.",
+          "en": "It is used in many dishes of Basque cuisine."
+        },
+        {
+          "key": "D",
+          "fr": "Son exportation à l’étranger est fortement contrôlée.",
+          "en": "Its export abroad is heavily controlled."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST32-Q36",
+      "num": 36,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q36_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "[…] Ce qui rend un compositeur, à mon sens, intéressant, c'est qu'il y a, au moment où on part sur une suite harmonique, […] une suite harmonique qui, d'un coup, s'échappe […] ailleurs.\nC'est ce qui fait, me semble-t-il, l'intérêt […].\nEt peut-être que c'est ça.\nEn tout cas, […].\nJe pense que quand je suis à l'intérieur, […].\nQuestion 36.\nSelon cet artiste, comment s'explique la créativité d'un compositeur ?",
+      "transcriptEn": "[…] What makes a composer, in my opinion, interesting is that there is, at the moment when we start with a harmonic sequence, […] a harmonic sequence which, suddenly, escapes […] elsewhere.\nThis, it seems to me, is what is interesting […].\nAnd maybe that's it.\nIn any case, […].\nI think when I'm inside, […].\nQuestion 36.\nAccording to this artist, how is the creativity of a composer explained?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Par l’originalité dont est marquée sa personnalité.",
+          "en": "By the originality of which his personality is marked."
+        },
+        {
+          "key": "B",
+          "fr": "Par la modernité avec laquelle il joue des airs célèbres.",
+          "en": "By the modernity with which he plays famous tunes."
+        },
+        {
+          "key": "C",
+          "fr": "Par la place que la musique occupe dans son quotidien.",
+          "en": "By the place that music occupies in his daily life."
+        },
+        {
+          "key": "D",
+          "fr": "Par le côté imprévisible des mélodies qu’il invente.",
+          "en": "By the unpredictable side of the melodies he invents."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST32-Q37",
+      "num": 37,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q37_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "C'était quelqu'un, tu ne connaissais pas comme autre chose, c'est comme ça.\nQu'est-ce que Vasy constate-tu que le drogue de gaz de chez une façon, c'est surtout de la même manière de non-droit.\nOk.\nD'un seul coup, il y eu cet effet régressif.\nCe retournement, ce qui est l'anthropocentrisme, donc on va voir des autres, du haut d'une position, des, et un seul coup, c'est, il n'en doit d'autre à la mesure, qui te permet de te mettre cet outil d'état et ça partout de là C'est toujours le petit, l'interrogation sur le propre, c'est-à-dire qu'on ne montre envie que s'interroger sur ce que nous sommes était et ressent de de humain, je pensais que les autres aussi l'interrogaient comme cela.\nQuestion 37.\nSur quoi portait la réflexion de ce scientifique",
+      "transcriptEn": "It was someone, you didn't know anything else, that's how it was.\nWhat Vasy do you notice that the gas drug in one way, it is above all in the same way lawless.\nOkay.\nSuddenly, there was this regressive effect.\nThis reversal, which is anthropocentrism, so we are going to see others, from the top of a position, of, and a single blow, it is, it owes no other to the measure, which allows you to put this state tool and that everywhere from there It is always the small one, the questioning on the proper, that is to say that we only show desire to question what we are and feel of human, I thought that the others too questioned him like that.\nQuestion 37.\nWhat was this scientist thinking about?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La communication entre les animaux.",
+          "en": "Communication between animals."
+        },
+        {
+          "key": "B",
+          "fr": "La place de l’être humain dans la nature.",
+          "en": "The place of humans in nature."
+        },
+        {
+          "key": "C",
+          "fr": "Le progrès des sciences naturelles.",
+          "en": "Progress in natural sciences."
+        },
+        {
+          "key": "D",
+          "fr": "L’évolution de l’espèce humaine.",
+          "en": "The evolution of the human species."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST32-Q38",
+      "num": 38,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/Test-6-%E2%80%93-Q38_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Dans les relations d'amitié virtuelle, bien souvent les liens se créent d'un clic, se défont d'un clic.\nIl y une précarité de la relation humaine dans dans ces réseaux-là et puis même aussi dans les rencontres qu'on est appelé à faire sur le mode de l'instantanéité, dans le speed dating ou toute forme de speed meeting, et qui fait que on cède à l'affect du moment pour décider si on maintient une relation ou pas.\nEt donc tout le caractère durable et vertueux de des amitiés à l'échelle d'une vie, on peut se poser la question de leur existence à l'avenir.\nQue regrette l'intervenant dans ce type de relation",
+      "transcriptEn": "In virtual friendships, links are often created with a click and broken with a click.\nThere is a precariousness of the human relationship in these networks and then even also in the meetings that we are called to make in the mode of instantaneity, in speed dating or any form of speed meeting, and which means that we give in to the affect of the moment to decide whether we maintain a relationship or not.\nAnd therefore all the lasting and virtuous character of friendships on a lifetime scale, we can ask ourselves the question of their existence in the future.\nWhat does the speaker regret in this type of relationship?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La fragilité de l’engagement.",
+          "en": "The fragility of commitment."
+        },
+        {
+          "key": "B",
+          "fr": "La multiplicité des contacts.",
+          "en": "The multiplicity of contacts."
+        },
+        {
+          "key": "C",
+          "fr": "La pauvreté des échanges.",
+          "en": "Poverty of trade."
+        },
+        {
+          "key": "D",
+          "fr": "L’absence du face à face.",
+          "en": "The absence of face to face."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST32-Q39",
+      "num": 39,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/S%C3%A9rie_153_quizId_82/32q39_new.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonjour, je suis.\nMais les.\nLes.\nEn fait, ce sont des petits bouts de tiges qui se forment et la tire les féculents que pour des.\nÀ quoi que ça vient de couper.\nVoici qu'un pour ramener ces bandes et utiliser pour la composition des corbilles pharynsiques.\nQuestion.\nJe cherche à étudier cette personne à propos des algues.",
+      "transcriptEn": "Hello, I am.\nBut the.\nTHE.\nIn fact, these are small pieces of stems that form and draw out the starchy foods for.\nWhatever it just cut to.\nHere is just one to bring back these strips and use for the composition of the pharyngeal baskets.\nQuestion.\nI'm looking to study this person about algae.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Le processus d’attractivité des cellules femelles.",
+          "en": "The process of attractiveness of female cells."
+        },
+        {
+          "key": "B",
+          "fr": "Les différences avec la reproduction des plantes terrestres.",
+          "en": "Differences with the reproduction of land plants."
+        },
+        {
+          "key": "C",
+          "fr": "La constitution de certains organismes aquatiques.",
+          "en": "The constitution of certain aquatic organisms."
+        },
+        {
+          "key": "D",
+          "fr": "L’influence de la météorologie sur leur fécondation.",
+          "en": "The influence of meteorology on their fertilization."
+        }
+      ],
+      "correct": "A"
+    }
+  ]
+}

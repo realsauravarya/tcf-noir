@@ -1,0 +1,1579 @@
+{
+  "id": "freetcf_reading_test42",
+  "section": "reading",
+  "title": "FreeTCF — Test 42",
+  "code": "OP-FREETCF-R-T42",
+  "sourcePdf": "",
+  "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test42&qnumber=1",
+  "questionCount": 39,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "questions": [
+    {
+      "id": "CE-TEST42-Q1",
+      "num": 1,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Quel service cette association propose-t-elle ?",
+      "promptEn": "What service does this association offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "LIVRES À DOMICILE\nVous aimez lire mais vous ne pouvez pas vous déplacer ? Notre association apporte gratuitement des livres chez les personnes âgées ou malades. Un bénévole passe toutes les trois semaines et reprend les ouvrages terminés. Inscription par téléphone auprès de la médiathèque.",
+      "passageEn": "DOMICILE BOOKS\nYou like to read but you can't move? Our association brings free books to elderly or sick people. A volunteer spends every three weeks and resumes the completed books. Registration by telephone with the media library.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des cours de lecture à distance.",
+          "en": "Distance reading classes."
+        },
+        {
+          "key": "B",
+          "fr": "La vente de romans d’occasion.",
+          "en": "The sale of used novels."
+        },
+        {
+          "key": "C",
+          "fr": "Le transport vers la médiathèque.",
+          "en": "Transport to the media library."
+        },
+        {
+          "key": "D",
+          "fr": "La livraison de livres à domicile.",
+          "en": "Delivery of books to home."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST42-Q2",
+      "num": 2,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Quelle est la spécialité de Cuisine à vélo ?",
+      "promptEn": "What is the specialty of Cycling?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "PETIT-DÉJEUNER À VÉLO\nCommandez avant 18 h : Cuisine à vélo prépare votre panier et le livre le lendemain matin entre 7 h et 9 h, au bureau ou chez vous.",
+      "passageEn": "SMALL-DEJEUNER IN VELO\nOrder before 6:00 p.m.: Bike cooking prepares your basket and the book the next morning between 7:00 a.m. and 9:00 a.m., at your office or home.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Livrer des petits-déjeuners le matin.",
+          "en": "Deliver breakfasts in the morning."
+        },
+        {
+          "key": "B",
+          "fr": "Réparer des vélos à domicile.",
+          "en": "Repair bicycles at home."
+        },
+        {
+          "key": "C",
+          "fr": "Organiser des promenades gourmandes.",
+          "en": "Organize gourmet walks."
+        },
+        {
+          "key": "D",
+          "fr": "Vendre des paniers pour cyclistes.",
+          "en": "Selling bike baskets."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST42-Q3",
+      "num": 3,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Comment faut-il s'inscrire à l'atelier ?",
+      "promptEn": "How do I register for the workshop?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "ATELIER DE POTERIE\nEnfants et adultes — mardi de 17 h à 19 h\nMaison des arts, 8 rue Pasteur\nPour participer, envoyez votre nom et votre âge à atelier@maisondesarts.fr avant le 4 octobre.",
+      "passageEn": "POTERIA WORKSHOP\nChildren and adults — Tuesday from 5 to 7 p.m.\nMaison des arts, 8 rue Pasteur\nTo participate, send your name and age to workshop@maisondondesarts.fr before 4 October.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "En allant à la mairie.",
+          "en": "By going to town hall."
+        },
+        {
+          "key": "B",
+          "fr": "En envoyant un courriel.",
+          "en": "By sending an email."
+        },
+        {
+          "key": "C",
+          "fr": "En remplissant un formulaire sur place.",
+          "en": "By filling out a form on site."
+        },
+        {
+          "key": "D",
+          "fr": "En téléphonant à l’enseignant.",
+          "en": "By calling the teacher."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST42-Q4",
+      "num": 4,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Pourquoi Julia écrit-elle à Elena ?",
+      "promptEn": "Why does Julia write to Elena?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Elena, mon train est arrêté depuis trente minutes à cause d'un problème sur la voie. Je serai en retard pour notre rendez-vous. Commence la visite sans moi et je te rejoins dès mon arrivée.\nJulia",
+      "passageEn": "Elena, my train has been stopped for 30 minutes because of a problem on the track. I'll be late for our appointment. Start the visit without me and I'll meet you when I get here.\nJulia",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour changer le lieu de la visite.",
+          "en": "To change the location of the visit."
+        },
+        {
+          "key": "B",
+          "fr": "Pour prévenir qu’elle arrivera en retard.",
+          "en": "To warn her she'll be late."
+        },
+        {
+          "key": "C",
+          "fr": "Pour lui demander de prendre le train.",
+          "en": "To ask him to take the train."
+        },
+        {
+          "key": "D",
+          "fr": "Pour annuler définitivement leur rendez-vous.",
+          "en": "To permanently cancel their appointment."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST42-Q5",
+      "num": 5,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Quel renseignement figure sur cette affiche ?",
+      "promptEn": "What information is on this poster?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "PISCINE MUNICIPALE\nFermeture exceptionnelle lundi 14 novembre.",
+      "passageEn": "MUNICIPAL PISCINE\nExceptional closing Monday 14 November.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’emplacement du bâtiment.",
+          "en": "Location of the building."
+        },
+        {
+          "key": "B",
+          "fr": "Le prix d’une entrée.",
+          "en": "The price of an entrance."
+        },
+        {
+          "key": "C",
+          "fr": "Une règle de sécurité.",
+          "en": "A security rule."
+        },
+        {
+          "key": "D",
+          "fr": "Une date de fermeture.",
+          "en": "A closing date."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST42-Q6",
+      "num": 6,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Quel événement est organisé ?",
+      "promptEn": "What event is organized?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "TROC DE VÊTEMENTS\nApportez cinq vêtements propres que vous ne portez plus et repartez avec le même nombre de pièces choisies sur place. Samedi de 10 h à 16 h à la maison des associations. Les chaussures ne sont pas acceptées.",
+      "passageEn": "CLOTHING TROCK\nBring five clean clothes that you no longer wear and leave with the same number of pieces chosen on site. Saturday from 10 a.m. to 4 p.m. at the association house. Shoes are not accepted.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Une collecte pour un magasin.",
+          "en": "A collection for a store."
+        },
+        {
+          "key": "B",
+          "fr": "Un échange de vêtements.",
+          "en": "An exchange of clothes."
+        },
+        {
+          "key": "C",
+          "fr": "Un défilé de mode.",
+          "en": "A fashion show."
+        },
+        {
+          "key": "D",
+          "fr": "Une vente de chaussures.",
+          "en": "A shoe sale."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST42-Q7",
+      "num": 7,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que fournit la société Vert Ménage ?",
+      "promptEn": "What does Green Household Society provide?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "VERT MÉNAGE\nVous manquez de temps pour entretenir votre logement ? Nos équipes se déplacent avec des produits écologiques et tout le matériel nécessaire. Choisissez en ligne la durée et les pièces à nettoyer. Un compte rendu vous est envoyé après chaque intervention.",
+      "passageEn": "GREEN HOUSE\nAre you short of time to maintain your accommodation? Our teams travel with green products and all the necessary equipment. Choose online the duration and parts to clean. A report is sent after each intervention.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des produits vendus en magasin.",
+          "en": "Products sold in stores."
+        },
+        {
+          "key": "B",
+          "fr": "Des cours pour fabriquer du savon.",
+          "en": "Courses to make soap."
+        },
+        {
+          "key": "C",
+          "fr": "Un service de nettoyage à domicile.",
+          "en": "A home cleaning service."
+        },
+        {
+          "key": "D",
+          "fr": "La location de matériel professionnel.",
+          "en": "Rental of professional equipment."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST42-Q8",
+      "num": 8,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Quel service est proposé aux résidents concernés ?",
+      "promptEn": "What service is offered to the residents concerned?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Chers résidents, pendant les travaux de l'ascenseur, le service Immeuble Solidaire peut monter gratuitement vos courses jusqu'à votre appartement. Cette aide est réservée aux personnes âgées ou ayant des difficultés à se déplacer. Inscrivez-vous auprès de la gardienne au moins un jour à l'avance.",
+      "passageEn": "Dear residents, during the work of the elevator, the Solidary Building service can ride your shopping to your apartment for free. This assistance is reserved for the elderly or those with difficulties in moving. Register with the guardian at least one day in advance.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La livraison de repas préparés.",
+          "en": "The delivery of prepared meals."
+        },
+        {
+          "key": "B",
+          "fr": "Le prêt d’un fauteuil roulant.",
+          "en": "The loan of a wheelchair."
+        },
+        {
+          "key": "C",
+          "fr": "Une réduction dans les commerces.",
+          "en": "A discount in the shops."
+        },
+        {
+          "key": "D",
+          "fr": "Le transport des achats jusqu’au logement.",
+          "en": "Transport of purchases to housing."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST42-Q9",
+      "num": 9,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que pourront faire les visiteurs ?",
+      "promptEn": "What can visitors do?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "PORTES OUVERTES À LA FERME URBAINE\nSamedi, venez découvrir nos serres installées sur les toits. De 10 h à 16 h, les jardiniers expliqueront leurs méthodes et vous pourrez semer des herbes aromatiques dans un petit pot à emporter. Entrée libre.",
+      "passageEn": "OPEN DOORS TO URBAN RAILWAY\nSaturday, discover our greenhouses installed on the roofs. From 10 a.m. to 4 p.m., gardeners will explain their methods and you can sow aromatic herbs in a small take-out pot. Free entrance.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Acheter un toit végétalisé.",
+          "en": "Buy a vegetated roof."
+        },
+        {
+          "key": "B",
+          "fr": "Suivre une formation de jardinier.",
+          "en": "Follow a gardener training course."
+        },
+        {
+          "key": "C",
+          "fr": "Réaliser une plantation.",
+          "en": "Make a plantation."
+        },
+        {
+          "key": "D",
+          "fr": "Vendre leurs légumes.",
+          "en": "Sell their vegetables."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST42-Q10",
+      "num": 10,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Quel avantage est offert aux jeunes concernés ?",
+      "promptEn": "What benefit is available to the young people concerned?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La région offre aux jeunes de dix-huit ans un Passe-Musées valable pendant un an. Il permet d'entrer gratuitement dans vingt musées partenaires et de participer à deux visites guidées. Le passe est disponible sur l'application régionale avec une pièce d'identité.",
+      "passageEn": "The region offers 18-year-olds a Museum Pass valid for one year. It offers free admission to twenty partner museums and two guided tours. The pass is available on the regional application with ID.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des cours d’histoire gratuits.",
+          "en": "Free history classes."
+        },
+        {
+          "key": "B",
+          "fr": "L’accès gratuit à plusieurs musées.",
+          "en": "Free access to several museums."
+        },
+        {
+          "key": "C",
+          "fr": "Un voyage culturel à l’étranger.",
+          "en": "A cultural trip abroad."
+        },
+        {
+          "key": "D",
+          "fr": "L’achat de livres à prix réduit.",
+          "en": "Buying books at reduced prices."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST42-Q11",
+      "num": 11,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quelle expérience est proposée aux clients ?",
+      "promptEn": "What experience is offered to customers?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Envie de voir la ville autrement ? Embarquez au coucher du soleil sur notre bateau électrique. Pendant quatre-vingt-dix minutes, une guide raconte l'histoire des quais et des anciens entrepôts, tandis que le centre-ville s'illumine. Boisson chaude offerte à bord.",
+      "passageEn": "Want to see the city differently? Board at sunset on our electric boat. For 90 minutes, a guide tells the story of the docks and old warehouses, while the city centre lights up. Hot drink offered on board.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Une visite commentée en bateau.",
+          "en": "A boat tour."
+        },
+        {
+          "key": "B",
+          "fr": "Un dîner dans un ancien entrepôt.",
+          "en": "Dinner in an old warehouse."
+        },
+        {
+          "key": "C",
+          "fr": "Un cours de conduite sur le fleuve.",
+          "en": "A driving course on the river."
+        },
+        {
+          "key": "D",
+          "fr": "Une promenade libre sur les quais.",
+          "en": "A free walk on the docks."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST42-Q12",
+      "num": 12,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Pourquoi les salariés interrogés apprécient-ils surtout le travail à domicile ?",
+      "promptEn": "Why do the employees interviewed especially appreciate home work?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Une enquête menée auprès de 1 200 salariés montre que la majorité souhaite continuer à travailler parfois depuis son domicile. Le gain de temps lié aux déplacements arrive en tête des raisons citées, loin devant le calme ou la possibilité d'organiser librement sa journée. Cependant, les répondants ne veulent pas abandonner le bureau : ils apprécient d'y retrouver leurs collègues et d'échanger rapidement sur les dossiers. Pour eux, la formule idéale consiste donc à alterner les deux lieux selon les tâches à accomplir.",
+      "passageEn": "A survey of 1,200 employees shows that the majority want to continue working sometimes from home. The saving of time due to travel comes at the top of the reasons cited, far in front of the calm or the possibility of freely organizing its day. However, respondents do not want to leave the office: they appreciate finding their colleagues there and exchanging files quickly. For them, the ideal formula is to alternate the two places according to the tasks to be performed.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Parce qu’il réduit le temps passé dans les transports.",
+          "en": "Because it reduces the time spent in transport."
+        },
+        {
+          "key": "B",
+          "fr": "Parce qu’il facilite les échanges avec leurs collègues.",
+          "en": "Because he facilitates exchanges with his colleagues."
+        },
+        {
+          "key": "C",
+          "fr": "Parce qu’il leur permet de travailler moins longtemps.",
+          "en": "Because it allows them to work less."
+        },
+        {
+          "key": "D",
+          "fr": "Parce qu’il garantit un environnement toujours silencieux.",
+          "en": "Because it guarantees a quiet environment."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST42-Q13",
+      "num": 13,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Qu'est-ce qui est proposé aux salariés grenoblois ?",
+      "promptEn": "What is offered to Grenoblus employees?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Vous travaillez pour une entreprise installée à Grenoble et vous pratiquez régulièrement la course à pied ? Rejoignez l'équipe interentreprises qui participera au relais solidaire du 6 mai. Les entraînements auront lieu le mardi à 18 h au parc Paul-Mistral. Les frais d'inscription seront reversés à une association locale.",
+      "passageEn": "Do you work for a company based in Grenoble and regularly run? Join the inter-company team that will participate in the solidarity relay on 6 May. Training will take place on Tuesday at 6 p.m. at Paul-Mistral Park. Registration fees will be paid to a local association.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’organiser une collecte dans leur entreprise.",
+          "en": "Organize a collection in their company."
+        },
+        {
+          "key": "B",
+          "fr": "D’intégrer une équipe pour une course solidaire.",
+          "en": "To join a team for a solidarity race."
+        },
+        {
+          "key": "C",
+          "fr": "De devenir entraîneurs dans un parc.",
+          "en": "To become coaches in a park."
+        },
+        {
+          "key": "D",
+          "fr": "D’assister gratuitement à une compétition.",
+          "en": "To attend a free competition."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST42-Q14",
+      "num": 14,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que permet la carte Atelier+ ?",
+      "promptEn": "What does the Atelier+ card allow?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La carte Atelier+ donne accès, pendant un an, aux équipements de six lieux de fabrication de la métropole. Après une séance obligatoire de sécurité, ses détenteurs peuvent réserver des imprimantes 3D, des machines à coudre ou des outils de menuiserie. Des animateurs les accompagnent lors de leurs premiers essais. Ils bénéficient aussi de conseils techniques, sans payer chaque utilisation séparément.",
+      "passageEn": "The Atelier+ card gives access for a year to the equipment of six manufacturing sites in the metropolis. After a mandatory security session, its holders can reserve 3D printers, sewing machines or carpentry tools. Animators accompany them during their first tests. They also receive technical advice, without paying for each use separately.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’utiliser différents équipements de fabrication.",
+          "en": "Use different manufacturing equipment."
+        },
+        {
+          "key": "B",
+          "fr": "D’acheter des outils à prix réduit.",
+          "en": "Buying tools at reduced prices."
+        },
+        {
+          "key": "C",
+          "fr": "De vendre des objets dans six boutiques.",
+          "en": "Selling items in six shops."
+        },
+        {
+          "key": "D",
+          "fr": "De recevoir une formation professionnelle complète.",
+          "en": "To receive full vocational training."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST42-Q15",
+      "num": 15,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quelle expérience cette annonce propose-t-elle ?",
+      "promptEn": "What experience does this advertisement offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "DORMEZ DANS UN PHARE\nSur une petite île accessible en bateau, l'ancienne maison du gardien accueille quatre personnes. Vous disposez d'une cuisine, de deux chambres et d'une vue exceptionnelle sur la mer. Le soir, lorsque les visiteurs repartent, l'île devient entièrement calme. Les séjours durent deux nuits minimum ; les provisions doivent être apportées depuis le continent.",
+      "passageEn": "DORM IN A PHARE\nOn a small island accessible by boat, the former guardian's house accommodates four people. You have a kitchen, two bedrooms and an exceptional sea view. In the evening, when visitors leave again, the island becomes completely quiet. Stays last for at least two nights; provisions must be brought from the continent.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un séjour isolé dans un ancien phare.",
+          "en": "An isolated stay in an old lighthouse."
+        },
+        {
+          "key": "B",
+          "fr": "Une croisière avec plusieurs escales.",
+          "en": "A cruise with several stops."
+        },
+        {
+          "key": "C",
+          "fr": "Une formation au métier de gardien.",
+          "en": "Training in the caretaker profession."
+        },
+        {
+          "key": "D",
+          "fr": "Une visite nocturne gratuite.",
+          "en": "A free night tour."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST42-Q16",
+      "num": 16,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que vont faire Alice et Matteo ce soir ?",
+      "promptEn": "What will Alice and Matteo do tonight?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Salut Alice,\nPour la conférence de ce soir, retrouvons-nous à 18 h 45 devant la médiathèque. La rencontre avec l'exploratrice commence à 19 h 30 dans l'auditorium. Nous pourrons prendre un café juste à côté après son intervention.\nMatteo",
+      "passageEn": "Hey Alice,\nFor tonight's conference, we meet at 6:45 p.m. in front of the media library. The meeting with the explorer begins at 7:30 p.m. in the auditorium. We can have a coffee right next door after her surgery.\nMatteo",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Découvrir des œuvres exposées.",
+          "en": "Discover exhibited works."
+        },
+        {
+          "key": "B",
+          "fr": "Écouter une exploratrice.",
+          "en": "Listen to an explorer."
+        },
+        {
+          "key": "C",
+          "fr": "Travailler à la médiathèque.",
+          "en": "Work at the media library."
+        },
+        {
+          "key": "D",
+          "fr": "Préparer une intervention.",
+          "en": "Prepare an intervention."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST42-Q17",
+      "num": 17,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quel risque lié aux achats en ligne est signalé ?",
+      "promptEn": "What risk of online shopping is reported?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Acheter des compléments alimentaires sur Internet peut sembler pratique, mais tous les sites ne respectent pas les règles de sécurité. Des produits présentés comme naturels contiennent parfois des substances non déclarées ou des doses trop élevées. Les autorités recommandent de vérifier l'identité du vendeur, d'éviter les promesses de guérison rapide et de demander conseil à un professionnel de santé. Un prix attractif ne garantit ni l'origine ni la composition du produit.",
+      "passageEn": "Buying food supplements on the Internet may seem convenient, but not all sites comply with security rules. Products presented as natural may contain undeclared substances or too high doses. The authorities recommend checking the vendor's identity, avoiding promises of rapid recovery and seeking advice from a health professional. An attractive price does not guarantee the origin or composition of the product.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La livraison est toujours très lente.",
+          "en": "Delivery is always very slow."
+        },
+        {
+          "key": "B",
+          "fr": "Les produits coûtent plus cher qu’en pharmacie.",
+          "en": "Products cost more than in pharmacies."
+        },
+        {
+          "key": "C",
+          "fr": "Les conseils médicaux sont obligatoires.",
+          "en": "Medical advice is mandatory."
+        },
+        {
+          "key": "D",
+          "fr": "La composition de certains produits peut être douteuse.",
+          "en": "The composition of certain products may be questionable."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST42-Q18",
+      "num": 18,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quel effet principal cette expérience a-t-elle produit ?",
+      "promptEn": "What was the main effect of this experiment?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Pendant deux semaines, cinquante salariés ont désactivé toutes les notifications non urgentes de leur téléphone. Ils consultaient leurs messages à trois moments fixés dans la journée. La plupart ont d'abord craint de manquer une information, puis ont constaté qu'ils terminaient plus facilement les tâches exigeant de la concentration. Les collègues se sont adaptés en utilisant le téléphone uniquement pour les urgences. L'expérience n'a pas réduit le nombre de messages, mais elle a diminué les interruptions et la sensation de dispersion.",
+      "passageEn": "For two weeks, 50 employees disabled all non-urgent phone notifications. They consulted their messages at three fixed times during the day. Most initially feared missing information and then found that they were more easily completing the tasks requiring concentration. Colleagues adapted using the telephone only for emergencies. The experiment did not reduce the number of messages, but it reduced the interruptions and the feeling of dispersion.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Une meilleure concentration au travail.",
+          "en": "Better concentration at work."
+        },
+        {
+          "key": "B",
+          "fr": "La disparition des messages professionnels.",
+          "en": "The disappearance of professional messages."
+        },
+        {
+          "key": "C",
+          "fr": "Une augmentation des appels urgents.",
+          "en": "An increase in urgent appeals."
+        },
+        {
+          "key": "D",
+          "fr": "Une réduction de la durée des journées.",
+          "en": "A reduction in the length of days."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST42-Q19",
+      "num": 19,
+      "level": "B1",
+      "points": 15,
+      "prompt": "En quoi consiste ce projet citoyen ?",
+      "promptEn": "What is this citizen project?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "ARBRES DE MA RUE\nLa ville recherche des habitants pour dresser un inventaire des arbres qui bordent les rues. Après une courte formation, les participants utiliseront une application pour noter l'espèce, la taille approximative et l'état visible de chaque arbre. Les données seront vérifiées par le service des espaces verts et permettront de repérer les secteurs qui manquent d'ombre ou nécessitent une intervention. Aucune connaissance botanique préalable n'est demandée.",
+      "passageEn": "ARBERS OF MY RUE\nThe city is looking for people to make an inventory of the trees that border the streets. After a short training, participants will use an application to rate the species, approximate size and visible condition of each tree. The data will be verified by the Green Spaces Service and will identify areas that lack shade or require intervention. No prior botanical knowledge is required.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Planter un arbre devant chaque logement.",
+          "en": "Plant a tree in front of each dwelling."
+        },
+        {
+          "key": "B",
+          "fr": "Recueillir des informations sur les arbres urbains.",
+          "en": "Collect information on urban trees."
+        },
+        {
+          "key": "C",
+          "fr": "Créer une application de jardinage.",
+          "en": "Create a gardening application."
+        },
+        {
+          "key": "D",
+          "fr": "Former des botanistes professionnels.",
+          "en": "Train professional botanists."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST42-Q20",
+      "num": 20,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Qu'offre ce séjour aux adolescents ?",
+      "promptEn": "What offers this stay to teenagers?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Vos adolescents ont envie de bouger pendant les vacances, mais aussi de réaliser un projet utile ? Notre séjour réunit activités nautiques le matin et restauration d'un sentier côtier l'après-midi. Encadrés par des animateurs et un spécialiste de l'environnement, les jeunes apprennent à reconnaître la flore, consolident les passages fragiles et participent à une sortie en kayak. Le programme laisse du temps libre et privilégie la coopération plutôt que la performance.",
+      "passageEn": "Do your teenagers want to move during the holidays, but also to carry out a useful project? Our stay brings together water activities in the morning and restoration of a coastal path in the afternoon. Guided by facilitators and an environmental specialist, young people learn to recognize flora, consolidate fragile passages and participate in a kayak trip. The programme leaves free time and focuses on cooperation rather than performance.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Une préparation à une compétition nautique.",
+          "en": "A preparation for a nautical competition."
+        },
+        {
+          "key": "B",
+          "fr": "Un emploi saisonnier dans un parc naturel.",
+          "en": "A seasonal job in a natural park."
+        },
+        {
+          "key": "C",
+          "fr": "Des cours intensifs de sciences.",
+          "en": "Intensive science courses."
+        },
+        {
+          "key": "D",
+          "fr": "Des vacances mêlant loisirs et engagement écologique.",
+          "en": "A holiday combining leisure and ecological commitment."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST42-Q21",
+      "num": 21,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quelle est l'originalité de ce projet urbain ?",
+      "promptEn": "What is the originality of this urban project?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Pour réaménager la place des Ormes, la municipalité n'a pas présenté un projet déjà terminé. Elle a installé sur place, pendant trois mois, des bancs mobiles, des zones plantées provisoires et un espace de jeux. Les habitants peuvent déplacer certains éléments et noter leurs observations dans un carnet ou sur une application. Les usages constatés serviront ensuite aux architectes pour établir le plan définitif. Cette phase d'essai doit notamment révéler les besoins qui n'apparaissent pas lors d'une simple réunion publique.",
+      "passageEn": "To refurbish the Place des Ormes, the municipality has not submitted a project already completed. It installed mobile benches, temporary planted areas and a playground for three months. Residents can move certain items and record their observations in a notebook or on an application. The observed uses will then be used by architects to establish the final plan. In particular, this test phase should reveal the needs that do not appear at a simple public meeting.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il est entièrement financé par les riverains.",
+          "en": "It is entirely funded by residents."
+        },
+        {
+          "key": "B",
+          "fr": "Il teste les aménagements avant leur adoption définitive.",
+          "en": "He tests the layouts before their final adoption."
+        },
+        {
+          "key": "C",
+          "fr": "Il reproduit une place située à l’étranger.",
+          "en": "It reproduces a square located abroad."
+        },
+        {
+          "key": "D",
+          "fr": "Il interdit la circulation pendant trois mois.",
+          "en": "It prohibits traffic for three months."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST42-Q22",
+      "num": 22,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel bilan Elena tire-t-elle de son expérience ?",
+      "promptEn": "What does Elena learn from her experience?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Durant six mois, Elena a décidé de ne plus acheter de vêtements neufs. Elle a réparé ses manteaux, organisé des échanges entre voisins et loué une tenue pour un mariage. Au début, elle craignait de manquer de choix ; elle a finalement découvert qu'elle portait mieux ce qu'elle possédait déjà. L'expérience lui a demandé du temps, surtout pour trouver certaines pièces d'occasion. Elle ne compte donc pas prolonger la règle de façon absolue, mais elle continuera à réfléchir avant chaque achat et à privilégier la réparation.",
+      "passageEn": "For six months Elena decided not to buy new clothes. She repaired her coats, arranged exchanges between neighbours and rented a wedding outfit. At first, she feared that she would lack choice; She finally found out she was wearing what she already had. The experiment took him time, especially to find some used pieces. It therefore does not intend to extend the rule absolutely, but it will continue to reflect before each purchase and to favour repair.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle estime que l’occasion revient trop cher.",
+          "en": "She believes that the opportunity is too expensive."
+        },
+        {
+          "key": "B",
+          "fr": "Elle veut renoncer définitivement aux magasins.",
+          "en": "She wants to permanently give up the shops."
+        },
+        {
+          "key": "C",
+          "fr": "Elle souhaite conserver certaines nouvelles habitudes.",
+          "en": "She wants to keep some new habits."
+        },
+        {
+          "key": "D",
+          "fr": "Elle regrette d’avoir donné ses anciens vêtements.",
+          "en": "She regrets having given her old clothes."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST42-Q23",
+      "num": 23,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Pourquoi certains salariés répondent-ils aux messages le soir ?",
+      "promptEn": "Why do some employees respond to the messages at night?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Dans certaines équipes, répondre à un message professionnel tard le soir est devenu une preuve implicite de motivation. Des salariés expliquent qu'ils consultent leur téléphone par peur de paraître moins disponibles que leurs collègues, même lorsque leur responsable ne l'exige pas. Cette vigilance continue fragmente pourtant le repos et augmente la fatigue. Pour les spécialistes, une règle écrite ne suffit pas : les cadres doivent eux-mêmes différer leurs envois et rappeler qu'une réponse peut attendre le lendemain. Sans exemple collectif, chacun continue à se croire obligé d'être joignable.",
+      "passageEn": "In some teams, responding to a professional message late at night has become implicit evidence of motivation. Employees explain that they consult their phones for fear of appearing less available than their colleagues, even when their manager does not require it. This vigilance continues to fragment rest and increase fatigue. For specialists, a written rule is not enough: managers must themselves postpone their shipments and remind that an answer can wait the next day. Without a collective example, everyone continues to feel compelled to be reachable.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour obtenir une rémunération supplémentaire.",
+          "en": "To obtain additional remuneration."
+        },
+        {
+          "key": "B",
+          "fr": "Pour montrer leur implication professionnelle.",
+          "en": "To show their professional involvement."
+        },
+        {
+          "key": "C",
+          "fr": "Pour compenser un manque d’effectif.",
+          "en": "To compensate for a shortage of staff."
+        },
+        {
+          "key": "D",
+          "fr": "Pour raccourcir leur journée du lendemain.",
+          "en": "To shorten their day the next day."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST42-Q24",
+      "num": 24,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Pourquoi cette crèche a-t-elle été rénovée ?",
+      "promptEn": "Why was this nursery renovated?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La crèche des Mimosas vient de rouvrir après quatre mois de travaux. Les analyses avaient révélé une mauvaise qualité de l'air dans deux salles et un niveau sonore fatigant pour les enfants comme pour le personnel. Le chantier a remplacé le système de ventilation, ajouté des matériaux absorbant le bruit et créé une zone de repos séparée. Il ne s'agissait donc pas d'augmenter le nombre de places. La municipalité voulait rendre les espaces existants plus sains et plus calmes, tout en maintenant l'accueil des enfants dans un bâtiment provisoire.",
+      "passageEn": "The Mimosas crèche has just reopened after four months of work. The analyses revealed poor air quality in two rooms and a tiring sound level for both children and staff. The site replaced the ventilation system, added noise absorbing materials and created a separate rest area. It was therefore not a question of increasing the number of places. The municipality wanted to make existing spaces healthier and quieter, while keeping the children in a temporary building.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour accueillir deux fois plus d’enfants.",
+          "en": "To accommodate twice as many children."
+        },
+        {
+          "key": "B",
+          "fr": "Pour construire une cuisine collective.",
+          "en": "To build a collective kitchen."
+        },
+        {
+          "key": "C",
+          "fr": "Pour transformer le bâtiment en école.",
+          "en": "To turn the building into a school."
+        },
+        {
+          "key": "D",
+          "fr": "Pour améliorer l’air et le confort acoustique.",
+          "en": "To improve air and acoustic comfort."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST42-Q25",
+      "num": 25,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Qu'apprend-on sur la fatigue décisionnelle ?",
+      "promptEn": "What do we learn about decision-making fatigue?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La fatigue décisionnelle désigne l'usure provoquée par une succession de choix, même banals. Après une journée passée à arbitrer, une personne peut remettre une décision importante ou choisir l'option la plus facile sans vraiment l'examiner. Ce phénomène n'est pas réservé aux dirigeants : l'abondance d'offres, de notifications et de démarches en ligne multiplie les microdécisions quotidiennes. Les chercheurs restent prudents sur la manière de la mesurer, mais ils s'accordent sur l'intérêt de simplifier certaines routines et de traiter les choix exigeants au moment où l'attention est la plus disponible.",
+      "passageEn": "Decision-making fatigue refers to the wear and tear caused by a succession of choices, even ordinary ones. After a day of arbitrating, a person can hand over an important decision or choose the easiest option without really examining it. This phenomenon is not restricted to leaders: the abundance of offers, notifications and online approaches multiplies daily micro-decisions. Researchers remain cautious about how to measure it, but agree on the value of simplifying certain routines and dealing with demanding choices when attention is most available.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle concerne uniquement les postes à responsabilité.",
+          "en": "This applies only to positions of responsibility."
+        },
+        {
+          "key": "B",
+          "fr": "Elle peut résulter de nombreux choix ordinaires.",
+          "en": "It can result from many ordinary choices."
+        },
+        {
+          "key": "C",
+          "fr": "Elle disparaît grâce aux outils numériques.",
+          "en": "It disappears with digital tools."
+        },
+        {
+          "key": "D",
+          "fr": "Elle se mesure facilement en laboratoire.",
+          "en": "It is easily measured in the laboratory."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST42-Q26",
+      "num": 26,
+      "level": "B2",
+      "points": 21,
+      "prompt": "De quoi traite ce documentaire ?",
+      "promptEn": "What's this documentary about?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le documentaire Les Veilleuses suit quatre habitantes d'une vallée isolée où la dernière épicerie a fermé. Refusant de voir les personnes âgées parcourir trente kilomètres pour leurs courses, elles transforment un ancien autobus en magasin itinérant. Il faut convaincre les producteurs, apprendre la gestion et adapter le véhicule. Peu à peu, le bus devient aussi un lieu où l'on échange des nouvelles et où l'on repère les habitants en difficulté. Le film montre moins une réussite commerciale qu'une initiative collective qui redonne des services et des liens à un territoire délaissé.",
+      "passageEn": "The documentary Les Veilleuses follows four residents of an isolated valley where the last grocery store closed. Refusing to see the elderly travel 30 kilometres for their races, they turned an old bus into a travelling shop. We need to convince producers, learn management and adapt the vehicle. Gradually, the bus also becomes a place where news is exchanged and people in difficulty are identified. The film shows less business success than a collective initiative that gives services and links back to a neglected territory.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De la concurrence entre commerces ruraux.",
+          "en": "Competition between rural businesses."
+        },
+        {
+          "key": "B",
+          "fr": "De la rénovation des transports publics.",
+          "en": "Renovation of public transport."
+        },
+        {
+          "key": "C",
+          "fr": "De la création d’un service solidaire itinérant.",
+          "en": "The creation of a mobile solidarity service."
+        },
+        {
+          "key": "D",
+          "fr": "Du quotidien des producteurs de la vallée.",
+          "en": "The daily life of the producers of the valley."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST42-Q27",
+      "num": 27,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel objectif poursuit cette politique urbaine ?",
+      "promptEn": "What is the objective of this urban policy?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Montreuil transforme progressivement les cours d'école minérales en espaces plantés capables de retenir l'eau de pluie. Des zones d'ombre, des sols perméables et des jeux simples remplacent une partie du bitume. Les cours restent réservées aux élèves pendant la semaine, mais certaines ouvrent aux habitants le soir et le week-end. La politique vise à réduire la chaleur dans les quartiers denses, à offrir des lieux de rencontre et à rapprocher les enfants de la nature. Chaque projet est discuté avec l'équipe éducative afin que les nouveaux aménagements restent compatibles avec les usages scolaires.",
+      "passageEn": "Montreuil gradually transforms mineral school courses into planted spaces capable of retaining rainwater. Shadow zones, permeable soils and simple games replace part of the bitumen. The courses remain reserved for students during the week, but some open to residents in the evenings and weekends. The policy aims to reduce heat in dense neighbourhoods, provide meeting places and bring children closer to nature. Each project is discussed with the educational team so that the new arrangements remain compatible with school practice.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Augmenter la surface des bâtiments scolaires.",
+          "en": "Increase the surface of school buildings."
+        },
+        {
+          "key": "B",
+          "fr": "Créer des espaces plus frais et ouverts sur le quartier.",
+          "en": "Create fresher and more open spaces on the neighborhood."
+        },
+        {
+          "key": "C",
+          "fr": "Supprimer les activités de plein air.",
+          "en": "Remove outdoor activities."
+        },
+        {
+          "key": "D",
+          "fr": "Réserver les cours aux événements municipaux.",
+          "en": "Book courses at municipal events."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST42-Q28",
+      "num": 28,
+      "level": "B2",
+      "points": 21,
+      "prompt": "D'où vient principalement la désillusion décrite ?",
+      "promptEn": "Where does the described disillusion come from?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les jeunes diplômés entendent souvent que leurs études leur garantiront rapidement un emploi stable et intéressant. Ils découvrent pourtant une succession de stages, de contrats courts et d'offres demandant plusieurs années d'expérience. Cette distance entre la promesse et les conditions réelles nourrit leur désillusion plus que l'effort lui-même. Beaucoup acceptent de commencer modestement, mais supportent mal l'absence de perspective et les critères de recrutement opaques. Les enquêtes montrent qu'ils attendent surtout des employeurs des étapes claires, un retour après les candidatures et la possibilité d'apprendre, plutôt qu'une promotion immédiate.",
+      "passageEn": "Young graduates often expect that their studies will quickly ensure stable and interesting employment. Yet they discover a succession of internships, short contracts and offers that require several years of experience. This distance between promise and real conditions feeds their disillusionment more than effort itself. Many agree to start modestly, but bear with lack of perspective and opaque recruitment criteria. Surveys show that they mainly expect employers to take clear steps, return after applications and the opportunity to learn, rather than immediate promotion.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Du refus des jeunes de commencer modestement.",
+          "en": "The refusal of young people to start modestly."
+        },
+        {
+          "key": "B",
+          "fr": "Du manque de diplômes adaptés.",
+          "en": "Lack of appropriate degrees."
+        },
+        {
+          "key": "C",
+          "fr": "De l’écart entre les promesses et les débuts professionnels.",
+          "en": "The gap between promises and professional beginnings."
+        },
+        {
+          "key": "D",
+          "fr": "De la disparition complète des stages.",
+          "en": "The complete disappearance of the internships."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST42-Q29",
+      "num": 29,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quelle position le journaliste défend-il ?",
+      "promptEn": "What position does the journalist stand for?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Réparer un appareil moderne exige parfois un logiciel de diagnostic ou un code que seul le fabricant possède. Même lorsque la pièce est disponible, un atelier indépendant ne peut pas toujours l'installer ou réinitialiser le produit. Le journaliste défend un droit à la réparation qui ne se limite pas à fournir des vis et des manuels. Les fabricants devraient donner accès, à un prix raisonnable, aux outils numériques nécessaires, tout en protégeant les fonctions réellement sensibles. L'argument de la sécurité ne doit pas servir à verrouiller chaque intervention. Sans accès aux logiciels, la réparabilité annoncée reste théorique et les consommateurs dépendent d'un réseau unique souvent coûteux.",
+      "passageEn": "Repairing a modern device sometimes requires diagnostic software or code that only the manufacturer has. Even when the room is available, an independent workshop cannot always install or reset the product. The journalist defends a right to reparation that is not limited to providing screws and manuals. Manufacturers should provide access, at a reasonable price, to the necessary digital tools, while protecting genuinely sensitive functions. The safety argument should not be used to lock each intervention. Without access to software, the announced repairability remains theoretical and consumers depend on a single network that is often expensive.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Réserver toutes les réparations aux fabricants.",
+          "en": "Reserve all repairs to manufacturers."
+        },
+        {
+          "key": "B",
+          "fr": "Ouvrir l’accès aux outils numériques de réparation.",
+          "en": "Open access to digital repair tools."
+        },
+        {
+          "key": "C",
+          "fr": "Interdire les logiciels dans les appareils.",
+          "en": "Prohibit software in devices."
+        },
+        {
+          "key": "D",
+          "fr": "Rendre toutes les pièces gratuites.",
+          "en": "Make all rooms free."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST42-Q30",
+      "num": 30,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Comment cette célébration est-elle présentée ?",
+      "promptEn": "How is this celebration presented?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "À Pointe-à-Pitre, la fête du Fleuve était autrefois liée au départ des pêcheurs et à la bénédiction des bateaux. Elle attire aujourd'hui des visiteurs venus pour les concerts, les stands culinaires et la parade lumineuse. Certains regrettent une tradition transformée en spectacle touristique. D'autres rappellent que la célébration n'a jamais été immobile : les familles ont toujours ajouté des musiques, des costumes et des usages nouveaux. La municipalité a confié cette année une partie du programme aux associations de pêcheurs et aux jeunes artistes. La fête ne revient donc pas à un passé intact ; elle cherche un équilibre entre mémoire du port et création contemporaine.",
+      "passageEn": "At Pointe-à-Pitre, the Feast of the River was once linked to the departure of fishermen and the blessing of boats. Today, it attracts visitors to concerts, food stalls and light parades. Some regret a tradition transformed into a tourist spectacle. Others recall that the celebration was never immobile: families have always added new music, costumes and uses. This year, the municipality entrusted part of the program to fishermen's associations and young artists. The feast therefore does not return to an intact past; it seeks a balance between the memory of the port and contemporary creation.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Comme une tradition abandonnée par les habitants.",
+          "en": "Like a tradition abandoned by the inhabitants."
+        },
+        {
+          "key": "B",
+          "fr": "Comme une fête qui se réinvente tout en gardant sa mémoire.",
+          "en": "Like a party that reinvents itself while keeping its memory."
+        },
+        {
+          "key": "C",
+          "fr": "Comme un événement réservé aux pêcheurs.",
+          "en": "Like an event reserved for fishermen."
+        },
+        {
+          "key": "D",
+          "fr": "Comme une attraction sans lien avec le territoire.",
+          "en": "Like an attraction unrelated to the territory."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST42-Q31",
+      "num": 31,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quel constat l'auteur fait-il sur la science participative ?",
+      "promptEn": "What does the author say about participatory science?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les projets de science participative se multiplient : compter des papillons, mesurer la qualité de l'air ou classer des photographies du ciel. L'auteur constate qu'ils produisent des données impossibles à recueillir par une petite équipe seule. Leur succès dépend toutefois d'un protocole clair, d'une formation minimale et d'un retour aux participants. Sans cela, les erreurs s'accumulent et les bénévoles se lassent de fournir des observations dont ils ne connaissent pas l'usage. La participation ne remplace donc pas le métier de chercheur. Elle élargit le terrain d'enquête et peut rapprocher le public de la méthode scientifique, à condition que les responsabilités de chacun soient explicites.",
+      "passageEn": "Participatory science projects are increasing: counting butterflies, measuring air quality or classifying sky photographs. The author notes that they produce data that cannot be collected by a small team alone. Their success depends, however, on a clear protocol, minimum training and a return to participants. Without this, mistakes accumulate and volunteers tire of providing observations that they do not know how to use. Participation therefore does not replace the profession of researcher. It broadens the scope of investigation and can bring the public closer to the scientific method, provided that each person's responsibilities are explicit.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle est utile si elle reste encadrée par une méthode rigoureuse.",
+          "en": "It is useful if it remains framed by a rigorous method."
+        },
+        {
+          "key": "B",
+          "fr": "Elle rend les chercheurs professionnels inutiles.",
+          "en": "It makes professional researchers useless."
+        },
+        {
+          "key": "C",
+          "fr": "Elle garantit des données sans aucune erreur.",
+          "en": "It guarantees data without any errors."
+        },
+        {
+          "key": "D",
+          "fr": "Elle intéresse uniquement les spécialistes.",
+          "en": "It is of interest only to specialists."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST42-Q32",
+      "num": 32,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Selon Claire Martel, quel rôle l'enseignant doit-il jouer ?",
+      "promptEn": "According to Claire Martel, what role should the teacher play?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les outils capables de produire un résumé en quelques secondes transforment le travail documentaire. Pour la chercheuse Claire Martel, ils ne rendent pourtant pas la lecture inutile ; ils déplacent la difficulté. L'étudiant reçoit une synthèse fluide, mais doit encore identifier les omissions, vérifier les sources et comprendre pourquoi certains arguments ont été privilégiés. Le rôle de l'enseignant consiste moins à interdire l'outil qu'à rendre visibles ces choix cachés. Il peut comparer plusieurs résumés d'un même texte, demander aux élèves de retrouver les passages qui soutiennent chaque affirmation et les amener à distinguer une formulation convaincante d'une information fiable.",
+      "passageEn": "Tools capable of producing a summary in seconds transform the documentary work. For researcher Claire Martel, they do not make reading useless; They move the difficulty. The student receives a fluid synthesis, but still needs to identify omissions, verify sources and understand why certain arguments have been favoured. The teacher's role is less to ban the tool than to make these hidden choices visible. He can compare several abstracts of the same text, ask students to find the passages that support each statement and make them distinguish a convincing formulation from reliable information.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Apprendre aux élèves à contrôler les synthèses produites.",
+          "en": "Teaching students to control the synthesis produced."
+        },
+        {
+          "key": "B",
+          "fr": "Choisir à leur place les outils les plus rapides.",
+          "en": "Choose the fastest tools for them."
+        },
+        {
+          "key": "C",
+          "fr": "Remplacer les lectures longues par des résumés.",
+          "en": "Replace long readings with summaries."
+        },
+        {
+          "key": "D",
+          "fr": "Évaluer uniquement la qualité de la rédaction.",
+          "en": "Evaluate only the quality of the writing."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST42-Q33",
+      "num": 33,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quelle particularité du travail d'Aïcha Benali est mise en valeur ?",
+      "promptEn": "What particularity of Aisha Benali's work is highlighted?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La chorégraphe Aïcha Benali investit des lieux que l'on traverse sans les regarder : halls de gare, passerelles, parkings. Ses danseurs n'y déposent pas un spectacle fermé ; ils observent d'abord les rythmes existants, les détours des passants et les sons du site. La création se glisse ensuite dans ces mouvements ordinaires. Une rame qui arrive modifie la musique, une foule impose une pause, un escalier devient partenaire. L'espace n'est donc jamais un simple décor. Benali accepte qu'il transforme l'œuvre et que chaque représentation soit différente. Cette attention au contexte donne au public l'impression que la danse est née là, pour quelques minutes seulement.",
+      "passageEn": "Choreographer Aïcha Benali invests places that you cross without looking at them: station halls, walkways, parking. His dancers do not place a closed show there; They first observe the existing rhythms, the detours of passers-by and the sounds of the site. The creation then slips into these ordinary movements. A train that arrives changes the music, a crowd imposes a break, a staircase becomes partner. So space is never a mere decor. Benali accepts that he transforms the work and that each representation is different. This attention to context gives the public the impression that dance was born there, for only a few minutes.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle reproduit des chorégraphies historiques.",
+          "en": "It reproduces historical choreographies."
+        },
+        {
+          "key": "B",
+          "fr": "Elle adapte ses créations aux lieux investis.",
+          "en": "It adapts its creations to the places invested."
+        },
+        {
+          "key": "C",
+          "fr": "Elle privilégie les scènes équipées de technologies.",
+          "en": "It favours scenes equipped with technologies."
+        },
+        {
+          "key": "D",
+          "fr": "Elle évite toute interaction avec les passants.",
+          "en": "It avoids any interaction with passers-by."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST42-Q34",
+      "num": 34,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Selon l'auteur, quel est le défi principal du réemploi dans la construction ?",
+      "promptEn": "According to the author, what is the main challenge of re-employment in construction?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "RÉEMPLOYER POUR CONSTRUIRE\nLes architectes s'intéressent de plus en plus aux briques, poutres ou portes provenant de bâtiments déconstruits. La demande existe, et les techniques permettent souvent de vérifier la qualité de ces éléments. Le véritable obstacle se situe ailleurs : les matériaux disponibles sont dispersés, rarement décrits de la même façon et connus trop tard dans la conception d'un chantier. Pour développer le réemploi, la filière doit donc organiser des plateformes de stockage, établir des normes communes et transmettre rapidement aux concepteurs des informations fiables sur les quantités. Il ne suffit pas d'avoir de bons matériaux ; il faut pouvoir les intégrer au projet au bon moment.",
+      "passageEn": "REEMPLOYING TO CONSTRUCTE\nArchitects are increasingly interested in bricks, beams or doors from deconstructed buildings. The demand exists, and the techniques often allow to verify the quality of these elements. The real obstacle lies elsewhere: the available materials are dispersed, rarely described in the same way and known too late in the design of a site. In order to develop re-use, the industry must therefore organise storage platforms, establish common standards and quickly transmit reliable quantity information to designers. It is not enough to have good materials; They must be able to be integrated into the project at the right time.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Convaincre le public de l’intérêt esthétique.",
+          "en": "Convince the public of aesthetic interest."
+        },
+        {
+          "key": "B",
+          "fr": "Structurer l’approvisionnement et l’information.",
+          "en": "Structure supply and information."
+        },
+        {
+          "key": "C",
+          "fr": "Inventer des matériaux entièrement nouveaux.",
+          "en": "Invent completely new materials."
+        },
+        {
+          "key": "D",
+          "fr": "Réduire la durée de vie des bâtiments.",
+          "en": "Reduce the life of buildings."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST42-Q35",
+      "num": 35,
+      "level": "C1",
+      "points": 26,
+      "prompt": "D'après ces spécialistes, quel est le principal enjeu de la gratuité des cantines ?",
+      "promptEn": "According to these specialists, what is the main issue of free canteens?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Plusieurs villes souhaitent rendre les cantines scolaires gratuites. La mesure paraît simple et juste, mais des spécialistes rappellent que le prix du repas n'est qu'une partie du problème. Dans certains quartiers, les cuisines sont déjà trop petites et le personnel manque pour accueillir tous les élèves. Une hausse brutale de la fréquentation pourrait allonger les files, réduire le temps consacré au repas et accroître le gaspillage. Avant de supprimer la facturation, il faut donc prévoir les capacités supplémentaires, former des agents et revoir l'approvisionnement. Sans cet investissement, l'accès devient théoriquement universel mais le service risque de se dégrader.",
+      "passageEn": "Several cities want to make school canteens free. The measure seems simple and fair, but experts point out that the price of meals is only part of the problem. In some neighbourhoods, kitchens are already too small and staff are lacking to accommodate all students. A sharp increase in attendance could lengthen lines, reduce meal time and increase waste. Therefore, prior to removing billing, additional capacity, training officers, and re-supply are required. Without this investment, access becomes theoretically universal, but the service may deteriorate.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Le refus des familles de changer leurs habitudes.",
+          "en": "The refusal of families to change their habits."
+        },
+        {
+          "key": "B",
+          "fr": "La difficulté à fixer un menu commun.",
+          "en": "The difficulty of setting a common menu."
+        },
+        {
+          "key": "C",
+          "fr": "L’absence de comparaison avec d’autres villes.",
+          "en": "Lack of comparison with other cities."
+        },
+        {
+          "key": "D",
+          "fr": "La capacité du service à accueillir davantage d’élèves.",
+          "en": "The capacity of the service to accommodate more students."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST42-Q36",
+      "num": 36,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Quel point de vue l'auteur défend-il ?",
+      "promptEn": "What view does the author hold?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les caméras dites intelligentes sont souvent installées à titre expérimental pour un événement ou une période de forte affluence. L'auteur refuse que le mot expérimentation serve de passage discret vers une surveillance permanente. Tester un dispositif peut être légitime si la finalité est précise, les données limitées et l'évaluation indépendante. Mais toute expérience devrait comporter une date de fin réelle : sans décision publique renouvelée, les caméras et les logiciels doivent être retirés. L'efficacité ne suffit pas à justifier leur maintien, car une technologie peut atteindre son objectif tout en modifiant excessivement les libertés. La réversibilité doit faire partie du projet dès le départ.",
+      "passageEn": "Smart cameras are often installed experimentally for an event or a period of high influx. The author refuses to allow the word experimentation to be used as a discrete passage to permanent monitoring. Testing a device may be legitimate if the purpose is precise, limited data and independent evaluation. But any experiment should have a real end date: without a renewed public decision, cameras and software must be removed. Efficiency is not enough to justify their retention, because technology can achieve its objective while overly changing freedoms. Reversibility must be part of the project from the outset.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Toute caméra doit être interdite immédiatement.",
+          "en": "Any camera must be banned immediately."
+        },
+        {
+          "key": "B",
+          "fr": "Une expérimentation de surveillance doit pouvoir réellement prendre fin.",
+          "en": "A surveillance experiment must actually be able to end."
+        },
+        {
+          "key": "C",
+          "fr": "Les événements publics exigent une surveillance permanente.",
+          "en": "Public events require ongoing monitoring."
+        },
+        {
+          "key": "D",
+          "fr": "L’efficacité technique protège automatiquement les libertés.",
+          "en": "Technical efficiency automatically protects freedoms."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST42-Q37",
+      "num": 37,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Quelle interprétation correspond le mieux à cet extrait ?",
+      "promptEn": "Which interpretation best corresponds to this excerpt?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Élise avait acheté la maison pour son jardin, vaste rectangle abandonné derrière un mur. Dès le premier printemps, elle traça des allées, commanda des rosiers et imagina des dîners sous les arbres. Mais le sol, gorgé d'eau, refusait ses plans. Les plantes mouraient, les pierres s'enfonçaient. Un matin, elle cessa de lutter. Elle observa les joncs, les grenouilles et la lumière reflétée dans les flaques. Peu à peu, elle remplaça son dessin par des passerelles étroites et un bassin qui recueillait la pluie. Les voisins crurent qu'elle avait enfin dompté le terrain. Élise savait le contraire : le jardin avait simplement obtenu qu'elle l'écoute.",
+      "passageEn": "Elisus had bought the house for his garden, vast rectangle abandoned behind a wall. In the first spring, she drew paths, ordered roses and imagined dinners under the trees. But the soil, with water, refused its plans. The plants died, the stones were sinking. One morning she stopped fighting. She observed the rushes, frogs and light reflected in the puddles. Gradually, she replaced her drawing with narrow bridges and a basin that collected rain. Neighbors thought she had finally tamed the land. Élise knew the opposite: the garden had simply got it to listen.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Élise abandonne sa maison à cause des voisins.",
+          "en": "Elisus abandoned his house because of the neighbors."
+        },
+        {
+          "key": "B",
+          "fr": "Elle adapte son projet aux caractéristiques du lieu.",
+          "en": "It adapts its project to the characteristics of the place."
+        },
+        {
+          "key": "C",
+          "fr": "Elle assèche entièrement le terrain pour planter des roses.",
+          "en": "It completely drys the ground to plant roses."
+        },
+        {
+          "key": "D",
+          "fr": "Elle transforme le jardin en espace public.",
+          "en": "It turns the garden into a public space."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST42-Q38",
+      "num": 38,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Quel est l'objectif de ces médiateurs ?",
+      "promptEn": "What is the aim of these mediators?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Dans plusieurs quartiers, des médiateurs parcourent les marchés avec une balance et des boîtes transparentes remplies de déchets courants. Ils ne distribuent ni amendes ni leçons générales. Ils demandent aux passants d'estimer ce que leur foyer jette en une semaine, puis montrent des solutions adaptées aux réponses : conservation des aliments, achat en vrac ou partage d'objets rarement utilisés. Cette approche part des pratiques réelles plutôt que d'un discours culpabilisant. La surprise créée par les objets rend la conversation possible, et chacun repart avec un seul engagement concret qu'il a lui-même choisi.",
+      "passageEn": "In several neighbourhoods, mediators travel the markets with a balance and transparent boxes filled with common waste. They do not distribute fines or general lessons. They ask passers-by to estimate what their home throws in a week, and then show solutions adapted to the answers: preservation of food, bulk shopping or sharing of rarely used objects. This approach is based on actual practices rather than a guilty speech. The surprise created by the objects makes conversation possible, and everyone leaves with a single concrete commitment that he himself has chosen.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Amener chacun à choisir une action réaliste pour réduire ses déchets.",
+          "en": "Make everyone choose a realistic action to reduce their waste."
+        },
+        {
+          "key": "B",
+          "fr": "Contrôler le contenu des poubelles des commerçants.",
+          "en": "Control the contents of store bins."
+        },
+        {
+          "key": "C",
+          "fr": "Vendre des boîtes de conservation sur les marchés.",
+          "en": "Selling storage boxes on the markets."
+        },
+        {
+          "key": "D",
+          "fr": "Comparer officiellement les déchets des différents quartiers.",
+          "en": "Officially compare waste from different neighbourhoods."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST42-Q39",
+      "num": 39,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Que cherchent à obtenir ces parents ?",
+      "promptEn": "What are these parents looking for?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Un collectif de parents demande que les cours des adolescents commencent plus tard le matin. À la puberté, l'horloge biologique se décale et l'endormissement survient naturellement plus tard, même sans écran. Un réveil très matinal réduit alors le sommeil et l'attention. Les parents ne veulent pas simplement repousser toute la journée : ils proposent de raccourcir certaines pauses, de mieux coordonner les transports et de tester plusieurs horaires. Ils savent que la réforme compliquerait les activités sportives et l'organisation familiale. Leur demande porte donc sur une expérimentation mesurée, avec suivi du sommeil, de l'absentéisme et des résultats, plutôt que sur une solution imposée partout sans évaluation.",
+      "passageEn": "A group of parents asked that the adolescent classes begin later in the morning. At puberty, the biological clock shifts and sleep occurs naturally later, even without a screen. A very early awakening reduces sleep and attention. Parents don't just want to push back all day: they propose to shorten some breaks, better coordinate transport and test several schedules. They know that the reform would complicate sports activities and family organization. Their request therefore concerns a measured experiment, followed by sleep, absenteeism and results, rather than a solution imposed everywhere without evaluation.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La suppression des cours du matin.",
+          "en": "Removal of morning classes."
+        },
+        {
+          "key": "B",
+          "fr": "Des journées scolaires beaucoup plus longues.",
+          "en": "Much longer school days."
+        },
+        {
+          "key": "C",
+          "fr": "L’interdiction des écrans chez les adolescents.",
+          "en": "The ban on screens in adolescents."
+        },
+        {
+          "key": "D",
+          "fr": "L’essai d’un début de cours plus tardif.",
+          "en": "The test of a later start of course."
+        }
+      ],
+      "correct": "D"
+    }
+  ]
+}

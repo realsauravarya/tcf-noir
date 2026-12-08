@@ -1,0 +1,1579 @@
+{
+  "id": "freetcf_listening_free1",
+  "section": "listening",
+  "title": "FreeTCF — Free Test 1",
+  "code": "OP-FREETCF-F1",
+  "sourcePdf": "freetcf_listening_free_test_1.pdf",
+  "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=free1&qnumber=1",
+  "questionCount": 39,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "questions": [
+    {
+      "id": "FREETC-Q1",
+      "num": 1,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez les 4 propositions. Choisissez celle qui correspond à l’image.",
+      "promptEn": "Listen to the 4 suggestions. Choose the one that matches the image.",
+      "scene": "Snow outside a window; a woman points at a coat hanging on the wall. Audio: \"Un, oh regarde il neige. N'oublie pas.\"",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Un, oh regarde il neige.\nN'oublie pas.\nA, ton sac.\nB, tes lunettes.\nC, tes clés, d ton manteau.",
+      "transcriptEn": "One, oh look it's snowing.\nDon't forget.\nA, your bag.\nB, your glasses.\nC, your keys, d your coat.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "ton sac",
+          "en": "your bag"
+        },
+        {
+          "key": "B",
+          "fr": "tes lunettes",
+          "en": "your glasses"
+        },
+        {
+          "key": "C",
+          "fr": "tes clés",
+          "en": "your keys"
+        },
+        {
+          "key": "D",
+          "fr": "ton manteau",
+          "en": "your coat"
+        }
+      ],
+      "correct": "D",
+      "imageUrl": "https://r2.freetcf.com/questions/image/listening_free/free-listening-1/q1-t1-gr.jpg",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q1.mp3"
+    },
+    {
+      "id": "FREETC-Q2",
+      "num": 2,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez les 4 propositions. Choisissez celle qui correspond à l’image.",
+      "promptEn": "Listen to the 4 suggestions. Choose the one that matches the image.",
+      "scene": "A man offers a gift to a delighted woman.",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "A, merci beaucoup.\nB, je m'excuse.\nC, ce n'est rien.\nD, avec plaisir.",
+      "transcriptEn": "A, thank you very much.\nB, I apologize.\nC, it's nothing.\nD, with pleasure.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "merci beaucoup.",
+          "en": "thank you very much."
+        },
+        {
+          "key": "B",
+          "fr": "je m'excuse.",
+          "en": "I apologize."
+        },
+        {
+          "key": "C",
+          "fr": "ce n'est rien.",
+          "en": "it's nothing."
+        },
+        {
+          "key": "D",
+          "fr": "avec plaisir.",
+          "en": "with pleasure."
+        }
+      ],
+      "correct": "A",
+      "imageUrl": "https://r2.freetcf.com/questions/image/listening_free/free-listening-1/q2-t1-gr.jpg",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q2.mp3"
+    },
+    {
+      "id": "FREETC-Q3",
+      "num": 3,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez les 4 propositions. Choisissez celle qui correspond à l’image.",
+      "promptEn": "Listen to the 4 suggestions. Choose the one that matches the image.",
+      "scene": "A woman carries a large dish toward a set dining table and calls out.",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "A.\nAu secours.\nB.\nAu lit.\nC.\nÀ table.\nD, allô?",
+      "transcriptEn": "A.\nHelp.\nb.\nIn bed.\nc.\nAt the table.\nD, hello?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Au secours.",
+          "en": "Help."
+        },
+        {
+          "key": "B",
+          "fr": "Au lit.",
+          "en": "In bed."
+        },
+        {
+          "key": "C",
+          "fr": "À table.",
+          "en": "At the table."
+        },
+        {
+          "key": "D",
+          "fr": "allô?",
+          "en": "hello?"
+        }
+      ],
+      "correct": "C",
+      "imageUrl": "https://r2.freetcf.com/questions/image/listening_free/free-listening-1/q3-t1-gr.jpg",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q3.mp3"
+    },
+    {
+      "id": "FREETC-Q4",
+      "num": 4,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez les 4 propositions. Choisissez celle qui correspond à l’image.",
+      "promptEn": "Listen to the 4 suggestions. Choose the one that matches the image.",
+      "scene": "A cake with candles and a child about to blow them out.",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "A.\nJoyeux anniversaire.\nB.\nJoyeux Noël.\nC.\nBonne fête.\nD.\nBonne année.",
+      "transcriptEn": "A.\nHappy birthday.\nb.\nMerry Christmas.\nc.\nHappy birthday.\nD.\nHappy New Year.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Joyeux anniversaire.",
+          "en": "Happy birthday."
+        },
+        {
+          "key": "B",
+          "fr": "Joyeux Noël.",
+          "en": "Merry Christmas."
+        },
+        {
+          "key": "C",
+          "fr": "Bonne fête.",
+          "en": "Happy birthday."
+        },
+        {
+          "key": "D",
+          "fr": "Bonne année.",
+          "en": "Happy New Year."
+        }
+      ],
+      "correct": "A",
+      "imageUrl": "https://r2.freetcf.com/questions/image/listening_free/free-listening-1/q4-t1-gr.jpg",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q4.mp3"
+    },
+    {
+      "id": "FREETC-Q5",
+      "num": 5,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "\"Je t'invite chez moi ce soir, j'organise une fête pour mon anniversaire.\"",
+      "transcriptEn": "“I’m inviting you to my place tonight, I’m having a party for my birthday.”",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Non merci, je veux juste du gâteau.",
+          "en": "No thanks, I just want some cake."
+        },
+        {
+          "key": "B",
+          "fr": "D'accord, je peux venir avec une amie?",
+          "en": "Okay, can I come with a friend?"
+        },
+        {
+          "key": "C",
+          "fr": "Pardon, je souhaite connaître l'heure.",
+          "en": "Sorry, I would like to know the time."
+        },
+        {
+          "key": "D",
+          "fr": "Désolé, je préfère partir tout de suite.",
+          "en": "Sorry, I prefer to leave immediately."
+        }
+      ],
+      "correct": "B",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q5.mp3"
+    },
+    {
+      "id": "FREETC-Q6",
+      "num": 6,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "\"Salut Léa, ça va?\" / \"Salut Paul, oui ça va et toi?\" / \"Bien merci, dis-moi, j'ai oublié quand est notre examen d'anglais la semaine prochaine.\"",
+      "transcriptEn": "“Hi Léa, are you okay?” / “Hi Paul, yes, are you okay?” / “Well thanks, tell me, I forgot when our English exam is next week.”",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "C'est à 9 heures.",
+          "en": "It's at 9 o'clock."
+        },
+        {
+          "key": "B",
+          "fr": "C'est au lycée.",
+          "en": "It's in high school."
+        },
+        {
+          "key": "C",
+          "fr": "C'est en avril.",
+          "en": "It's April."
+        },
+        {
+          "key": "D",
+          "fr": "C'est mercredi.",
+          "en": "It's Wednesday."
+        }
+      ],
+      "correct": "D",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q6.mp3"
+    },
+    {
+      "id": "FREETC-Q7",
+      "num": 7,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "\"Voulez-vous dîner à la maison ce soir?\"",
+      "transcriptEn": "“Would you like to have dinner at home tonight?”",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Avec plaisir.",
+          "en": "With pleasure."
+        },
+        {
+          "key": "B",
+          "fr": "Ce n'est rien.",
+          "en": "It's nothing."
+        },
+        {
+          "key": "C",
+          "fr": "Je vous en prie.",
+          "en": "Please."
+        },
+        {
+          "key": "D",
+          "fr": "Tu sais moi.",
+          "en": "You know me."
+        }
+      ],
+      "correct": "A",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q7.mp3"
+    },
+    {
+      "id": "FREETC-Q8",
+      "num": 8,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "\"Allô, je voudrais parler à madame Bernard s'il vous plaît.\"",
+      "transcriptEn": "“Hello, I would like to speak to Mrs. Bernard please.”",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle va partir en voyage.",
+          "en": "She's going to go on a trip."
+        },
+        {
+          "key": "B",
+          "fr": "Elle a préparé son dossier.",
+          "en": "She prepared her file."
+        },
+        {
+          "key": "C",
+          "fr": "Elle doit vous inviter à dîner.",
+          "en": "She must invite you to dinner."
+        },
+        {
+          "key": "D",
+          "fr": "Elle est absente pour le moment.",
+          "en": "She is away at the moment."
+        }
+      ],
+      "correct": "D",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q8.mp3"
+    },
+    {
+      "id": "FREETC-Q9",
+      "num": 9,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "\"Pendant la nuit, avez-vous entendu quelque chose?\"",
+      "transcriptEn": "“During the night, did you hear anything?”",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Non, aucun.",
+          "en": "No, none."
+        },
+        {
+          "key": "B",
+          "fr": "Non, rien.",
+          "en": "No, nothing."
+        },
+        {
+          "key": "C",
+          "fr": "Non, personne.",
+          "en": "No, no one."
+        },
+        {
+          "key": "D",
+          "fr": "Non, tout le monde.",
+          "en": "No, everyone."
+        }
+      ],
+      "correct": "B",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q9.mp3"
+    },
+    {
+      "id": "FREETC-Q10",
+      "num": 10,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "\"Excusez-moi madame, est-ce que vous avez l'heure?\"",
+      "transcriptEn": "“Excuse me ma’am, do you have the time?”",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D'accord, à plus tard.",
+          "en": "Okay, see you later."
+        },
+        {
+          "key": "B",
+          "fr": "Dans peu de temps.",
+          "en": "In a short time."
+        },
+        {
+          "key": "C",
+          "fr": "Il y a quelques heures.",
+          "en": "A few hours ago."
+        },
+        {
+          "key": "D",
+          "fr": "Il est 9 heures. options)",
+          "en": "It's 9 o'clock. options)"
+        }
+      ],
+      "correct": "D",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q10.mp3"
+    },
+    {
+      "id": "FREETC-Q11",
+      "num": 11,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Alors je peux vous proposer une croisière sur le Majesté au large des côtes grecques.\nOh non merci.\nJ'ai failli me noyer l'été dernier aux Seychelles.\nMoi j'adore visiter les vieux monuments.\nJe suis parti en Espagne il y a 2 ans.\nC'était vraiment magnifique.\nIl me semble que l'Italie vous conviendrait parfaitement.\nSeulement, il vous faudra partir un mois avant la date prévue, car je n'ai plus de place.\nUn mois avant?\nJe ne sais pas si cela sera possible, il faut que je réfléchisse.\nQue fait la dame?",
+      "transcriptEn": "Then I can offer you a cruise on the Majesty off the Greek coast.\nOh no thanks.\nI almost drowned last summer in the Seychelles.\nI love visiting old monuments.\nI went to Spain 2 years ago.\nIt was truly magnificent.\nIt seems to me that Italy would suit you perfectly.\nOnly, you will have to leave a month before the planned date, because I no longer have any place.\nA month before?\nI don't know if this will be possible, I have to think about it.\nWhat is the lady doing?",
+      "spokenQuestion": "Que fait la dame?",
+      "spokenQuestionEn": "What is the lady doing?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle raconte ses vacances à un ami.",
+          "en": "She tells a friend about her vacation."
+        },
+        {
+          "key": "B",
+          "fr": "Elle va partir en vacances dans quelques jours.",
+          "en": "She's going on vacation in a few days."
+        },
+        {
+          "key": "C",
+          "fr": "Elle prépare ses prochaines vacances.",
+          "en": "She is planning her next vacation."
+        },
+        {
+          "key": "D",
+          "fr": "Elle va passer ses vacances en Espagne.",
+          "en": "She is going to spend her vacation in Spain."
+        }
+      ],
+      "correct": "C",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q11.mp3"
+    },
+    {
+      "id": "FREETC-Q12",
+      "num": 12,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Nous voudrions nous inscrire pour un an dans votre centre de sport.\nTenez, remplissez cette fiche avec vos nom, prénom et adresse.\nC'est-à-dire, vous pouvez juste nous donner une brochure d'information?\nIl n'y en a plus.\nRepassez la semaine prochaine.\nQue font les clients?",
+      "transcriptEn": "We would like to register for a year at your sports center.\nHere, fill out this form with your last name, first name and address.\nThat is, can you just give us an information brochure?\nThere are no more.\nCome back next week.\nWhat do customers do?",
+      "spokenQuestion": "Que font les clients?",
+      "spokenQuestionEn": "What do customers do?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils s’inscrivent tout de suite.",
+          "en": "They sign up right away."
+        },
+        {
+          "key": "B",
+          "fr": "Ils demandent un prospectus.",
+          "en": "They ask for a prospectus."
+        },
+        {
+          "key": "C",
+          "fr": "Ils formulent une réclamation.",
+          "en": "They file a complaint."
+        },
+        {
+          "key": "D",
+          "fr": "Ils donnent leurs coordonnées.",
+          "en": "They give their contact details."
+        }
+      ],
+      "correct": "B",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q12.mp3"
+    },
+    {
+      "id": "FREETC-Q13",
+      "num": 13,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Allô, bonjour, ma machine à laver fuit.\nJe suis trop vieille pour la déplacer et je n'y connais rien.\nEst-ce que quelqu'un pourrait venir voir de quoi il s'agit s'il vous plaît?\nBien sûr, Avez-vous pu voir si la fuite venait de la machine ou des tuyauteries?\nJe crois que cela vient de la machine.\nTrès bien, nous vous envoyons quelqu'un.\nDe quoi la vieille dame a-t-elle besoin?",
+      "transcriptEn": "Hello, hello, my washing machine is leaking.\nI'm too old to move it and I don't know anything about it.\nCould someone please come and see what this is all about?\nOf course, were you able to see if the leak came from the machine or the pipes?\nI think it comes from the machine.\nAll right, we'll send someone to you.\nWhat does the old lady need?",
+      "spokenQuestion": "De quoi la vieille dame a-t-elle besoin?",
+      "spokenQuestionEn": "What does the old lady need?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’un menuisier.",
+          "en": "From a carpenter."
+        },
+        {
+          "key": "B",
+          "fr": "D’un plombier.",
+          "en": "From a plumber."
+        },
+        {
+          "key": "C",
+          "fr": "D’un mécanicien.",
+          "en": "From a mechanic."
+        },
+        {
+          "key": "D",
+          "fr": "D’un déménageur.",
+          "en": "From a mover."
+        }
+      ],
+      "correct": "B",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q13.mp3"
+    },
+    {
+      "id": "FREETC-Q14",
+      "num": 14,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonjour monsieur, en quoi puis-je vous aider?\nOui bonjour, je ne comprends pas, mon téléphone n'arrête pas de s'éteindre.\nPourtant il est tout 9, du coup je ne reçois aucun appel.\nIl doit y avoir un défaut de fabrication.\nJe vous conseille de le ramener dans une boutique avec votre ticket de caisse.\nNous vous en donnerons un nouveau.\nTrès bien, merci beaucoup.\nPourquoi la personne doit-elle aller au magasin?",
+      "transcriptEn": "Hello sir, how can I help you?\nYes hello, I don't understand, my phone keeps turning off.\nYet it's all 9, so I don't receive any calls.\nThere must be a manufacturing defect.\nI advise you to bring it back to a store with your receipt.\nWe will give you a new one.\nVery good, thank you very much.\nWhy does the person have to go to the store?",
+      "spokenQuestion": "Pourquoi la personne doit-elle aller au magasin?",
+      "spokenQuestionEn": "Why does the person have to go to the store?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle veut acheter un nouveau téléphone.",
+          "en": "She wants to buy a new phone."
+        },
+        {
+          "key": "B",
+          "fr": "Il manque un accessoire dans la boîte.",
+          "en": "An accessory is missing from the box."
+        },
+        {
+          "key": "C",
+          "fr": "La qualité des écouteurs est mauvaise.",
+          "en": "The quality of the headphones is poor."
+        },
+        {
+          "key": "D",
+          "fr": "Son appareil a un défaut technique.",
+          "en": "His device has a technical fault."
+        }
+      ],
+      "correct": "D",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q14.mp3"
+    },
+    {
+      "id": "FREETC-Q15",
+      "num": 15,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Peux-tu te présenter en quelques lignes?\nJe m'appelle David, j'ai 23 ans, je suis étudiant en communication et création multimédia.\nJe suis originaire de Bretagne en France et je vis à Ottawa au Canada depuis 2 ans.\nMon histoire est assez atypique parce que je ne devais pas partir à l'étranger.\nJ'avais des notes insuffisantes et un niveau d'anglais trop faible.\nJe suis finalement parti au Canada dans le cadre d'un échange académique d'un an.\nAprès cette année passée à Ottawa, j'ai décidé de rester vivre au Canada.\nQu'est-ce qui t'a incité à partir?\nJe souhaitais partir dans un pays anglo-saxon pour apprendre l'anglais en immersion.\nMalheureusement, pour apprendre l'anglais à l'étranger, il faut déjà savoir parler et comprendre l'anglais à un niveau intermédiaire, ce qui n'était pas mon cas.\nJ'ai donc choisi une université canadienne bilingue anglais français et j'ai découvert sur place qu'une fois inscrit, il est possible de changer la langue de ses cours sans passer de test de langue, chose que j'ai bien évidemment faite.\nQuelle difficulté David a-t-il rencontré pour aller étudier au Canada?",
+      "transcriptEn": "Can you introduce yourself in a few lines?\nMy name is David, I am 23 years old, I am a communications and multimedia creation student.\nI am originally from Brittany in France and have been living in Ottawa in Canada for 2 years.\nMy story is quite atypical because I was not supposed to go abroad.\nI had insufficient grades and my English level was too low.\nI finally left for Canada as part of a one-year academic exchange.\nAfter this year spent in Ottawa, I decided to stay and live in Canada.\nWhat made you leave?\nI wanted to go to an Anglo-Saxon country to learn English in immersion.\nUnfortunately, to learn English abroad, you must already know how to speak and understand English at an intermediate level, which was not the case for me.\nSo I chose a Canadian university that was bilingual in English and French and I discovered there that once registered, it is possible to change the language of your courses without taking a language test, something which I obviously did.\nWhat difficulty did David encounter in going to study in Canada?",
+      "spokenQuestion": "Quelle difficulté David a-t-il rencontré pour aller étudier au Canada?",
+      "spokenQuestionEn": "What difficulty did David encounter in going to study in Canada?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Aucune université canadienne ne proposait de programmes en immersion.",
+          "en": "No Canadian university offered immersion programs."
+        },
+        {
+          "key": "B",
+          "fr": "Étudier dans deux langues, en anglais et en français, n’était pas possible.",
+          "en": "Studying in two languages, English and French, was not possible."
+        },
+        {
+          "key": "C",
+          "fr": "Sa motivation pour étudier et pour apprendre l’anglais n’était pas assez forte.",
+          "en": "His motivation to study and learn English was not strong enough."
+        },
+        {
+          "key": "D",
+          "fr": "Son niveau d’anglais et ses résultats scolaires français étaient insuffisants.",
+          "en": "His level of English and his French academic results were insufficient."
+        }
+      ],
+      "correct": "D",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q15.mp3"
+    },
+    {
+      "id": "FREETC-Q16",
+      "num": 16,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Excusez-moi monsieur, je suis un peu perdu.\nEst-ce que vous pouvez me dire où se trouve la station de métro la plus proche s'il vous plaît?\nOui, elle est juste là, au bout de la rue et à gauche.\nAh, est-ce qu'il y a un bus d'ici pour aller au musée du Louvre?\nPrenez le bus 62, c'est direct et il s'arrête juste devant le musée.\nMerci.\nJe vous en prie.\nQuel est l'objet de cette conversation?",
+      "transcriptEn": "Excuse me sir, I'm a little lost.\nCan you tell me where the nearest metro station is please?\nYes, it's right there, down the street and to the left.\nAh, is there a bus from here to the Louvre museum?\nTake bus 62, it's direct and it stops right in front of the museum.\nTHANKS.\nYou are welcome.\nWhat is the purpose of this conversation?",
+      "spokenQuestion": "Quel est l'objet de cette conversation?",
+      "spokenQuestionEn": "What is the purpose of this conversation?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Donner un conseil.",
+          "en": "Give advice."
+        },
+        {
+          "key": "B",
+          "fr": "Vérifier une information.",
+          "en": "Verify information."
+        },
+        {
+          "key": "C",
+          "fr": "Présenter des excuses.",
+          "en": "Apologize."
+        },
+        {
+          "key": "D",
+          "fr": "Indiquer un itinéraire.",
+          "en": "Indicate a route."
+        }
+      ],
+      "correct": "D",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q16.mp3"
+    },
+    {
+      "id": "FREETC-Q17",
+      "num": 17,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Service clientèle, bonjour.\nAllô, bonjour, ici madame Duval, voilà.\nDepuis ce matin, je n'ai plus de connexion internet.\nJe ne sais pas ce qui se passe.\nJ'ai essayé plusieurs fois de me connecter, mais je n'y arrive pas.\nÀ chaque fois, j'ai un message d'erreur.\nMon ordinateur ne reconnaît plus la connexion internet. Et\nquelle est votre?\nPuis vous comprenez, ce n'est pas la 1re fois que ça arrive. Il\ny a vraiment un problème.\nJe comprends bien madame.\nMais quel est?\nIl faut absolument que j'ai une connexion avant la fin de la matinée.\nC'est mon outil de travail.\nOui, mais il faut\nNon, parce que dans ces conditions, moi je change d'opérateur.\nÉcoutez madame, depuis tout à l'heure, j'essaie de vous dire qu'il faut en fait vous adresser directement au service technique.\nVous êtes ici au service clientèle et je ne peux rien faire pour vous.\nOh là là, ce n'est pas vrai.\nIl faut que je m'adresse à quelqu'un d'autre alors?\nJe peux vous transférer si vous voulez.\nEt comment?\nQuel est l'objet de cet appel?",
+      "transcriptEn": "Customer service, hello.\nHello, hello, this is Madame Duval, there you go.\nSince this morning, I no longer have an internet connection.\nI don't know what's going on.\nI've tried to connect several times, but I can't.\nEvery time I get an error message.\nMy computer no longer recognizes the internet connection. And\nwhat is your?\nThen you understand, this isn't the first time this has happened. He\nthere really is a problem.\nI understand well ma'am.\nBut what is it?\nI absolutely have to have a connection before the end of the morning.\nIt's my work tool.\nYes, but you have to\nNo, because in these conditions, I am changing operator.\nListen ma'am, since earlier I've been trying to tell you that you should actually contact the technical service directly.\nYou are here in customer service and there is nothing I can do for you.\nOh dear, that's not true.\nShould I talk to someone else then?\nI can transfer you if you want.\nAnd how?\nWhat is the purpose of this call?",
+      "spokenQuestion": "Quel est l'objet de cet appel?",
+      "spokenQuestionEn": "What is the purpose of this call?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Mme Duval souhaite changer son abonnement internet.",
+          "en": "Ms. Duval wants to change her internet subscription."
+        },
+        {
+          "key": "B",
+          "fr": "Mme Duval souhaite changer d’ordinateur.",
+          "en": "Ms. Duval wants to change computers."
+        },
+        {
+          "key": "C",
+          "fr": "Mme Duval souhaite résilier son abonnement internet.",
+          "en": "Ms. Duval wishes to cancel her internet subscription."
+        },
+        {
+          "key": "D",
+          "fr": "Mme Duval souhaite faire rétablir sa connexion internet.",
+          "en": "Ms. Duval would like to have her internet connection restored."
+        }
+      ],
+      "correct": "D",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q17.mp3"
+    },
+    {
+      "id": "FREETC-Q18",
+      "num": 18,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "L'épreuve va commencer dans 5 minutes.\nJe vous rappelle qu'aucun dictionnaire n'est autorisé.\nVous disposez de 2 heures.\nVous ne pouvez quitter la salle avant la fin de l'épreuve.\nQuel message est donné au candidat qui passe cette épreuve?",
+      "transcriptEn": "The test will begin in 5 minutes.\nI remind you that no dictionary is allowed.\nYou have 2 hours.\nYou cannot leave the room before the end of the test.\nWhat message is given to the candidate who takes this test?",
+      "spokenQuestion": "Quel message est donné au candidat qui passe cette épreuve?",
+      "spokenQuestionEn": "What message is given to the candidate who takes this test?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "On annonce la fin de l’épreuve.",
+          "en": "The end of the test is announced."
+        },
+        {
+          "key": "B",
+          "fr": "On donne les consignes de passation de l’épreuve.",
+          "en": "Instructions for taking the test are given."
+        },
+        {
+          "key": "C",
+          "fr": "On invite les candidats à sortir de la salle.",
+          "en": "The candidates are invited to leave the room."
+        },
+        {
+          "key": "D",
+          "fr": "On encourage les candidats à utiliser un dictionnaire.",
+          "en": "Candidates are encouraged to use a dictionary."
+        }
+      ],
+      "correct": "B",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q18.mp3"
+    },
+    {
+      "id": "FREETC-Q19",
+      "num": 19,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Tiens, salut Marc, tu vas bien?\nMoi oui, mais c'est à toi que je devrais demander ça.\nTu as le bras dans le plâtre?\nQu'est-ce qui t'est arrivé?\nOh la tuile, je ne te raconte pas.\nJe me suis cassé le bras en faisant du ski il y a 2 semaines de ça.\nJ'ai été obligée mes vacances d'hiver et en plus, je ne même pas conduire.\nAh ma pauvre Julie, je suis désolé pour toi, ça ne doit pas être drôle tous les jours, tu en as pour combien de temps?\nLes médecins m'ont dit au moins un mois de plâtre sans compter la rééducation.\nEnfin bref, d'ici 2 mois, je pourrais reprendre le tennis, mais pas avant.\nEst-ce que je peux faire quelque chose, est-ce que je peux faire quoi que ce soit pour t'aider?\nTu veux que je te ramène chez toi?\nNon, c'est gentil, je te remercie.\nEn revanche, tu pourrais venir faire une ou 2 heures.\nLorsque Mark découvre ce qui est arrivé à Julie, quelle est sa réaction?",
+      "transcriptEn": "Hey, hello Marc, are you okay?\nI do, but I should ask you that.\nIs your arm in a cast?\nWhat happened to you?\nOh shit, I'm not telling you.\nI broke my arm while skiing 2 weeks ago.\nI had to take my winter vacation and what's more, I didn't even drive.\nAh my poor Julie, I'm sorry for you, it can't be fun every day, how long do you have it for?\nThe doctors told me at least a month in a cast not including rehab.\nAnyway, within 2 months, I could start playing tennis again, but not before.\nIs there anything I can do, is there anything I can do to help you?\nDo you want me to take you home?\nNo, that's nice, thank you.\nOn the other hand, you could come for one or 2 hours.\nWhen Mark finds out what happened to Julie, what is his reaction?",
+      "spokenQuestion": "Lorsque Mark découvre ce qui est arrivé à Julie, quelle est sa réaction?",
+      "spokenQuestionEn": "When Mark finds out what happened to Julie, what is his reaction?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il est angoissé.",
+          "en": "He is anxious."
+        },
+        {
+          "key": "B",
+          "fr": "Il est enthousiaste.",
+          "en": "He is enthusiastic."
+        },
+        {
+          "key": "C",
+          "fr": "Il est navré.",
+          "en": "He is sorry."
+        },
+        {
+          "key": "D",
+          "fr": "Il est sceptique.",
+          "en": "He is skeptical."
+        }
+      ],
+      "correct": "C",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q19.mp3"
+    },
+    {
+      "id": "FREETC-Q20",
+      "num": 20,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Tu as vu le documentaire sur les nénettes vendredi soir?\nOui, j'ai trouvé ça très intéressant.\nBon, le commentateur avait une voix inexpressive et la musique était un peu ennuyeuse.\nC'est vrai, mais les commentaires étaient vraiment très instructifs.\nJ'ai trouvé qu'ils complétaient bien les images.\nMoi aussi, tu as vu comment ils pêchaient le phoque?\nIncroyable.\nJe ne sais pas comment ils peuvent vivre à cette température.\nEt ils utilisent tout.\nLa viande pour manger, les pots pour les habits.\nMoi, ces paysages enneigés, les icebergs et les glaciers, ça me fait rêver.\nOù vit le peuple des nénètes?",
+      "transcriptEn": "Did you see the documentary on girls Friday night?\nYes, I found it very interesting.\nWell, the announcer had an inexpressive voice and the music was a bit boring.\nThat's true, but the comments were really very informative.\nI thought they complemented the images well.\nMe too, did you see how they fished for seal?\nAmazing.\nI don't know how they can live at this temperature.\nAnd they use everything.\nMeat for eating, pots for clothes.\nFor me, these snowy landscapes, the icebergs and the glaciers, it makes me dream.\nWhere do the Nenets people live?",
+      "spokenQuestion": "Où vit le peuple des nénètes?",
+      "spokenQuestionEn": "Where do the Nenets people live?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "En haute montagne.",
+          "en": "In the high mountains."
+        },
+        {
+          "key": "B",
+          "fr": "Dans le Grand Nord.",
+          "en": "In the Far North."
+        },
+        {
+          "key": "C",
+          "fr": "Au bord d’un étang.",
+          "en": "At the edge of a pond."
+        },
+        {
+          "key": "D",
+          "fr": "Dans la forêt vierge.",
+          "en": "In the virgin forest."
+        }
+      ],
+      "correct": "B",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q20.mp3"
+    },
+    {
+      "id": "FREETC-Q21",
+      "num": 21,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Le Parlement européen vient d'adopter à la majorité un règlement précisant le temps de conduite et de repos que doivent respecter les chauffeurs routiers.\nEn effet, ce texte apporte quelques améliorations par rapport à la situation actuelle.\nÀ qui s'adresse-t-il?\nÀ tous les chauffeurs de poids lourds en général qui roulent au sein de l'Union européenne et également à ceux qui viennent de pays tiers.\nVous pouvez nous en dire un peu plus?\nBien sûr.\nLe temps de conduite quotidien d'un chauffeur routier sera de 9 heures, mais il pourra être étendu à 10 heures 2 fois par semaine.\nLa durée hebdomadaire de conduite est de 56 heures, mais le chauffeur ne devra pas conduire plus de 90 heures en 2 semaines.\nEn 15 jours, un chauffeur routier ne devra pas excéder.",
+      "transcriptEn": "The European Parliament has just adopted by majority a regulation specifying the driving and rest times that truck drivers must respect.\nIndeed, this text brings some improvements compared to the current situation.\nWho is it for?\nTo all heavy goods vehicle drivers in general who drive within the European Union and also to those who come from third countries.\nCan you tell us a little more?\nOf course.\nThe daily driving time of a truck driver will be 9 hours, but this can be extended to 10 hours twice a week.\nThe weekly driving time is 56 hours, but the driver must not drive more than 90 hours in 2 weeks.\nIn 15 days, a truck driver must not exceed.",
+      "spokenQuestion": "En 15 jours, un chauffeur routier ne devra pas excéder.",
+      "spokenQuestionEn": "In 15 days, a truck driver must not exceed.",
+      "options": [
+        {
+          "key": "A",
+          "fr": "56 heures de conduite.",
+          "en": "56 hours of driving."
+        },
+        {
+          "key": "B",
+          "fr": "10 heures de conduite.",
+          "en": "10 hours of driving."
+        },
+        {
+          "key": "C",
+          "fr": "90 heures de conduite.",
+          "en": "90 hours of driving."
+        },
+        {
+          "key": "D",
+          "fr": "9 heures de conduite.",
+          "en": "9 hours of driving."
+        }
+      ],
+      "correct": "C",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q21.mp3"
+    },
+    {
+      "id": "FREETC-Q22",
+      "num": 22,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Que se passe-t-il?\nLe départ est affiché à 11 heures et nous ne sommes toujours pas installés dans l'avion.\nLe vol pour Nice est annoncé avec 2 heures de retard.\nJe peux me faire rembourser mon billet?\nLa compagnie n'est pas responsable.\nLe trafic aérien est trop dense pour l'instant.\nJe passe un examen devant un jury, on va me refuser l'accès à la salle.\nDans ce cas, je vous fournis un justificatif.\nTenez.\nQuelle est l'attitude de l'hôtesse?",
+      "transcriptEn": "What is happening?\nDeparture is posted at 11 a.m. and we are still not seated on the plane.\nThe flight to Nice is announced 2 hours late.\nCan I get my ticket refunded?\nThe company is not responsible.\nAir traffic is too heavy at the moment.\nI'm taking an exam in front of a jury, I'm going to be refused access to the room.\nIn this case, I will provide you with proof.\nHere.\nWhat is the attitude of the hostess?",
+      "spokenQuestion": "Quelle est l'attitude de l'hôtesse?",
+      "spokenQuestionEn": "What is the attitude of the hostess?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle explique la raison du retard.",
+          "en": "She explains the reason for the delay."
+        },
+        {
+          "key": "B",
+          "fr": "Elle fait une annonce publique.",
+          "en": "She makes a public announcement."
+        },
+        {
+          "key": "C",
+          "fr": "Elle s’occupe du remboursement.",
+          "en": "She takes care of the reimbursement."
+        },
+        {
+          "key": "D",
+          "fr": "Elle propose de patienter un peu.",
+          "en": "She suggests waiting a little."
+        }
+      ],
+      "correct": "A",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q22.mp3"
+    },
+    {
+      "id": "FREETC-Q23",
+      "num": 23,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "9 achats importants sur 10 se font après consultation de sites d'avis de consommateurs sur internet.\nMais comment faire confiance à ces sites lorsque l'on sait que les marques, mais aussi les hôteliers ou les restaurateurs peuvent gérer eux-mêmes leur image ou tuer celle de leurs concurrents en publiant de faux avis.\nIl est même possible d'acheter à des officines situées à l'étranger des avis par dizaines.\nDans le but de rassurer les consommateurs, plusieurs sites comme les pages jaunes, Cityvox, Tripadvisor ou Test and Trust ont demandé à AFNOR, l'association française de normalisation d'imaginer une norme qui permettrait de faire le ménage sur internet et de mettre en place des bonnes pratiques.\nQuel est le problème évoqué dans ce reportage?",
+      "transcriptEn": "9 out of 10 major purchases are made after consulting consumer review sites on the internet.\nBut how can we trust these sites when we know that brands, but also hoteliers or restaurateurs can manage their own image or kill that of their competitors by publishing false reviews.\nIt is even possible to buy dozens of opinions from pharmacies located abroad.\nIn order to reassure consumers, several sites such as the Yellow Pages, Cityvox, Tripadvisor or Test and Trust have asked AFNOR, the French standardization association, to imagine a standard that would make it possible to clean up the internet and implement best practices.\nWhat is the problem mentioned in this report?",
+      "spokenQuestion": "Quel est le problème évoqué dans ce reportage?",
+      "spokenQuestionEn": "What is the problem mentioned in this report?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les grands groupes occupent trop de place sur les sites d’avis.",
+          "en": "Large groups take up too much space on review sites."
+        },
+        {
+          "key": "B",
+          "fr": "La plupart des avis publiés sur internet sont malintentionnés.",
+          "en": "Most reviews posted on the internet are malicious."
+        },
+        {
+          "key": "C",
+          "fr": "Les règles de contrôle sur les sites d’avis sont trop contraignantes.",
+          "en": "The control rules on review sites are too restrictive."
+        },
+        {
+          "key": "D",
+          "fr": "Les sites d’avis sont souvent manipulés par les entreprises.",
+          "en": "Review sites are often manipulated by companies."
+        }
+      ],
+      "correct": "D",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q23.mp3"
+    },
+    {
+      "id": "FREETC-Q24",
+      "num": 24,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Les numéros de téléphone et les adresses de courrier de quelque 6000000 d'utilisateurs de Facebook ont été involontairement partagés ces dernières heures en raison d'une panne de logiciel.\nLa direction du réseau social se dit, je cite, irrités et embarrassés par ce problème.\nLes utilisateurs concernés ont été prévenus par courriel et l'impact sera minimal à sur Facebook.\nD'après le groupe américain, une panne informatique sur un logiciel serait à l'origine de ce problème.\nConcrètement, ce partage non voulu a pu se produire quand un utilisateur Facebook a enregistré une archive de son compte via l'outil d'un réseau de téléchargement.\nQue s'est-il passé sur ce réseau social?",
+      "transcriptEn": "The phone numbers and email addresses of some 6,000,000 Facebook users were unintentionally shared in recent hours due to a software outage.\nThe management of the social network says, I quote, irritated and embarrassed by this problem.\nAffected users have been notified by email and the impact will be minimal on Facebook.\nAccording to the American group, a computer failure in software would be the cause of this problem.\nConcretely, this unwanted sharing could have occurred when a Facebook user saved an archive of his account via a download network tool.\nWhat happened on this social network?",
+      "spokenQuestion": "Que s'est-il passé sur ce réseau social?",
+      "spokenQuestionEn": "What happened on this social network?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Une panne technique a empêché un grand nombre de personnes de s’inscrire sur ce réseau.",
+          "en": "A technical failure prevented a large number of people from registering on this network."
+        },
+        {
+          "key": "B",
+          "fr": "Une panne informatique a supprimé les données personnelles d’un grand nombre d’utilisateurs.",
+          "en": "A computer outage has deleted the personal data of a large number of users."
+        },
+        {
+          "key": "C",
+          "fr": "Un problème informatique a provoqué la publication de données personnelles d’utilisateurs.",
+          "en": "A computer problem caused the publication of personal user data."
+        },
+        {
+          "key": "D",
+          "fr": "Un problème technique a regroupé et mélangé les données personnelles de millions d’utilisateurs.",
+          "en": "A technical problem has grouped and mixed the personal data of millions of users."
+        }
+      ],
+      "correct": "C",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q24.mp3"
+    },
+    {
+      "id": "FREETC-Q25",
+      "num": 25,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "La cuisine est un élément important de la culture française.\nSource de convivialité, elle rassemble et est l'occasion de partager un moment de détente et de plaisir.\nC'est autour de ce type de valeur que la journée du goût devenue la semaine du goût a été créée en 1990 par Jean-Luc PetitRenault et la Collectif du sucre.\nC'est avant tout aux enfants qu'était destiné cet événement pédagogique.\nMais avec le succès, la semaine du goût s'est élargie aux adultes et de nombreux ateliers se sont développés.\nL'occasion pour des chefs cuisiniers de leur faire découvrir des goûts inédits et d'éduquer ses futurs consommateurs.\nQuel est l'objectif de la semaine du goût?",
+      "transcriptEn": "Cuisine is an important element of French culture.\nA source of conviviality, it brings people together and is an opportunity to share a moment of relaxation and pleasure.\nIt is around this type of value that Taste Day, which became Taste Week, was created in 1990 by Jean-Luc PetitRenault and the Collectif du Sucre.\nThis educational event was primarily aimed at children.\nBut with its success, the week of taste was extended to adults and numerous workshops were developed.\nThe opportunity for chefs to introduce them to new tastes and to educate future consumers.\nWhat is the goal of taste week?",
+      "spokenQuestion": "Quel est l'objectif de la semaine du goût?",
+      "spokenQuestionEn": "What is the goal of taste week?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle récompense les meilleurs chefs cuisiniers.",
+          "en": "It rewards the best chefs."
+        },
+        {
+          "key": "B",
+          "fr": "Elle présente des concepts de cuisine moderne.",
+          "en": "It presents modern kitchen concepts."
+        },
+        {
+          "key": "C",
+          "fr": "Elle incite à découvrir de nouvelles saveurs.",
+          "en": "It encourages you to discover new flavors."
+        },
+        {
+          "key": "D",
+          "fr": "Elle permet de gagner un séjour gastronomique.",
+          "en": "It allows you to win a gastronomic stay."
+        }
+      ],
+      "correct": "C",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q25.mp3"
+    },
+    {
+      "id": "FREETC-Q26",
+      "num": 26,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "La nouvelle série documentaire sur la terre, rendez-vous télévisé hebdomadaire des amoureux de la nature et des sciences, nous propose de partir aux 4 coins du monde à la rencontre de ces chercheurs qui travaillent sur le terrain en quête de nouvelles connaissances.\nScience et télévision ne font pas forcément bon ménage, car les scientifiques ont tendance en général à se méfier des raccourcis et des exagérations qu'induit le média audiovisuel.\nC'est pourquoi les réalisateurs de sur la terre ont voulu travailler autrement en allant très en amont à la rencontre des scientifiques.\nLe respect du fond n'exclut pas la recherche d'une forme la plus possible, télé oblige.\nEt à ce propos, les milieux naturels qui constituent le décor des épisodes permettent de très belles images de la forêt tropicale gabonaise au lagon de Nouvelle-Calédonie.\nL'objectif de la série est de nous montrer un autre visage de la science, résolument vivant au coeur des enjeux actuels de santé publique, d'environnement et de découverte d'autres cultures.\nÀ qui s'adresse cette émission?",
+      "transcriptEn": "The new documentary series on the earth, a weekly television event for nature and science lovers, invites us to travel to the four corners of the world to meet these researchers who work in the field in search of new knowledge.\nScience and television do not necessarily go well together, because scientists generally tend to be wary of the shortcuts and exaggerations induced by audiovisual media.\nThis is why the directors of sur la terre wanted to work differently by going very far upstream to meet scientists.\nRespect for the substance does not exclude the search for a form as much as possible, television obliges.\nAnd in this regard, the natural environments which constitute the setting of the episodes allow for very beautiful images from the Gabonese tropical forest to the lagoon of New Caledonia.\nThe objective of the series is to show us another face of science, resolutely alive at the heart of current issues of public health, the environment and the discovery of other cultures.\nWho is this show for?",
+      "spokenQuestion": "À qui s'adresse cette émission?",
+      "spokenQuestionEn": "Who is this show for?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "À des scientifiques avérés.",
+          "en": "To proven scientists."
+        },
+        {
+          "key": "B",
+          "fr": "Aux enseignants des lycées.",
+          "en": "To high school teachers."
+        },
+        {
+          "key": "C",
+          "fr": "Aux bénévoles d’organisation.",
+          "en": "To organizational volunteers."
+        },
+        {
+          "key": "D",
+          "fr": "Aux passionnés de science.",
+          "en": "For science enthusiasts."
+        }
+      ],
+      "correct": "D",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q26.mp3"
+    },
+    {
+      "id": "FREETC-Q27",
+      "num": 27,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Qu'est-ce que vous venez chercher ici?\nEt bien moi je viens chercher des conseils parce que je termine mes études de master et je suis intéressée, j'ai toujours été intéressée par le milieu associatif et le bénévolat et donc avant de me lancer un peu dans la vie c'est vrai que j'ai du temps et c'est dur d'avoir une expérience maintenant, donc pourquoi pas une expérience dans le bénévolat, voilà. Et\ndans quel domaine vous cherchez à être bénévole?\nPlus ou moins pour l'éducation, parce que j'ai déjà un peu d'expérience dans le domaine de l'éducation, j'ai donné des cours notamment dans des associations et éventuellement l'envie de voyager aussi, l'envie d'être sur le terrain et donc après n'importe quelle mission, mais comme j'ai fait des études en relations internationales, vraiment l'envie de voyager sur le terrain aussi.\nEt c'est plus simple de passer par un organisme qui met en rapport les candidats volontaires et les associations de s'adresser séparément à chacune d'entre elles?\nBien, je ne sais pas parce que pour l'instant je prospecte, donc tout est bon à prendre et je ne peux pas vous le dire.\nJe serai les 2, je pense.\nC'est un petit peu comme la MPE?\nUn petit peu mieux.\nQuelle est sa principale motivation dans cette démarche?",
+      "transcriptEn": "What are you looking for here?\nWell, I'm looking for advice because I'm finishing my master's studies and I'm interested, I've always been interested in the associative environment and volunteering and so before launching myself a little into life it's true that I have time and it's hard to have experience now, so why not experience in volunteering, that's it. And\nWhat area are you looking to volunteer in?\nMore or less for education, because I already have a little experience in the field of education, I have given courses particularly in associations and possibly the desire to travel too, the desire to be in the field and therefore after any mission, but as I studied international relations, really the desire to travel in the field too.\nAnd is it simpler to go through an organization that connects volunteer candidates and associations to contact each of them separately?\nWell, I don't know because for the moment I'm prospecting, so everything is up for grabs and I can't tell you.\nI will be both, I think.\nIs it a bit like MPE?\nA little bit better.\nWhat is his main motivation in this approach?",
+      "spokenQuestion": "Quelle est sa principale motivation dans cette démarche?",
+      "spokenQuestionEn": "What is his main motivation in this approach?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Acquérir une expérience et voyager.",
+          "en": "Gain experience and travel."
+        },
+        {
+          "key": "B",
+          "fr": "Éviter de faire appel à l’ANPE.",
+          "en": "Avoid calling on the ANPE."
+        },
+        {
+          "key": "C",
+          "fr": "Enseigner dans une association.",
+          "en": "Teach in an association."
+        },
+        {
+          "key": "D",
+          "fr": "Accomplir une mission pour valider son diplôme.",
+          "en": "Complete a mission to validate your diploma."
+        }
+      ],
+      "correct": "A",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q27.mp3"
+    },
+    {
+      "id": "FREETC-Q28",
+      "num": 28,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Tiens, salut Daniel.\nAlors, tu as pu t'inscrire au cours que tu souhaitais?\nSalut Émeline.\nNon, justement, figure-toi que le cours de Leblanc est déjà plein.\nAh bon?\nAlors, je m'y attendais un peu, mais, mais pas aussi rapidement.\nD'un autre côté, je ne pas surprise, c'est le meilleur.\nSon cours est toujours pris d'assaut.\nEt d'une année sur l'autre, le bouche à oreille fonctionne.\nIl paraît que le cours en macroéconomie de déchets n'est pas mal non plus.\nAh oui?\nEt il reste des places donc?\nJe pense en tout cas il y en avait encore ce matin.\nOuais, je vais peut-être faire ça alors.\nMais je me suis déjà inscrit sur la liste d'attente pour le cours de Leblanc.\nChaque année c'est pareil, tu te rends compte du coup, ça me bloque.\nPourquoi Daniel est-il frustré?",
+      "transcriptEn": "Hey, hello Daniel.\nSo, were you able to register for the course you wanted?\nHi Emeline.\nNo, just imagine that Leblanc's class is already full.\nAh good?\nSo, I was kind of expecting it, but, but not so quickly.\nOn the other hand, I'm not surprised, it's the best.\nHis course is always stormed.\nAnd from one year to the next, word of mouth works.\nIt seems that the course in macroeconomics of waste is not bad either.\nOh yes?\nAnd are there any places left?\nIn any case, I think there were still some this morning.\nYeah, maybe I'll do that then.\nBut I've already put myself on the waiting list for Leblanc's class.\nEvery year it's the same, you realize suddenly, it blocks me.\nWhy is Daniel frustrated?",
+      "spokenQuestion": "Pourquoi Daniel est-il frustré?",
+      "spokenQuestionEn": "Why is Daniel frustrated?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Parce qu’il a dû attendre longtemps avant de pouvoir s’inscrire.",
+          "en": "Because he had to wait a long time before he could register."
+        },
+        {
+          "key": "B",
+          "fr": "Parce que le cours qu’il voulait suivre est complet.",
+          "en": "Because the course he wanted to take is complete."
+        },
+        {
+          "key": "C",
+          "fr": "Parce que tous les cours en macro-économique sont déjà complets.",
+          "en": "Because all macroeconomics courses are already full."
+        },
+        {
+          "key": "D",
+          "fr": "Parce que cette année, il s’y est pris trop tard.",
+          "en": "Because this year, he started it too late."
+        }
+      ],
+      "correct": "B",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q28.mp3"
+    },
+    {
+      "id": "FREETC-Q29",
+      "num": 29,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Pour Thierry Boisseau, directeur du parc, qu'est-ce qui a justifié le choix de cette région montagneuse et transfrontalière?\nAlors, la la 1re motivation c'est qu'on est dans une zone de la planète qui est ce qu'on appelle un point chaud de de biodiversité.\nDonc du fait des des des confluents de d'influence climatique, d'influence liée à l'altitude également, on passe de 300 mètres à 3000 mètres en très très peu de temps, et bien on a une diversité de plantes, d'animaux très importantes.\nEt donc c'est légitime je dirais de, d'avoir un, 1 projet pour connaître cette, cette diversité du fait qu'elle est extrêmement importante ici.\nEt puis la 2e chose, c'est que c'est une démission majeure d'un d'un parc national.\nOn est finalement un espace où l'activité humaine est peu importante, un espace donc qui est sur le long terme va peu changer en dehors des changements qui sont liés au climat par exemple et donc c'est un 1 endroit idéal pour faire ce type d'études sur le long terme.\nQuel est le thème abordé par le directeur du parc?",
+      "transcriptEn": "For Thierry Boisseau, director of the park, what justified the choice of this mountainous and cross-border region?\nSo, the first motivation is that we are in an area of ​​the planet which is what we call a biodiversity hotspot.\nSo due to the confluences of climatic influence, influence linked to altitude as well, we go from 300 meters to 3000 meters in a very very short time, and we have a very significant diversity of plants and animals.\nAnd so it is legitimate I would say to, to have a, 1 project to know this, this diversity because it is extremely important here.\nAnd then the second thing is that it's a major resignation from a national park.\nWe are ultimately a space where human activity is of little importance, a space which is therefore in the long term will change little apart from changes which are linked to the climate for example and therefore it is an ideal place to carry out this type of studies in the long term.\nWhat is the theme addressed by the park director?",
+      "spokenQuestion": "Quel est le thème abordé par le directeur du parc?",
+      "spokenQuestionEn": "What is the theme addressed by the park director?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Certaines plantes et espèces sont en danger à cause des changements climatiques.",
+          "en": "Some plants and species are in danger because of climate change."
+        },
+        {
+          "key": "B",
+          "fr": "Ce parc est très bien situé pour étudier la diversité des plantes et des espèces.",
+          "en": "This park is very well located for studying the diversity of plants and species."
+        },
+        {
+          "key": "C",
+          "fr": "Ce parc subit des changements de températures très importants.",
+          "en": "This park experiences very significant temperature changes."
+        },
+        {
+          "key": "D",
+          "fr": "L’altitude réduit considérablement la biodiversité du parc.",
+          "en": "The altitude considerably reduces the biodiversity of the park."
+        }
+      ],
+      "correct": "B",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q29.mp3"
+    },
+    {
+      "id": "FREETC-Q30",
+      "num": 30,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Vous savez que téléphoner en conduisant multiplie par 4 les risques d'accidents?\nEt que pense la prévention routière du nouveau texte du gouvernement interdisant l'usage du téléphone mobile sans kit mains libres lors de la conduite?\nOn ne peut que l'approuver évidemment, mais ce n'est pas assez.\nCe que l'on voudrait, c'est l'interdiction totale du portable.\nLe comportement change nécessairement avec un portable au volant.\nLe conducteur manque d'attention.\nOui, mais c'est pareil quand on écoute la radio.\nC'est vrai.\nMais avec le portable, sans vous en rendre compte, vous perdez la sensation de la route.\nVous êtes concentré sur la personne à qui vous parlez et que vous ne voyez pas.\nC'est très différent d'un passager.\nQuelle est l'opinion de la prévention routière par rapport au texte de loi du gouvernement?",
+      "transcriptEn": "Do you know that calling while driving increases the risk of accidents by 4?\nAnd what does road safety think of the new government text prohibiting the use of mobile phones without a hands-free kit while driving?\nWe can only approve of it obviously, but it is not enough.\nWhat we would like is a total ban on cell phones.\nBehavior necessarily changes with a cell phone while driving.\nThe driver lacks attention.\nYes, but it's the same when you listen to the radio.\nIt's true.\nBut with the cell phone, without realizing it, you lose the feeling of the road.\nYou are focused on the person you are talking to and cannot see.\nIt's very different from a passenger.\nWhat is the opinion of road safety in relation to the government's legal text?",
+      "spokenQuestion": "Quelle est l'opinion de la prévention routière par rapport au texte de loi du gouvernement?",
+      "spokenQuestionEn": "What is the opinion of road safety in relation to the government's legal text?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle est entièrement d’accord.",
+          "en": "She completely agrees."
+        },
+        {
+          "key": "B",
+          "fr": "Elle émet des réserves.",
+          "en": "She has reservations."
+        },
+        {
+          "key": "C",
+          "fr": "Elle rejette cette loi.",
+          "en": "She rejects this law."
+        },
+        {
+          "key": "D",
+          "fr": "Elle refuse de l’appliquer.",
+          "en": "She refuses to apply it."
+        }
+      ],
+      "correct": "B",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q30.mp3"
+    },
+    {
+      "id": "FREETC-Q31",
+      "num": 31,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Aujourd'hui dans notre émission l'actualité en question, nous avons invité madame Mi-temps, représentante de l'association Nature en danger.\nAgir pour la protection de l'environnement n'est pas une contrainte insurmontable.\nIl suffit de faire attention aux déchets.\nLes médicaments périmés peuvent être déposés chez le pharmacien pour être ensuite recyclés.\nUtilisons les poubelles sélectives pour le tri des déchets.\nQuelques conseils pour les automobilistes, arrêtez votre moteur au feu rouge, préférez l'essence sans plomb et limitez votre vitesse.\nProtégez l'environnement et l'affaire de chacun pour laisser une planète propre aux générations futures.\nQuelles sont les 2 sources de pollution à combattre selon madame Mittan?",
+      "transcriptEn": "Today in our program the news in question, we invited Ms. Mi-temps, representative of the Nature en danger association.\nActing to protect the environment is not an insurmountable constraint.\nJust be careful with waste.\nExpired medications can be taken to the pharmacist to be recycled.\nLet's use selective bins for sorting waste.\nSome advice for motorists, stop your engine at a red light, use unleaded gasoline and limit your speed.\nProtect the environment and everyone's business to leave a clean planet for future generations.\nWhat are the 2 sources of pollution to combat according to Ms. Mittan?",
+      "spokenQuestion": "Quelles sont les 2 sources de pollution à combattre selon madame Mittan?",
+      "spokenQuestionEn": "What are the 2 sources of pollution to combat according to Ms. Mittan?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les bus et les trains.",
+          "en": "Buses and trains."
+        },
+        {
+          "key": "B",
+          "fr": "Les voitures et les déchets.",
+          "en": "Cars and trash."
+        },
+        {
+          "key": "C",
+          "fr": "Les usines et le nucléaire.",
+          "en": "Factories and nuclear power."
+        },
+        {
+          "key": "D",
+          "fr": "Les détergents et les lessives.",
+          "en": "Detergents and laundry detergents."
+        }
+      ],
+      "correct": "B",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q31.mp3"
+    },
+    {
+      "id": "FREETC-Q32",
+      "num": 32,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Pour nous occidentaux, c'est quelque chose qui peut paraître récent.\nIl faut savoir qu'en Asie, en Asie du Sud-Est, il y a déjà une grande consommation d'insectes.\nIl y a des études qui sont menées là aussi pour voir au niveau protéinique ce que les insectes peuvent nous apporter.\nQuelle est la comparaison par rapport à la viande?\nMais en tout cas, c'est une vraie voie possible.\nAlors, il y a un petit marché émergent en France, qui reste encore un petit peu rigolo, sympathique, de l'amusement avec des gens qui se font un petit peu peur en mangeant des grillons et des sauterelles, on se dit tiens, c'est étrange, on a l'impression d'être dans un jeu de téléréalité et pourtant il y a déjà des populations, des gens qui en mangent régulièrement depuis des millénaires.\nQuelle vision des insectes propose l'intervenant?",
+      "transcriptEn": "For us Westerners, this is something that may seem recent.\nYou should know that in Asia, in Southeast Asia, there is already a large consumption of insects.\nThere are studies being carried out there too to see at the protein level what insects can provide us.\nHow does this compare to meat?\nBut in any case, it is a real possible path.\nSo, there is a small emerging market in France, which is still a little funny, friendly, fun with people who scare themselves a little by eating crickets and grasshoppers, we say to ourselves, it's strange, we have the impression of being in a reality TV game and yet there are already populations, people who have been eating them regularly for millennia.\nWhat vision of insects does the speaker offer?",
+      "spokenQuestion": "Quelle vision des insectes propose l'intervenant?",
+      "spokenQuestionEn": "What vision of insects does the speaker offer?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils constituent un apport innovant pour la cuisine traditionnelle française.",
+          "en": "They constitute an innovative contribution to traditional French cuisine."
+        },
+        {
+          "key": "B",
+          "fr": "Ils font partie du folklore gastronomique de certaines régions du monde.",
+          "en": "They are part of the gastronomic folklore of certain regions of the world."
+        },
+        {
+          "key": "C",
+          "fr": "Ils ont des qualités nutritionnelles supérieures aux aliments industriels.",
+          "en": "They have nutritional qualities superior to industrial foods."
+        },
+        {
+          "key": "D",
+          "fr": "Ils représentent une véritable alternative alimentaire pour les hommes.",
+          "en": "They represent a real dietary alternative for men."
+        }
+      ],
+      "correct": "D",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q32.mp3"
+    },
+    {
+      "id": "FREETC-Q33",
+      "num": 33,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Chaque année, quelque 800000 ordinateurs portables sont perdus dans les aéroports américains et européens.\nRien qu'à l'aéroport de Roissy en région parisienne, plus de 700 ordinateurs sont oubliés chaque semaine.\nToujours en France et plus largement, le service des objets trouvés de la préfecture de police de Paris recueille quotidiennement entre 700 et 800 objets.\nTous ces objets ne sont pas forcément abandonnés par des voyageurs étourdis, mais certains le sont et le service objets trouvés point com que vient de mettre en place Europe assistance a été spécialement conçu pour eux.\nLe principe est basé sur un étiquetage personnalisé et codé grâce auquel l'objet retrouvé peut facilement être restitué à son propriétaire.\nÀ qui le service proposé s'adresse-t-il?",
+      "transcriptEn": "Every year, some 800,000 laptops are lost in American and European airports.\nAt Roissy airport in the Paris region alone, more than 700 computers are forgotten every week.\nStill in France and more widely, the lost property department of the Paris police headquarters collects between 700 and 800 objects daily.\nNot all of these objects are necessarily abandoned by thoughtless travelers, but some are and the dot com lost and found service that Europe Assistance has just set up has been specially designed for them.\nThe principle is based on personalized and coded labeling thanks to which the found object can easily be returned to its owner.\nWho is the proposed service aimed at?",
+      "spokenQuestion": "À qui le service proposé s'adresse-t-il?",
+      "spokenQuestionEn": "Who is the proposed service aimed at?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Aux compagnies d’assurance.",
+          "en": "To insurance companies."
+        },
+        {
+          "key": "B",
+          "fr": "Au personnel des aéroports.",
+          "en": "To airport staff."
+        },
+        {
+          "key": "C",
+          "fr": "Aux voyageurs distraits.",
+          "en": "To distracted travelers."
+        },
+        {
+          "key": "D",
+          "fr": "Aux créateurs de sites internet.",
+          "en": "To website creators."
+        }
+      ],
+      "correct": "C",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q33.mp3"
+    },
+    {
+      "id": "FREETC-Q34",
+      "num": 34,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Agnès Bouabza est un personnage très attachant qui consacre son temps à son métier et c'est une passion on peut même dire d'ailleurs qu'il a découverte quand il était adolescent pendant un stage imposé par le collège et cette année le grand prix de la meilleure baguette de Paris a changé sa vie et celle de la boulangerie.\nGagner ce concours c'est magnifique.\nJ'ai eu beaucoup d'allemands qui sont venus visiter la boulangerie, des américains, des espagnols, des suisses.\nIl paraît que vous êtes sur le circuit des c'est ça?\nOui, il y des magazines japonais qui ont sorti des photos sur la boulangerie.\nMême les gens du quartier, ils sont étonnés de voir débarquer autant de de personnes comme ça, d'une même nationalité ensemble, ça égaye un peu le quartier et tout, c'est sympa.\nEt là, qu'est-ce que vous êtes en train de préparer?\nToute la soirée, je cuis du pain chaud, donc là, je suis en train d'envoyer des baguettes au four et il y toujours du pain chaud en fait.\nQu'est-ce qui fait que votre pain est excellent?\nMoi, en fait, je travaille beaucoup sur des longues fermentations.\nC'est-à-dire que je vais pétrir aujourd'hui et je vais utiliser que la demain pour faire mes pains spéciaux.\nDonc en fait, je laisse des très très longs temps de fermentation avec très peu de levure.\nDonc ça fait que c'est des pains qui se conservent très bien et qui ont un bon petit goût dans la croûte qui est caramélisée, noisettes, donc c'est c'est assez sympa.\nQuel est son secret pour faire du bon pain?",
+      "transcriptEn": "Agnès Bouabza is a very endearing character who devotes his time to his profession and it is a passion we can even say that he discovered when he was a teenager during an internship imposed by the college and this year the grand prize for the best baguette in Paris changed his life and that of the bakery.\nWinning this competition is magnificent.\nI had a lot of Germans come to visit the bakery, Americans, Spaniards, Swiss.\nIt seems that you are on the circuit, is that it?\nYes, there are Japanese magazines that have published photos about the bakery.\nEven the people from the neighborhood, they are surprised to see so many people like that, of the same nationality, arriving together, it brightens up the neighborhood a little and everything, it's nice.\nAnd now, what are you preparing?\nAll evening, I bake hot bread, so here I am sending baguettes to the oven and there is always hot bread in fact.\nWhat makes your bread great?\nIn fact, I work a lot on long fermentations.\nThat is to say, I will knead today and I will only use it tomorrow to make my special breads.\nSo in fact, I leave very, very long fermentation times with very little yeast.\nSo this means that these are breads that keep very well and which have a nice little taste in the crust which is caramelized, hazelnuts, so it's quite nice.\nWhat is his secret to making good bread?",
+      "spokenQuestion": "Quel est son secret pour faire du bon pain?",
+      "spokenQuestionEn": "What is his secret to making good bread?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Utiliser des noisettes pour la croûte.",
+          "en": "Use hazelnuts for the crust."
+        },
+        {
+          "key": "B",
+          "fr": "Pétrir la pâte plusieurs fois.",
+          "en": "Knead the dough several times."
+        },
+        {
+          "key": "C",
+          "fr": "Laisser la pâte fermenter longtemps.",
+          "en": "Leave the dough to ferment for a long time."
+        },
+        {
+          "key": "D",
+          "fr": "Utiliser davantage de levure.",
+          "en": "Use more yeast."
+        }
+      ],
+      "correct": "C",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q34.mp3"
+    },
+    {
+      "id": "FREETC-Q35",
+      "num": 35,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "La crise du logement a des effets directs sur l'autonomie des jeunes qui restent plus longtemps chez leurs parents et sont souvent confrontés lorsqu'ils quittent leur famille à des situations de précarité.\nPierre Durand est président de la région pays de la Loire pour l'union nationale de l'habitat des jeunes, pour lui les foyers de jeunes travailleurs apportent une réponse moderne à cette demande nouvelle des jeunes.\nLes foyers de jeunes travailleurs qui pourtant ont été construits ou ou pensés en définitive dans une période extrêmement faste qui était la période des 30 glorieuses, aujourd'hui ont su s'adapter pour prendre en compte les nouvelles problématiques de la société.\nDonc, il constitue une opportunité extrêmement importante pour répondre à cette question de la mobilité, qu'elle soit volontaire ou au contraire subie selon les circonstances.\nÀ quelles problématiques sociales peuvent répondre les foyers dont il est question?",
+      "transcriptEn": "The housing crisis has direct effects on the autonomy of young people who stay longer with their parents and are often faced with precarious situations when they leave their family.\nPierre Durand is president of the Pays de la Loire region for the national youth housing union. For him, young workers' homes provide a modern response to this new demand from young people.\nThe homes for young workers, which were nevertheless built or ultimately designed in an extremely prosperous period which was the period of the 30 glorious years, today have been able to adapt to take into account the new problems of society.\nTherefore, it constitutes an extremely important opportunity to answer this question of mobility, whether it is voluntary or on the contrary undergone depending on the circumstances.\nWhat social issues can the homes in question address?",
+      "spokenQuestion": "À quelles problématiques sociales peuvent répondre les foyers dont il est question?",
+      "spokenQuestionEn": "What social issues can the homes in question address?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les jeunes sont peu mobiles et dépendants, car se loger est difficile.",
+          "en": "Young people are not very mobile and dependent because housing is difficult."
+        },
+        {
+          "key": "B",
+          "fr": "Les jeunes qui font des études longues et ont besoin de se loger à bas prix.",
+          "en": "Young people who are studying for a long time and need low-cost housing."
+        },
+        {
+          "key": "C",
+          "fr": "Le chômage important qui touche les jeunes diplômés ne leur permet pas de se loger.",
+          "en": "The significant unemployment affecting young graduates does not allow them to find housing."
+        },
+        {
+          "key": "D",
+          "fr": "La crise du logement touche les classes les plus modestes.",
+          "en": "The housing crisis affects the poorest classes."
+        }
+      ],
+      "correct": "A",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q35.mp3"
+    },
+    {
+      "id": "FREETC-Q36",
+      "num": 36,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Une université américaine vient d'annoncer publiquement son intention de se lancer dans le clonage humain thérapeutique.\nLes scientifiques tiennent à préciser qu'ils sont opposés au clonage humain reproductif.\nCes expériences devraient permettre de remplacer ou réparer des organes endommagés, de trouver de nouveaux traitements ou de guérir des maladies incurables.\nLes cellules souches peuvent à présent être obtenues à partir d'embryons humains clonés et non de foetus avortés ou d'embryons créés in vitro.\nMais le président américain interdit le financement fédéral de cette recherche.\nCependant, les scientifiques refusent de rester inactifs face à la concurrence des chercheurs étrangers.\nQuelle est l'attitude des scientifiques américains face à la décision du gouvernement en matière de clonage humain thérapeutique?",
+      "transcriptEn": "An American university has just publicly announced its intention to engage in therapeutic human cloning.\nScientists want to make it clear that they are opposed to human reproductive cloning.\nThese experiments should make it possible to replace or repair damaged organs, find new treatments or cure incurable diseases.\nStem cells can now be obtained from cloned human embryos and not from aborted fetuses or embryos created in vitro.\nBut the American president prohibits federal funding of this research.\nHowever, scientists refuse to remain inactive in the face of competition from foreign researchers.\nWhat is the attitude of American scientists towards the government's decision on therapeutic human cloning?",
+      "spokenQuestion": "Quelle est l'attitude des scientifiques américains face à la décision du gouvernement en matière de clonage humain thérapeutique?",
+      "spokenQuestionEn": "What is the attitude of American scientists towards the government's decision on therapeutic human cloning?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils ont décidé de poursuivre leurs recherches afin de rattraper les autres pays.",
+          "en": "They decided to continue their research in order to catch up with other countries."
+        },
+        {
+          "key": "B",
+          "fr": "Ils ont décidé d’abandonner la recherche sur le clonage humain thérapeutique.",
+          "en": "They decided to abandon research into therapeutic human cloning."
+        },
+        {
+          "key": "C",
+          "fr": "Ils ont décidé de partir à l’étranger pour continuer leurs recherches.",
+          "en": "They decided to go abroad to continue their research."
+        },
+        {
+          "key": "D",
+          "fr": "Ils ont décidé d’orienter leurs recherches sur le clonage humain reproductif.",
+          "en": "They decided to focus their research on reproductive human cloning."
+        }
+      ],
+      "correct": "A",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q36.mp3"
+    },
+    {
+      "id": "FREETC-Q37",
+      "num": 37,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Les petits budgets partent en vacances grâce à de nouvelles compagnies aériennes qui cassent les prix des billets.\nDes sociétés proposent des tarifs beaucoup moins chers que dans les grandes compagnies.\nMais les conditions de voyage ne sont pas les mêmes.\nPour changer la date de réservation, vous risquez une surtaxe qui vous reviendra plus cher que le prix du billet.\nLes correspondances ne sont pas toujours assurées.\nÀ bord, le confort est limité au minimum.\nPas de café ou de collations gratuits.\nTout se paye.\nDans les conditions de vente, les compagnies à bas prix déclinent toute responsabilité concernant les dommages causés sur les bagages.\nQuelles sont les conditions de vente?",
+      "transcriptEn": "Small budgets are going on vacation thanks to new airlines that are slashing ticket prices.\nSome companies offer much cheaper rates than the big companies.\nBut the travel conditions are not the same.\nTo change the reservation date, you risk a surcharge which will cost you more than the price of the ticket.\nConnections are not always guaranteed.\nOn board, comfort is limited to a minimum.\nNo free coffee or snacks.\nEverything is paid for.\nIn the conditions of sale, low-cost airlines decline all responsibility for damage caused to baggage.\nWhat are the conditions of sale?",
+      "spokenQuestion": "Quelles sont les conditions de vente?",
+      "spokenQuestionEn": "What are the conditions of sale?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’assurance est comprise dans le prix du billet.",
+          "en": "Insurance is included in the ticket price."
+        },
+        {
+          "key": "B",
+          "fr": "Toutes les correspondances sont garanties.",
+          "en": "All matches are guaranteed."
+        },
+        {
+          "key": "C",
+          "fr": "Les billets réservés sont échangeables.",
+          "en": "Reserved tickets are exchangeable."
+        },
+        {
+          "key": "D",
+          "fr": "Il n’y a pas d’assurance pour les bagages.",
+          "en": "There is no luggage insurance."
+        }
+      ],
+      "correct": "D",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q37.mp3"
+    },
+    {
+      "id": "FREETC-Q38",
+      "num": 38,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Comme la plupart des oeuvres feuilletonesques de l'époque, les récits d'Alexandre Dumas hésitent entre plusieurs genres.\nFresques historiques ou sociales, récits sentimentales, aventures, ces romans historiques que le cinéma a fortement tiré vers un modèle de récit de cape et d'épée sont en tout cas assez éloignés du modèle du roman d'aventure historique tel qu'il se formulera par la suite.\nL'ambition de Dumas était à l'origine beaucoup plus proche de celle de son maître écossais Walter Scott, père du roman historique moderne.\nIl voulait restituer de façon vivante l'âme d'une époque.\nTrès vite, ce projet a trouvé la forme qui lui était le plus adaptée, celle du roman feuilleton.\nEncore balbutiant à l'époque puisqu'on considère généralement que la date de naissance de ce type de récit est 1836.\nPour rendre l'histoire vivante, il faut la dramatiser à tous les sens du terme, la rendre plus émouvante, plus éprouvante en la construisant comme un récit plein de rebondissements.\nD'après cet extrait, qu'est-ce qui caractérise les oeuvres historiques d'Alexandre Dumas?",
+      "transcriptEn": "Like most serial works of the time, Alexandre Dumas' stories hesitate between several genres.\nHistorical or social frescoes, sentimental stories, adventures, these historical novels that the cinema has strongly drawn towards a model of cloak and dagger narrative are in any case quite far from the model of the historical adventure novel as it will be formulated subsequently.\nDumas' ambition was originally much closer to that of his Scottish master Walter Scott, father of the modern historical novel.\nHe wanted to restore in a living way the soul of an era.\nVery quickly, this project found the form that was best suited to it, that of the serial novel.\nStill in its infancy at the time since the date of birth of this type of story is generally considered to be 1836.\nTo make the story come alive, you have to dramatize it in every sense of the word, make it more moving, more trying by constructing it like a story full of twists and turns.\nAccording to this extract, what characterizes the historical works of Alexandre Dumas?",
+      "spokenQuestion": "D'après cet extrait, qu'est-ce qui caractérise les oeuvres historiques d'Alexandre Dumas?",
+      "spokenQuestionEn": "According to this extract, what characterizes the historical works of Alexandre Dumas?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elles correspondent parfaitement au modèle classique du roman historique.",
+          "en": "They correspond perfectly to the classic model of the historical novel."
+        },
+        {
+          "key": "B",
+          "fr": "Elles intègrent divers genres littéraires afin de les rendre plus réalistes.",
+          "en": "They integrate various literary genres to make them more realistic."
+        },
+        {
+          "key": "C",
+          "fr": "Elles retracent, de façon chronologique, les grandes étapes d’une époque.",
+          "en": "They retrace, chronologically, the major stages of an era."
+        },
+        {
+          "key": "D",
+          "fr": "Elles sont similaires à celle de Walter Scott qui reflète l’âme d’une époque.",
+          "en": "They are similar to that of Walter Scott which reflects the soul of an era."
+        }
+      ],
+      "correct": "B",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q38.mp3"
+    },
+    {
+      "id": "FREETC-Q39",
+      "num": 39,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez le document sonore et la question. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the audio and the question. Choose the correct answer.",
+      "scene": "",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Avant de répondre à notre question, comment concilier discipline et dialogue et discuter des pratiques de terrain, je vais faire un cadrage conceptuel pour définir les idées qui sont en jeu.\nUne discipline, d'une manière générale, c'est une mise en ordre des comportements à des fins d'organisation et je dirais d'organisation collective.\nOn parle quelquefois de discipline individuelle quand les gens se disent par exemple, il faut que j'ai plus de discipline dans ma vie, il faut que j'ai une discipline morale, il faut que je me discipline, mais en règle générale, quand on parle d'une discipline individuelle, c'est en référence à des règles collectives parce que quelqu'un qui se donne une discipline pour lui tout seul, à lui tout seul, jusqu'à en arriver à accomplir de manière répétitive une série de gestes de conduite reconnus comme irrationnels, à toute chance d'être pris pour quelqu'un qui a ce qu'on appelle des tocs, des troubles obsessionnels compulsifs.\nComment la personne définit-elle la discipline?",
+      "transcriptEn": "Before answering our question, how to reconcile discipline and dialogue and discussing field practices, I will provide a conceptual framework to define the ideas that are at stake.\nA discipline, generally speaking, is an ordering of behavior for the purposes of organization and I would say collective organization.\nWe sometimes talk about individual discipline when people say to themselves, for example, I need to have more discipline in my life, I need to have moral discipline, I need to discipline myself, but as a general rule, when we talk about individual discipline, it is in reference to collective rules because someone who gives himself a discipline for himself, all by himself, to the point of repetitively performing a series of actions recognized as irrational, at any chance of being mistaken for someone who has what we call OCD, obsessive-compulsive disorder.\nHow does the person define discipline?",
+      "spokenQuestion": "Comment la personne définit-elle la discipline?",
+      "spokenQuestionEn": "How does the person define discipline?",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Comme une stratégie de communication qui s’avère maladive.",
+          "en": "Like a communication strategy that turns out to be unhealthy."
+        },
+        {
+          "key": "B",
+          "fr": "Comme une caractéristique de la société qui prive de liberté.",
+          "en": "As a characteristic of society that deprives freedom."
+        },
+        {
+          "key": "C",
+          "fr": "Comme une norme unanime qui s’applique à un schéma personnel.",
+          "en": "Like a unanimous norm that applies to a personal schema."
+        },
+        {
+          "key": "D",
+          "fr": "Comme une émulation entre les individus qui relève de l’excès.",
+          "en": "Like an emulation between individuals which is excessive."
+        }
+      ],
+      "correct": "C",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening_free/free-listening-1/Test-04-Q39.mp3"
+    }
+  ]
+}

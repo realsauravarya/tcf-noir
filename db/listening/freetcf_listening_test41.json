@@ -1,0 +1,1579 @@
+{
+  "id": "freetcf_listening_test41",
+  "section": "listening",
+  "title": "FreeTCF — Test 41",
+  "code": "OP-FREETCF-T41",
+  "sourcePdf": "",
+  "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=listening&paperId=test41&qnumber=1",
+  "questionCount": 39,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "questions": [
+    {
+      "id": "TEST41-Q1",
+      "num": 1,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez les 4 propositions. Choisissez celle qui correspond à l’image.",
+      "promptEn": "Listen to the 4 suggestions. Choose the one that matches the image.",
+      "scene": "",
+      "imageUrl": "https://r2.freetcf.com/questions/image/listening/freetcf_listening_test41/CO41Q1-1071x800.webp",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q1.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Écoutez les 4 propositions et choisissez celle qui correspond à l'image.\nRegardez l'image un.\nA.\nFermez la fenêtre avant de partir.\nB.\nPosez les clés sur le comptoir.\nC Voici le bouquet que vous avez commandé.\nD Attendez le prochain autobus.",
+      "transcriptEn": "Listen to the 4 suggestions and choose the one that matches the image.\nLook at image one.\nA.\nClose the window before leaving.\nb.\nPlace the keys on the counter.\nC Here is the bouquet you ordered.\nD Wait for the next bus.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Fermez la fenêtre avant de partir.",
+          "en": "Close the window before leaving."
+        },
+        {
+          "key": "B",
+          "fr": "Posez les clés sur le comptoir.",
+          "en": "Place the keys on the counter."
+        },
+        {
+          "key": "C",
+          "fr": "Voici le bouquet que vous avez commandé.",
+          "en": "Here is the bouquet you ordered."
+        },
+        {
+          "key": "D",
+          "fr": "Attendez le prochain autobus.",
+          "en": "Wait for the next bus."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST41-Q2",
+      "num": 2,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez les 4 propositions. Choisissez celle qui correspond à l’image.",
+      "promptEn": "Listen to the 4 suggestions. Choose the one that matches the image.",
+      "scene": "",
+      "imageUrl": "https://r2.freetcf.com/questions/image/listening/freetcf_listening_test41/CO41Q2-1071x800.webp",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q2.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Écoutez les 4 propositions et choisissez celle qui correspond à l'image.\nRegardez l'image de, a,\naccroche ton manteau dans l'entrée, b, éteins la lumière avant de sortir, C Pose ton assiette dans l'évier.\nD N'oublie pas ta boîte à lunch pour l'école.",
+      "transcriptEn": "Listen to the 4 suggestions and choose the one that matches the image.\nLook at the picture of, a,\nhang your coat in the hall, b, turn off the light before you go out, C Put your plate in the sink.\nD Don't forget your lunch box for school.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Accroche ton manteau dans l’entrée.",
+          "en": "Hang your coat in the entryway."
+        },
+        {
+          "key": "B",
+          "fr": "Éteins la lumière avant de sortir.",
+          "en": "Turn off the light before you go out."
+        },
+        {
+          "key": "C",
+          "fr": "Pose ton assiette dans l’évier.",
+          "en": "Put your plate in the sink."
+        },
+        {
+          "key": "D",
+          "fr": "N’oublie pas ta boîte à lunch pour l’école.",
+          "en": "Don't forget your lunch box for school."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST41-Q3",
+      "num": 3,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q3.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonjour, j'ai rendez-vous chez le dentiste mercredi matin, est-ce que je pourrais venir jeudi plus tôt?\nA.\nLa salle d'attente est au fond.\nB.\nOui, jeudi à 15 heures, c'est possible.\nC.\nNon, le dentiste porte des lunettes.\nD.\nVotre ordonnance est déjà prête.",
+      "transcriptEn": "Hello, I have an appointment with the dentist on Wednesday morning, could I come earlier on Thursday?\nA.\nThe waiting room is at the back.\nb.\nYes, Thursday at 3 p.m., it's possible.\nc.\nNo, the dentist wears glasses.\nD.\nYour prescription is already ready.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La salle d’attente est au fond.",
+          "en": "The waiting room is at the back."
+        },
+        {
+          "key": "B",
+          "fr": "Oui, jeudi à quinze heures, c’est possible.",
+          "en": "Yes, Thursday at three p.m., it’s possible."
+        },
+        {
+          "key": "C",
+          "fr": "Non, le dentiste porte des lunettes.",
+          "en": "No, the dentist wears glasses."
+        },
+        {
+          "key": "D",
+          "fr": "Votre ordonnance est déjà prête.",
+          "en": "Your prescription is already ready."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST41-Q4",
+      "num": 4,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q4.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Excusez-moi, je voudrais aller au marché Jean Talon, est-ce que cet autobus s'y rend?\nA.\nLe marché ferme le lundi.\nB.\nLe prochain arrêt est l'hôpital.\nC.\nNon, prenez plutôt la ligne 55 de l'autre côté de la rue.\nD.\nVous pouvez acheter votre billet à la borne.",
+      "transcriptEn": "Excuse me, I would like to go to the Jean Talon market, does this bus go there?\nA.\nThe market closes on Monday.\nb.\nNext stop is the hospital.\nc.\nNo, take line 55 across the street instead.\nD.\nYou can buy your ticket at the terminal.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Le marché ferme le lundi.",
+          "en": "The market closes on Monday."
+        },
+        {
+          "key": "B",
+          "fr": "Le prochain arrêt est l’hôpital.",
+          "en": "The next stop is the hospital."
+        },
+        {
+          "key": "C",
+          "fr": "Non, prenez plutôt la ligne 55 de l’autre côté de la rue.",
+          "en": "No, take line 55 across the street instead."
+        },
+        {
+          "key": "D",
+          "fr": "Vous pouvez acheter votre billet à la borne.",
+          "en": "You can buy your ticket at the terminal."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST41-Q5",
+      "num": 5,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q5.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Allô, je vous appelle parce que mon chauffage ne fonctionne plus depuis ce matin.\nA.\nVotre bail se termine au mois de juin.\nB.\nJe vais envoyer un technicien cet après-midi.\nC.\nL'appartement du 3e étage est déjà loué.\nD.\nLes poubelles doivent être sorties le jeudi.",
+      "transcriptEn": "Hello, I'm calling you because my heating hasn't worked since this morning.\nA.\nYour lease ends in June.\nb.\nI will send a technician this afternoon.\nc.\nThe 3rd floor apartment is already rented.\nD.\nTrash must be taken out on Thursday.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Votre bail se termine au mois de juin.",
+          "en": "Your lease ends in June."
+        },
+        {
+          "key": "B",
+          "fr": "Je vais envoyer un technicien cet après-midi.",
+          "en": "I will send a technician this afternoon."
+        },
+        {
+          "key": "C",
+          "fr": "L’appartement du troisième étage est déjà loué.",
+          "en": "The third floor apartment is already rented."
+        },
+        {
+          "key": "D",
+          "fr": "Les poubelles doivent être sorties le jeudi.",
+          "en": "Trash must be taken out on Thursday."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST41-Q6",
+      "num": 6,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q6.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Excusez-moi, de quelle voie part le train pour Trois-Rivières?\nA.\nLe voyage dure environ 2 heures.\nB.\nVous devez acheter un billet aller-retour.\nC.\nIl part de la voie 9.\nD.\nLa gare se trouve près du centre-ville.",
+      "transcriptEn": "Excuse me, which track does the train leave for Trois-Rivières?\nA.\nThe trip lasts approximately 2 hours.\nb.\nYou must purchase a return ticket.\nc.\nIt leaves from track 9.\nD.\nThe station is located near the city center.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Le voyage dure environ deux heures.",
+          "en": "The journey takes approximately two hours."
+        },
+        {
+          "key": "B",
+          "fr": "Vous devez acheter un billet aller-retour.",
+          "en": "You must purchase a return ticket."
+        },
+        {
+          "key": "C",
+          "fr": "Il part de la voie neuf.",
+          "en": "It starts from route nine."
+        },
+        {
+          "key": "D",
+          "fr": "La gare se trouve près du centre-ville.",
+          "en": "The station is located near the city center."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST41-Q7",
+      "num": 7,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q7.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "La météo annonce de fortes pluies samedi.\nJe pense qu'on devrait reporter notre pique-nique à dimanche.\nA.\nJ'ai déjà visité ce musée.\nB.\nLe panier est dans la voiture.\nC.\nJe préfère manger à la maison ce soir.\nD.\nTu as raison, dimanche il fera meilleur",
+      "transcriptEn": "The weather forecast calls for heavy rain on Saturday.\nI think we should postpone our picnic until Sunday.\nA.\nI have visited this museum before.\nb.\nThe basket is in the car.\nc.\nI prefer to eat at home this evening.\nD.\nYou're right, Sunday will be better",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "J’ai déjà visité ce musée.",
+          "en": "I have already visited this museum."
+        },
+        {
+          "key": "B",
+          "fr": "Le panier est dans la voiture.",
+          "en": "The basket is in the car."
+        },
+        {
+          "key": "C",
+          "fr": "Je préfère manger à la maison ce soir.",
+          "en": "I prefer to eat at home this evening."
+        },
+        {
+          "key": "D",
+          "fr": "Tu as raison, dimanche, il fera meilleur.",
+          "en": "You're right, Sunday will be better."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST41-Q8",
+      "num": 8,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q8.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Bonsoir, est-ce qu'il reste des places pour la séance de 20 heures?\nA.\nLe film dure 2 heures et 15 minutes.\nB.\nLes boissons sont interdites dans la salle.\nC.\nOui, il reste quelques sièges au dernier rang.\nD.\nLa prochaine programmation sortira mercredi.",
+      "transcriptEn": "Good evening, are there any places left for the 8 p.m. session?\nA.\nThe film lasts 2 hours and 15 minutes.\nb.\nDrinks are prohibited in the room.\nc.\nYes, there are a few seats left in the back row.\nD.\nThe next program will be released on Wednesday.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Le film dure deux heures et quinze minutes.",
+          "en": "The film lasts two hours and fifteen minutes."
+        },
+        {
+          "key": "B",
+          "fr": "Les boissons sont interdites dans la salle.",
+          "en": "Drinks are prohibited in the room."
+        },
+        {
+          "key": "C",
+          "fr": "Oui, il reste quelques sièges au dernier rang.",
+          "en": "Yes, there are a few seats left in the back row."
+        },
+        {
+          "key": "D",
+          "fr": "La prochaine programmation sortira mercredi.",
+          "en": "The next program will be released on Wednesday."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST41-Q9",
+      "num": 9,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q9.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Marc, est-ce que tu pourrais me remplacer au magasin vendredi après-midi?\nJ'ai un rendez-vous important.\nA.\nLe magasin vend surtout des chaussures.\nB.\nVendredi, nous recevons une nouvelle livraison.\nC.\nOui, je peux prendre ton service après le déjeuner.\nD.\nTon rendez-vous est dans le quartier voisin.",
+      "transcriptEn": "Marc, could you replace me at the store Friday afternoon?\nI have an important meeting.\nA.\nThe store mainly sells shoes.\nb.\nFriday we receive a new delivery.\nc.\nYes, I can take your shift after lunch.\nD.\nYour meeting is in the next neighborhood.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Le magasin vend surtout des chaussures.",
+          "en": "The store mainly sells shoes."
+        },
+        {
+          "key": "B",
+          "fr": "Vendredi, nous recevons une nouvelle livraison.",
+          "en": "Friday we receive a new delivery."
+        },
+        {
+          "key": "C",
+          "fr": "Oui, je peux prendre ton service après le déjeuner.",
+          "en": "Yes, I can take your shift after lunch."
+        },
+        {
+          "key": "D",
+          "fr": "Ton rendez-vous est dans le quartier voisin.",
+          "en": "Your meeting is in the next neighborhood."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST41-Q10",
+      "num": 10,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q10.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Je dois remettre ce formulaire aujourd'hui, mais je ne trouve pas le bureau des inscriptions.\nMonter au 2e étage, tourner à droite en sortant de l'ascenseur, c'est la dernière porte au bout du couloir.\nA.\nLe formulaire peut être envoyé la semaine prochaine.\nB.\nLe bureau se trouve près de l'entrée principale.\nC.\nIl faut prendre l'escalier jusqu'au 3e étage.\nD.\nLe bureau est au 2e étage, au bout du couloir.",
+      "transcriptEn": "I need to submit this form today, but I can't find the registration office.\nGo up to the 2nd floor, turn right when exiting the elevator, this is the last door at the end of the corridor.\nA.\nThe form can be sent next week.\nb.\nThe office is located near the main entrance.\nc.\nYou have to take the stairs to the 3rd floor.\nD.\nThe office is on the 2nd floor, at the end of the hallway.",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Le formulaire peut être envoyé la semaine prochaine.",
+          "en": "The form can be sent next week."
+        },
+        {
+          "key": "B",
+          "fr": "Le bureau se trouve près de l’entrée principale.",
+          "en": "The office is located near the main entrance."
+        },
+        {
+          "key": "C",
+          "fr": "Il faut prendre l’escalier jusqu’au troisième étage.",
+          "en": "You have to take the stairs to the third floor."
+        },
+        {
+          "key": "D",
+          "fr": "Le bureau est au deuxième étage, au bout du couloir.",
+          "en": "The office is on the second floor, at the end of the hallway."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST41-Q11",
+      "num": 11,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q11.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Tu as finalement obtenu une parcelle dans le jardin communautaire?\nPas encore, je suis 3e sur la liste d'attente, mais la responsable pense qu'une place se libérera en mai.\nTu sais déjà ce que tu vas planter?\nDes tomates et des fines herbes.\nEn attendant, je participe aux corvées collectives pour apprendre comment le jardin fonctionne.\nQuestion 11.\nQuelle est la situation de la 2e femme?",
+      "transcriptEn": "Did you finally get a plot in the community garden?\nNot yet, I'm third on the waiting list, but the manager thinks a place will become available in May.\nDo you already know what you're going to plant?\nTomatoes and herbs.\nIn the meantime, I participate in collective chores to learn how the garden works.\nQuestion 11.\nWhat is the situation of the 2nd wife?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle a décidé d’abandonner le jardinage.",
+          "en": "She decided to give up gardening."
+        },
+        {
+          "key": "B",
+          "fr": "Elle cultive déjà une grande parcelle privée.",
+          "en": "She already cultivates a large private plot."
+        },
+        {
+          "key": "C",
+          "fr": "Elle attend qu’une parcelle se libère au jardin communautaire.",
+          "en": "She is waiting for a plot to become available in the community garden."
+        },
+        {
+          "key": "D",
+          "fr": "Elle cherche une personne pour entretenir son terrain.",
+          "en": "She is looking for someone to maintain her land."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST41-Q12",
+      "num": 12,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q12.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Ton ordinateur fonctionne de nouveau?\nOui, le réparateur a remplacé la batterie, mais il m'a conseillé de ne pas changer l'écran tout de suite.\nPourquoi?\nIl était pourtant abîmé?1\nSeulement dans un coin.\nLa réparation coûterait presque autant qu'un appareil Je vais donc continuer à l'utiliser ainsi et sauvegarder régulièrement mes fichiers.1\nQuestion 12.\nQu'a décidé cette femme?",
+      "transcriptEn": "Is your computer working again?\nYes, the repairman replaced the battery, but he advised me not to change the screen right away.\nFor what?\nWas it damaged though?1\nOnly in a corner.\nThe repair would cost almost as much as a device. So I will continue to use it like this and back up my files regularly.1\nQuestion 12.\nWhat did this woman decide?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle conservera son ordinateur malgré un écran légèrement abîmé.",
+          "en": "She will keep her computer despite a slightly damaged screen."
+        },
+        {
+          "key": "B",
+          "fr": "Elle achètera immédiatement un ordinateur neuf.",
+          "en": "She will immediately buy a new computer."
+        },
+        {
+          "key": "C",
+          "fr": "Elle refuse de remplacer la batterie défectueuse.",
+          "en": "She refuses to replace the defective battery."
+        },
+        {
+          "key": "D",
+          "fr": "Elle a perdu tous ses fichiers pendant la réparation.",
+          "en": "She lost all her files during the repair."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST41-Q13",
+      "num": 13,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q13.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Léa, tu viens courir avec nous après le travail?\nPas aujourd'hui, je dois d'abord passer au bureau de poste récupérer un colis, puis j'ai rendez-vous chez le dentiste à 17 heures 30.\nTu pourrais nous rejoindre plus tard?\nJe ne pense pas, après le rendez vous je rentrerai préparer la présentation de demain.\nQuestion 13.\nQue va faire Léa après le travail?",
+      "transcriptEn": "Léa, will you come running with us after work?\nNot today, I first have to go to the post office to pick up a package, then I have an appointment with the dentist at 5:30 p.m.\nCould you join us later?\nI don't think so, after the meeting I will go home and prepare tomorrow's presentation.\nQuestion 13.\nWhat will Léa do after work?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle ira chercher un colis puis chez le dentiste.",
+          "en": "She will go get a package then to the dentist."
+        },
+        {
+          "key": "B",
+          "fr": "Elle fera du sport avant son rendez-vous.",
+          "en": "She will exercise before her appointment."
+        },
+        {
+          "key": "C",
+          "fr": "Elle travaillera toute la soirée au bureau.",
+          "en": "She will work all evening at the office."
+        },
+        {
+          "key": "D",
+          "fr": "Elle accompagnera un collègue à la poste.",
+          "en": "She will accompany a colleague to the post office."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST41-Q14",
+      "num": 14,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q14.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Tu as réussi à réserver des billets pour la pièce de théâtre?\nOui, mais pas pour samedi comme prévu.\nCette représentation était complète.\nEt vendredi?\nIl restait 2 places, mais nous aurions dû nous asseoir séparément.\nJ'ai donc choisi le dimanche après-midi.\nLes sièges sont côte à côte et coûtent un peu moins cher.\nQuestion 14.\nQuel billet cette femme a t elle réservé?",
+      "transcriptEn": "Did you manage to book tickets for the play?\nYes, but not for Saturday as planned.\nThis performance was complete.\nAnd Friday?\nThere were 2 seats left, but we should have sat separately.\nSo I chose Sunday afternoon.\nThe seats are side by side and cost a little less.\nQuestion 14.\nWhat ticket did this woman book?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle a renoncé à assister à la pièce.",
+          "en": "She decided not to attend the play."
+        },
+        {
+          "key": "B",
+          "fr": "Elle a réservé deux places voisines pour dimanche.",
+          "en": "She reserved two neighboring places for Sunday."
+        },
+        {
+          "key": "C",
+          "fr": "Elle a choisi les dernières places disponibles vendredi.",
+          "en": "She chose the last available places on Friday."
+        },
+        {
+          "key": "D",
+          "fr": "Elle a payé plus cher pour assister à la séance du samedi.",
+          "en": "She paid more to attend the Saturday session."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST41-Q15",
+      "num": 15,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q15.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "On avait parlé d'une semaine à la mer, mais les hôtels sont vraiment chers en août.\nEt les plages seront bondées.\nJ'ai trouvé autre chose.\nOn pourrait suivre la piste cyclable le long du fleuve Saint Laurent.\nÀ vélo pendant une semaine?\nJe ne sais pas si j'en suis capable.\nOn ferait de petites étapes et on dormirait dans des auberges.\nJe peux même te prêter mon 2e vélo.\nDans ce cas d'accord, ce sera plus tranquille et plus original.\nQuestion 15.\nQue décident-ils pour leurs vacances?",
+      "transcriptEn": "We had talked about a week at the sea, but hotels are really expensive in August.\nAnd the beaches will be crowded.\nI found something else.\nWe could follow the cycle path along the Saint Lawrence River.\nCycling for a week?\nI don't know if I can do it.\nWe would take small stops and sleep in hostels.\nI can even lend you my second bike.\nIn this case of agreement, it will be quieter and more original.\nQuestion 15.\nWhat do they decide for their vacation?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils réserveront un hôtel au bord de la mer.",
+          "en": "They will book a hotel by the sea."
+        },
+        {
+          "key": "B",
+          "fr": "Ils feront un voyage à vélo le long du fleuve.",
+          "en": "They will take a bike trip along the river."
+        },
+        {
+          "key": "C",
+          "fr": "Ils passeront leurs vacances chacun de leur côté.",
+          "en": "They will spend their vacations each on their own."
+        },
+        {
+          "key": "D",
+          "fr": "Ils resteront chez eux pour économiser.",
+          "en": "They will stay at home to save."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST41-Q16",
+      "num": 16,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q16.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Votre épicerie donne-t-elle tous ses invendus à des organismes?\nNous donnons les produits encore consommables, mais la meilleure solution reste d'éviter les surplus.\nDepuis 6 mois, notre logiciel ajuste les commandes selon la météo, jours fériés et ventes précédentes.\nAvez-vous observé un changement?\nOui, nous jetons beaucoup moins de produits frais et lorsque des fruits sont trop mûrs pour être vendus, notre cuisine les transforme en compote ou en pâtisserie.\nQuestion size.\nComment cette épicerie réduit-elle le gaspillage alimentaire?",
+      "transcriptEn": "Does your grocery store donate all its unsold goods to organizations?\nWe donate products that are still consumable, but the best solution is to avoid surpluses.\nFor 6 months, our software has been adjusting orders based on weather, public holidays and previous sales.\nHave you observed a change?\nYes, we throw away much less fresh produce and when fruit is too ripe to sell, our kitchen transforms it into compote or pastries.\nQuestion size.\nHow does this grocery store reduce food waste?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle combine une meilleure planification et la transformation des produits.",
+          "en": "It combines better planning and product transformation."
+        },
+        {
+          "key": "B",
+          "fr": "Elle commande davantage de produits avant chaque jour férié.",
+          "en": "She orders more products before each holiday."
+        },
+        {
+          "key": "C",
+          "fr": "Elle réserve désormais tous les aliments frais à des organismes.",
+          "en": "She now reserves all fresh food for organizations."
+        },
+        {
+          "key": "D",
+          "fr": "Elle a cessé de vendre des fruits et des légumes.",
+          "en": "She stopped selling fruits and vegetables."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST41-Q17",
+      "num": 17,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q17.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Vous étiez électricienne dans votre pays, pourquoi suivez-vous un programme d'apprentissage ici?\nMon expérience est reconnue, mais les normes de sécurité et les règles d'installation sont différentes.\nLe programme me permet de travailler sous supervision tout en préparant l'examen professionnel.\nVous devez donc recommencer toute votre formation?\nNon heureusement, plusieurs compétences ont été validées.\nIl me reste surtout la réglementation locale et un certain nombre d'heures pratiques à compléter.\nQuestion 17.\nPourquoi cette femme suit-elle un programme d'apprentissage?",
+      "transcriptEn": "You were an electrician in your country, why are you doing an apprenticeship program here?\nMy experience is recognized, but the safety standards and installation rules are different.\nThe program allows me to work under supervision while preparing for the professional exam.\nSo you have to start your entire training again?\nNo, fortunately, several skills have been validated.\nAbove all, I still have the local regulations and a certain number of practical hours to complete.\nQuestion 17.\nWhy is this woman in an apprenticeship program?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle souhaite abandonner définitivement son ancien métier.",
+          "en": "She wants to give up her old job for good."
+        },
+        {
+          "key": "B",
+          "fr": "Elle doit reprendre toutes ses études depuis le début.",
+          "en": "She has to start all her studies from the beginning."
+        },
+        {
+          "key": "C",
+          "fr": "Elle forme déjà seule de nouveaux employés.",
+          "en": "She is already training new employees on her own."
+        },
+        {
+          "key": "D",
+          "fr": "Elle complète les exigences locales pour exercer sa profession.",
+          "en": "She completes local requirements to practice her profession."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST41-Q18",
+      "num": 18,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q18.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Les personnes qui travaillent de nuit peuvent-elles vraiment s'habituer à dormir le jour?\nElles peuvent développer des habitudes utiles, mais leur horloge biologique reste sensible à la lumière.\nIl est donc important de garder des horaires aussi réguliers que possible.\nQue conseillez-vous au retour du travail?\nÉvitez les écrans très lumineux, dormir dans une pièce sombre et calme, puis s'exposer à la lumière au moment du réveil.\nLes changements fréquents entre horaires de jour et de nuit sont particulièrement difficiles.\nQuestion 18.\nQue recommande ce médecin aux travailleurs de nuit?",
+      "transcriptEn": "Can people who work night shifts really get used to sleeping during the day?\nThey can develop useful habits, but their biological clock remains sensitive to light.\nIt is therefore important to keep schedules as regular as possible.\nWhat do you recommend when returning from work?\nAvoid very bright screens, sleep in a dark, quiet room, then expose yourself to light when you wake up.\nFrequent changes between day and night schedules are particularly difficult.\nQuestion 18.\nWhat does this doctor recommend for night workers?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De dormir uniquement pendant leurs journées de congé.",
+          "en": "To sleep only on their days off."
+        },
+        {
+          "key": "B",
+          "fr": "De stabiliser leurs horaires et de contrôler leur exposition à la lumière.",
+          "en": "To stabilize their schedules and control their exposure to light."
+        },
+        {
+          "key": "C",
+          "fr": "De travailler alternativement le jour et la nuit chaque semaine.",
+          "en": "To work alternately day and night each week."
+        },
+        {
+          "key": "D",
+          "fr": "D’utiliser des écrans lumineux avant de se coucher.",
+          "en": "Use light screens before bed."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST41-Q19",
+      "num": 19,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q19.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Vous avez quitté le secteur bancaire pour fabriquer des instruments de musique.\nComment ce changement s'est-il produit?\nJe réparais des guitares pendant mes loisirs.\nUn musicien m'a un jour demandé d'en construire une entièrement.\nLe projet a duré presque un an, mais sa réaction au 1er essai m'a bouleversé.\nVous avez démissionné immédiatement?\nNon, j'ai travaillé à temps partiel pendant 2 ans, le temps de me former et de trouver mes premiers clients.\nAujourd'hui, mes revenus sont moins prévisibles, mais chaque instrument porte vraiment ma signature.\nQuestion 19.\nQu'est-ce qui a orienté cet homme vers son nouveau métier?",
+      "transcriptEn": "You left the banking sector to make musical instruments.\nHow did this change happen?\nI repaired guitars in my spare time.\nA musician once asked me to build one from scratch.\nThe project lasted almost a year, but his reaction to the first attempt shocked me.\nDid you resign immediately?\nNo, I worked part-time for 2 years, the time to train and find my first clients.\nToday, my income is less predictable, but each instrument really bears my signature.\nQuestion 19.\nWhat guided this man towards his new profession?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il voulait obtenir rapidement un revenu plus élevé.",
+          "en": "He wanted to get a higher income quickly."
+        },
+        {
+          "key": "B",
+          "fr": "Il a hérité d’un atelier appartenant à sa famille.",
+          "en": "He inherited a workshop belonging to his family."
+        },
+        {
+          "key": "C",
+          "fr": "Une première création réussie l’a conduit progressivement vers l’artisanat.",
+          "en": "A successful first creation gradually led him towards craftsmanship."
+        },
+        {
+          "key": "D",
+          "fr": "Il ne trouvait plus aucun poste dans le secteur bancaire.",
+          "en": "He could no longer find any position in the banking sector."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST41-Q20",
+      "num": 20,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q20.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "C'est arrivé très tard hier.\nIl y avait encore un problème dans le métro?\nUne panne a interrompu la ligne, mais la société de transport avait prévu des autobus.\nLe vrai problème, c'est que personne ne savait où les prendre.\nLes employés ne donnaient pas d'indications?\nIls en donnaient, mais elles changeaient selon l'entrée de la station.\nJ'ai finalement marché jusqu'à une autre ligne.\nCe n'est pas la panne qui m'a le plus irrité, c'est le manque d'informations cohérentes.\nQuestion 20.\nQu'est-ce qui a particulièrement mécontenté cet homme?",
+      "transcriptEn": "It happened very late yesterday.\nWas there another problem on the subway?\nA breakdown interrupted the line, but the transport company had scheduled buses.\nThe real problem was that no one knew where to get them.\nThe employees didn't give any instructions?\nThey gave some, but they changed depending on the entrance to the station.\nI finally walked to another line.\nIt wasn't the outage that irritated me the most, it was the lack of consistent information.\nQuestion 20.\nWhat particularly displeased this man?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il reproche surtout à la société de transport ses indications contradictoires.",
+          "en": "He mainly criticizes the transport company for its contradictory indications."
+        },
+        {
+          "key": "B",
+          "fr": "Il affirme qu’aucun transport de remplacement n’avait été prévu.",
+          "en": "He claims that no replacement transport had been planned."
+        },
+        {
+          "key": "C",
+          "fr": "Il préfère désormais effectuer tous ses déplacements à pied.",
+          "en": "He now prefers to make all his trips on foot."
+        },
+        {
+          "key": "D",
+          "fr": "Il est arrivé en retard parce qu’il avait manqué le dernier métro.",
+          "en": "He arrived late because he had missed the last metro."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST41-Q21",
+      "num": 21,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q21.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Vous passez 3 mois dans un village nordique pour votre résidence artistique.\nQue souhaitez-vous produire?\nJe suis venue avec l'idée de photographier les paysages, mais les habitants m'ont proposé de travailler à partir de leurs archives familiales.\nVotre projet a donc changé?\nComplètement.\nNous numérisons d'anciennes photos, puis chacun raconte ce qu'elle lui rappelle.\nJe ne veux pas simplement exposer ces récits ailleurs.\nLes familles décideront avec moi de la forme finale et une copie restera au centre culturel du village.\nQuestion 21.\nQuelle démarche cette artiste a-t-elle adoptée?",
+      "transcriptEn": "You spend 3 months in a northern village for your artistic residency.\nWhat do you want to produce?\nI came with the idea of ​​photographing landscapes, but the locals suggested I work from their family archives.\nSo your project has changed?\nCompletely.\nWe scan old photos, then everyone tells what it reminds them of.\nI don't want to just expose these stories elsewhere.\nThe families will decide with me on the final form and a copy will remain in the village cultural center.\nQuestion 21.\nWhat approach did this artist adopt?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle utilisera les archives sans consulter leurs propriétaires.",
+          "en": "It will use the archives without consulting their owners."
+        },
+        {
+          "key": "B",
+          "fr": "Elle se limitera à photographier les paysages de la région.",
+          "en": "She will limit herself to photographing the landscapes of the region."
+        },
+        {
+          "key": "C",
+          "fr": "Elle souhaite vendre les photographies familiales à un musée.",
+          "en": "She wants to sell the family photographs to a museum."
+        },
+        {
+          "key": "D",
+          "fr": "Elle construit son œuvre avec les habitants et leur laissera le résultat.",
+          "en": "She builds her work with the residents and leaves the result to them."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST41-Q22",
+      "num": 22,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q22.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Cette semaine, notre émission s'intéresse aux idées que nous répétons sans toujours savoir d'où elles viennent.\nFaut-il vraiment boire 8 verres d'eau par jour?\nUtilisons-nous seulement une petite partie de notre cerveau?\nLes plantes améliorent-elles toujours l'air de nos maisons?\nAvec des chercheurs de plusieurs disciplines, nous allons remonter à l'origine de ces affirmations, examiner les expériences qui les soutiennent ou les contredisent, puis expliquer pourquoi certaines croyances résistent aux preuves.\nNotre objectif n'est pas de nous moquer, mais de donner à chacun des outils simples pour vérifier une information avant de la partager.\nQuestion 22.\nQue propose cette émission?",
+      "transcriptEn": "This week, our show looks at the ideas we repeat without always knowing where they come from.\nDo you really need to drink 8 glasses of water a day?\nAre we only using a small part of our brain?\nDo plants always improve the air in our homes?\nWith researchers from multiple disciplines, we will trace the origins of these claims, examine the experiments that support or contradict them, and then explain why certain beliefs resist the evidence.\nOur goal is not to make fun, but to give everyone simple tools to verify information before sharing it.\nQuestion 22.\nWhat does this show offer?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Une série de conseils pour mieux décorer son logement.",
+          "en": "A series of tips for better decorating your home."
+        },
+        {
+          "key": "B",
+          "fr": "Une critique humoristique des personnes mal informées.",
+          "en": "A humorous critique of misinformed people."
+        },
+        {
+          "key": "C",
+          "fr": "Une vérification scientifique d’idées largement répandues.",
+          "en": "A scientific verification of widely held ideas."
+        },
+        {
+          "key": "D",
+          "fr": "Une présentation des découvertes les plus récentes en médecine.",
+          "en": "A presentation of the most recent discoveries in medicine."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST41-Q23",
+      "num": 23,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q23.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Nous avons expérimenté pendant 6 mois une semaine où chacun choisissait 2 jours de télétravail.\nLa souplesse était appréciée, mais certaines équipes se retrouvaient rarement ensemble.\nC'est pourquoi nous conservons le choix individuel tout en demandant à chaque équipe de fixer une journée commune au bureau.\nCette journée ne doit pas être remplie de réunions en ligne.\nElle servira aux tâches qui bénéficient réellement de la présence, comme la conception collective ou l'accueil des nouveaux collègues.\nDonc, le bureau devient un lieu de collaboration plutôt qu'une obligation quotidienne.\nQuestion 23.\nQuelle organisation l'entreprise va-t-elle adopter?",
+      "transcriptEn": "We experimented for 6 months with a week where everyone chose 2 days of teleworking.\nFlexibility was appreciated, but some teams rarely met together.\nThis is why we retain individual choice while asking each team to set a common day at the office.\nThis day doesn’t have to be filled with online meetings.\nIt will be used for tasks that really benefit from presence, such as collective design or welcoming new colleagues.\nSo the office becomes a place of collaboration rather than a daily obligation.\nQuestion 23.\nWhat organization will the company adopt?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Supprimer complètement le télétravail dans toutes les équipes.",
+          "en": "Completely eliminate teleworking in all teams."
+        },
+        {
+          "key": "B",
+          "fr": "Imposer les mêmes deux jours de présence à toute l’entreprise.",
+          "en": "Impose the same two days of attendance on the entire company."
+        },
+        {
+          "key": "C",
+          "fr": "Maintenir la flexibilité avec une journée commune utile à chaque équipe.",
+          "en": "Maintain flexibility with a common day useful to each team."
+        },
+        {
+          "key": "D",
+          "fr": "Remplacer les réunions en ligne par des rencontres quotidiennes.",
+          "en": "Replace online meetings with daily meetings."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST41-Q24",
+      "num": 24,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q24.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Chaque année, de nombreux aliments encore consommables sont jetés parce que les dates indiquées sur les emballages sont mal comprises.\nQuelle différence faut-il connaître?\nLa mention à consommer jusqu'au concerne la sécurité.\nAprès cette date, certains produits frais peuvent présenter un risque.\nLa mention à consommer de préférence avant indique surtout une qualité optimale.\nDes pâtes ou du café peuvent rester bon après cette date si l'emballage est intact et si le produit a été correctement conservé.\nIl faut donc observer et sentir avant de jeter?\nOui, pour les produits concernés par la qualité, mais pas pour ceux dont la date limite touche à la sécurité.\nQuestion 24: Quel problème est présenté dans cette chronique?",
+      "transcriptEn": "Every year, many foods that are still edible are thrown away because the dates indicated on the packaging are misunderstood.\nWhat difference do you need to know?\nThe mention to consume until concerns safety.\nAfter this date, certain fresh products may present a risk.\nThe statement to consume preferably before indicates above all optimal quality.\nPasta or coffee may still be good after this date if the packaging is intact and the product has been stored properly.\nSo you have to observe and smell before throwing away?\nYes, for products concerned with quality, but not for those whose deadline concerns safety.\nQuestion 24: What problem is presented in this column?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les emballages sont devenus trop difficiles à recycler.",
+          "en": "Packaging has become too difficult to recycle."
+        },
+        {
+          "key": "B",
+          "fr": "Les aliments frais se conservent tous de la même manière.",
+          "en": "Fresh foods are all stored the same way."
+        },
+        {
+          "key": "C",
+          "fr": "Les consommateurs achètent des quantités insuffisantes.",
+          "en": "Consumers are purchasing insufficient quantities."
+        },
+        {
+          "key": "D",
+          "fr": "Les deux types de dates alimentaires sont souvent confondus.",
+          "en": "The two types of food dates are often confused."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST41-Q25",
+      "num": 25,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q25.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Le conseil propose de remplacer les fenêtres et d'isoler le toit la même année.\nLa facture est considérable.\nC'est vrai, mais les travaux réalisés ensemble coûtent moins cher que 2 chantiers séparés.\nUne subvention couvre aussi une partie de l'isolation.\nEt les personnes qui ne peuvent pas payer immédiatement?\nNous négocions un financement sur 10 ans.\nIl faut toutefois être transparent, les économies d'énergie ne rembourseront pas toute la mensualité dès le 1er hiver.\nLe gain sera progressif avec davantage de confort et une meilleure valeur du bâtiment.\nQuestion 25.\nComment le syndic présente-t-il le projet de rénovation?",
+      "transcriptEn": "The council is proposing to replace the windows and insulate the roof in the same year.\nThe bill is considerable.\nThis is true, but the work carried out together costs less than 2 separate projects.\nA subsidy also covers part of the insulation.\nWhat about people who can't pay immediately?\nWe are negotiating financing over 10 years.\nHowever, you must be transparent, the energy savings will not reimburse the entire monthly payment from the first winter.\nThe gain will be progressive with greater comfort and better value of the building.\nQuestion 25.\nHow does the trustee present the renovation project?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les travaux seront gratuits grâce aux économies d’énergie.",
+          "en": "The work will be free thanks to energy savings."
+        },
+        {
+          "key": "B",
+          "fr": "Le conseil a décidé de reporter toute rénovation pendant dix ans.",
+          "en": "The council decided to postpone any renovation for ten years."
+        },
+        {
+          "key": "C",
+          "fr": "Chaque copropriétaire devra organiser séparément ses travaux.",
+          "en": "Each co-owner will have to organize their work separately."
+        },
+        {
+          "key": "D",
+          "fr": "Le projet exige un investissement durable dont les bénéfices seront progressifs.",
+          "en": "The project requires a sustainable investment whose benefits will be progressive."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST41-Q26",
+      "num": 26,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q26.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Nous attirons beaucoup de bénévoles lors de nos campagnes mais la moitié ne revient pas après la 1re journée.\nQue leur confiez-vous en arrivant?\nSouvent une tâche urgente avec peu d'explications.\nNos équipes permanentes manquent de temps.\nC'est justement le problème.\nUn accueil de 20 minutes, une personne référente et une tâche dont on voit le résultat peuvent faire la différence.\nIl vaut mieux recevoir moins de bénévoles à la fois, mais leur donner envie de s'engager durablement.\nQuestion 26.\nQue recommande la consultante à cette organisation?",
+      "transcriptEn": "We attract a lot of volunteers during our campaigns but half do not return after the first day.\nWhat do you tell them when you arrive?\nOften a rush task with little explanation.\nOur permanent teams are short of time.\nThis is precisely the problem.\nA 20-minute welcome, a reference person and a task whose result can be seen can make the difference.\nIt is better to receive fewer volunteers at a time, but to make them want to make a lasting commitment.\nQuestion 26.\nWhat does the consultant recommend to this organization?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Lancer davantage de campagnes de recrutement chaque semaine.",
+          "en": "Launch more recruiting campaigns every week."
+        },
+        {
+          "key": "B",
+          "fr": "Mieux accueillir et accompagner les bénévoles dès leur arrivée.",
+          "en": "Better welcome and support volunteers as soon as they arrive."
+        },
+        {
+          "key": "C",
+          "fr": "Réserver toutes les tâches importantes aux nouveaux bénévoles.",
+          "en": "Reserve all important tasks for new volunteers."
+        },
+        {
+          "key": "D",
+          "fr": "Remplacer progressivement les employés par des bénévoles.",
+          "en": "Gradually replace employees with volunteers."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST41-Q27",
+      "num": 27,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q27.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Notre coopérative livre des paniers de produits locaux, mais les abonnés regrettent parfois de recevoir trop du même légume.\nOn aime la surprise, mais 5 choux en 2 semaines, c'est difficile à cuisiner.\nNous allons garder une base commune nécessaire pour planifier les récoltes et ajouter un système d'échange en ligne.\nAvant la livraison, chacun pourra remplacer un ou 2 produits par d'autres disponibles.\nCela préservera le modèle agricole tout en laissant un peu de choix.\nQuestion 27.\nQuelle solution la coopérative va t elle mettre en place?",
+      "transcriptEn": "Our cooperative delivers baskets of local products, but subscribers sometimes regret receiving too much of the same vegetable.\nWe like surprises, but 5 cabbages in 2 weeks is difficult to cook.\nWe will keep a common basis necessary for planning harvests and add an online exchange system.\nBefore delivery, everyone will be able to replace one or 2 products with others available.\nThis will preserve the agricultural model while leaving a little choice.\nQuestion 27.\nWhat solution will the cooperative put in place?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Vendre uniquement les légumes les plus demandés.",
+          "en": "Sell only the most demanded vegetables."
+        },
+        {
+          "key": "B",
+          "fr": "Supprimer les abonnements et ouvrir un supermarché.",
+          "en": "Remove subscriptions and open a supermarket."
+        },
+        {
+          "key": "C",
+          "fr": "Conserver les paniers planifiés tout en permettant quelques substitutions.",
+          "en": "Keep the planned baskets while allowing some substitutions."
+        },
+        {
+          "key": "D",
+          "fr": "Laisser chaque agriculteur livrer séparément ses produits.",
+          "en": "Let each farmer deliver their products separately."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST41-Q28",
+      "num": 28,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q28.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Votre nouveau livre photographie d'anciennes usines, des ateliers et des gares de marchandises.\nPourquoi ce choix?\nCes bâtiments ont structuré des quartiers entiers.\nPlus ils ont été abandonnés quand les activités ont changé.\nCertains seront transformés, d'autres disparaîtront.\nJe voulais les montrer avant que leur mémoire ne s'efface.\nVous ne cherchez pourtant pas à idéaliser le passé?\nNon, mes images montrent aussi la pollution, les murs fermés et les ruptures dans la ville, mais elles donnent la parole aux habitants qui ont travaillé là.\nLe livre associe chaque série de photos à un court témoignage.\nIl s'agit de comprendre ce patrimoine, pas de prétendre que tout était mieux avant.\nQuestion 28.\nQuel est l'objectif de ce photographe?",
+      "transcriptEn": "Your new book photographs old factories, workshops and freight yards.\nWhy this choice?\nThese buildings have structured entire neighborhoods.\nPlus they were abandoned when activities changed.\nSome will be transformed, others will disappear.\nI wanted to show them before their memory faded.\nYet you are not trying to idealize the past?\nNo, my images also show the pollution, the closed walls and the ruptures in the city, but they give voice to the inhabitants who worked there.\nThe book combines each series of photos with a short testimony.\nIt's about understanding this heritage, not pretending that everything was better before.\nQuestion 28.\nWhat is the objective of this photographer?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Promouvoir la construction de nouvelles zones industrielles.",
+          "en": "Promote the construction of new industrial zones."
+        },
+        {
+          "key": "B",
+          "fr": "Démontrer que les anciennes usines étaient sans défaut.",
+          "en": "Demonstrate that the old factories were flawless."
+        },
+        {
+          "key": "C",
+          "fr": "Présenter uniquement des techniques photographiques anciennes.",
+          "en": "Present only old photographic techniques."
+        },
+        {
+          "key": "D",
+          "fr": "Conserver la mémoire d’un patrimoine industriel menacé.",
+          "en": "Preserve the memory of a threatened industrial heritage."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST41-Q29",
+      "num": 29,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q29.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "L'ouverture d'une route a doublé le nombre de visiteurs dans votre vallée.\nEst-ce une bonne nouvelle?\nLes commerces travaillent davantage et plusieurs jeunes ont trouvé un emploi.\nMais les sentiers s'érodent, les loyers saisonniers augmentent et nos services sont débordés pendant l'été.\nComment comptez-vous agir?\nNous ne voulons ni fermer la vallée ni poursuivre sans limite.\nUne contribution sur les nuitées financera les sentiers et les déchets.\nNous limiterons aussi les locations de courte durée dans le centre afin que les travailleurs puissent encore se loger.\nQuestion 29.\nQuelle position le maire défend-il?",
+      "transcriptEn": "The opening of a road has doubled the number of visitors to your valley.\nIs this good news?\nBusinesses are working more and several young people have found jobs.\nBut trails are eroding, seasonal rents are increasing, and our services are overwhelmed during the summer.\nHow do you plan to act?\nWe neither want to close the valley nor continue without limits.\nA contribution from overnight stays will finance the trails and waste.\nWe will also limit short-term rentals in the center so that workers can still find accommodation.\nQuestion 29.\nWhat position does the mayor defend?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il souhaite interdire tout accès touristique à la vallée.",
+          "en": "He wants to ban all tourist access to the valley."
+        },
+        {
+          "key": "B",
+          "fr": "Il considère que le tourisme n’apporte aucun avantage économique.",
+          "en": "He considers that tourism brings no economic benefit."
+        },
+        {
+          "key": "C",
+          "fr": "Il veut remplacer les logements permanents par des locations saisonnières.",
+          "en": "He wants to replace permanent housing with seasonal rentals."
+        },
+        {
+          "key": "D",
+          "fr": "Il cherche à conserver les bénéfices du tourisme tout en limitant ses effets négatifs.",
+          "en": "It seeks to preserve the benefits of tourism while limiting its negative effects."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST41-Q30",
+      "num": 30,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q30.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Votre équipe utilise des observations envoyées par des milliers de citoyens.\nCertains scientifiques doutent pourtant de leur fiabilité.\nUne observation isolée peut comporter une erreur, qu'elle vienne d'un amateur ou d'un spécialiste.\nL'enjeu est de concevoir un protocole qui permet de la repérer.\nNotre application demande une photo, l'heure et la position.\nLes identifications rares sont ensuite vérifiées par plusieurs experts.\nCes données peuvent-elles remplacer les relevés professionnels?\nNon, elles les complètent.\nLes chercheurs mesurent précisément quelques sites.\nLes citoyens couvrent un territoire immense et signalent des changements inattendus.\nLorsque les 2 sources convergent, notre confiance augmente.\nLorsqu'elle diverge, cela nous indique où retourner sur le terrain.\nQuestion 30.\nQuel point de vue cette chercheuse défend-elle?",
+      "transcriptEn": "Your team uses observations submitted by thousands of citizens.\nHowever, some scientists doubt their reliability.\nAn isolated observation may contain an error, whether it comes from an amateur or a specialist.\nThe challenge is to design a protocol that allows it to be identified.\nOur app asks for a photo, time and location.\nRare identifications are then verified by several experts.\nCan this data replace professional records?\nNo, they complete them.\nResearchers precisely measure a few sites.\nCitizens cover a huge territory and report unexpected changes.\nWhen the 2 sources converge, our confidence increases.\nWhen it diverges, it tells us where to return to the field.\nQuestion 30.\nWhat point of view does this researcher defend?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les observations citoyennes sont toujours plus exactes que les relevés professionnels.",
+          "en": "Citizen observations are always more accurate than professional surveys."
+        },
+        {
+          "key": "B",
+          "fr": "Un protocole de validation permet de les utiliser comme complément aux données scientifiques.",
+          "en": "A validation protocol allows them to be used as a complement to scientific data."
+        },
+        {
+          "key": "C",
+          "fr": "Les scientifiques refusent désormais toute information recueillie par le public.",
+          "en": "Scientists now refuse any information collected by the public."
+        },
+        {
+          "key": "D",
+          "fr": "Une photographie suffit à garantir l’exactitude de chaque observation.",
+          "en": "A photograph is enough to guarantee the accuracy of each observation."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST41-Q31",
+      "num": 31,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q31.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "L'architecture d'un immeuble influence-t-elle vraiment les relations entre ses habitants?\nOn pense d'abord à la taille des logements, mais les espaces intermédiaires jouent un rôle décisif.\nUn escalier éclairé, un banc près de l'entrée ou une cour que l'on traverse lentement créent des occasions de se rencontrer.\nÀ l'inverse, de longs couloirs anonymes et des portes qui mènent directement du stationnement à l'appartement permettent de ne croiser personne.\nCela ne signifie pas qu'un architecte peut fabriquer l'amitié.\nLes habitants restent libres de leurs relations.\nToutefois, le bâtiment peut rendre les échanges faciles et naturels ou au contraire les décourager.\nConcevoir un lieu de vie, c'est donc aussi réfléchir à la manière dont on partage un espace.\nQuestion 31.\nQuelle idée défend ce chroniqueur?",
+      "transcriptEn": "Does the architecture of a building really influence the relationships between its inhabitants?\nWe first think of the size of the accommodation, but the intermediate spaces play a decisive role.\nA lit staircase, a bench near the entrance or a courtyard that you walk slowly through create opportunities to meet.\nConversely, long anonymous corridors and doors that lead directly from the parking lot to the apartment mean you won't run into anyone.\nThis does not mean that an architect can manufacture friendship.\nThe inhabitants remain free in their relations.\nHowever, the building can make exchanges easy and natural or, on the contrary, discourage them.\nDesigning a living space also means thinking about the way in which we share a space.\nQuestion 31.\nWhat idea does this columnist defend?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les grands logements garantissent de bonnes relations.",
+          "en": "Large accommodations guarantee good relationships."
+        },
+        {
+          "key": "B",
+          "fr": "La conception des espaces peut favoriser les rencontres.",
+          "en": "The design of spaces can encourage meetings."
+        },
+        {
+          "key": "C",
+          "fr": "Les habitants préfèrent toujours éviter leurs voisins.",
+          "en": "Residents always prefer to avoid their neighbors."
+        },
+        {
+          "key": "D",
+          "fr": "L’architecture détermine entièrement les amitiés.",
+          "en": "Architecture entirely determines friendships."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST41-Q32",
+      "num": 32,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q32.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Les délégations ont annoncé cette nuit un accord sur la restauration des forêts.\nLe texte fixe un objectif commun et prévoit un suivi annuel.\nPourtant, plusieurs associations restent prudentes.\nL'annonce est importante, mais le financement n'est pas réglé.\nLes pays se sont entendus sur la quantité de terre à restaurer, pas sur la répartition des coûts.\nLe texte autorise aussi chaque gouvernement à choisir sa propre méthode de calcul.\nL'objectif pourrait donc être interprété différemment?\nOui, sans règles comparables et sans fonds clairement identifiés, il sera difficile de mesurer les progrès.\nLe prochain sommet devra transformer l'engagement politique en mécanisme concret.\nQuestion 32.\nPourquoi les associations restent-elles prudentes?",
+      "transcriptEn": "The delegations announced last night an agreement on forest restoration.\nThe text sets a common objective and provides for annual monitoring.\nHowever, several associations remain cautious.\nThe announcement is important, but the financing is not resolved.\nCountries agreed on the amount of land to restore, not on the distribution of costs.\nThe text also authorizes each government to choose its own calculation method.\nSo the objective could be interpreted differently?\nYes, without comparable rules and clearly identified funds, it will be difficult to measure progress.\nThe next summit must transform political commitment into concrete mechanisms.\nQuestion 32.\nWhy do associations remain cautious?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les pays ont renoncé à restaurer les forêts.",
+          "en": "Countries have given up on restoring forests."
+        },
+        {
+          "key": "B",
+          "fr": "Les associations refusent tout suivi annuel.",
+          "en": "The associations refuse any annual monitoring."
+        },
+        {
+          "key": "C",
+          "fr": "Le sommet suivant a été définitivement annulé.",
+          "en": "The next summit has been definitively canceled."
+        },
+        {
+          "key": "D",
+          "fr": "Le financement et les méthodes de mesure restent incertains.",
+          "en": "Funding and measurement methods remain uncertain."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST41-Q33",
+      "num": 33,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q33.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Les plateformes affirment que leurs recommandations nous aident à trouver ce qui nous intéresse.\nPourquoi certaines personnes s'en méfient-elles?\nParce qu'une recommandation n'est pas un miroir neutre de nos goûts.\nLe système apprend surtout de ce qui retient notre attention.\nEt l'attention peut être provoquée par la surprise, la colère ou la répétition.\nPas seulement par une préférence réfléchie.\nPeut-on corriger ce biais?\nOn peut donner davantage de contrôle à l'utilisateur, expliquer pourquoi un contenu apparaît, permettre de modifier les critères et introduire volontairement de la diversité.\nMais il faut aussi revoir l'objectif commercial du système.\nTant que la réussite sera mesurée uniquement par le temps passé, les contenus les plus captivants seront favorisés même s'ils ne sont pas les plus utiles.\nQuestion 33.\nPourquoi le chercheur juge-t-il les recommandations imparfaites?",
+      "transcriptEn": "The platforms claim that their recommendations help us find what interests us.\nWhy are some people wary of it?\nBecause a recommendation is not a neutral mirror of our tastes.\nThe system learns mainly from what catches our attention.\nAnd attention can be provoked by surprise, anger or repetition.\nNot just by considered preference.\nCan we correct this bias?\nWe can give more control to the user, explain why content appears, allow the criteria to be modified and voluntarily introduce diversity.\nBut we also need to review the commercial objective of the system.\nAs long as success is measured solely by time spent, the most engaging content will be favored even if it is not the most useful.\nQuestion 33.\nWhy does the researcher judge the recommendations to be imperfect?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les utilisateurs refusent toute forme de contenu personnalisé.",
+          "en": "Users refuse any form of personalized content."
+        },
+        {
+          "key": "B",
+          "fr": "Les recommandations reproduisent parfaitement des préférences stables.",
+          "en": "The recommendations perfectly reproduce stable preferences."
+        },
+        {
+          "key": "C",
+          "fr": "La diversité des contenus réduit nécessairement la satisfaction du public.",
+          "en": "The diversity of content necessarily reduces audience satisfaction."
+        },
+        {
+          "key": "D",
+          "fr": "Le critère d’attention peut orienter les recommandations au-delà des goûts véritables.",
+          "en": "The attention criterion can guide recommendations beyond true tastes."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST41-Q34",
+      "num": 34,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q34.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Des parents parlent une langue minoritaire à la maison, mais leurs enfants leur répondent dans la langue dominante.\nEst-ce un signe d'échec?\nNon.\nComprendre une langue et la parler avec aisance sont 2 compétences différentes.\nL'enfant choisit souvent la langue qui lui demande le moins d'efforts, surtout si toute sa vie scolaire et amicale s'y déroule.\nComment encourager l'autre langue sans créer de conflits?\nIl faut lui donner une fonction vivante.\nRaconter une histoire avec un grand-parent, jouer avec d'autres enfants, cuisiner ou regarder une émission, puis en discuter.\nLes corrections constantes peuvent bloquer la parole.\nMieux vaut valoriser le message, reformuler naturellement et accepter les mélanges temporaires.\nLa transmission ne dépend pas d'une règle parfaite, mais d'occasions régulières où la langue crée un lien réel.\nQuestion 34.\nQue conseille cette linguiste aux familles?",
+      "transcriptEn": "Parents speak a minority language at home, but their children respond to them in the dominant language.\nIs this a sign of failure?\nNo.\nUnderstanding a language and speaking it with ease are 2 different skills.\nThe child often chooses the language that requires the least effort, especially if his entire school and social life takes place there.\nHow to encourage the other language without creating conflicts?\nWe must give it a living function.\nTell a story with a grandparent, play with other children, cook or watch a show, then discuss it.\nConstant corrections can block speech.\nBetter to enhance the message, reformulate naturally and accept temporary mixtures.\nTransmission does not depend on a perfect rule, but on regular occasions where the language creates a real connection.\nQuestion 34.\nWhat does this linguist recommend to families?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Exiger que l’enfant n’utilise jamais la langue dominante à la maison.",
+          "en": "Require that the child never use the dominant language at home."
+        },
+        {
+          "key": "B",
+          "fr": "Multiplier des situations positives où la langue minoritaire sert réellement à communiquer.",
+          "en": "Multiply positive situations where the minority language is actually used to communicate."
+        },
+        {
+          "key": "C",
+          "fr": "Corriger chaque erreur avant de répondre au contenu du message.",
+          "en": "Correct each error before responding to the content of the message."
+        },
+        {
+          "key": "D",
+          "fr": "Attendre l’âge adulte avant d’exposer l’enfant à plusieurs langues.",
+          "en": "Wait until adulthood before exposing the child to several languages."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST41-Q35",
+      "num": 35,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q35.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Nos droits à la réparation obligent-ils les fabricants à garantir qu'un appareil durera éternellement?\nNon, ils visent surtout à rendre la réparation possible et raisonnable.\nFournir des pièces pendant une durée annoncée, publier les informations techniques nécessaires et éviter qu'un simple composant condamne tout l'appareil.\nLes fabricants invoquent la sécurité et la propriété intellectuelle.\nCes préoccupations sont légitimes, notamment pour les batteries ou les dispositifs médicaux, mais ne justifient pas de verrouiller chaque intervention.\nOn peut certifier des réparateurs, protéger certaines données et concevoir des modules remplaçables.\nLe véritable débat porte sur l'équilibre entre sécurité, innovation, coût et autonomie du propriétaire, pas sur une opposition absolue entre fabricants et consommateurs.\nQuestion 35.\nQuelle conception du droit à la réparation cet ingénieur défend il?",
+      "transcriptEn": "Do our repair rights require manufacturers to guarantee that a device will last forever?\nNo, they aim above all to make repair possible and reasonable.\nSupply parts for an announced period, publish the necessary technical information and avoid a single component dooming the entire device.\nManufacturers cite security and intellectual property.\nThese concerns are legitimate, particularly for batteries or medical devices, but do not justify blocking every intervention.\nWe can certify repairers, protect certain data and design replaceable modules.\nThe real debate is about the balance between safety, innovation, cost and owner autonomy, not about an absolute opposition between manufacturers and consumers.\nQuestion 35.\nWhat conception of the right to repair does this engineer defend?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Supprimer toute règle de sécurité lors des réparations.",
+          "en": "Remove all safety rules during repairs."
+        },
+        {
+          "key": "B",
+          "fr": "Obliger les fabricants à remplacer gratuitement tous les appareils.",
+          "en": "Force manufacturers to replace all devices free of charge."
+        },
+        {
+          "key": "C",
+          "fr": "Rendre la réparation accessible tout en encadrant les risques légitimes.",
+          "en": "Make repairs accessible while controlling legitimate risks."
+        },
+        {
+          "key": "D",
+          "fr": "Interdire aux fabricants de protéger leurs données techniques.",
+          "en": "Prohibit manufacturers from protecting their technical data."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "TEST41-Q36",
+      "num": 36,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q36.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Votre entreprise a abandonné l'indicateur qui comparait le nombre de dossiers traités par chaque employé.\nPourtant il semblait simple et objectif.\nSimple, oui.\nObjectif, beaucoup moins.\nDès qu'une mesure devient une cible, les comportements s'adaptent.\nLes employés choisissaient les dossiers rapides et évitaient des cas complexes.\nAlors que ces derniers étaient précisément ceux où leur expertise apportait le plus de valeur.\nComment évaluer le travail sans tomber dans l'arbitraire?\nNous combinons plusieurs traces.\nLa qualité vérifiée sur un échantillon, le délai raisonnable, la satisfaction des usagers et la contribution à l'équipe.\nAucune mesure ne suffit seule.\nLes gestionnaires doivent aussi expliquer les écarts au lieu de convertir automatiquement un chiffre en jugement.\nCela paraît moins confortable pour la direction.\nCertainement, un tableau unique donne l'illusion de maîtriser la réalité.\nUne évaluation sérieuse accepte plusieurs dimensions.\nIl faut empêcher qu'un indicateur imparfait redéfinisse le métier.\nQuestion 36.\nQuelle limite des indicateurs de productivité l'économiste met-il en évidence?",
+      "transcriptEn": "Your company has abandoned the indicator which compared the number of files processed by each employee.\nYet it seemed simple and objective.\nSimple, yes.\nObjective, much less.\nAs soon as a measurement becomes a target, behaviors adapt.\nEmployees chose quick files and avoided complex cases.\nWhile the latter were precisely those where their expertise brought the most value.\nHow to evaluate work without falling into arbitrariness?\nWe combine several traces.\nQuality verified on a sample, reasonable deadline, user satisfaction and contribution to the team.\nNo single measure is enough.\nManagers must also explain discrepancies instead of automatically converting a number into a judgment.\nThis seems less comfortable for management.\nCertainly, a single painting gives the illusion of mastering reality.\nA serious evaluation accepts several dimensions.\nWe must prevent an imperfect indicator from redefining the profession.\nQuestion 36.\nWhat limit of productivity indicators does the economist highlight?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un indicateur unique peut déformer l’activité lorsqu’il devient un objectif à atteindre.",
+          "en": "A single indicator can distort activity when it becomes a goal to achieve."
+        },
+        {
+          "key": "B",
+          "fr": "Toute évaluation chiffrée doit être supprimée au profit de l’intuition des gestionnaires.",
+          "en": "Any numerical evaluation must be removed in favor of managerial intuition."
+        },
+        {
+          "key": "C",
+          "fr": "Les dossiers simples exigent toujours davantage d’expertise que les cas complexes.",
+          "en": "Simple cases always require more expertise than complex cases."
+        },
+        {
+          "key": "D",
+          "fr": "La satisfaction des usagers suffit à mesurer précisément la qualité du travail.",
+          "en": "User satisfaction is enough to accurately measure the quality of the work."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "TEST41-Q37",
+      "num": 37,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q37.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Lorsqu'un musée restitue un objet à son pays d'origine, perd-il une partie du patrimoine accessible au public mondial?\nLa question suppose que l'objet était légitimement disponible et que le musée en était le gardien naturel.\nOr, beaucoup de collections ont été constituées dans des rapports de force coloniaux, par des ventes contraintes ou des expéditions dont les communautés concernées ne contrôlaient ni les règles ni le récit.\nLa restitution devrait-elle alors être automatique?\nIl faut étudier la provenance et entendre les demandes précises.\nCertains retours sont nécessaires.\nD'autres peuvent conduire à une garde partagée, à des prêts longs ou à des recherches communes.\nQue change-t-elle au fond?\nElle redistribue le pouvoir de décider où l'objet se trouve, comment il est présenté et qui parle en son nom.\nReconnaître une histoire contestée peut rendre le musée plus crédible, si la coopération ne retarde pas une décision légitime.\nQuestion 37 Quelle position cette historienne défend-elle sur la restitution?",
+      "transcriptEn": "When a museum returns an object to its country of origin, does it lose part of the heritage accessible to the global public?\nThe question assumes that the object was legitimately available and that the museum was its natural custodian.\nHowever, many collections were constituted in colonial power struggles, through forced sales or expeditions of which the communities concerned controlled neither the rules nor the story.\nShould restitution then be automatic?\nWe must study the provenance and hear the precise requests.\nSome returns are required.\nOthers may lead to shared custody, long loans or joint research.\nWhat does it actually change?\nIt redistributes the power to decide where the object is located, how it is presented and who speaks on its behalf.\nAcknowledging contested history can make the museum more credible, if cooperation does not delay a legitimate decision.\nQuestion 37 What position does this historian defend on restitution?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Tous les objets doivent rester dans le premier musée qui les a exposés.",
+          "en": "All objects must remain in the first museum that displayed them."
+        },
+        {
+          "key": "B",
+          "fr": "Les recherches de provenance empêchent toute coopération entre institutions.",
+          "en": "Provenance searches prevent any cooperation between institutions."
+        },
+        {
+          "key": "C",
+          "fr": "La restitution consiste seulement à déplacer physiquement un objet.",
+          "en": "Restitution consists only of physically moving an object."
+        },
+        {
+          "key": "D",
+          "fr": "Elle peut rééquilibrer le pouvoir et ouvrir diverses formes de coopération selon l’histoire de l’objet.",
+          "en": "It can rebalance power and open up various forms of cooperation depending on the history of the object."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "TEST41-Q38",
+      "num": 38,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q38.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Votre projet de corridor écologique traverse 2 provinces et plusieurs territoires municipaux.\nPourquoi cette échelle est-elle indispensable?\nLes espèces ne s'arrêtent pas aux limites administratives.\nUn habitat peut être bien protégé dans une municipalité, puis devenir inutilisable quelques kilomètres plus loin à cause d'une route, d'une clôture ou d'un développement immobilier.\nLa continuité compte autant que la superficie totale.\nSuffit-il d'acheter une bande de terrain?\nNon.\nUn corridor peut combiner des forêts privées, des passages sous les routes, des rives restaurées et des pratiques agricoles compatibles.\nLes accords varient donc selon les propriétaires.\nComment éviter qu'une administration bloque l'ensemble?\nNous fixons des objectifs communs, mais chaque partenaire choisit ses moyens et publie ses résultats.\nCe modèle est lent au départ, mais résiste mieux aux changements politiques.\nIl faut vérifier si les animaux utilisent les passages et si les habitats restent fonctionnels.\nQuestion 38.\nQuelle stratégie est privilégiée pour ce corridor écologique?",
+      "transcriptEn": "Your ecological corridor project crosses 2 provinces and several municipal territories.\nWhy is this scale essential?\nSpecies do not stop at administrative boundaries.\nA habitat can be well protected in one municipality, then become unusable a few kilometers further because of a road, a fence or real estate development.\nContinuity matters as much as total surface area.\nIs it enough to buy a strip of land?\nNo.\nA corridor can combine private forests, underpasses, restored banks and compatible agricultural practices.\nAgreements therefore vary depending on the owners.\nHow to prevent an administration from blocking everything?\nWe set common objectives, but each partner chooses its means and publishes its results.\nThis model is slow to begin with, but is more resilient to political changes.\nIt is necessary to check whether the animals use the passages and whether the habitats remain functional.\nQuestion 38.\nWhat strategy is favored for this ecological corridor?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Créer une réserve uniforme administrée exclusivement par une province.",
+          "en": "Create a uniform reserve administered exclusively by a province."
+        },
+        {
+          "key": "B",
+          "fr": "Coordonner des mesures diverses autour d’objectifs communs et vérifier leur efficacité écologique.",
+          "en": "Coordinate various measures around common objectives and verify their ecological effectiveness."
+        },
+        {
+          "key": "C",
+          "fr": "Remplacer les objectifs biologiques par des engagements uniquement symboliques.",
+          "en": "Replace biological objectives with purely symbolic commitments."
+        },
+        {
+          "key": "D",
+          "fr": "Protéger séparément chaque parcelle sans tenir compte des obstacles voisins.",
+          "en": "Protect each plot separately without taking into account neighboring obstacles."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "TEST41-Q39",
+      "num": 39,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Écoutez l’extrait sonore et les 4 propositions. Choisissez la bonne réponse.",
+      "promptEn": "Listen to the sound extract and the 4 suggestions. Choose the correct answer.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "https://r2.freetcf.com/questions/media/listening/freetcf_listening_test41/CO41Q39.mp3",
+      "passage": "",
+      "passageEn": "",
+      "transcript": "Une expérience de revenu de base a montré que les participants travaillaient en moyenne presque autant qu'avant.\nPeut-on conclure que cette politique n'a aucun effet sur l'emploi?\nNon, car une moyenne stable peut masquer des trajectoires opposées.\nCertains ont réduit leurs heures pour se former ou aider un proche.\nD'autres ont travaillé davantage parce qu'ils pouvaient payer le transport ou des services de garde.\nL'effet principal serait donc ailleurs?\nIl faut regarder la santé, l'endettement, le pouvoir de refuser un emploi dangereux et les différences entre groupes.\nUne expérience courte ne reproduit pas entièrement une politique permanente qui pourrait aussi modifier les salaires ou les décisions des employeurs.\nCes limites rendent-elles l'expérience inutile?\nPas du tout.\nElle apporte des preuves sans répondre à tout.\nLa sécurité financière permet peut-être à chacun de réorganiser son activité différemment.\nIl faut préserver cette diversité plutôt que chercher un verdict unique.\nQuestion 39.\nComment la sociologue interprète-t-elle les résultats de l'expérience?",
+      "transcriptEn": "A basic income experiment showed that participants worked on average almost as much as before.\nCan we conclude that this policy has no effect on employment?\nNo, because a stable average can mask opposing trajectories.\nSome have reduced their hours to train or help a loved one.\nOthers worked more because they could pay for transportation or child care.\nSo the main effect would be elsewhere?\nWe must look at health, debt, the power to refuse dangerous employment and the differences between groups.\nA short experience does not fully replicate a permanent policy that could also change wages or employer decisions.\nDo these limitations make the experiment useless?\nNo way.\nShe provides evidence without answering everything.\nFinancial security perhaps allows everyone to reorganize their activity differently.\nWe must preserve this diversity rather than seek a single verdict.\nQuestion 39.\nHow does the sociologist interpret the results of the experiment?",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Une moyenne stable prouve que tous les participants ont conservé exactement le même emploi.",
+          "en": "A stable average proves that all participants have kept exactly the same job."
+        },
+        {
+          "key": "B",
+          "fr": "Une expérience courte permet de prévoir sans incertitude tous les effets économiques futurs.",
+          "en": "A short experiment makes it possible to predict without uncertainty all future economic effects."
+        },
+        {
+          "key": "C",
+          "fr": "Les résultats doivent être interprétés selon des trajectoires variées et les limites du dispositif.",
+          "en": "The results must be interpreted according to various trajectories and the limits of the device."
+        },
+        {
+          "key": "D",
+          "fr": "Le revenu de base influence uniquement les personnes qui cessent complètement de travailler.",
+          "en": "Basic income only influences people who stop working completely."
+        }
+      ],
+      "correct": "C"
+    }
+  ]
+}

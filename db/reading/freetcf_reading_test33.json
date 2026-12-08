@@ -1,0 +1,1579 @@
+{
+  "id": "freetcf_reading_test33",
+  "section": "reading",
+  "title": "FreeTCF — Test 33",
+  "code": "OP-FREETCF-R-T33",
+  "sourcePdf": "",
+  "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test33&qnumber=1",
+  "questionCount": 39,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "questions": [
+    {
+      "id": "CE-TEST33-Q1",
+      "num": 1,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Que présente cette annonce ?",
+      "promptEn": "What does this ad present?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "500 euros/mois : location deux pièces, cuisine, vue sur mer.",
+      "passageEn": "500 euros/month: two-room rental, kitchen, sea view.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un appartement.",
+          "en": "An apartment."
+        },
+        {
+          "key": "B",
+          "fr": "Un restaurant.",
+          "en": "A restaurant."
+        },
+        {
+          "key": "C",
+          "fr": "Un voyage.",
+          "en": "A journey."
+        },
+        {
+          "key": "D",
+          "fr": "Une voiture.",
+          "en": "A car."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST33-Q2",
+      "num": 2,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Merci.",
+      "promptEn": "Thank you.",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Marie,\nAppelez l'agence de voyage et prenez une place pour le directeur sur le vol Paris-Marseille de demain, SVP.\nLe n° de l'agence : 01 22 35 53 46",
+      "passageEn": "Mary,\nCall the travel agency and snag a seat for the director on tomorrow's Paris-Marseille flight, please.\nAgency number: 01 22 35 53 46",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Acheter un billet d’avion.",
+          "en": "Buy a plane ticket."
+        },
+        {
+          "key": "B",
+          "fr": "Aller à Marseille.",
+          "en": "Go to Marseille."
+        },
+        {
+          "key": "C",
+          "fr": "Prendre un rendez-vous.",
+          "en": "Make an appointment."
+        },
+        {
+          "key": "D",
+          "fr": "Téléphoner à un collègue.",
+          "en": "Call a colleague."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST33-Q3",
+      "num": 3,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Qu'est-ce que cette annonce propose ?",
+      "promptEn": "What does this ad offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "VENEZ APPRENDRE LE FRANÇAIS À PARIS !\nClaude, votre professeur, vous accueille dans son confortable appartement à Montmartre.\nAu programme : des leçons de français, de bons repas et des activités pour mieux connaître la culture française.",
+      "passageEn": "COME LEARN FRENCH IN PARIS!\nClaude, your teacher, welcomes you to his comfortable apartment in Montmartre.\nOn the program: French lessons, good meals and activities to better understand French culture.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un cours de langue.",
+          "en": "A language course."
+        },
+        {
+          "key": "B",
+          "fr": "Un logement à louer.",
+          "en": "Accommodation to rent."
+        },
+        {
+          "key": "C",
+          "fr": "Une sortie au restaurant.",
+          "en": "A trip to the restaurant."
+        },
+        {
+          "key": "D",
+          "fr": "Une visite touristique.",
+          "en": "A tourist visit."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST33-Q4",
+      "num": 4,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Qu'est-ce que le Conseil de l'Europe propose à ses employés ?",
+      "promptEn": "What does the Council of Europe offer its employees?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Vous souhaitez améliorer votre niveau en langue étrangère ?\nLe Conseil de l'Europe offre à ses salariés des formations dans les langues des pays de l'Union européenne.\nInscrivez-vous dès maintenant pour les cours d'italien et d'allemand.",
+      "passageEn": "Do you want to improve your level in a foreign language?\nThe Council of Europe offers its employees training in the languages ​​of the countries of the European Union.\nRegister now for Italian and German courses.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des cours gratuits.",
+          "en": "Free lessons."
+        },
+        {
+          "key": "B",
+          "fr": "Des postes à l’étranger.",
+          "en": "Posts abroad."
+        },
+        {
+          "key": "C",
+          "fr": "Des stages en Italie.",
+          "en": "Internships in Italy."
+        },
+        {
+          "key": "D",
+          "fr": "Des voyages en Europe.",
+          "en": "Travels in Europe."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST33-Q5",
+      "num": 5,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que propose ce document ?",
+      "promptEn": "What does this document offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "A bord du Tip Top, le plus grand bateau du bassin d'Arcachon, laissez-vous guider pour 2h30 de promenade au gré des vents et des courants marins.\nDépart de la jetée Thiers tous les jours en juillet et août, en fonction des horaires de la marée. Renseignez-vous la veille.\nPrix : 25 € par personne, 28 passagers maximum par croisière",
+      "passageEn": "On board the Tip Top, the largest boat in the Arcachon basin, let yourself be guided for a 2.5 hour stroll following the winds and sea currents.\nDeparture from the Thiers jetty every day in July and August, depending on the tide times. Find out the day before.\nPrice: €25 per person, 28 passengers maximum per cruise",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La visite d’un bateau.",
+          "en": "Visiting a boat."
+        },
+        {
+          "key": "B",
+          "fr": "Une promenade en mer.",
+          "en": "A sea trip."
+        },
+        {
+          "key": "C",
+          "fr": "Une promenade en ville.",
+          "en": "A walk in town."
+        },
+        {
+          "key": "D",
+          "fr": "La visite du port d’Arcachon.",
+          "en": "Visiting the port of Arcachon."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST33-Q6",
+      "num": 6,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Qu'apprend-on sur le centre de Branféré ?",
+      "promptEn": "What do we learn about the Branféré center?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le centre de Branféré a ouvert ses portes au printemps dernier dans un parc de Bretagne.\nDes classes du primaire y sont invitées.\nLes élèves y apprennent, pendant quelques jours, à connaître et respecter la nature.",
+      "passageEn": "The Branféré center opened its doors last spring in a park in Brittany.\nPrimary school classes are invited.\nThere, students learn, over a few days, to know and respect nature.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "ll accueille les élèves et leurs parents.",
+          "en": "It welcomes students and their parents."
+        },
+        {
+          "key": "B",
+          "fr": "Il est ouvert seulement au printemps.",
+          "en": "It is only open in spring."
+        },
+        {
+          "key": "C",
+          "fr": "Il est réservé aux écoles de Bretagne.",
+          "en": "It is reserved for schools in Brittany."
+        },
+        {
+          "key": "D",
+          "fr": "Il informe les enfants sur la nature.",
+          "en": "It informs children about nature."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST33-Q7",
+      "num": 7,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que va recevoir Monsieur Damier ?",
+      "promptEn": "What will Mr Damier receive?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Cher Monsieur Damier,\nNous avons le plaisir de vous annoncer que vous êtes l'heureux gagnant de notre grand jeu de l'été.\nVous pouvez dès maintenant venir chercher votre prix dans votre magasin préféré où nos soldes d'automne ont déjà commencé !\nBien cordialement,\nSolange Lafert (relations clients).",
+      "passageEn": "Dear Mr Damier,\nWe are pleased to announce that you are the lucky winner of our great summer game.\nYou can now pick up your price at your favorite store where our autumn sales have already started!\nWell cordially,\nSolange Lafert (client relations).",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un cadeau.",
+          "en": "A gift."
+        },
+        {
+          "key": "B",
+          "fr": "Une lettre.",
+          "en": "A letter."
+        },
+        {
+          "key": "C",
+          "fr": "Une publicité.",
+          "en": "An advertisement."
+        },
+        {
+          "key": "D",
+          "fr": "Une visite.",
+          "en": "A visit."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST33-Q8",
+      "num": 8,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que propose Jardimarché ?",
+      "promptEn": "What does Jardimarché offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "GRAND JEU JARDIMARCHÉ\nVous pensez avoir le plus beau jardin ? Envoyez une photo à grandjeu@jardimarche.com.\nTrois gagnants recevront un chèque de 500 euros valable dans tous nos magasins.",
+      "passageEn": "BIG GAME GARDENMARKET\nDo you think you have the most beautiful garden? Send a photo to grandjeu@jardimarche.com.\nThree winners will receive a check for 500 euros valid in all our stores.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’acheter des plantes à bon prix.",
+          "en": "To buy plants at a good price."
+        },
+        {
+          "key": "B",
+          "fr": "De faire des courses en ligne.",
+          "en": "To do online shopping."
+        },
+        {
+          "key": "C",
+          "fr": "De participer à un concours.",
+          "en": "To participate in a competition."
+        },
+        {
+          "key": "D",
+          "fr": "De recevoir des outils gratuits.",
+          "en": "To receive free tools."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST33-Q9",
+      "num": 9,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que demande Pierre à Ahmed ?",
+      "promptEn": "What does Pierre ask Ahmed?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Bonjour Ahmed,\nCe message pour te rappeler la réunion de lundi.\nNous commanderons des paniers repas pour le midi car la séance peut durer longtemps : les dossiers à traiter sont nombreux.\nPeux-tu en informer les personnes des services concernés ?\nMerci d'avance. À lundi,\nPierre",
+      "passageEn": "Hello, Ahmed.\nThat message to remind you of Monday's meeting.\nWe will order lunch baskets because the session can last a long time: there are many files to deal with.\nCan you inform the people of the services concerned?\nThanks in advance. See you on Monday.\nStone",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’apporter le déjeuner.",
+          "en": "Bring lunch."
+        },
+        {
+          "key": "B",
+          "fr": "D’avancer le rendez-vous.",
+          "en": "Forward the appointment."
+        },
+        {
+          "key": "C",
+          "fr": "De consulter les documents.",
+          "en": "To consult the documents."
+        },
+        {
+          "key": "D",
+          "fr": "De prévenir les collègues.",
+          "en": "To warn colleagues."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST33-Q10",
+      "num": 10,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que doit faire mademoiselle Brun ?",
+      "promptEn": "What should Miss Brun do?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "À : slira@perso.fr\nObjet : Formation à l'informatique\nMademoiselle Brun,\nNous avons bien enregistré votre dossier en ligne.\nPour votre participation à notre prochain stage de formation, nous vous attendons donc le 12 octobre à 9 heures.\nNous vous rappelons que la présentation de vos diplômes est obligatoire.\nCordialement,\nMuriel Simonet",
+      "passageEn": "To: slira@perso.fr\nSubject: Computer training\nMiss Brun,\nWe have saved your file online.\nFor your participation in our next training course, we are waiting for you on 12 October at 9 a.m.\nWe remind you that the presentation of your diplomas is mandatory.\nRegrettably,\nMuriel Simonet",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Apporter des documents.",
+          "en": "Bring documents."
+        },
+        {
+          "key": "B",
+          "fr": "Confirmer son inscription.",
+          "en": "Confirm registration."
+        },
+        {
+          "key": "C",
+          "fr": "Remplir un formulaire.",
+          "en": "Fill out a form."
+        },
+        {
+          "key": "D",
+          "fr": "Réserver un ordinateur.",
+          "en": "Book a computer."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST33-Q11",
+      "num": 11,
+      "level": "B1",
+      "points": 15,
+      "prompt": "À qui s'adresse ce message ?",
+      "promptEn": "Whose message is this?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Chers collègues,\nLa prochaine session du Concours général des lycées va se dérouler du mardi 9 mars au mercredi 31 mars.\nJe souhaiterais que vous me donniez les candidatures de vos élèves avant les vacances de Noël.\nJe vous remercie de votre collaboration.\nTrès cordialement,\nLe proviseur",
+      "passageEn": "Colleagues,\nThe next session of the General High School Competition will take place from Tuesday, March 9 to Wednesday, March 31.\nI'd like you to give me your students' applications before Christmas.\nThank you for your cooperation.\nVery cordially,\nThe principal",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Aux élèves qui souhaitent participer aux épreuves.",
+          "en": "Students wishing to take part in the events."
+        },
+        {
+          "key": "B",
+          "fr": "Aux personnels qui organiseront les épreuves.",
+          "en": "To the staff who will organize the tests."
+        },
+        {
+          "key": "C",
+          "fr": "Aux professeurs qui feront participer leurs élèves.",
+          "en": "Teachers who will involve their students."
+        },
+        {
+          "key": "D",
+          "fr": "Aux enseignants qui surveilleront les épreuves.",
+          "en": "To the teachers who will monitor the tests."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST33-Q12",
+      "num": 12,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Selon cet article, qu'apporte la pratique de deux langues ?",
+      "promptEn": "According to this article, what does the practice of two languages bring?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Connaître deux langues présente des avantages !\nLa gymnastique mentale du passage d'une langue à une autre est aussi une gymnastique des émotions et du comportement : quand on change de langue, on change de culture.\nQuand le bilingue utilise une langue, la deuxième est aussi activée dans le cerveau, comme pour une traduction.\nCette activité mentale est bénéfique pour le cerveau : elle aide à lutter contre certaines maladies.",
+      "passageEn": "Knowing two languages has advantages!\nThe mental gymnastics of the transition from one language to another is also a gymnastics of emotions and behaviour: when you change language, you change culture.\nWhen bilingual uses a language, the second is also activated in the brain, as for a translation.\nThis mental activity is beneficial to the brain: it helps fight certain diseases.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle est bonne pour la santé.",
+          "en": "It is good for health."
+        },
+        {
+          "key": "B",
+          "fr": "Elle facilite la socialisation.",
+          "en": "It facilitates socialization."
+        },
+        {
+          "key": "C",
+          "fr": "Elle développe la mémoire.",
+          "en": "It develops memory."
+        },
+        {
+          "key": "D",
+          "fr": "Elle enrichit la personnalité.",
+          "en": "It enriches the personality."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST33-Q13",
+      "num": 13,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Pour quelle raison cet homme fait-il de la radio ?",
+      "promptEn": "Why is this man doing radio?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Je ne suis pas journaliste, mais quand on aime quelque chose, on veut le faire découvrir aux autres.\nMon émission consacrée au jazz et au blues existe depuis sept ans !\nC'est avant tout une façon d'amener les gens sur son terrain, sur les choses qu'on aime et de leur faire comprendre pourquoi on les aime, leur donner envie d'en savoir plus.\nEt voilà, j'ai trouvé la radio comme vecteur et j'aime ça, mais je ne suis qu'un simple musicien-animateur.",
+      "passageEn": "I'm not a reporter, but when you love something, you want to let others know.\nMy jazz and blues show has been in existence for seven years!\nIt is above all a way of bringing people to his field, to the things you love and to make them understand why you love them, to make them want to know more.\nWell, I found the radio as a vector and I like it, but I'm just a musician-animator.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "C’est son mode de communication favori.",
+          "en": "It's his favorite mode of communication."
+        },
+        {
+          "key": "B",
+          "fr": "Il a entamé une formation de journaliste.",
+          "en": "He started training as a journalist."
+        },
+        {
+          "key": "C",
+          "fr": "il peut partager sa passion avec un public.",
+          "en": "He can share his passion with an audience."
+        },
+        {
+          "key": "D",
+          "fr": "Pour répondre aux attentes de son public.",
+          "en": "To meet the expectations of its audience."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST33-Q14",
+      "num": 14,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Pourquoi Hélène écrit-elle à Nathalie ?",
+      "promptEn": "Why does Helen write to Nathalie?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Bonjour Nathalie,\nJ'ai bien reçu votre message téléphonique. Je pense arriver en avance mardi prochain et pouvoir passer dans votre bureau avant 10 heures, si cela vous convient, pour parler du projet de mission de David.\nSinon, je serai également présente dans vos locaux mercredi.\nIl est absolument nécessaire que nous nous rencontrions avant la fin de la semaine prochaine car je dois récupérer les copies des évaluations du stage qui a eu lieu le mois dernier.\nCordialement,\nHélène.",
+      "passageEn": "Hello Nathalie,\nI received your telephone message. I plan to arrive early next Tuesday and be able to come to your office before 10 a.m., if that suits you, to talk about David's mission project.\nOtherwise, I will also be present at your premises on Wednesday.\nIt is absolutely necessary that we meet before the end of next week because I need to collect the copies of the evaluations from the internship that took place last month.\nSincerely,\nHelene.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour venir lui déposer des documents.",
+          "en": "To come and drop off documents."
+        },
+        {
+          "key": "B",
+          "fr": "Pour lui demander l’envoi de documents.",
+          "en": "To ask him to send documents."
+        },
+        {
+          "key": "C",
+          "fr": "Pour lui rendre compte du déroulement d’un stage.",
+          "en": "To report on the progress of an internship."
+        },
+        {
+          "key": "D",
+          "fr": "Pour lui proposer des dates de rencontre.",
+          "en": "To suggest meeting dates."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST33-Q15",
+      "num": 15,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que souhaite Jörg ?",
+      "promptEn": "What does Jörg want?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Madame,\nJe suis étudiant en français langue étrangère.\nJe suis passionné par la lecture et les arts.\nJ'aimerais faire un stage dans votre maison d'édition afin de mieux connaître ce domaine professionnel.\nJ'ai déjà plusieurs expériences comme libraire dans mon pays d'origine, la Norvège.\nJe suis responsable, dynamique et motivé.\nDans l'attente d'une réponse de votre part, veuillez accepter, Madame, l'expression de mes sincères salutations.\nJörg Hans.",
+      "passageEn": "Madam,\nI am a student of French as a foreign language.\nI am passionate about reading and the arts.\nI would like to do an internship in your publishing house to better understand this professional field.\nI already have several experiences as a bookseller in my home country, Norway.\nI am responsible, dynamic and motivated.\nWhile awaiting a response from you, please accept, Madam, the expression of my sincere greetings.\nJörg Hans.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Obtenir un poste chez un libraire.",
+          "en": "Get a job with a bookseller."
+        },
+        {
+          "key": "B",
+          "fr": "Se spécialiser dans l’art et la culture.",
+          "en": "Specialize in art and culture."
+        },
+        {
+          "key": "C",
+          "fr": "S’inscrire à un cours de langue.",
+          "en": "Register for a language course."
+        },
+        {
+          "key": "D",
+          "fr": "Travailler dans une maison d’édition.",
+          "en": "Work in a publishing house."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST33-Q16",
+      "num": 16,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quel avantage présente l'enseignement supérieur dans ce pays ?",
+      "promptEn": "What advantage does higher education have in this country?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Il y a beaucoup d'avantages, démontrés par les faits, à choisir la Suisse pour y effectuer ses études ou une partie de celles-ci.\nLa qualité de vie, celle des formations dispensées même si elles sont souvent chères,\nla situation géographique et l'ouverture internationale du pays…\nDu côté des défauts, mentionnons le fait que toutes les filières et formations ne sont pas représentées,\nce qui est le cas dans la plupart des petits pays.",
+      "passageEn": "There are many advantages, demonstrated by the facts, to choosing Switzerland to carry out your studies or part of them.\nThe quality of life, that of the training provided even if it is often expensive,\nthe geographical location and international openness of the country…\nOn the downside, let us mention the fact that not all sectors and training are represented,\nwhich is the case in most small countries.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Le choix des matières est vaste.",
+          "en": "The choice of materials is vast."
+        },
+        {
+          "key": "B",
+          "fr": "Le nombre d’étudiants est limité.",
+          "en": "The number of students is limited."
+        },
+        {
+          "key": "C",
+          "fr": "Le prix des études est peu élevé.",
+          "en": "The cost of studies is low."
+        },
+        {
+          "key": "D",
+          "fr": "L’enseignement est d’un bon niveau.",
+          "en": "The teaching is of a good level."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST33-Q17",
+      "num": 17,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Cette année, les commerçants sont mécontents car les soldes...",
+      "promptEn": "This year, merchants are unhappy because the sales...",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les soldes démarrent ce mercredi à Paris et dans la moitié des départements,\nune date précoce qui exaspère les commerçants, obligés de solder les vêtements à peine mis en vente.\nMalgré cette polémique, les commerçants acceptent le jeu\ncar ils comptent sur les soldes qui représentent 10% des ventes textiles de l'année.",
+      "passageEn": "The sales start this Wednesday in Paris and in half of the departments,\nan early date which exasperates traders, forced to sell off clothing that has barely gone on sale.\nDespite this controversy, traders accept the game\nbecause they count on sales which represent 10% of textile sales of the year.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "ne rapportent pas assez d’argent.",
+          "en": "do not bring in enough money."
+        },
+        {
+          "key": "B",
+          "fr": "commencent plus tôt que d’habitude.",
+          "en": "start earlier than usual."
+        },
+        {
+          "key": "C",
+          "fr": "n’attirent pas beaucoup de clients.",
+          "en": "do not attract many customers."
+        },
+        {
+          "key": "D",
+          "fr": "sont organisés uniquement à Paris.",
+          "en": "are organized only in Paris."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST33-Q18",
+      "num": 18,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quel aspect du travail de nuit le documentaire va-t-il présenter ?",
+      "promptEn": "What aspect of night work will the documentary present?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Infirmières, boulangers, chauffeurs de taxi : traditionnellement.\nCe sont des métiers de la nuit.\nAujourd'hui, compétitivité oblige, d'autres travailleurs se joignent à eux :\ndes hommes d'affaires connectés avec l'Asie à 2 heures du matin,\ndes caissières dans des commerces ouverts après 20 h, des ouvriers dans l'industrie.\nOr, le travail de nuit a un prix.\nBien que mieux rétribué en argent et/ou jours de congés, il a des effets souvent dramatiques :\nTemps Présent a suivi quatre salariés de la nuit\ndont la fatigue accumulée perturbe la santé, l'humeur et la vie privée.",
+      "passageEn": "Nurses, bakers, taxi drivers: traditionally.\nThese are night jobs.\nToday, due to competitiveness, other workers are joining them:\nbusinessmen connected with Asia at 2 a.m.,\ncashiers in businesses open after 8 p.m., workers in industry.\nHowever, night work has a price.\nAlthough better compensated in money and/or days off, it often has dramatic effects:\nTemps Present followed four night workers\nwhose accumulated fatigue disrupts their health, mood and private life.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les conséquences du travail de nuit sur la santé.",
+          "en": "The health consequences of night work."
+        },
+        {
+          "key": "B",
+          "fr": "Les dangers des professions de nuit en ville.",
+          "en": "The dangers of nighttime jobs in the city."
+        },
+        {
+          "key": "C",
+          "fr": "Les évolutions des métiers habituels de la nuit.",
+          "en": "Developments in the usual night-time jobs."
+        },
+        {
+          "key": "D",
+          "fr": "Les motivations des salariés pour travailler la nuit.",
+          "en": "The motivations of employees for working at night."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST33-Q19",
+      "num": 19,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que doit faire madame Baril ?",
+      "promptEn": "What should Madame Baril do?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "De : Camping << Les Barques >>\nÀ : Madame Baril\nObjet : Réservation\nMadame,\nSuite à votre demande, nous vous informons que nous avons un emplacement disponible pour la semaine du 10 au 17 août.\nMerci de confirmer rapidement votre venue.\nJe vous rappelle que les réservations se font uniquement par Internet.\nCordialement,\nLa direction du camping << Les Barques >>",
+      "passageEn": "From: Camping << Les Barques >>\nTo: Madame Baril\nSubject: Reservation\nMadam,\nFollowing your request, we inform you that we have a location available for the week of August 10 to 17.\nPlease confirm your arrival quickly.\nI remind you that reservations are only made via the Internet.\nSincerely,\nThe management of the campsite << Les Barques >>",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Envoyer un courriel.",
+          "en": "Send an email."
+        },
+        {
+          "key": "B",
+          "fr": "Payer sa réservation.",
+          "en": "Pay for your reservation."
+        },
+        {
+          "key": "C",
+          "fr": "Refaire une demande.",
+          "en": "Reapply."
+        },
+        {
+          "key": "D",
+          "fr": "Téléphoner à la direction.",
+          "en": "Call management."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST33-Q20",
+      "num": 20,
+      "level": "B2",
+      "points": 21,
+      "prompt": "À quelle condition l'acheteur a-t-il un meilleur prix ?",
+      "promptEn": "Under what condition does the buyer get a better price?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "MATCH SÈTE - TOURS\nMercredi 12 novembre\n- Achat des billets aux points de vente habituels : 15 €\n- Réduction pour les étudiants et les détenteurs de carte << Famille nombreuse >>.\n- Vente aux guichets du stade, le soir même : 20 €.",
+      "passageEn": "MATCH SÈTE – TOURS\nWednesday November 12\n- Purchase of tickets at usual points of sale: €15\n- Discount for students and “Large family” card holders.\n- Sale at the stadium ticket offices, the same evening: €20.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "En achetant les billets à l’avance.",
+          "en": "By buying tickets in advance."
+        },
+        {
+          "key": "B",
+          "fr": "En choisissant des places pour quatre matchs.",
+          "en": "By choosing seats for four games."
+        },
+        {
+          "key": "C",
+          "fr": "En prenant des billets pour un groupe.",
+          "en": "Taking tickets for a group."
+        },
+        {
+          "key": "D",
+          "fr": "En présentant une carte de club de sport.",
+          "en": "By presenting a sports club card."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST33-Q21",
+      "num": 21,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Qu'annonce cette publicité ?",
+      "promptEn": "What does this advertisement say?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Rendez-vous majeur de la scène numérique française,\nLes Rencontres de la Pyramide vous présentent une création révolutionnaire !\nCette année, vous êtes invités à vivre une expérience unique en extérieur et en intérieur : exposition dans notre salle métamorphosée pour l'occasion, lancement d'un jeu multimédia grandeur nature dans la ville, spectacle de cirque 3D, rencontres avec les artistes, ateliers innovants…",
+      "passageEn": "Major Rendez-vous of the French digital scene,\nThe Rencontres de la Pyramide presents a revolutionary creation!\nThis year, you are invited to live a unique outdoor and indoor experience: exhibition in our room transformed for the occasion, launch of a multimedia game life-size in the city, circus show 3D, meetings with artists, innovative workshops...",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’organisation d’un événement culturel.",
+          "en": "Organisation of a cultural event."
+        },
+        {
+          "key": "B",
+          "fr": "L’ouverture d’une salle de cinéma.",
+          "en": "The opening of a cinema."
+        },
+        {
+          "key": "C",
+          "fr": "La construction d’un musée futuriste.",
+          "en": "The construction of a futuristic museum."
+        },
+        {
+          "key": "D",
+          "fr": "La sortie d’un nouveau jeu vidéo.",
+          "en": "The release of a new video game."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST33-Q22",
+      "num": 22,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Que reproche le préfet de police au projet de la maire de Paris ?",
+      "promptEn": "What does the police commissioner blame for the mayor's project in Paris?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La voie est libre pour la maire de Paris, mais pas sans embûches.\nDécidée à déployer 700 km de nouvelles pistes cyclables à Paris d'ici 2020, elle n'entend pas laisser le préfet de police lui mettre des bâtons dans les roues.\nOr, le préfet tire la sonnette d'alarme, car le projet municipal met en péril la capacité d'intervention de ses services en cas de crise majeure dans certains secteurs de la capitale.\nSans nier l'intérêt certain d'une piste cyclable, il estime que restreindre la circulation automobile à une seule file au lieu de deux dans certaines rues aboutira à des phénomènes de congestion inquiétants en cas d'urgence.",
+      "passageEn": "The mayor of Paris is free, but not without a pitfall.\nDetermined to deploy 700 km of new bike paths in Paris by 2020, she does not intend to let the police prefect put sticks in her wheels.\nThe prefect sounds alarmed, as the municipal project jeopardizes the ability of its services to respond to major crises in certain areas of the capital.\nWithout denying the definite interest of a bike path, he believes that restricting car traffic to one line instead of two in some streets will lead to worrying congestion in an emergency.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "ll néglige les commerces dans les rues piétonnes.",
+          "en": "He neglects shops in pedestrian streets."
+        },
+        {
+          "key": "B",
+          "fr": "Il rend difficile l’accès aux secteurs touristiques.",
+          "en": "It makes it difficult to access tourism sectors."
+        },
+        {
+          "key": "C",
+          "fr": "Il répond peu aux besoins en pistes cyclables des habitants.",
+          "en": "It does not meet the needs of residents for bicycle paths."
+        },
+        {
+          "key": "D",
+          "fr": "Il risque d’entraver la circulation des véhicules de secours.",
+          "en": "It may impede the movement of emergency vehicles."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST33-Q23",
+      "num": 23,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Pourquoi la crèche était-elle en travaux ?",
+      "promptEn": "Why was the nursery under construction?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Après un an de travaux, la crèche municipale Tanger accueille à nouveau depuis mai dernier des enfants de 3 mois à 3 ans.\nElle a été complètement réaménagée et ses capacités d'accueil augmentées.\nElle reçoit à présent 52 enfants.\nUn passage permet aux <<grands>> d'accéder directement au jardin dont le revêtement au sol a été changé.\nLes enfants ont à leur disposition un nouveau toboggan et un double banc en forme de crocodile.",
+      "passageEn": "After a year of work, the Tangier municipal crèche has been welcoming children from 3 months to 3 years old since last May.\nIt has been completely upgraded and its reception capacity increased.\nShe now receives 52 children.\nA passage allows \"large\" access directly to the garden whose floor covering has been changed.\nThe children have at their disposal a new slide and a double crocodile-shaped bench.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour accueillir des enfants plus âgés.",
+          "en": "To accommodate older children."
+        },
+        {
+          "key": "B",
+          "fr": "Pour améliorer la sécurité du bâtiment.",
+          "en": "To improve building safety."
+        },
+        {
+          "key": "C",
+          "fr": "Pour multiplier les activités artistiques.",
+          "en": "To multiply artistic activities."
+        },
+        {
+          "key": "D",
+          "fr": "Pour proposer davantage de places.",
+          "en": "To offer more places."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST33-Q24",
+      "num": 24,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel est le projet de l'association Au Cœur des Mots ?",
+      "promptEn": "What is the project of the association Au Coeur des Mots?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Dans sa lutte constante contre l'analphabétisme, l'association Au Cœur des Mots innove cette année en mettant sur pied son centre de livres d'occasion à emprunter : La Bouquinerie.\nCet espace réunira des livres de seconde main, dons de particuliers ou d'institutions.\nEn plus d'être un loisir merveilleux, la lecture est à la base de tous les apprentissages et il est important de communiquer ce plaisir au plus grand nombre de personnes possible.\nLa Bouquinerie permettra donc de promouvoir la lecture et de la rendre accessible à tous.",
+      "passageEn": "In its constant fight against illiteracy, the association Au Coeur des Mots innovates this year by setting up its centre of used books to borrow: La Bouquerie.\nThis space will bring together second-hand books, donations from individuals or institutions.\nIn addition to being a wonderful leisure, reading is the basis of all learning and it is important to communicate this pleasure to as many people as possible.\nThe Bouquinerie will therefore promote reading and make it accessible to all.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Animer des lectures publiques.",
+          "en": "Conduct public readings."
+        },
+        {
+          "key": "B",
+          "fr": "Faire la promotion d’un club de lecteurs.",
+          "en": "Promote a club of readers."
+        },
+        {
+          "key": "C",
+          "fr": "Ouvrir une bibliothèque pour tous.",
+          "en": "Open a library for everyone."
+        },
+        {
+          "key": "D",
+          "fr": "Publier une méthode pour apprendre à lire.",
+          "en": "Publish a method to learn how to read."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST33-Q25",
+      "num": 25,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Que raconte le livre Ils sont partis vivre ailleurs ?",
+      "promptEn": "What the book says Did they go to live somewhere else?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Sandrine Mercier et Michel Fonovich ont le voyage dans la peau.\nLes deux journalistes ont longtemps exploré le monde avant d'écrire un livre ensemble.\nIls sont partis vivre ailleurs est constitué des histoires d'une trentaine d'expatriés et d'autant de destins et de trajectoires.\nLes auteurs sont allés chercher des personnages tous très différents mais toujours touchants et sincères en racontant leurs parcours lointains – l’appel du large, les premiers pas, les déceptions, le rapport à la France, la découverte des autres…\nC'est certainement ce qui unit tous ces Français du bout du monde, par-delà leurs différences et leurs expériences : une ouverture d'esprit, une volonté de partager et, au final, une richesse et une joie de vivre communicative.",
+      "passageEn": "Sandrine Mercier and Michel Fonovich have the journey in the skin.\nBoth journalists have long explored the world before writing a book together.\nThey left to live elsewhere is made up of stories of thirty expatriates and as many destinies and trajectories.\nThe authors went to search for characters all very different but always touching and sincere by telling their distant journeys – the call from the offshore, the first steps, disappointments, the relationship to France, the discovery of others...\nThis is certainly what unites all these French people at the end of the world, beyond their differences and experiences: an openness of mind, a willingness to share and, in the end, a wealth and a joy of communicative life.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’originalité des pays visités.",
+          "en": "The originality of the countries visited."
+        },
+        {
+          "key": "B",
+          "fr": "La description des habitudes quotidiennes.",
+          "en": "Description of daily habits."
+        },
+        {
+          "key": "C",
+          "fr": "La diversité des portraits présentés.",
+          "en": "The diversity of portraits presented."
+        },
+        {
+          "key": "D",
+          "fr": "Les qualités littéraires des écrivains.",
+          "en": "Literary qualities of writers."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST33-Q26",
+      "num": 26,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Pourquoi les gens écrivaient-ils à la conseillère municipale à propos des espaces verts ?",
+      "promptEn": "Why were people writing to the city councilor about green spaces?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Dans l'ensemble des espaces verts de la ville de Toulouse, les pelouses tondues régulièrement laissent place à 150 hectares de prairies urbaines, plus sauvages.\n« En coupant l'herbe, on stoppe le cycle des végétaux. Or si on ne la coupe qu'une fois par an, c'est bon pour l'écosystème et ça permet l'intégration de nouvelles espèces », explique la conseillère municipale en charge des espaces verts.\nSeul inconvénient, le résultat est nettement moins esthétique.\n« Au début, c'était mal compris car les gens pensaient que c'était sale, reconnaît l'élue. Mais aujourd'hui, on voit des petites fleurs réapparaître et je ne reçois plus de courriers ».",
+      "passageEn": "In all the green spaces of the city of Toulouse, the lawns mowed regularly give way to 150 hectares of urban, wilder meadows.\n\" By cutting the grass, the plant cycle is stopped. But if you cut it once a year, it's good for the ecosystem and it allows for the integration of new species,\" explains the municipal councillor in charge of green spaces.\nOnly disadvantage, the result is much less aesthetic.\n\" At first, it was misunderstood because people thought it was dirty, admits the chosen one. But today, we see small flowers reappear and I don't receive any more letters.\"",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour demander une diminution des frais.",
+          "en": "To request a reduction in fees."
+        },
+        {
+          "key": "B",
+          "fr": "Pour dénoncer le manque d’entretien.",
+          "en": "To denounce the lack of maintenance."
+        },
+        {
+          "key": "C",
+          "fr": "Pour exiger plus de variété de plantes.",
+          "en": "To demand more variety of plants."
+        },
+        {
+          "key": "D",
+          "fr": "Pour réclamer l’ouverture d’autres parcs.",
+          "en": "To demand the opening of other parks."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST33-Q27",
+      "num": 27,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quelle critique négative ce spectateur émet-il sur ce film ?",
+      "promptEn": "What negative criticism does this viewer emit on this film?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "D'abord surpris par la naïveté du film, puis sceptique face aux clichés habituels et gentillet de ce genre de longs métrages potaches, on se laisse progressivement porter par la réalisation décalée du cinéaste et par l'interprétation savoureuse de la distribution.\nS'il manque parfois de rythme et s'il a un peu vieilli, ce film n'en demeure pas moins réussi dans sa capacité à savoir capter l'esprit bohème et bon enfant des échanges Erasmus !\nAprès, ça n'est bien sûr pas le chef-d'œuvre de l'année, mais il est tellement rare aujourd'hui de voir un film français proposer quelque chose d'assez original et drôle sans se départir d'une certaine simplicité et d'une réelle justesse, qu'on ne peut que saluer le travail du réalisateur et de sa sympathique équipe.",
+      "passageEn": "First surprised by the naivety of the film, then skeptical of the usual clichés and kindness of this genre of potache feature films, we gradually let ourselves be carried by the director's staggered production and by the tasty interpretation of the distribution.\nAlthough it sometimes lacks pace and has grown older, this film is still successful in its ability to capture the bohemian spirit and good child of Erasmus exchanges!\nAfter that, of course, it is not the masterpiece of the year, but it is so rare today to see a French film offering something quite original and funny without going away with a certain simplicity and a real accuracy, that we can only salute the work of the director and his friendly team.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La réalisation de l’œuvre manque de maîtrise.",
+          "en": "The realization of the work lacks control."
+        },
+        {
+          "key": "B",
+          "fr": "Le film tombe dans les stéréotypes du genre.",
+          "en": "The film falls into gender stereotypes."
+        },
+        {
+          "key": "C",
+          "fr": "Le jeu des comédiens lui semble plutôt médiocre.",
+          "en": "The game of actors seems rather mediocre."
+        },
+        {
+          "key": "D",
+          "fr": "Le scénario du film est maladroitement construit.",
+          "en": "The screenplay of the film is clumsyly constructed."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST33-Q28",
+      "num": 28,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel est le principal problème que rencontre l'industrie du gant ?",
+      "promptEn": "What is the main problem facing the glove industry?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Depuis des siècles, les gestes sont les mêmes. La précision obligatoire.\nEt le temps nécessaire. Pourtant, avant les défilés des collections automne-hiver, la fièvre règne dans les ganteries de Saint-Junien, principale ville gantière de France.\nIndustrie saisonnière, pour que les gants soient livrés en automne, les cadences maximales de fabrication se situent avant, entre le printemps et l'été. Avec un handicap majeur : l'impossibilité d'embaucher en renfort des artisans gantiers supplémentaires, pour la simple raison qu'il n'en existe pas.\nL'apprentissage de ces métiers s'effectue forcément en interne puisque la dernière école de ganterie a mis la clé sous la porte.",
+      "passageEn": "For centuries, the gestures have been the same. Mandatory precision.\nAnd the time it takes. However, before the parades of the autumn-winter collections, fever reigns in the gloveries of Saint-Junien, the main glove town of France.\nSeasonal industry, for gloves to be delivered in the fall, the maximum manufacturing rates are before, between spring and summer. With a major handicap: the impossibility of hiring additional artisans for the simple reason that there are none.\nThe learning of these trades is necessarily done in-house since the last school of glovery has put the key under the door.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La réactivité aux changements de la mode.",
+          "en": "Reactivity to fashion changes."
+        },
+        {
+          "key": "B",
+          "fr": "Le recrutement de personnels qualifiés.",
+          "en": "Recruitment of qualified personnel."
+        },
+        {
+          "key": "C",
+          "fr": "Les formations inadaptées aux besoins.",
+          "en": "Training that is inadequate for needs."
+        },
+        {
+          "key": "D",
+          "fr": "Les techniques de production dépassées.",
+          "en": "Past production techniques."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST33-Q29",
+      "num": 29,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel est l'objet de cette lettre ?",
+      "promptEn": "What is the purpose of this letter?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Chère Madame,\nJe vous remercie de votre commande mais votre règlement ne couvre pas totalement le montant de votre achat.\nPlutôt que de vous faire supporter des frais supplémentaires, je vous expédie votre colis dès aujourd'hui et je vous demande de me faire parvenir un chèque de 20 euros, à réception.\nBien sincèrement.",
+      "passageEn": "Dear lady,\nThank you for your order but your payment does not fully cover the amount of your purchase.\nInstead of charging you an extra fee, I am sending you your parcel today and I ask you to send me a cheque for 20 euros, at reception.\nReally.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Demander à une cliente de payer l’intégralité de sa commande.",
+          "en": "Ask a customer to pay for the entire order."
+        },
+        {
+          "key": "B",
+          "fr": "Prévenir une cliente que sa commande sera livrée en retard.",
+          "en": "Notify a customer that her order will be delivered late."
+        },
+        {
+          "key": "C",
+          "fr": "Confirmer à une cliente que sa commande a bien été expédiée.",
+          "en": "Confirm to a customer that her order has been shipped."
+        },
+        {
+          "key": "D",
+          "fr": "Prévenir une cliente qu’elle devra payer 20 euros de frais d’envoi.",
+          "en": "Notify a customer that she will have to pay 20 euros of shipping costs."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST33-Q30",
+      "num": 30,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quel obstacle rencontre l'automatisation des services ?",
+      "promptEn": "What is the obstacle to service automation?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "On s'est habitué depuis belle lurette à ne plus rencontrer de poinçonneurs dans le métro ni de pompistes dans les stations-service.\nMais la liste des professions en voie de disparition ne cesse de s'allonger.\nCaissières dans les supermarchés, guichetiers dans les banques, hôtesses dans les cinémas... Tous remplacés par des machines ? Pas si simple.\nComme l'analyse Thibaut Carpentier, directeur du cabinet de conseil Obstand, la tentation industrielle de réduire les frais de personnel est grande mais cette logique se heurte à celle des consommateurs qui ont du mal à se passer d'une présence humaine.\nD'ailleurs, toutes les entreprises concernées l'ont bien compris : pas de suppression de postes mais des redéploiements avec élargissement des compétences.",
+      "passageEn": "We've been accustomed since then to no longer meeting punchers in the subway or firefighters in gas stations.\nBut the list of endangered professions continues to grow.\nCashiers in supermarkets, cashiers in banks, hostesses in cinemas... All replaced by machines? Not so simple.\nAs the analysis Thibaut Carpentier, director of the consulting firm Obstand, the industrial temptation to reduce staff costs is great, but this logic comes up against that of consumers who find it difficult to do without a human presence.\nIn fact, all the companies concerned understood this: no job cuts but redeployments with increased skills.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les coûts élevés des investissements.",
+          "en": "High investment costs."
+        },
+        {
+          "key": "B",
+          "fr": "Les faibles qualifications des employés.",
+          "en": "Low qualifications of employees."
+        },
+        {
+          "key": "C",
+          "fr": "Les réticences émises par la clientèle.",
+          "en": "Reluctance expressed by customers."
+        },
+        {
+          "key": "D",
+          "fr": "Les spécificités de certains métiers.",
+          "en": "The specificities of certain professions."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST33-Q31",
+      "num": 31,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Qu'ont-ils tous fêté samedi ?",
+      "promptEn": "What did they all celebrate on Saturday?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "De : pascale@radioair.fr\nObjet : Remerciements\nChers tous,\nAmis, techniciens, auditeurs, animateurs, président de notre radio, vous qui avez toujours été là pour Des Airs, je voulais vous dire un très grand merci !\nJe le répèterai le 1er juillet pour la dernière fois sur les ondes à l'occasion de la 200° : notre radio a été pour moi un merveilleux espace de liberté !\nLaissez-moi remercier encore notre président qui continue à la faire vivre.\nQuel bonheur de vous avoir eu tous autour de moi samedi !\nMerci encore,\nPascale.",
+      "passageEn": "From : pascale@radioair.fr\nSubject: Acknowledgements\nDear everyone,\nFriends, technicians, listeners, animators, president of our radio, you who have always been there for Des Airs, I wanted to say a big thank you!\nI will repeat it on July 1st for the last time on the air on the occasion of the 200°: our radio has been a wonderful space of freedom for me!\nLet me thank our president again, who continues to make her live.\nWhat a pleasure to have all of you around me on Saturday!\nThanks again,\nPascale.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’anniversaire d’une radio.",
+          "en": "The anniversary of a radio."
+        },
+        {
+          "key": "B",
+          "fr": "La 200e édition d’une émission.",
+          "en": "The 200th edition of a show."
+        },
+        {
+          "key": "C",
+          "fr": "Le départ d’une animatrice.",
+          "en": "The departure of a facilitator."
+        },
+        {
+          "key": "D",
+          "fr": "Le travail d’un directeur.",
+          "en": "The work of a director."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST33-Q32",
+      "num": 32,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Que ressent cette personne quand elle va au cinéma ?",
+      "promptEn": "How does this person feel when she goes to the movies?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les séances de matinée, au cinéma, me comblaient. Elles me donnaient le courage d'affronter la curiosité des uns et des autres. Elles ne m'éloignaient pas longtemps de mes enfants. Je m'asseyais à ma place, avec de moins en moins de gêne, au fil des mois. Le cinéma, quel dérivatif puissant à l'angoisse ! Films intellectuels, à thèse, films sentimentaux, films policiers, films drôles, films à suspense furent mes compagnons. Je puisais en eux des leçons de grandeur, de courage et de persévérance. Ils approfondissaient et élargissaient ma vision du monde, grâce à leur apport culturel. J'oubliais mes tourments en partageant ceux d'autrui. Le cinéma, distraction peu onéreuse, peut donc procurer une joie saine.\nMariama Bâ, Une si longue lettre",
+      "passageEn": "The morning screenings at the movies were making me feel better. They gave me the courage to face each other's curiosity. They didn't take me long from my children. I sat in my place, with less and less discomfort, over the months. The cinema, what a powerful derivative to anguish! Intellectual films, thesis films, sentimental films, police films, funny films, suspense films were my companions. I learned from them greatness, courage and perseverance. They deepened and expanded my vision of the world, thanks to their cultural contributions. I forgot my torments by sharing with others. Cinema, a cheap distraction, can therefore provide a healthy joy.\nMariama Bâ, such a long letter",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle éprouve un sentiment d’invulnérabilité.",
+          "en": "She feels invulnerable."
+        },
+        {
+          "key": "B",
+          "fr": "Elle s’imagine vivre une vie meilleure.",
+          "en": "She imagines a better life."
+        },
+        {
+          "key": "C",
+          "fr": "Elle savoure le bonheur d’avoir une famille.",
+          "en": "She enjoys the happiness of having a family."
+        },
+        {
+          "key": "D",
+          "fr": "Elle s’abstrait un temps de ses soucis.",
+          "en": "She was absconding for a time from her worries."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST33-Q33",
+      "num": 33,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Selon cet article, pourquoi l'Islande avait-elle souhaité entrer dans l'Union Européenne ?",
+      "promptEn": "According to this article, why did Iceland wish to enter the European Union?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La Commission européenne s'était penchée sur la demande d'adhésion à l'Union de l'Islande moins de deux semaines après le pays la requête, preuve que possédait des atouts indéniables. Jusqu'alors, l'Islande avait été peu disposée à entrer dans l'Union. Toutefois, suite à l'effondrement de ses principaux établissements financiers et à la chute du cours de la couronne, la monnaie islandaise, le pays avait vu dans cette adhésion et dans l'adoption de l'euro un moyen de stabiliser son économie. Pour le président de l'Union, cette volonté d'intégrer l'espace européen renforçait la crédibilité du projet communautaire de l'ancien continent. L'Islande avait fini par retirer sa demande suite à un changement de gouvernement et pour éviter des sujets épineux comme les quotas de pêche.",
+      "passageEn": "The European Commission had examined the application for membership of the Union of Iceland less than two weeks after the application, proof of undeniable advantages. Until then Iceland had been reluctant to enter the Union. However, following the collapse of its main financial institutions and the fall in the price of the crown, the Icelandic currency, the country saw this accession and the adoption of the euro as a means of stabilizing its economy. For the President of the Union, this desire to integrate the European area strengthened the credibility of the Community project of the old continent. Iceland had eventually withdrawn its request following a change of government and to avoid thorny issues such as fishing quotas.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour bénéficier des aides financières de l’Union.",
+          "en": "To benefit from EU financial aid."
+        },
+        {
+          "key": "B",
+          "fr": "Pour mieux contrôler ses établissements financiers.",
+          "en": "To better control its financial institutions."
+        },
+        {
+          "key": "C",
+          "fr": "Pour redonner de la valeur à la monnaie nationale.",
+          "en": "To restore value to the national currency."
+        },
+        {
+          "key": "D",
+          "fr": "Pour sortir de la crise que son économie subissait.",
+          "en": "To get out of the crisis his economy was experiencing."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST33-Q34",
+      "num": 34,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quelle est l'idée principale de cet article ?",
+      "promptEn": "What is the main idea of this article?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La démocratie semble, dans son principe, une façon séduisante d'organiser le pouvoir dans une société. Le peuple se gouverne lui-même ou par ses représentants et chacun, étant à la fois gouverné et gouvernant, apprend à tenir compte de l'intérêt général aussi bien que de ses intérêts individuels. Un tel apprentissage n'a pas été facile : il a fallu beaucoup d'approximations et d'échecs avant de parvenir aux démocraties actuelles. Face aux difficultés, ces constructions complexes et fragiles se sont montrées incroyablement résilientes, peut-être parce que leur légitimité s'enracine au plus profond des « passions du cœur de l'homme ». « Structurellement inachevée », la démocratie surprend par sa capacité à se transformer tout en restant fidèle à son ambition première. En dépit des critiques et des attaques, elle a su évoluer au gré des siècles et affronte aujourd'hui de nouveaux défis. Polymorphe, elle diffère également selon les pays, chaque expérience nationale ou régionale étant le fruit d'une histoire qui dépend avant tout des peuples qui l'écrivent.",
+      "passageEn": "Democracy seems, in principle, an attractive way of organizing power in a society. The people govern themselves or by their representatives and each, being both governed and governed, learns to take into account the general interest as well as their individual interests. Such learning was not easy: it took a lot of approximations and failures before the present democracies could be achieved. Faced with difficulties, these complex and fragile constructions have shown themselves to be incredibly resilient, perhaps because their legitimacy is rooted in the deepest of \"the passions of the heart of man\". \"structurally unfinished\", democracy surprises by its ability to transform itself while remaining faithful to its original ambition. Despite criticism and attacks, it has evolved over the centuries and today faces new challenges. It is polymorphic and also differs from country to country, each national or regional experience being the fruit of a history that depends primarily on the peoples who write it.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’idée de démocratie est aujourd’hui plus controversée qu’avant.",
+          "en": "The idea of democracy is more controversial today than before."
+        },
+        {
+          "key": "B",
+          "fr": "La démocratie est affaiblie par la diversité de ses formes.",
+          "en": "Democracy is weakened by the diversity of its forms."
+        },
+        {
+          "key": "C",
+          "fr": "La mise en place de la démocratie résulte d’un long processus.",
+          "en": "The establishment of democracy is the result of a long process."
+        },
+        {
+          "key": "D",
+          "fr": "Les fondements théoriques de la démocratie sont utopiques.",
+          "en": "The theoretical foundations of democracy are utopian."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST33-Q35",
+      "num": 35,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quelle est la position de l'auteur de l'article ?",
+      "promptEn": "What is the position of the author of the article?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Il faut se rendre à l'évidence : le « jour » n'est plus l'unité de temps d'un journal. Un quotidien papier ne peut pas rivaliser avec la vitesse à laquelle les sites web, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les « news » des grands serveurs diffusent les nouvelles du jour. Aussi, au moment où il est en kiosques, se condamne-t-il à apparaître comme « le journal de la veille » — perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, sont déçus de n'y trouver que ce qu'ils savent déjà.",
+      "passageEn": "We must be clear: \"day\" is no longer the unit of time of a newspaper. A paper daily cannot compete with the speed at which websites, blogs, social networks, online newspapers, radios and TVs, the \"news\" of large servers broadcast the news of the day. So, at the time he was in kiosks, he condemned himself to appear as \"the newspaper of the day before\" — gradually losing his readers who, bombarded with scoops all azimuts, were disappointed to find only what they already knew.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il contesté la fiabilité des sources d’Internet.",
+          "en": "He challenged the reliability of Internet sources."
+        },
+        {
+          "key": "B",
+          "fr": "Il critique la surabondance de l’information.",
+          "en": "He criticizes the overabundance of information."
+        },
+        {
+          "key": "C",
+          "fr": "Il dénonce la médiocrité de la presse écrite.",
+          "en": "He denounces the mediocrity of the written press."
+        },
+        {
+          "key": "D",
+          "fr": "II doute de l’intérêt des médias traditionnels.",
+          "en": "He doubted the interest of the traditional media."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST33-Q36",
+      "num": 36,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Selon l'auteur de cette critique, en quoi ce livre est-il réjouissant ?",
+      "promptEn": "According to the author of this review, how is this book happy?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Histoires d’école\nBernard Martin\nLongtemps, l'auteur de ce livre fut un objet de stupeur pour sa famille : incapable d'apprendre l'alphabet, détestant les majuscules, les noms propres et les listes de vocabulaire à retenir.\n« D'où venait mon ânerie ? », se demande-t-il dans cet ouvrage qui en réconfortera plus d'un. Car ce romancier jubilatoire fut un mauvais élève, terrassé par l'école. Il fut aussi professeur de français, histoire de contredire le destin.\nCe récit est à la fois un manuel de pédagogie et un recueil de souvenirs. Un beau témoignage à offrir à tous ceux qui la science infuse. À tout le monde, donc.",
+      "passageEn": "School history\nBernard Martin\nFor a long time, the author of this book was an object of amazement to his family: unable to learn the alphabet, detesting capitals, proper names and vocabulary lists to remember.\n\"Where did I come from?\" he asked in this book, which will comfort more than one. For this jubilatory novelist was a bad student, stricken by the school. He was also a professor of French, trying to contradict destiny.\nThis story is both a teaching manual and a collection of memories. A fine testimony to give to all who infuse science. Everyone, then.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il permet d’apprendre à lire et à écrire de façon ludique.",
+          "en": "It allows you to learn to read and write in a fun way."
+        },
+        {
+          "key": "B",
+          "fr": "Il raconte les aventures d’un professeur d’histoire.",
+          "en": "It tells the adventures of a history teacher."
+        },
+        {
+          "key": "C",
+          "fr": "ll ravive l’intérêt des littéraires pour les matières scientifiques.",
+          "en": "He revives literary interest in scientific matters."
+        },
+        {
+          "key": "D",
+          "fr": "Il retrace l’improbable parcours de vie d’un ancien cancre.",
+          "en": "It retraces the improbable life journey of a former dunce."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST33-Q37",
+      "num": 37,
+      "level": "C2",
+      "points": 33,
+      "prompt": "À quel résultat la participation à cette collection conduit-elle Annie Ernaux ?",
+      "promptEn": "What result does participation in this collection lead Annie Ernaux to?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Dans leur nouvelle collection, les éditions Nil invitent des auteurs à se livrer à un exercice épistolaire intime en écrivant une lettre pour dire l'indicible. Le modèle est celle que Kafka rédigea à l'intention de son père et qu'il préféra dans un tiroir tant l'accusation portée était peu amène.\nAvec L'Autre fille, missive adressée à sa sœur aînée, morte avant sa naissance, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant le terme d'autofiction, l'écrivain se dit fascinée par la réalité, partant à la recherche d'une vérité sur une mort que ses parents lui ont toujours cachée.\nEn demandant à des auteurs de se libérer d'un vieux tourment, la collection souhaite réhabiliter un genre littéraire oublié.",
+      "passageEn": "In their new collection, the Nil editions invite authors to engage in an intimate epistolary exercise by writing a letter to say the unspeakable. The model is one that Kafka wrote for his father and that he preferred in a drawer because the charge was not very well carried.\nWith The Other Girl, addressed to her older sister, who died before her birth, Annie Ernaux brilliantly inaugurated the concept, faithful to her sharp and analytical writing. Rejecting the term self-fiction, the writer claims to be fascinated by reality, thus seeking a truth about a death that his parents have always hidden from him.\nBy asking authors to free themselves from an old torment, the collection wants to rehabilitate a forgotten literary genre.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "À s’acquitter d’un engagement moral.",
+          "en": "To fulfil a moral commitment."
+        },
+        {
+          "key": "B",
+          "fr": "À s’affranchir d’une histoire ancienne.",
+          "en": "To be freed from an ancient history."
+        },
+        {
+          "key": "C",
+          "fr": "À se défaire d’un sentiment de culpabilité.",
+          "en": "To get rid of guilt."
+        },
+        {
+          "key": "D",
+          "fr": "À se justifier d’une action peu glorieuse.",
+          "en": "To be justified by an unglorious action."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST33-Q38",
+      "num": 38,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Qu’apprend-on dans cet article ?",
+      "promptEn": "What do we learn in this article?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Qu'est-ce que la « banquise » ? Un amas de glace flottante, un peu comme un glaçon géant. D'ailleurs, ce mot nous fait spontanément penser à un banc de glace. On parle bien de banquette, alors pourquoi pas de banquise ? Hélas, l'origine du mot est tout autre.\nEn fait, on devrait plutôt dire « panquise », puisque le mot provient d'une vieille langue scandinave, le norois, dans laquelle un « pakkis » est un bloc de glace. Le début du mot appartiendrait à la famille de « paquet » et le « -is » final signifie « glace » dans de nombreuses langues du Nord. Alors bien sûr, c'est la proximité du mot français « banc » qui a prêté à confusion.",
+      "passageEn": "What is the \" pack ice\"? A pile of floating ice, kind of like a giant ice cube. Besides, this word spontaneously reminds us of an ice bed. We're talking about a banquet, so why not a ice pack? Unfortunately, the origin of the word is quite different.\nIn fact, one should rather say \"panquise\", since the word comes from an old Scandinavian language, the Norse, in which a \"pakkis\" is a block of ice. The beginning of the word would belong to the \"package\" family and the final \" -is\" means \"ice\" in many northern languages. So, of course, it was the proximity of the French word \" banc\" that caused confusion.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "« Banquise » est un bon exemple d’une traduction fidèle.",
+          "en": "\"Banquise\" is a good example of a faithful translation."
+        },
+        {
+          "key": "B",
+          "fr": "Il est facile d’attribuer une étymologie erronée à un mot.",
+          "en": "It is easy to attribute an erroneous etymology to a word."
+        },
+        {
+          "key": "C",
+          "fr": "Il y a des différences subtiles entre les dialectes nordiques.",
+          "en": "There are subtle differences between northern dialects."
+        },
+        {
+          "key": "D",
+          "fr": "Les linguistes déplorent les mutations du lexique scandinave.",
+          "en": "The linguists deplore the mutations of the Scandinavian lexicon."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST33-Q39",
+      "num": 39,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Selon l'auteur, quel est l'intérêt pour un professeur d'utiliser les TIC ?",
+      "promptEn": "According to the author, what's the point of a teacher using ICTs?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les technologies de l'information et de la communication (TIC) ont révolutionné presque tous les aspects de la vie privée et professionnelle.\nSi les élèves ne sont pas capables de naviguer dans un environnement numérique complexe, ils ne pourront pas participer pleinement à la vie économique, sociale et culturelle du monde qui les entoure.\nLes systèmes d'éducation doivent fournir aux professionnels de l'éducation des environnements d'apprentissage.\nCeux-ci permettront de développer les pédagogies du XXIᵉ siècle et de doter les élèves des compétences dont ils auront besoin pour réussir dans le monde de demain.\nLa technologie est le seul moyen d'élargir au maximum l'accès à la connaissance ; elle peut être utilisée au service des nouvelles pédagogies en plaçant les apprenants au cœur d'un apprentissage actif.",
+      "passageEn": "Information and communication technologies (ICTs) have revolutionized almost all aspects of private and professional life.\nIf students are unable to navigate in a complex digital environment, they will not be able to participate fully in the economic, social and cultural life of the world around them.\nEducation systems must provide education professionals with learning environments.\nThese will help develop the pedagogy of the twenty-first century and equip students with the skills they will need to succeed in the world of tomorrow.\nTechnology is the only way to maximize access to knowledge; It can be used at the service of new pedagogy by placing learners at the heart of active learning.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Disposer de ressources multiples.",
+          "en": "Have multiple resources."
+        },
+        {
+          "key": "B",
+          "fr": "Employer les médias sociaux pour motiver les enfants.",
+          "en": "Use social media to motivate children."
+        },
+        {
+          "key": "C",
+          "fr": "Pallier les défaillances des méthodes traditionnelles.",
+          "en": "Palate failures of traditional methods."
+        },
+        {
+          "key": "D",
+          "fr": "Simplifier l’enseignement.",
+          "en": "Simplify teaching."
+        }
+      ],
+      "correct": "A"
+    }
+  ]
+}

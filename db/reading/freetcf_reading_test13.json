@@ -1,0 +1,1579 @@
+{
+  "id": "freetcf_reading_test13",
+  "section": "reading",
+  "title": "FreeTCF — Test 13",
+  "code": "OP-FREETCF-R-T13",
+  "sourcePdf": "",
+  "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test13&qnumber=1",
+  "questionCount": 39,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "questions": [
+    {
+      "id": "CE-TEST13-Q1",
+      "num": 1,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Que propose cette association ?",
+      "promptEn": "What does this association offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "RENCONTRES INTERCULTURELLES\nASSOCIATION DEUX RIVES\n27-28 novembre\nFaites connaissance avec des gens du monde entier et découvrez d’autres cultures !\nAu programme : musique, repas, expositions ...\n15 € - 10 € (moins de 25 ans)\nInscrivez-vous avant le 15 novembre.\nVenez nombreux !",
+      "passageEn": "INTERCULTURAL MEETINGS\nTWO SHORES ASSOCIATION\nNovember 27-28\nMeet people from all over the world and discover other cultures!\nOn the program: music, meals, exhibitions...\n15 € - 10 € (under 25 years old)\nRegister before November 15.\nCome many!",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’apprendre une nouvelle langue.",
+          "en": "To learn a new language."
+        },
+        {
+          "key": "B",
+          "fr": "De participer à un concours.",
+          "en": "To participate in a competition."
+        },
+        {
+          "key": "C",
+          "fr": "De prendre des cours de cuisine.",
+          "en": "To take cooking classes."
+        },
+        {
+          "key": "D",
+          "fr": "De rencontrer des étrangers.",
+          "en": "To meet strangers."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST13-Q2",
+      "num": 2,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Pourquoi est-ce que Laura attend Mathilde ?",
+      "promptEn": "Why is Laura waiting for Mathilde?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Mathilde,\nJe t’attends devant l’entrée du stade rue Victor Hugo.\nFais vite, le match va commencer !\nLaura",
+      "passageEn": "Mathilde,\nI'll be waiting for you in front of the stadium entrance on rue Victor Hugo.\nHurry, the match is about to begin!\nLaura",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour aller visiter un musée.",
+          "en": "To go visit a museum."
+        },
+        {
+          "key": "B",
+          "fr": "Pour participer à un concours.",
+          "en": "To enter a competition."
+        },
+        {
+          "key": "C",
+          "fr": "Pour prendre un café ensemble.",
+          "en": "To have coffee together."
+        },
+        {
+          "key": "D",
+          "fr": "Pour voir un événement sportif.",
+          "en": "To see a sporting event."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST13-Q3",
+      "num": 3,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Pourquoi Pierre a-t-il écrit ce message ?",
+      "promptEn": "Why did Peter write this message?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Désolé de te le dire si tard !\nJe ne peux pas venir ce soir.\nPierre",
+      "passageEn": "Sorry to tell you so late!\nI can't come this evening.\nPeter",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il annonce son absence.",
+          "en": "He announces his absence."
+        },
+        {
+          "key": "B",
+          "fr": "Il donne un rendez-vous.",
+          "en": "He makes an appointment."
+        },
+        {
+          "key": "C",
+          "fr": "Il indique son arrivée.",
+          "en": "He indicates his arrival."
+        },
+        {
+          "key": "D",
+          "fr": "Il signale son retard.",
+          "en": "He reports his delay."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST13-Q4",
+      "num": 4,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Qu’est-ce que Driss propose à son amie ?",
+      "promptEn": "What does Driss offer her friend?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Camille,\nJe ne peux pas te retrouver au concert ce soir, désolé.\nMes enfants sont malades et je dois rester avec eux.\nViens déjeuner à la maison dimanche.\nJe pars bientôt en voyage.\nJ’aimerais te voir avant mon départ.\nBises,\nDriss",
+      "passageEn": "Camille,\nI can't meet you at the concert tonight, sorry.\nMy children are sick and I have to stay with them.\nCome have lunch at home on Sunday.\nI'm going on a trip soon.\nI would like to see you before I leave.\nKisses,\nDriss",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’aller à un concert.",
+          "en": "To go to a concert."
+        },
+        {
+          "key": "B",
+          "fr": "D’organiser un voyage.",
+          "en": "To organize a trip."
+        },
+        {
+          "key": "C",
+          "fr": "De déjeuner chez lui.",
+          "en": "To have lunch at his place."
+        },
+        {
+          "key": "D",
+          "fr": "De garder ses enfants.",
+          "en": "To look after your children."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST13-Q5",
+      "num": 5,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Pourquoi est-ce que Martine envoie un message à Sophie ?",
+      "promptEn": "Why is Martine sending a message to Sophie?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Bonjour Sophie,\nJe ne pourrais pas venir à notre soirée cinéma.\nMa fille est malade, je dois rester à la maison.\nSi tu veux, Kevin est disponible.\nJe peux lui donner ma place.\nMartine",
+      "passageEn": "Hello Sophie,\nI couldn't come to our movie night.\nMy daughter is sick, I have to stay home.\nIf you want, Kevin is available.\nI can give him my place.\nMartine",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour annuler un dîner.",
+          "en": "To cancel a dinner."
+        },
+        {
+          "key": "B",
+          "fr": "Pour expliquer un problème.",
+          "en": "To explain a problem."
+        },
+        {
+          "key": "C",
+          "fr": "Pour l’inviter chez elle.",
+          "en": "To invite her home."
+        },
+        {
+          "key": "D",
+          "fr": "Pour lui proposer de sortir.",
+          "en": "To ask her out."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST13-Q6",
+      "num": 6,
+      "level": "A2",
+      "points": 9,
+      "prompt": "À quoi sont invités Mme et M. Mroussi ?",
+      "promptEn": "What are Mrs. and Mr. Mroussi invited to?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Madame et monsieur Mroussi.\nMonsieur l’Ambassadeur de France a le plaisir de vous inviter au dîner qu’il donnera en sa résidence, le jeudi 14 juillet à 20 h.\nÀ l’occasion de la Fête nationale.\nTenue de soirée exigée.\nRéponse : secrétariat-amb.france@gmail.com",
+      "passageEn": "Madam and Mr. Mroussi.\nThe French Ambassador has the pleasure of inviting you to the dinner he will give at his residence on Thursday July 14 at 8 p.m.\nOn the occasion of National Day.\nEvening attire required.\nAnswer: secretariat-amb.france@gmail.com",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "À un repas officiel.",
+          "en": "At an official meal."
+        },
+        {
+          "key": "B",
+          "fr": "À un spectacle musical.",
+          "en": "At a musical show."
+        },
+        {
+          "key": "C",
+          "fr": "À une fête de fin d’année.",
+          "en": "At an end of year party."
+        },
+        {
+          "key": "D",
+          "fr": "À une soirée dansante.",
+          "en": "At a dance party."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST13-Q7",
+      "num": 7,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Pourquoi est-ce que Camille écrit ce message à Adèle ?",
+      "promptEn": "Why is Camille writing this message to Adèle?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Adèle,\nN’oublie pas l’anniversaire de Raphaël !\nOn pourrait partir vers 19 h et aller ensemble chez lui : où est-ce qu’on se retrouve ?\nSi tu ne peux pas venir finalement, appelle-moi !\nBonne journée,\nCamille",
+      "passageEn": "Adele,\nDon’t forget Raphaël’s birthday!\nWe could leave around 7 p.m. and go to his house together: where will we meet?\nIf you can't come after all, call me!\nHave a nice day,\nCamille",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour acheter un cadeau avec elle.",
+          "en": "To buy a gift with her."
+        },
+        {
+          "key": "B",
+          "fr": "Pour annuler sa venue à une fête.",
+          "en": "To cancel his attendance at a party."
+        },
+        {
+          "key": "C",
+          "fr": "Pour décider d’un rendez-vous.",
+          "en": "To decide on an appointment."
+        },
+        {
+          "key": "D",
+          "fr": "Pour inviter son amie à dîner.",
+          "en": "To invite her friend to dinner."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST13-Q8",
+      "num": 8,
+      "level": "A2",
+      "points": 9,
+      "prompt": "De quoi parle cette annonce ?",
+      "promptEn": "What is this announcement about?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "« La passion de Gauguin », voici le titre d’un documentaire sur le peintre français.\nVous pouvez le regarder demain soir à la télévision.\nPour les vrais passionnés, l’exposition « Gauguin en Océanie » commencera lundi prochain au Musée d’Art moderne.",
+      "passageEn": "“The Passion of Gauguin”, this is the title of a documentary on the French painter.\nYou can watch it tomorrow night on television.\nFor true enthusiasts, the “Gauguin in Oceania” exhibition will begin next Monday at the Museum of Modern Art.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De l’ouverture d’un musée parisien.",
+          "en": "From the opening of a Parisian museum."
+        },
+        {
+          "key": "B",
+          "fr": "De voyager en Océanie.",
+          "en": "To travel to Oceania."
+        },
+        {
+          "key": "C",
+          "fr": "Des derniers jours d’une exposition.",
+          "en": "From the last days of an exhibition."
+        },
+        {
+          "key": "D",
+          "fr": "D’une émission de télévision.",
+          "en": "From a television show."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST13-Q9",
+      "num": 9,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Quel document doit fournir la femme ?",
+      "promptEn": "What document must the woman provide?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Madame,\nNous avons bien reçu votre demande de remboursement pour un billet de train (voyage professionnel).\nVous nous avez envoyé le ticket de carte bancaire, mais nous avons aussi besoin d’une attestation de votre employeur.\nMerci de nous l’adresser par courrier postal ou sous format électronique.\nCordialement,\nLe service financier",
+      "passageEn": "Madam,\nWe have received your reimbursement request for a train ticket (business trip).\nYou have sent us the bank card receipt, but we also need a certificate from your employer.\nPlease send it to us by post or in electronic format.\nSincerely,\nThe financial department",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un document professionnel.",
+          "en": "A professional document."
+        },
+        {
+          "key": "B",
+          "fr": "Un titre de transport.",
+          "en": "A transport ticket."
+        },
+        {
+          "key": "C",
+          "fr": "Une enveloppe timbre.",
+          "en": "A stamped envelope."
+        },
+        {
+          "key": "D",
+          "fr": "Une somme d’argent.",
+          "en": "A sum of money."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST13-Q10",
+      "num": 10,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Qu’est-ce qui est organisé ?",
+      "promptEn": "What is organized?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Rendez-vous samedi pour un repas de quartier devant notre immeuble.\nApportez vos chaises (il y aura des tables sur place).\nÀ boire et un plat salé ou sucré.\nMireille et Pierre (3ème étage à gauche) organisent l’événement et peuvent répondre à vos questions.",
+      "passageEn": "See you Saturday for a neighborhood meal in front of our building.\nBring your chairs (there will be tables on site).\nTo drink and a savory or sweet dish.\nMireille and Pierre (3rd floor on the left) organize the event and can answer your questions.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un atelier de cuisine.",
+          "en": "A cooking workshop."
+        },
+        {
+          "key": "B",
+          "fr": "Un déménagement.",
+          "en": "A move."
+        },
+        {
+          "key": "C",
+          "fr": "Une fête entre voisins.",
+          "en": "A party between neighbors."
+        },
+        {
+          "key": "D",
+          "fr": "Une visite d’appartement.",
+          "en": "An apartment visit."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST13-Q11",
+      "num": 11,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Qu’est-ce que ce restaurant propose ?",
+      "promptEn": "What does this restaurant offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Chez Doris\nAu restaurant Chez Doris, si vous prenez un menu complet avec une entrée, un plat et un dessert entre midi et 14 h, le café est offert (seulement du lundi au vendredi).",
+      "passageEn": "At Doris's\nAt the Chez Doris restaurant, if you order a complete menu with a starter, main course and dessert between noon and 2 p.m., coffee is free (only Monday to Friday).",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des cours de cuisine.",
+          "en": "Cooking classes."
+        },
+        {
+          "key": "B",
+          "fr": "Des plats à emporter.",
+          "en": "Takeaway meals."
+        },
+        {
+          "key": "C",
+          "fr": "Un repas bon marché.",
+          "en": "A cheap meal."
+        },
+        {
+          "key": "D",
+          "fr": "Une boisson gratuite.",
+          "en": "A free drink."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST13-Q12",
+      "num": 12,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que propose cette agence ?",
+      "promptEn": "What does this agency offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Fini les souvenirs de voyages trop flous.\nPour s’entraîner, direction Lyon pour un week-end sur place.\nUne jeune agence spécialisée vous propose un stage pour découvrir la ville autrement.\nL’objectif : sur une journée, travailler la photographie et découvrir en même temps, avec un guide, les monuments historiques de la ville.\nVous profitez toute la journée des conseils d’un professionnel qui vous montre les endroits secrets de Lyon.\nIl vous explique comment utiliser la lumière naturelle.",
+      "passageEn": "No more vague travel memories.\nTo train, head to Lyon for a weekend there.\nA young specialized agency offers you an internship to discover the city differently.\nThe objective: over one day, work on photography and at the same time discover, with a guide, the historic monuments of the city.\nYou benefit all day from the advice of a professional who shows you the secret places of Lyon.\nHe explains how to use natural light.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’apprendre à s’orienter dans la ville.",
+          "en": "To learn how to navigate the city."
+        },
+        {
+          "key": "B",
+          "fr": "De se former au métier de guide.",
+          "en": "To train as a guide."
+        },
+        {
+          "key": "C",
+          "fr": "De visiter des expositions photo.",
+          "en": "To visit photo exhibitions."
+        },
+        {
+          "key": "D",
+          "fr": "De voir Lyon d’une façon différente.",
+          "en": "To see Lyon in a different way."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST13-Q13",
+      "num": 13,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que conseillent ces chercheurs pour se protéger du soleil ?",
+      "promptEn": "What do these researchers recommend to protect yourself from the sun?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "On savait déjà que le chocolat était bon pour la tension.\nLes scientifiques affirment maintenant qu’ « une consommation de chocolat pourrait être une stratégie efficace de protection contre les rayons du soleil ».\nPour cela, il n’est pas nécessaire de recouvrir son corps de cacao : d’après les chercheurs, il suffirait de consommer trois carrés par jour pour bénéficier des bienfaits du chocolat.\nCela n’empêche pas de se protéger avec la crème solaire et d’avoir une bonne alimentation.",
+      "passageEn": "We already knew that chocolate was good for blood pressure.\nScientists now say that “chocolate consumption could be an effective protection strategy against the sun’s rays”.\nTo do this, it is not necessary to cover your body with cocoa: according to researchers, it would be enough to consume three squares per day to benefit from the benefits of chocolate.\nThis does not prevent you from protecting yourself with sunscreen and eating a good diet.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’utiliser des crèmes solaires à base de chocolat.",
+          "en": "Use chocolate-based sunscreens."
+        },
+        {
+          "key": "B",
+          "fr": "De diminuer sa consommation de chocolat.",
+          "en": "To reduce your chocolate consumption."
+        },
+        {
+          "key": "C",
+          "fr": "De manger quotidiennement du chocolat.",
+          "en": "To eat chocolate daily."
+        },
+        {
+          "key": "D",
+          "fr": "De suivre un traitement de pilules au chocolat.",
+          "en": "To follow a course of chocolate pills."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST13-Q14",
+      "num": 14,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Qu’est-ce que ce festival permet de faire ?",
+      "promptEn": "What does this festival allow you to do?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le 21ème festival du film vient de se terminer à l’Alpe d’Huez, le seul endroit en France où l’on peut voir, gratuitement et avant tout le monde, les meilleures comédies de l’année et skier avec les vedettes du grand écran.\nPour la 21ème édition, Franck Dubosc a présenté son premier film en tant que réalisateur.\nEt le lendemain, comme toujours, tout le monde s’est retrouvé sur les pistes ou aux terrasses des cafés, dans une ambiance sportive et décontractée.",
+      "passageEn": "The 21st film festival has just ended at Alpe d'Huez, the only place in France where you can see, for free and before anyone else, the best comedies of the year and ski with the stars of the big screen.\nFor the 21st edition, Franck Dubosc presented his first film as a director.\nAnd the next day, as always, everyone met on the slopes or on the café terraces, in a sporty and relaxed atmosphere.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Découvrir de jeunes acteurs.",
+          "en": "Discover young actors."
+        },
+        {
+          "key": "B",
+          "fr": "Participer à des tournages.",
+          "en": "Participate in filming."
+        },
+        {
+          "key": "C",
+          "fr": "Rencontrer des stars du cinéma.",
+          "en": "Meet movie stars."
+        },
+        {
+          "key": "D",
+          "fr": "Revoir de grands classiques.",
+          "en": "Rewatch great classics."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST13-Q15",
+      "num": 15,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que font les bibliothécaires sur ce site internet ?",
+      "promptEn": "What are librarians doing on this website?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le Guichet du Savoir\nDe la bibliothèque municipale de Lyon est un service gratuit en ligne.\nIl permet de poster toute demande de type documentaire.\nLes bibliothécaires répondent dans un délai de 72 heures maximum.\nD’après www.guichetdusavoir.org",
+      "passageEn": "The Knowledge Window\nFrom the municipal library of Lyon is a free online service.\nIt allows you to post any documentary type request.\nLibrarians respond within 72 hours maximum.\nAccording to www.guichetdusavoir.org",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils annoncent des événements culturels lyonnais.",
+          "en": "They announce cultural events in Lyon."
+        },
+        {
+          "key": "B",
+          "fr": "Ils donnent des informations sur leur métier.",
+          "en": "They give information about their profession."
+        },
+        {
+          "key": "C",
+          "fr": "Ils proposent de nouveaux livres aux lecteurs.",
+          "en": "They offer new books to readers."
+        },
+        {
+          "key": "D",
+          "fr": "Ils répondent aux questions des internautes.",
+          "en": "They answer questions from Internet users."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST13-Q16",
+      "num": 16,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que décrit-on dans ce texte ?",
+      "promptEn": "What is described in this text?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le guide-interprète travaille dans les musées, châteaux et parcs.\nIl prépare ses visites en recherchant des documents pour actualiser ses connaissances.\nIl s’adresse aux responsables du site pour organiser la sortie et obtenir les autorisations.\nPendant la visite, il explique l’histoire des lieux ou des œuvres et répond aux questions des participants.",
+      "passageEn": "The guide-interpreter works in museums, castles and parks.\nHe prepares his visits by researching documents to update his knowledge.\nHe addresses the site managers to organize the outing and obtain authorizations.\nDuring the visit, he explains the history of the places or works and answers questions from participants.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un métier.",
+          "en": "A profession."
+        },
+        {
+          "key": "B",
+          "fr": "Un voyage.",
+          "en": "A journey."
+        },
+        {
+          "key": "C",
+          "fr": "Une formation.",
+          "en": "Training."
+        },
+        {
+          "key": "D",
+          "fr": "Une galerie.",
+          "en": "A gallery."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST13-Q17",
+      "num": 17,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Qu’apprend-on sur l’achat de médicaments en ligne ?",
+      "promptEn": "What do we learn about buying medicines online?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Internet est entré dans les habitudes de consommation et aucun secteur ne semble pouvoir échapper à cette pratique sauf peut-être le milieu pharmaceutique.\nAujourd’hui, les trois quarts des Français déclarent ne pas être prêts à acheter un médicament sur Internet.\nCar le médicament n’est pas une simple marchandise, et la personne qui entre dans une pharmacie n’y cherche pas seulement un remède, mais un accompagnement et une assurance à la fois de sécurité et de santé.",
+      "passageEn": "The Internet has become part of consumer habits and no sector seems to be able to escape this practice except perhaps the pharmaceutical sector.\nToday, three quarters of French people say they are not ready to buy a medicine on the Internet.\nBecause medicine is not a simple commodity, and the person who enters a pharmacy is not only looking for a remedy, but support and assurance of both safety and health.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "C’est une pratique courante.",
+          "en": "This is a common practice."
+        },
+        {
+          "key": "B",
+          "fr": "Les pharmaciens s’y opposent.",
+          "en": "Pharmacists are opposed to it."
+        },
+        {
+          "key": "C",
+          "fr": "Leur paiement est sécurisé.",
+          "en": "Their payment is secure."
+        },
+        {
+          "key": "D",
+          "fr": "On s’en méfie en France.",
+          "en": "We are wary of it in France."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST13-Q18",
+      "num": 18,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que dénonce cet article ?",
+      "promptEn": "What does this article denounce?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Sur la bouteille de sa boisson de jus de fruits bio, un fabricant utilise une belle image d’ananas et de noix de coco.\nÀ lire de plus près, vous apprendrez que « des oranges gorgées de soleil et de bananes » viennent s’associer à l’ananas et à la noix de coco.\nUne jolie manière d’expliquer qu’ananas et noix de coco ne représentent que 30% des fruits de la boisson avec d’autres jus plus communs (et moins coûteux).",
+      "passageEn": "On the bottle of its organic fruit juice drink, a manufacturer uses a beautiful image of pineapple and coconut.\nIf you read more closely, you will learn that “oranges full of sun and bananas” come together with pineapple and coconut.\nA nice way of explaining that pineapple and coconut only represent 30% of the fruit in the drink with other more common (and less expensive) juices.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’ajout d’ingrédients malsains.",
+          "en": "Adding unhealthy ingredients."
+        },
+        {
+          "key": "B",
+          "fr": "Le prix des produits exotiques.",
+          "en": "The price of exotic products."
+        },
+        {
+          "key": "C",
+          "fr": "Les annonces publicitaires.",
+          "en": "Advertisements."
+        },
+        {
+          "key": "D",
+          "fr": "Les étiquettes trompeuses.",
+          "en": "Misleading labels."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST13-Q19",
+      "num": 19,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Qu’a décidé de faire en ligne le Muséum d’histoire naturelle ?",
+      "promptEn": "What has the Natural History Museum decided to do online?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Quelle est la principale ressource qui manque aux chercheurs ?\nLe temps.\n« Informatiser les données de l’herbier du Muséum d’histoire naturelle aurait pris cinq cents ans à un chercheur », explique Marc Pignal, botaniste au Muséum.\nLe Muséum a donc trouvé une alternative : une plate-forme sur laquelle les internautes sont invités à retranscrire les informations répertoriées sur les étiquettes des plantes, que l’apprenti botaniste, après avoir ouvert un compte, retrouve sur une photo d’une page de l’herbier national.",
+      "passageEn": "What is the main resource that researchers are missing?\nTime.\n“Computerizing the data from the herbarium of the Natural History Museum would have taken a researcher five hundred years,” explains Marc Pignal, botanist at the Museum.\nThe Museum has therefore found an alternative: a platform on which Internet users are invited to transcribe the information listed on plant labels, which the apprentice botanist, after opening an account, finds on a photo of a page from the national herbarium.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Créer un site collaboratif de données.",
+          "en": "Create a collaborative data site."
+        },
+        {
+          "key": "B",
+          "fr": "Mener une enquête sur les plantes.",
+          "en": "Conduct a plant survey."
+        },
+        {
+          "key": "C",
+          "fr": "Organiser des visites de l’herbier.",
+          "en": "Organize visits to the herbarium."
+        },
+        {
+          "key": "D",
+          "fr": "Proposer des cours de botanique.",
+          "en": "Offer botany courses."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST13-Q20",
+      "num": 20,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quelle est l’opinion du journaliste sur le film « Normandie nue » ?",
+      "promptEn": "What is the journalist’s opinion on the film “Nude Normandy”?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Il y a quelque chose de rare dans « Normandie nue » : ce film est résolument léger, tout en ayant du fond.\nÀ travers une histoire qui sert de fil conducteur cocasse et insolite - celle d’un artiste américain qui veut photographier des paysans dévêtus - « Normandie nue » aborde la crise des éleveurs avec beaucoup d’humanité, notamment grâce au maire du village qui voit dans la venue du photographe l’occasion de faire valoir sa cause aux yeux de la planète.\nParfois un peu maladroite, cette comédie amuse en caricaturant gentiment les médias, les artistes et les bobos parisiens en mal de verdure.",
+      "passageEn": "There is something rare in “Naked Normandy”: this film is resolutely light, while having substance.\nThrough a story which serves as a comical and unusual thread - that of an American artist who wants to photograph undressed peasants - \"Nude Normandy\" addresses the breeders' crisis with great humanity, in particular thanks to the mayor of the village who sees in the photographer's arrival an opportunity to assert his cause in the eyes of the planet.\nSometimes a little clumsy, this comedy amuses by gently caricaturing the media, artists and Parisian bobos in need of greenery.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il est facile de s’identifier aux personnages.",
+          "en": "It is easy to identify with the characters."
+        },
+        {
+          "key": "B",
+          "fr": "Les lieux de tournage sont authentiques.",
+          "en": "The filming locations are authentic."
+        },
+        {
+          "key": "C",
+          "fr": "On y dresse un portrait juste de la société.",
+          "en": "It paints a fair portrait of society."
+        },
+        {
+          "key": "D",
+          "fr": "Son humour fait passer un message sérieux.",
+          "en": "His humor conveys a serious message."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST13-Q21",
+      "num": 21,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel était l’objectif de Mathieu et Élodie ?",
+      "promptEn": "What was Mathieu and Élodie’s objective?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Mathieu Lagouanère et Élodie Calas deux journalistes, ont fait un tour du monde avec une idée originale : provoquer des rencontres en faisant goûter le roquefort, un fromage traditionnel, fabriqué dans leur région.\n« Le roquefort était simplement un moyen de faire connaissance avec les habitants. Ses principales caractéristiques, les taches de moisissure et l’odeur, peuvent faire réagir », explique Mathieu.\nLa société Roquefort leur a fourni les fromages.\nIls ont raconté leurs aventures dans un blog de voyage.",
+      "passageEn": "Mathieu Lagouanère and Élodie Calas, two journalists, traveled around the world with an original idea: to provoke people to meet people by tasting Roquefort, a traditional cheese, made in their region.\n“Roquefort was simply a way to get to know the locals. Its main characteristics, mold stains and odor, can cause people to react,” explains Mathieu.\nThe Roquefort company supplied them with the cheeses.\nThey wrote about their adventures in a travel blog.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Découvrir de recettes locales.",
+          "en": "Discover local recipes."
+        },
+        {
+          "key": "B",
+          "fr": "Entrer en contact avec les gens.",
+          "en": "Connect with people."
+        },
+        {
+          "key": "C",
+          "fr": "Réaliser une opération publicitaire.",
+          "en": "Carry out an advertising operation."
+        },
+        {
+          "key": "D",
+          "fr": "Vendre des spécialités françaises.",
+          "en": "Sell French specialties."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST13-Q22",
+      "num": 22,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Que présente l’auteur de l’article ?",
+      "promptEn": "What does the author of the article present?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Non, Maupassant n’est pas qu’un écrivain pour cours de français.\nComme tout bon auteur culte, ses thématiques sont percutantes, grinçantes, toujours d’actualité et tellement vraies dans le fond : hypocrisie de la bourgeoisie, monde paysan décrit sans artifice, rapports humains aliénés par le contexte social et culturel.\nDu pain béni pour les auteurs de « Chez Maupassant », une collection de huit téléfilms tirés des contes et nouvelles du grand Guy.",
+      "passageEn": "No, Maupassant is not just a writer for French classes.\nLike any good cult author, his themes are striking, grating, always relevant and so true in substance: hypocrisy of the bourgeoisie, peasant world described without artifice, human relationships alienated by the social and cultural context.\nBlessed bread for the authors of “Chez Maupassant”, a collection of eight TV films based on the tales and short stories of the great Guy.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des adaptations télévisées de Maupassant.",
+          "en": "Television adaptations of Maupassant."
+        },
+        {
+          "key": "B",
+          "fr": "Des programmes d’études littéraires.",
+          "en": "Literary study programs."
+        },
+        {
+          "key": "C",
+          "fr": "Une exposition consacrée à Maupassant.",
+          "en": "An exhibition dedicated to Maupassant."
+        },
+        {
+          "key": "D",
+          "fr": "Un ouvrage critique récemment paru.",
+          "en": "A recently published critical work."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST13-Q23",
+      "num": 23,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Que regrette le PDG de la société SEB ?",
+      "promptEn": "What does the CEO of the SEB company regret?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le PDG de la société SEB a avoué « ne plus espérer avoir une croissance importante » sur les marchés occidentaux, arrivés à saturation.\nLui qui a toujours défendu la valeur ajoutée et le savoir-faire des usines tricolores n’a pas pu faire face à l’arrivée des pays émergents dans le petit électroménager : 80% des grille-pains vendus en France coûtent désormais moins de 30 €.\nRésultat, les ventes de l’inventeur de la cocotte-minute ont reculé de 5.6% en France et de 2.6% dans les autres pays de l’Union européenne.",
+      "passageEn": "The CEO of the SEB company admitted that he “no longer hopes to have significant growth” in Western markets, which have reached saturation.\nHe who has always defended the added value and know-how of French factories has been unable to cope with the arrival of emerging countries in small household appliances: 80% of toasters sold in France now cost less than €30.\nAs a result, sales of the inventor of the pressure cooker fell by 5.6% in France and by 2.6% in the other countries of the European Union.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La faible qualité de la production française.",
+          "en": "The low quality of French production."
+        },
+        {
+          "key": "B",
+          "fr": "Le manque d’innovation dans son entreprise.",
+          "en": "The lack of innovation in his company."
+        },
+        {
+          "key": "C",
+          "fr": "Les contraintes des contrôles financiers.",
+          "en": "The constraints of financial controls."
+        },
+        {
+          "key": "D",
+          "fr": "L’expansion de la concurrence internationale.",
+          "en": "The expansion of international competition."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST13-Q24",
+      "num": 24,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Pourquoi les candidates qui se réorientent sont-ils privilégiés dans cette faculté ?",
+      "promptEn": "Why are candidates who are reorienting themselves privileged in this faculty?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Lors de l’inscription à la faculté de médecine de Boston, les professeurs privilégient les candidats… ayant déjà connu des échecs.\nIls considèrent en effet que ces erreurs d’orientation permettent de grandir plus vite, de se rapprocher plus rapidement de sa vocation – bref, de mieux se connaître.\nPlus simplement, ils réduisent aussi le risque de recruter des élèves qui vont se rendre compte au bout de quelques mois qu’ils ne veulent plus devenir médecins : ils ont déjà changé de voie une fois, il est moins probable qu’ils en changent une seconde fois.",
+      "passageEn": "When applying to Boston medical school, professors favor candidates... who have already experienced failures.\nThey consider that these errors of orientation allow them to grow more quickly, to get closer to their vocation more quickly – in short, to know themselves better.\nMore simply, they also reduce the risk of recruiting students who will realize after a few months that they no longer want to become doctors: they have already changed path once, it is less likely that they will change a second time.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils ont plus de facilités d’apprentissage.",
+          "en": "They have more ease of learning."
+        },
+        {
+          "key": "B",
+          "fr": "Ils ont une idée claire de leur futur métier.",
+          "en": "They have a clear idea of their future profession."
+        },
+        {
+          "key": "C",
+          "fr": "Ils sont déterminés à travailler beaucoup.",
+          "en": "They are determined to work hard."
+        },
+        {
+          "key": "D",
+          "fr": "Ils sont plus sûrs de leur nouveau choix.",
+          "en": "They are more sure of their new choice."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST13-Q25",
+      "num": 25,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel est l’objectif de cette journée ?",
+      "promptEn": "What is the objective of this day?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Journée « Portes Ouvertes » à Polytech ’Tours.\nVenez rencontrer les étudiants, enseignants et associations de Polytech ’Tours.\nLe samedi 12 février, De 9h à 16h\nSans interruption\n➡️ Espaces d’information présents sur les trois sites de l’école.\n➡️ Présentation des études et des métiers d’ingénieur par les responsables des spécialités sur chaque site.\n➡️ Visites guidées des salles de travaux pratiques, des centres de documentation, des laboratoires de recherche et de langues.\n➡️ Démonstration des projets réalisés dans nos cursus.\n➡️ Présentation des associations étudiantes.",
+      "passageEn": "“Open Doors” Day at Polytech’ Tours.\nCome meet the students, teachers and associations of Polytech’ Tours.\nSaturday February 12, 9 a.m. to 4 p.m.\nWithout interruption\n➡️ Information spaces present on the three school sites.\n➡️ Presentation of engineering studies and professions by the specialist managers on each site.\n➡️ Guided tours of practical work rooms, documentation centers, research and language laboratories.\n➡️ Demonstration of projects carried out in our courses.\n➡️ Presentation of student associations.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Découvrir le travail de recherche en laboratoire.",
+          "en": "Discover laboratory research work."
+        },
+        {
+          "key": "B",
+          "fr": "Faire découvrir les formations pour devenir ingénieur.",
+          "en": "Discover training courses to become an engineer."
+        },
+        {
+          "key": "C",
+          "fr": "Inaugurer l’ouverture d’un campus universitaire.",
+          "en": "Inaugurate the opening of a university campus."
+        },
+        {
+          "key": "D",
+          "fr": "Obtenir des conseils afin de créer une association.",
+          "en": "Obtain advice on creating an association."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST13-Q26",
+      "num": 26,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Sur quoi repose le travail photographique de Malick Sidibé ?",
+      "promptEn": "What is Malick Sidibé’s photographic work based on?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La rétrospective Mali Twist montre comment, par sa diversité et son éclat, l'œuvre de Malick Sidibé s’inscrit dans le champ contemporain de la photographie.\nTour à tour reporter et portraitiste, Malick Sidibé a construit, depuis l’ouverture de son studio à Bamako en 1962, un ensemble photographique en noir et blanc exceptionnel.\nMali Twist révèle son regard attentif et son talent pour mettre en lumière le meilleur de chacun, sa singularité. Malick Sidibé a fait de la photographie un art de l’échange. S’il a eu pour règle d’or d’embellir ses modèles, il témoigne aussi de la joie de vivre de la jeunesse bamakoise, peu après l’indépendance du Mali.\nEntre visages anonymes et corps en mouvement, poseurs élégants et flâneurs, Mali Twist offre plus de 250 photographies.",
+      "passageEn": "The Mali Twist retrospective shows how, through its diversity and brilliance, Malick Sidibé's work fits into the contemporary field of photography.\nAlternately reporter and portraitist, Malick Sidibé has built, since the opening of his studio in Bamako in 1962, an exceptional black and white photographic ensemble.\nMali Twist reveals his attentive gaze and his talent for highlighting the best in everyone, their singularity. Malick Sidibé has made photography an art of exchange. If his golden rule was to embellish his models, he also testifies to the joie de vivre of Bamako youth, shortly after the independence of Mali.\nBetween anonymous faces and moving bodies, elegant poseurs and strollers, Mali Twist offers more than 250 photographs.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un engagement politique.",
+          "en": "A political commitment."
+        },
+        {
+          "key": "B",
+          "fr": "Une contemplation abstraite.",
+          "en": "An abstract contemplation."
+        },
+        {
+          "key": "C",
+          "fr": "Une mise en valeur de l’autre.",
+          "en": "An enhancement of the other."
+        },
+        {
+          "key": "D",
+          "fr": "Une technique de retouche.",
+          "en": "A retouching technique."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST13-Q27",
+      "num": 27,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quelles sont les personnes à l’origine de ce projet ?",
+      "promptEn": "Who are the people behind this project?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Dixième anniversaire du musée de l’Europe\nIl y a maintenant près de dix ans, le musée de l’Europe n’était encore qu’un projet lancé par un petit groupe d’historiens et de promoteurs culturels issus de la société civile. Avec pour ambition de faire découvrir aux Européens les racines de leur civilisation commune.\nInstallé dans la ville de Bruxelles, siège des institutions européennes, celui-ci sera le « lieu de mémoire » dont l’Europe a besoin. C’est là que le parcours permanent et les expositions temporaires offriront à tous les Européens (et à leurs hôtes) une histoire raisonnée de l’union, entendue comme une civilisation diverse mais unique.",
+      "passageEn": "Tenth anniversary of the Museum of Europe\nNearly ten years ago, the Museum of Europe was still only a project launched by a small group of historians and cultural promoters from civil society. With the ambition of helping Europeans discover the roots of their common civilization.\nLocated in the city of Brussels, seat of the European institutions, it will be the “place of memory” that Europe needs. This is where the permanent tour and temporary exhibitions will offer all Europeans (and their guests) a reasoned history of the union, understood as a diverse but unique civilization.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des conservateurs de musée.",
+          "en": "Museum curators."
+        },
+        {
+          "key": "B",
+          "fr": "Des élus européens.",
+          "en": "European elected officials."
+        },
+        {
+          "key": "C",
+          "fr": "De simples citoyens.",
+          "en": "Simple citizens."
+        },
+        {
+          "key": "D",
+          "fr": "Des militants associatifs.",
+          "en": "Association activists."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST13-Q28",
+      "num": 28,
+      "level": "B2",
+      "points": 21,
+      "prompt": "D’où vient la désillusion des jeunes en France ?",
+      "promptEn": "Where does the disillusionment of young people in France come from?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La désillusion de la jeunesse française d’aujourd’hui est un fait préoccupant. Elle est surtout due à la crise internationale, qui réduit les offres d’emploi, fait pression sur les salariés et raréfie les possibilités de promotion.\nMais on peut également l’attribuer à un conflit de génération larvé : il oppose la classe d’âge des « baby-boomers », devenus aujourd’hui « papy-boomers » triomphants tout au long de leurs parcours, à celle de leurs enfants et maintenant de leurs petits-enfants.",
+      "passageEn": "The disillusionment of today's French youth is a worrying fact. It is mainly due to the international crisis, which reduces job offers, puts pressure on employees and makes promotion opportunities rare.\nBut we can also attribute it to a latent generational conflict: it pits the age group of “baby boomers”, who have now become “grandpa boomers” triumphant throughout their careers, against that of their children and now their grandchildren.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De la concurrence des autres générations.",
+          "en": "Competition from other generations."
+        },
+        {
+          "key": "B",
+          "fr": "De la course à la compétitive.",
+          "en": "From racing to competitive."
+        },
+        {
+          "key": "C",
+          "fr": "De la situation économique tendue.",
+          "en": "The tense economic situation."
+        },
+        {
+          "key": "D",
+          "fr": "Des critiques émanant de leurs parents.",
+          "en": "Criticisms from their parents."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST13-Q29",
+      "num": 29,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel problème révèle cet article à propos des implants médicaux ?",
+      "promptEn": "What problem does this article reveal about medical implants?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les implants médicaux (prothèses mammaires, de hanche, etc.) sont censés vous améliorer la vie. Mais des lacunes dans leur contrôle seraient à l’origine d’incidents en nombre croissant. C’est ce que révèle la dernière enquête du Consortium international des journalistes d’investigation.\nOn y apprend que, en France, le nombre d’incidents liés à ces implants aurait doublé en dix ans. Le problème, souligne l’enquête, c’est que les informations sur les patients restent globalement très incomplètes et leurs données sont souvent confidentielles. Il est donc difficile de dénombrer avec précision le modèle des implants posés, et de retrouver les patients en cas de problème.",
+      "passageEn": "Medical implants (breast prostheses, hip prostheses, etc.) are supposed to improve your life. But gaps in their control are the cause of an increasing number of incidents. This is what the latest investigation by the International Consortium of Investigative Journalists reveals.\nWe learn that, in France, the number of incidents linked to these implants has doubled in ten years. The problem, underlines the survey, is that information on patients overall remains very incomplete and their data is often confidential. It is therefore difficult to accurately count the model of implants placed, and to find patients in the event of a problem.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les données des malades sont transmises aux fabricants.",
+          "en": "Patient data is transmitted to manufacturers."
+        },
+        {
+          "key": "B",
+          "fr": "Les incidents dus aux erreurs de diagnostic augmentent.",
+          "en": "Incidents due to diagnostic errors are increasing."
+        },
+        {
+          "key": "C",
+          "fr": "Les patients se méfient des innovations technologiques.",
+          "en": "Patients are wary of technological innovations."
+        },
+        {
+          "key": "D",
+          "fr": "Les recherches sont limitées par le manque d’informations.",
+          "en": "Research is limited by lack of information."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST13-Q30",
+      "num": 30,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Selon cet article, sur quoi la déforestation a-t-elle un impact ?",
+      "promptEn": "According to this article, what does deforestation impact?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Quarante terrains de football.\nC’est la superficie que les forêts perdent chaque minute à travers le monde.\nLa destruction de la forêt tropicale provoque chaque année plus de rejets dans l’atmosphère que l’ensemble du secteur des transports.\nL’imaginaire collectif rendrait volontiers le commerce du bois principal responsable de la déforestation, alors qu’il n’en est rien.\nL’acteur majeur de ce phénomène est l’agriculture, responsable à 80% des déboisements dans les zones tropicales.\nLe marché illégal du bois a aussi sa part de responsabilité.\nIl est un facteur déclenchant et s’alimente des autres activités.\nQuelque 1.6 milliard d’habitants dépendent directement des forêts, et contribuent pourtant à leur raréfaction, voire à leur disparition.",
+      "passageEn": "Forty football fields.\nThis is the area that forests are losing every minute across the world.\nThe destruction of the tropical forest causes more emissions into the atmosphere each year than the entire transport sector.\nThe collective imagination would readily make the main timber trade responsible for deforestation, when this is not the case.\nThe major player in this phenomenon is agriculture, responsible for 80% of deforestation in tropical areas.\nThe illegal timber market also has its share of responsibility.\nIt is a triggering factor and feeds off other activities.\nSome 1.6 billion inhabitants directly depend on forests, and yet contribute to their depletion, or even their disappearance.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Sur l’industrie des bois rares.",
+          "en": "On the rare wood industry."
+        },
+        {
+          "key": "B",
+          "fr": "Sur la démographie dans ces zones.",
+          "en": "On the demographics in these areas."
+        },
+        {
+          "key": "C",
+          "fr": "Sur la pollution atmosphérique.",
+          "en": "On air pollution."
+        },
+        {
+          "key": "D",
+          "fr": "Sur la progression des cultures tropicales.",
+          "en": "On the progression of tropical cultures."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST13-Q31",
+      "num": 31,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quel problème soulève cet article ?",
+      "promptEn": "What problem does this article raise?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Salé, sucré, acide, amer : quatre termes - tels les points cardinaux - qui définissent le territoire d’expression du goût.\nNous serions en droit de penser que c’est un peu court pour dépeindre toutes les nuances de la palette aromatique et les émotions qu’elle suscite.\nLes Japonais y ont d’ailleurs ajouté la notion d’umami, cette saveur qui littéralement signifie « goût délicieux », enrobante, qui tapisse le palais, très addictive.\nDans l’imaginaire collectif, le sucre évoque douceur, gourmandise, réconfort.\nL’on peut cependant imaginer une douceur à la lecture moins immédiate que celle apportée par le sucre, une douceur qui soit synonyme de complexité aromatique, qui joue sur les notes amères, piquantes ou acidulées.",
+      "passageEn": "Salty, sweet, sour, bitter: four terms - like the cardinal points - which define the territory of expression of taste.\nWe would be right to think that it is a little short to depict all the nuances of the aromatic palette and the emotions it arouses.\nThe Japanese have also added the notion of umami, this flavor which literally means “delicious taste”, coating, which coats the palate, very addictive.\nIn the collective imagination, sugar evokes sweetness, indulgence, comfort.\nWe can, however, imagine a less immediate sweetness than that brought by sugar, a sweetness which is synonymous with aromatic complexity, which plays on bitter, spicy or tangy notes.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’addiction liée à certains aliments.",
+          "en": "Addiction linked to certain foods."
+        },
+        {
+          "key": "B",
+          "fr": "L’inévitable uniformisation du goût.",
+          "en": "The inevitable standardization of taste."
+        },
+        {
+          "key": "C",
+          "fr": "La difficulté à décrire les saveurs.",
+          "en": "Difficulty describing flavors."
+        },
+        {
+          "key": "D",
+          "fr": "La multiplication des termes culinaires.",
+          "en": "The multiplication of culinary terms."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST13-Q32",
+      "num": 32,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quel est l’intérêt des mentorats décrits ?",
+      "promptEn": "What is the point of the mentoring described?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Dans le monde de l’entreprise, les jeunes et les seniors éprouvent des sentiments analogues d’éviction et de dévalorisation.\nPourtant, des actions de mentorat, menées par des seniors pour guider les jeunes sur le marché du travail ou lors de la création de leur entreprise, existent depuis de nombreuses années.\nPlus étonnant, est apparu récemment le mentorat renversé, où les jeunes habitués aux outils numériques initient les seniors à leur usage.\nLes seniors y gagnent de nouvelles compétences, et les jeunes élargissent leur réseau.\nEn période de crise, cette coopération peut constituer un moyen de désamorcer les tensions sociales.\nFavoriser les échanges intergénérationnels, c’est contribuer à établir des relations où chacun prend conscience qu’il peut apporter quelque chose à l’autre.",
+      "passageEn": "In the business world, young people and seniors experience similar feelings of exclusion and devaluation.\nHowever, mentoring actions, carried out by seniors to guide young people on the job market or when creating their business, have existed for many years.\nMore surprisingly, reverse mentoring has recently appeared, where young people accustomed to digital tools introduce seniors to their use.\nSeniors gain new skills, and young people expand their network.\nIn times of crisis, this cooperation can constitute a means of defusing social tensions.\nPromoting intergenerational exchanges means helping to establish relationships where everyone realizes that they can bring something to the other.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Créer de nouvelles sources d’emploi.",
+          "en": "Create new sources of employment."
+        },
+        {
+          "key": "B",
+          "fr": "Éviter la solitude des personnes âgées.",
+          "en": "Avoiding loneliness among the elderly."
+        },
+        {
+          "key": "C",
+          "fr": "Instaurer des rapports de réciprocité.",
+          "en": "Establish reciprocal relationships."
+        },
+        {
+          "key": "D",
+          "fr": "Répondre à l’allongement de la durée de vie.",
+          "en": "Respond to the extension of lifespan."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST13-Q33",
+      "num": 33,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quel constat dresse le journaliste à propos de la réforme des rythmes scolaires ?",
+      "promptEn": "What observation does the journalist draw about the reform of school schedules?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Planter sur la réforme des rythmes scolaires, comme le fera la « conférence » installée aujourd’hui par le ministre de l’Éducation, c’est prendre en compte toute une série de paramètres qui n’ont rien à voir, ou si peu, avec l’école primaire.\nC’est s’intéresser aux évolutions de la famille et à la multiplication des horaires de travail dits « atypiques ».\nC’est examiner, du point de vue des collectivités locales, les conséquences financières et pratiques (transport scolaire, cantine, centres de loisirs) de tout changement éventuel dans l’organisation de la semaine.\nC’est encore recueillir l’avis des experts de la circulation routière et entendre les préoccupations des professionnels du tourisme.\nAutant dire que l’intérêt de l’enfant se trouve plus ou moins sacrifié sur l’autel du compromis.",
+      "passageEn": "To focus on the reform of school rhythms, as the “conference” set up today by the Minister of Education will do, is to take into account a whole series of parameters which have nothing, or very little, to do with primary school.\nIt means taking an interest in changes in the family and the multiplication of so-called “atypical” working hours.\nThis means examining, from the point of view of local authorities, the financial and practical consequences (school transport, canteen, leisure centers) of any possible change in the organization of the week.\nIt’s still gathering the opinions of road traffic experts and hearing the concerns of tourism professionals.\nSuffice it to say that the child's interests are more or less sacrificed on the altar of compromise.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les familles sont opposées à toute modification.",
+          "en": "The families are opposed to any changes."
+        },
+        {
+          "key": "B",
+          "fr": "Les impacts financiers demeurent insurmontables.",
+          "en": "The financial impacts remain insurmountable."
+        },
+        {
+          "key": "C",
+          "fr": "Les intérêts en jeu sont difficilement compatibles.",
+          "en": "The interests at stake are difficult to reconcile."
+        },
+        {
+          "key": "D",
+          "fr": "Les opinions des experts sont en total désaccord.",
+          "en": "Expert opinions are in complete disagreement."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST13-Q34",
+      "num": 34,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Qu’est-ce qui fait la singularité de cette exposition ?",
+      "promptEn": "What makes this exhibition unique?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Une exposition de l’Institut d’Art Contemporain de Villeurbanne est consacrée à l’Américain Jimmie Durham et à la Brésilienne Marie Thereza Alves.\nDepuis vingt ans, ils parcourent, au fil de leurs déplacements, le territoire méditerranéen et sont réunis au sein de cette exposition à la forme inédite.\nLe parcours se veut éloigné de tout didactisme, laissant assez d’espace au spectateur pour construire son propre récit autour d’une mer connue pour être le berceau fertile des civilisations.\nDans un jeu de matières, de couleurs et d’objets, tous tangibles. Durham et Alves tentent de décrypter une certaine pensée historique et mythologique, notamment en déjouant les codes classiques utilisés dans les musées.",
+      "passageEn": "An exhibition at the Institute of Contemporary Art of Villeurbanne is dedicated to the American Jimmie Durham and the Brazilian Marie Thereza Alves.\nFor twenty years, they have traveled the Mediterranean territory and are brought together in this exhibition in a unique format.\nThe route is intended to distance itself from any didacticism, leaving enough space for the viewer to construct their own story around a sea known to be the fertile cradle of civilizations.\nIn a play of materials, colors and objects, all tangible. Durham and Alves attempt to decipher a certain historical and mythological thought, in particular by thwarting the classic codes used in museums.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La liberté accordée aux visiteurs.",
+          "en": "The freedom granted to visitors."
+        },
+        {
+          "key": "B",
+          "fr": "La simplicité des moyens artistiques",
+          "en": "The simplicity of artistic means"
+        },
+        {
+          "key": "C",
+          "fr": "Le classicisme de sa présentation.",
+          "en": "The classicism of its presentation."
+        },
+        {
+          "key": "D",
+          "fr": "Le discours politique des plasticiens.",
+          "en": "The political discourse of visual artists."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST13-Q35",
+      "num": 35,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Selon l’auteur de ce texte, quelle ambition devraient avoir les enseignants ?",
+      "promptEn": "According to the author of this text, what ambition should teachers have?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Je suis persuadée que tous les enfants possèdent en eux la volonté de mettre en route leur imaginaire qui les pousse naturellement vers la littérature.\nMais si elle n’est pas stimulée, cette force peut s’éteindre.\nC’est la mission de l’école que de sensibiliser les élèves aux grands textes classiques.\nMalheureusement, elle y a renoncé.\nTrop souvent, les enseignants ont tendance à penser qu’ils sont réservés à l’élite.\nAlors qu’au contraire, l’école devrait donner un accès à la haute culture aux élèves qui arrivent avec un bagage moins fourni que les autres.",
+      "passageEn": "I am convinced that all children have within themselves the desire to unleash their imagination which naturally pushes them towards literature.\nBut if it is not stimulated, this force can die out.\nIt is the school's mission to raise students' awareness of the great classic texts.\nUnfortunately, she gave it up.\nToo often, teachers tend to think that they are reserved for the elite.\nWhereas, on the contrary, schools should provide access to high culture to students who arrive with less background than others.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Aborder des œuvres réputées difficiles avec leurs élèves.",
+          "en": "Discuss works deemed difficult with their students."
+        },
+        {
+          "key": "B",
+          "fr": "Encourager leurs élèves à écrire des textes littéraires.",
+          "en": "Encourage their students to write literary texts."
+        },
+        {
+          "key": "C",
+          "fr": "Inviter régulièrement des écrivains célèbres dans leur classe.",
+          "en": "Regularly invite famous writers to their class."
+        },
+        {
+          "key": "D",
+          "fr": "Monter des pièces de théâtre d’auteurs classiques.",
+          "en": "Put on plays by classic authors."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST13-Q36",
+      "num": 36,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Quel constat est dressé sur les jeux vidéo ?",
+      "promptEn": "What findings are made about video games?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Sexistes, les jeux vidéo ? Peut-être que oui, peut-être que non.\nEn tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même bien du mal à trouver un personnage principal féminin de jeu vidéo.\nIl y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire à un certain nombre de joueurs masculins.\nPour le reste, circulez, il n’y a - presque - rien d’autre à voir, si l’on balaye d’un coup de manette de jeu, au mieux, les princesses à sauver, au pire, les call girls de mafioso.\nPourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.",
+      "passageEn": "Sexist, video games? Maybe yes, maybe no.\nIn any case, browsing the aisles of Paris Games Week, the discerning eye will have a hard time finding a female main character in a video game.\nThere is the extremely famous Lara Croft from the video game Tomb Raider, with particularly imposing attributes, almost tailor-made to appeal to a certain number of male players.\nFor the rest, move on, there is - almost - nothing else to see, if you sweep away with a flick of the game controller, at best, the princesses to be saved, at worst, the mafioso call girls.\nHowever, the video game industry has become aware in recent years of the potential of the female gamer market.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La quasi-absence d’héroïnes.",
+          "en": "The virtual absence of heroines."
+        },
+        {
+          "key": "B",
+          "fr": "L’appel constant à la violence.",
+          "en": "The constant call for violence."
+        },
+        {
+          "key": "C",
+          "fr": "L’atténuation des clichés.",
+          "en": "The attenuation of clichés."
+        },
+        {
+          "key": "D",
+          "fr": "L’uniformité des scénarios.",
+          "en": "Uniformity of scenarios."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST13-Q37",
+      "num": 37,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Que pense Éliane Viennot de l’écriture inclusive ?",
+      "promptEn": "What does Éliane Viennot think of inclusive writing?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Défenseurs et détracteurs de l’écriture inclusive, qui consiste à féminiser les mots en plaçant entre des points la terminaison du féminin, s’écharpent sur cet épineux sujet.\nPour Éliane Viennot, il est important de défendre l’écriture inclusive qui, en remaniant l’orthographe, vise à combattre les stéréotypes sexistes.\nSelon elle, la langue structure notre représentation du monde.\nApprendre aux plus jeunes que le masculin l’emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes.\nElle rappelle de surcroît que la langue française a longtemps été plus égalitaire qu’elle ne l’est aujourd’hui : il y a eu une masculinisation délibérée du langage à partir du XVIIe siècle.\nCeux qui se piquaient alors de définir le bon usage en ont profité pour renforcer l’ordre masculin.",
+      "passageEn": "Defenders and detractors of inclusive writing, which consists of feminizing words by placing the ending of the feminine between periods, struggle on this thorny subject.\nFor Éliane Viennot, it is important to defend inclusive writing which, by reworking spelling, aims to combat sexist stereotypes.\nAccording to her, language structures our representation of the world.\nTeaching young people that the masculine prevails over the feminine can hardly contribute to forging egalitarian consciousnesses.\nIt also reminds us that the French language has long been more egalitarian than it is today: there has been a deliberate masculinization of the language from the 17th century.\nThose who prided themselves on defining good usage took the opportunity to strengthen the masculine order.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle favorise l’évolution des mentalités.",
+          "en": "It promotes the evolution of mentalities."
+        },
+        {
+          "key": "B",
+          "fr": "Elle incarne une première historique.",
+          "en": "It embodies a historic first."
+        },
+        {
+          "key": "C",
+          "fr": "Elle permet de moderniser le lexique.",
+          "en": "It allows us to modernize the lexicon."
+        },
+        {
+          "key": "D",
+          "fr": "Elle reflète les clivages de la société.",
+          "en": "It reflects the divisions in society."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST13-Q38",
+      "num": 38,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Qu’est-ce qui ressort du rapport Obergo concernant le télétravail ?",
+      "promptEn": "What emerges from the Obergo report regarding teleworking?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Non, tous les salariés ne sont pas faits pour le télétravailleur.\nLe rapport Obergo le prouve à travers soixante-quinze entretiens approfondis avec des télétravailleurs.\nLes résultats tordent le cou à une idée reçue : le télétravail serait l’organisation de demain car elle est bonne pour la productivité des entreprises et la qualité de vie des salariés.\nEn effet, tous les métiers et les personnalités ne sont pas adaptés au télétravail.\nLa réussite du télétravail exige des profils de salariés très spécifiques.\nParmi les conditions sine qua non : vouloir et aimer travailler seul, disposer d’une grande autonomie et posséder un logement pouvant accueillir un bureau isolé.\n« Autant de conditions difficiles à rassembler », constate Jean-Paul Boucher, commanditaire du rapport.",
+      "passageEn": "No, not all employees are made for teleworking.\nThe Obergo report proves this through seventy-five in-depth interviews with teleworkers.\nThe results debunk a preconceived idea: teleworking is the organization of tomorrow because it is good for business productivity and the quality of life of employees.\nIndeed, not all professions and personalities are suitable for teleworking.\nSuccessful teleworking requires very specific employee profiles.\nAmong the sine qua non conditions: wanting and liking to work alone, having a great deal of autonomy and having accommodation that can accommodate an isolated office.\n“So many difficult conditions to bring together,” notes Jean-Paul Boucher, sponsor of the report.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il donne satisfaction aux employés interrogés.",
+          "en": "It gives satisfaction to the employees interviewed."
+        },
+        {
+          "key": "B",
+          "fr": "Il est délicat à mettre en œuvre.",
+          "en": "It is difficult to implement."
+        },
+        {
+          "key": "C",
+          "fr": "Il impose une restructuration des services.",
+          "en": "It requires a restructuring of services."
+        },
+        {
+          "key": "D",
+          "fr": "Il nuit à la performance des cadres.",
+          "en": "It harms executive performance."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST13-Q39",
+      "num": 39,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Quel est l’objectif de l’IEPC ?",
+      "promptEn": "What is the objective of the IEPC?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Mara Maudet, à son arrivée en France, constate que la politique d’insertion des foyers démunis et celle dédiée à la petite enfance sont déconnectées l’une de l’autre.\nPour cette Brésilienne, « un parent sans emploi doit être prioritaire pour obtenir une place en crèche ».\nTout le contraire des critères actuels.\nElle crée alors l’IEPC (Institut d’éducation et des pratiques citoyennes) et constitue un réseau de crèches associatives dont le principe est qu’en échange d’une place pour son enfant sur une plage horaire de 13 heures, le parent célibataire - le plus souvent des mères - s’engage à trouver un emploi dans les mois suivants.\nIl bénéficie alors, dans les locaux de la crèche, d’un accompagnement professionnel personnalisé.",
+      "passageEn": "Mara Maudet, upon her arrival in France, noticed that the policy of integrating poor households and that dedicated to early childhood were disconnected from each other.\nFor this Brazilian woman, “an unemployed parent must be given priority to obtain a place in daycare”.\nQuite the opposite of current criteria.\nShe then created the IEPC (Institute of Education and Citizen Practices) and constituted a network of associative crèches whose principle is that in exchange for a place for their child over a 13-hour time slot, the single parent - most often mothers - undertakes to find a job in the following months.\nHe then benefits, in the nursery premises, from personalized professional support.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Embaucher des parents défavorisés.",
+          "en": "Hire disadvantaged parents."
+        },
+        {
+          "key": "B",
+          "fr": "Faciliter l’intégration professionnelle.",
+          "en": "Facilitate professional integration."
+        },
+        {
+          "key": "C",
+          "fr": "Proposer des tarifs préférentiels en crèche.",
+          "en": "Offer preferential rates in daycare."
+        },
+        {
+          "key": "D",
+          "fr": "Trouver un accueil provisoire pour les enfants.",
+          "en": "Find temporary accommodation for the children."
+        }
+      ],
+      "correct": "B"
+    }
+  ]
+}

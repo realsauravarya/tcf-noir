@@ -1,0 +1,1579 @@
+{
+  "id": "freetcf_reading_test8",
+  "section": "reading",
+  "title": "FreeTCF — Test 8",
+  "code": "OP-FREETCF-R-T8",
+  "sourcePdf": "",
+  "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test8&qnumber=1",
+  "questionCount": 39,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "questions": [
+    {
+      "id": "CE-TEST8-Q1",
+      "num": 1,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Où doit aller Taméo ?",
+      "promptEn": "Where should Tameo go?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Taméo,\nLe train de ta collègue allemande arrive à 15 heures.\nTu peux aller la chercher ?\nSMS 12 :14",
+      "passageEn": "Tameo,\nYour German colleague's train arrives at 3:00.\nCan you go get her?\nSMS 12:14",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La gare",
+          "en": "The station"
+        },
+        {
+          "key": "B",
+          "fr": "Au travail",
+          "en": "At work"
+        },
+        {
+          "key": "C",
+          "fr": "Chez une amie",
+          "en": "To a friend"
+        },
+        {
+          "key": "D",
+          "fr": "En Allemagne",
+          "en": "Germany"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST8-Q2",
+      "num": 2,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Qu’est-ce que cette annonce propose ?",
+      "promptEn": "What does this ad offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Vous êtes petit, blond, gros ?\nVous avez les cheveux longs ?\nVous voulez faire du cinéma ?\nContactez-nous au 05 45 87 86 68.",
+      "passageEn": "Are you little, blond, fat?\nDo you have long hair?\nYou want to do a movie?\nCall us at 05 45 87 86 68.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De changer de coiffure",
+          "en": "To change hairstyle"
+        },
+        {
+          "key": "B",
+          "fr": "De devenir mannequin",
+          "en": "To become a model"
+        },
+        {
+          "key": "C",
+          "fr": "De jouer un film",
+          "en": "To play a movie"
+        },
+        {
+          "key": "D",
+          "fr": "D’essayer un régime",
+          "en": "Trying a diet"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST8-Q3",
+      "num": 3,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Qu’est-ce que les parents payent pour cette activité ?",
+      "promptEn": "What do parents pay for this activity?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Visite d’un musée des beaux-arts vendredi prochain.\nMerci de donner deux tickets de métro à votre enfant.\nLe professeur.",
+      "passageEn": "Visit of a fine arts museum next Friday.\nThank you for giving your child two metro tickets.\nProfessor.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’entrée",
+          "en": "Entry"
+        },
+        {
+          "key": "B",
+          "fr": "Le guide",
+          "en": "The guide"
+        },
+        {
+          "key": "C",
+          "fr": "Le repas",
+          "en": "Meal"
+        },
+        {
+          "key": "D",
+          "fr": "Le transport",
+          "en": "Transport"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST8-Q4",
+      "num": 4,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Que cherche Pierre ?",
+      "promptEn": "What is Pierre looking for?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Vend Renault grise 50 000 km.\nClimatiseur automatique, airbag.\n4 vitres électriques, autoradio.\nBon état général, 2100 euros.\nContactez Pierre au 06 97 73 61 27.",
+      "passageEn": "Sell Renault grey 50,000 km.\nAutomatic air conditioner, airbag.\n4 electric windows, radio.\nGood general condition, 2100 euros.\nContact Pierre at 06 97 73 61 27.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un acheteur",
+          "en": "A buyer"
+        },
+        {
+          "key": "B",
+          "fr": "Un conseil",
+          "en": "Advice"
+        },
+        {
+          "key": "C",
+          "fr": "Un garage",
+          "en": "A garage"
+        },
+        {
+          "key": "D",
+          "fr": "Une voiture",
+          "en": "A car"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST8-Q5",
+      "num": 5,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que vont faire Sophie et Nadia à midi ?",
+      "promptEn": "What will Sophie and Nadia do at noon?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Sophie,\nRendez-vous vers midi en face du cinéma pour choisir un bijou pour Marie.\nNadia.",
+      "passageEn": "Sophie,\nSee you around noon in front of the cinema to choose a jewel for Marie.\nNadia.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Acheter un cadeau",
+          "en": "Buy a gift"
+        },
+        {
+          "key": "B",
+          "fr": "Déjeuner ensemble",
+          "en": "Lunch together"
+        },
+        {
+          "key": "C",
+          "fr": "Regarder un film",
+          "en": "Watch a movie"
+        },
+        {
+          "key": "D",
+          "fr": "Rencontrer une amie",
+          "en": "Meet a friend"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST8-Q6",
+      "num": 6,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Qu’est-ce que Maryse organise ?",
+      "promptEn": "What's Maryse planning?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Stéphane,\nTu peux apporter le dessert jeudi soir ? Claude s’occupe des entrées, Dominique des boissons et moi du plat principal.\nEn invités-surprises, d’autres copains de notre terminale S3.\nC’est super de se retrouver tous, dix ans après le lycée.\nMaryse.",
+      "passageEn": "Stéphane,\nCan you bring dessert Thursday night? Claude takes care of the entrances, Dominique drinks and I the main course.\nAs surprise guests, other friends from our senior S3.\nIt's great to meet everyone, ten years after high school.\nMaryse.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un concours de cuisine entre amis",
+          "en": "A cooking contest with friends"
+        },
+        {
+          "key": "B",
+          "fr": "Cuisiner entre anciens élèves",
+          "en": "Cooking between former students"
+        },
+        {
+          "key": "C",
+          "fr": "Un repas avec toute sa famille",
+          "en": "A meal with his whole family"
+        },
+        {
+          "key": "D",
+          "fr": "Une fête de fin d’année scolaire",
+          "en": "A school year end party"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST8-Q7",
+      "num": 7,
+      "level": "A2",
+      "points": 9,
+      "prompt": "À quoi sont conviés Madame et Monsieur Mroussi ?",
+      "promptEn": "What are Mrs. and Mr. Mroussis invited to?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Monsieur et Madame Mroussi,\nMonsieur l’Ambassadeur de France a le plaisir de vous inviter à dîner qu’il donnera en sa résidence, le jeudi 14 juillet à 20 heures, à l’occasion de la fête nationale.\nTenue de soirée exigée.\nRéponse : sécrétariat-ambafrance@gmail.com.",
+      "passageEn": "Sir and Mrs. Mroussi,\nMr. Ambassador of France is pleased to invite you to dinner which he will give in his residence on Thursday 14 July at 8 p.m. on the occasion of the national holiday.\nParty dress required.\nAnswer: secretary-ambafrance@gmail.com.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "À un repas officiel",
+          "en": "At an official meal"
+        },
+        {
+          "key": "B",
+          "fr": "À un spectacle musical",
+          "en": "To a musical show"
+        },
+        {
+          "key": "C",
+          "fr": "À une fête de fin d’année",
+          "en": "At a party at the end of the year"
+        },
+        {
+          "key": "D",
+          "fr": "À une soirée dansante",
+          "en": "To a dance party"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST8-Q8",
+      "num": 8,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Qu’annonce cette affiche ?",
+      "promptEn": "What does this poster announce?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "GRANDE MARCHE POUR DÉFENDRE NOS EMPLOIS\nMARDI 12 JUIN\nVENEZ NOMBREUX\nDÉPART PLACE DES NATIONS DEVANT LE CENTRE DES CONGRÈS À 10H.\nARRIVÉE PRÉVUE VERS MIDI DEVANT LA MAISON DES ENTREPRISES.\nBOULEVARD DES PLATANES.",
+      "passageEn": "GREAT MARKET TO DEFEND OUR EMPLOYMENT\nMARCH 12 JUNE\nCOME BACK\nFROM THE UNITED NATIONS TO THE CENTRE OF CONGRESS at 10 a.m.\nARRIVAL PREVIOUS TO MIDI BEFORE THE HOUSE OF BUSINESS.\nI don't know.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un salon des entrepreneurs",
+          "en": "An entrepreneurs’ fair"
+        },
+        {
+          "key": "B",
+          "fr": "Une compétition sportive",
+          "en": "A sporting competition"
+        },
+        {
+          "key": "C",
+          "fr": "Une conférence sur le chômage",
+          "en": "A conference on unemployment"
+        },
+        {
+          "key": "D",
+          "fr": "Une manifestation sociale",
+          "en": "A Social Event"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST8-Q9",
+      "num": 9,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que peut-on faire dans les endroits que propose Clémence ?",
+      "promptEn": "What can you do in the places Clémence offers?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Vous venez d’arriver à Lyon pour suivre des cours à l’université, mais vous ne connaissez pas la ville.\nProfitez des conseils de Clémence, lyonnaise, qui vous donne ses adresses pour dîner ou faire la fête le soir.\nlesconseilsdeclémence-lyon.fr",
+      "passageEn": "You have just arrived in Lyon to attend university courses, but you don't know the city.\nTake advantage of the advice of Clémence, Lyon, who gives you his addresses for dinner or party in the evening.\nclémence-lyon.fr",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Cuisiner",
+          "en": "Cook"
+        },
+        {
+          "key": "B",
+          "fr": "Étudier",
+          "en": "Study"
+        },
+        {
+          "key": "C",
+          "fr": "S’amuser",
+          "en": "Fun"
+        },
+        {
+          "key": "D",
+          "fr": "Se promener",
+          "en": "Walking"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST8-Q10",
+      "num": 10,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que nous propose le restaurant du 6 au 10 septembre ?",
+      "promptEn": "What does the restaurant offer from September 6 to 10?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Semaine du 6 au 10 septembre\nLe restaurant universitaire vous propose des recettes régionales variées au tarif normal.\nRendez-vous de 11 h 15 à 13 h dans la salle du premier étage.\nBon appétit !",
+      "passageEn": "Week of 6-10 September\nThe university restaurant offers a variety of regional recipes at the normal rate.\nMeeting from 11.15 a.m. to 1 p.m. in the first floor room.\nEnjoy!",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des cours de cuisine",
+          "en": "Cooking classes"
+        },
+        {
+          "key": "B",
+          "fr": "Des menus différents",
+          "en": "Different menus"
+        },
+        {
+          "key": "C",
+          "fr": "Des plats à emporter",
+          "en": "Takeaway meals"
+        },
+        {
+          "key": "D",
+          "fr": "Des tickets bon marché",
+          "en": "Cheap tickets"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST8-Q11",
+      "num": 11,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que peuvent faire les jeunes dans ce centre culturel ?",
+      "promptEn": "What can young people do in this cultural centre?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Vous pratiquez un instrument de musique ?\nVous avez entre 17 et 25 ans ?\nVenez jouer ensemble à la Maison de la Jeunesse et de la Culture.\nRendez-vous tous les mercredis entre 15 h et 19 h.\nEncadrement par nos animateurs.",
+      "passageEn": "Do you practice a musical instrument?\nAre you between 17 and 25?\nCome and play together at the Maison de la Jeunesse et de la Culture.\nSee you every Wednesday between 3:00 p.m. and 7:00 p.m.\nLeadership by our facilitators.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Apprendre à jouer d’un instrument de musique",
+          "en": "Learning to play a musical instrument"
+        },
+        {
+          "key": "B",
+          "fr": "Faire de la musique avec d’autres personnes",
+          "en": "Making music with other people"
+        },
+        {
+          "key": "C",
+          "fr": "Organiser des concerts de musique gratuits",
+          "en": "Organize free music concerts"
+        },
+        {
+          "key": "D",
+          "fr": "Rencontrer des professionnels de la musique",
+          "en": "Meet music professionals"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST8-Q12",
+      "num": 12,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quel est le problème de ces voitures ?",
+      "promptEn": "What's wrong with these cars?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Un salon automobile est un lieu de rêve, mais pas le salon de cette année.\nVoici mon classement des modèles les plus laids.\n1 - La VZ10 : un aspirateur sur quatre roues.\n2 - La Tala Aria : pas chère, mais pas belle non plus.\n3 - Le cabriolet Augustin : plus large que haute.\nVivement l’année prochaine !",
+      "passageEn": "A car show is a dream place, but not this year's show.\nThis is my ranking of the most ugly models.\n1 - The VZ10: a vacuum cleaner on four wheels.\n2 - The Tala Aria: not expensive, but not beautiful either.\n3 - The cabriolet Augustin: wider than high.\nReally next year!",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Leur couleur",
+          "en": "Their color"
+        },
+        {
+          "key": "B",
+          "fr": "Leur forme",
+          "en": "Their shape"
+        },
+        {
+          "key": "C",
+          "fr": "Leur prix",
+          "en": "Their price"
+        },
+        {
+          "key": "D",
+          "fr": "Leur taille",
+          "en": "Their size"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST8-Q13",
+      "num": 13,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Selon cet article, qu’apporte la pratique de deux langues ?",
+      "promptEn": "According to this article, what does practicing two languages bring?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Connaitre deux langues présente des avantages.\nLa gymnastique mentale du passage d’une langue à une autre est aussi une gymnastique des émotions et du comportement : quand on change de langue, on change de culture.\nQuand le bilingue utilise une langue, la deuxième est aussi activée dans le cerveau, comme pour une traduction.\nCette activité mentale est bénéfique pour le cerveau : elle aide à lutter contre certaines maladies.",
+      "passageEn": "Knowing two languages has advantages.\nThe mental gymnastics of the transition from one language to another is also a gymnastics of emotions and behavior: when you change your language, you change your culture.\nWhen bilingual uses a language, the second is also activated in the brain, as for a translation.\nThis mental activity is beneficial to the brain: it helps fight certain diseases.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle est bonne pour la santé",
+          "en": "She's good for health."
+        },
+        {
+          "key": "B",
+          "fr": "Elle facilite la socialisation",
+          "en": "It facilitates socialisation"
+        },
+        {
+          "key": "C",
+          "fr": "Elle développe la mémoire",
+          "en": "It develops memory"
+        },
+        {
+          "key": "D",
+          "fr": "Elle enrichit la personnalité",
+          "en": "It enriches the personality"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST8-Q14",
+      "num": 14,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que fait l’entreprise avec les téléphones portables ?",
+      "promptEn": "What does the company do with mobile phones?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Notre entreprise vous propose une formule simple.\nRendez-vous sur notre site internet où nous évaluons la valeur de votre téléphone portable.\nSi l’estimation du prix de votre téléphone vous convient, vous nous l’envoyez par la poste.\nEn échange, vous recevez la somme correspondante.\n50 000 téléphones ont ainsi été repris au prix moyen de 58 euros.\nCeux qui fonctionnent bien sont remis sur le marché en France et ailleurs.\nLa preuve qu’une deuxième vie est possible.",
+      "passageEn": "Our company offers you a simple formula.\nVisit our website where we evaluate the value of your mobile phone.\nIf the estimate of the price of your phone suits you, you send us by mail.\nIn return, you receive the corresponding amount.\n50,000 telephones were taken up at an average price of 58 euros.\nThose that work well are put back on the market in France and elsewhere.\nEvidence that a second life is possible.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle compare leurs caractéristiques",
+          "en": "It compares their characteristics"
+        },
+        {
+          "key": "B",
+          "fr": "Elle les donne à des associations",
+          "en": "It gives them to associations"
+        },
+        {
+          "key": "C",
+          "fr": "Elle les remet aux normes",
+          "en": "It gives them to the standards"
+        },
+        {
+          "key": "D",
+          "fr": "Elle les revend d’occasion",
+          "en": "It sells them once"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST8-Q15",
+      "num": 15,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que souhaite Jörg ?",
+      "promptEn": "What does Jörg want?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Madame,\nJe suis étudiant en français langue étrangère.\nJe suis passionné par la lecture et les arts.\nJ’aimerais faire un stage dans votre maison d’édition afin de mieux connaître ce domaine professionnel.\nJ’ai déjà plusieurs expériences comme libraire dans mon pays d’origine, la Norvège.\nJe suis responsable, dynamique et motivé.\nDans l’attente d’une réponse de votre part, veuillez accepter l’expression de mes sincères salutations.\nJörg Hans",
+      "passageEn": "Madam,\nI am a student in French as a foreign language.\nI am passionate about reading and the arts.\nI would like to do an internship in your publishing house to get to know this professional field better.\nI already have several experiences as a bookseller in my home country, Norway.\nI am responsible, dynamic and motivated.\nPending a reply from you, please accept the expression of my sincere greetings.\nJörg Hans",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Obtenir un poste chez un libraire",
+          "en": "Get a job at a bookseller"
+        },
+        {
+          "key": "B",
+          "fr": "Se spécialiser dans l’art et la culture",
+          "en": "Specialize in art and culture"
+        },
+        {
+          "key": "C",
+          "fr": "S’inscrire pour cours de langue",
+          "en": "Register for language courses"
+        },
+        {
+          "key": "D",
+          "fr": "Travailler dans une maison d’édition",
+          "en": "Working in a publishing house"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST8-Q16",
+      "num": 16,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Dans quel domaine l’INPI propose-t-elle son aide ?",
+      "promptEn": "In what area does INPI offer its assistance?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Pour devenir l’unique propriétaire de votre invention, vous devez déposer un dossier auprès de l’Institut National de la Propriété Intellectuelle (INPI).\nCela permettra de l’exploiter pendant 20 ans.\nCette démarche permet d’éviter qu’une invention qui répond à un problème technique donné soit commercialisée par d’autres.\nIl faut toutefois vérifier que celle-ci n’existe pas déjà sur le marché avant d’effectuer cette démarche.\nL’INPI peut vous aider à le savoir (au 08 20 21 32 13 ou sur www.inpi.fr).",
+      "passageEn": "To become the sole owner of your invention, you must file a file with the National Institute of Intellectual Property (INPI).\nThis will allow it to be exploited for 20 years.\nThis approach prevents an invention that responds to a given technical problem from being marketed by others.\nHowever, it must be verified that the market does not already exist before taking this step.\nThe INPI can help you find out (at 08 20 21 32 13 or www.inpi.fr).",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Dans la création d’entreprise",
+          "en": "Entrepreneurship"
+        },
+        {
+          "key": "B",
+          "fr": "Dans la promotion de produits",
+          "en": "In product promotion"
+        },
+        {
+          "key": "C",
+          "fr": "Dans la protection des droits",
+          "en": "In the protection of human rights"
+        },
+        {
+          "key": "D",
+          "fr": "Dans la rédaction des notices",
+          "en": "In writing the records"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST8-Q17",
+      "num": 17,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que propose cet éditeur ?",
+      "promptEn": "What does this publisher offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Vous n’avez plus le courage d’ouvrir un magazine.\nVous ne prenez plus le temps de lire, votre emploi du temps est surchargé, vous passez du temps dans les transports…\nAlors retrouvez le plaisir de la lecture différemment.\nSocrate Édition transforme la presse écrite en presse audio et garantit la qualité de la lecture grâce à des comédiens.\nVous suivez ainsi l’actualité et vous continuez à vous informer.\nRetrouvez nos offres sur notre site internet.",
+      "passageEn": "You no longer have the courage to open a magazine.\nYou no longer take the time to read, your schedule is overloaded, you spend time in transportation...\nThen find the pleasure of reading differently.\nSocrates Edition transforms the print press into an audio press and guarantees the quality of reading through actors.\nYou follow the news and continue to inform yourself.\nFind our offers on our website.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des enregistrements sonores d’article de journal",
+          "en": "Audio recordings of newspaper articles"
+        },
+        {
+          "key": "B",
+          "fr": "Des extraits choisis de romans classiques",
+          "en": "Selected excerpts from classic novels"
+        },
+        {
+          "key": "C",
+          "fr": "Des publications résumées des contenus de sites web",
+          "en": "Publication summaries of website content"
+        },
+        {
+          "key": "D",
+          "fr": "Des sélections de répliques de théâtres célèbres",
+          "en": "Replica selections of famous theatres"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST8-Q18",
+      "num": 18,
+      "level": "B1",
+      "points": 15,
+      "prompt": "À qui s’adresse ce message ?",
+      "promptEn": "Who is this message for?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Notre association peut aider les étudiants qui habitent seuls et les personnes qui ne gagnent pas beaucoup d’argent à payer leur loyer.\nCette aide peut aller jusqu’à 75% de votre loyer et vous permet d’obtenir une réduction sur les frais d’électricité et de gaz.\nPour savoir si vous pouvez recevoir cette aide, plusieurs solutions s’offrent à vous :\n1 - Vous rencontrez un des conseillers de notre association qui ouvrira un dossier de demande avec vous.\n2 - Vous remplissez le questionnaire d’allocation logement sur notre site web.",
+      "passageEn": "Our association can help students who live alone and people who do not earn much money to pay their rent.\nThis aid can go up to 75% of your rent and allows you to get a reduction on electricity and gas costs.\nTo find out if you can receive this help, several solutions are available:\n1 - You meet one of the advisors of our association who will open an application file with you.\n2 - You complete the housing allowance questionnaire on our website.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Aux familles qui ont des factures élevées",
+          "en": "Families with high bills"
+        },
+        {
+          "key": "B",
+          "fr": "Aux jeunes qui veulent vivre en colocation",
+          "en": "To young people who want to live together"
+        },
+        {
+          "key": "C",
+          "fr": "Aux locataires qui ont de faibles revenus",
+          "en": "To tenants with low incomes"
+        },
+        {
+          "key": "D",
+          "fr": "Aux personnes qui cherchent un logement",
+          "en": "To persons seeking housing"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST8-Q19",
+      "num": 19,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quelle est la conclusion de cette étude ?",
+      "promptEn": "What is the conclusion of this study?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les repas servis dans les avions de ligne ont toujours été tristement réputés pour leur fadeur.\nMais il semblerait que les chefs n’y soient pour rien.\nD’après une étude, les nuisances sonores importantes peuvent en effet réduire la sensibilité des palais, rendant la nourriture peu savoureuse.\nLe vrombissement des réacteurs expliquerait le peu d’enthousiasme des passagers pour les plateaux servis à bord.\nLes chercheurs ont aussi découvert que des sons agréables pouvaient faire mieux apprécier les mets.",
+      "passageEn": "Meals served on airline planes have always been sadly reputed for their flair.\nBut it seems that the leaders are not responsible for it.\nAccording to one study, significant noise can reduce the sensitivity of palates, making food unsavoury.\nThe crash of the reactors would explain the lack of enthusiasm of the passengers for the trays served on board.\nThe researchers also found that pleasant sounds could make the dishes better appreciated.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’anxiété en avion diminue la sensation de faim",
+          "en": "Aeroplane anxiety decreases the feeling of hunger"
+        },
+        {
+          "key": "B",
+          "fr": "La qualité de la nourriture se détériore en altitude",
+          "en": "Food quality deteriorates in altitude"
+        },
+        {
+          "key": "C",
+          "fr": "Le bruit altère le sens du goût des passagers",
+          "en": "Noise alters the taste of passengers"
+        },
+        {
+          "key": "D",
+          "fr": "Les plats proposés en vol manquent de saveur",
+          "en": "The dishes offered in flight lack flavor"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST8-Q20",
+      "num": 20,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel est l’objectif des conseils donnés dans ce texte ?",
+      "promptEn": "What is the purpose of the advice given in this text?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Ralentissement du traitement de l’information, baisse de l’attention et de notre mémorisation à court terme.\nAvec l’âge, le vieillissement du cerveau semble inévitable. Pourtant, notre mode de vie peut y remédier.\nIl est ainsi primordial, après la soixantaine, de conserver une vie active, physiquement par une pratique sportive régulière, et aussi intellectuellement en sollicitant nos fonctions mentales par un apprentissage permanent.\nPour cela, il est essentiel de garder une vie sociale riche d’interactions avec les autres et également de cultiver les activités associatives ou sportives, par exemple.",
+      "passageEn": "Slowing information processing, decreasing attention and short-term memorization.\nWith age, brain aging seems inevitable. Yet, our way of life can help.\nIt is therefore essential, after sixty years, to maintain an active life, physically through regular sports, and also intellectually by soliciting our mental functions through continuous learning.\nFor this, it is essential to keep a social life rich in interactions with others and also to cultivate associative or sporting activities, for example.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Améliorer les capacités physiques",
+          "en": "Improving physical capacity"
+        },
+        {
+          "key": "B",
+          "fr": "Découvrir de nouveaux types de sports",
+          "en": "Discover new types of sports"
+        },
+        {
+          "key": "C",
+          "fr": "Développer le cercle de ses relations sociales",
+          "en": "Developing the circle of social relations"
+        },
+        {
+          "key": "D",
+          "fr": "Maintenir les performances de la mémoire",
+          "en": "Maintain memory performance"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST8-Q21",
+      "num": 21,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Que veulent les néo-ruraux ?",
+      "promptEn": "What do neo-rurals want?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "LA NÉO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE DE SOCIÉTÉ.\nCette dénomination date des années 70 : c’est le retour à la terre.\nAlors que la désertification des campagnes se poursuit, un mouvement de population inverse s’opère.\nIl concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de Mai 68. Issues de toutes les classes sociales, elles ne recherchent pas spécialement le confort.\nElles veulent avant tout vivre une expérience, ce qui les différencie de la population locale et ne facilite pas leur intégration.",
+      "passageEn": "NEO-RURALITY IS TO BE A SOCIETY PHENOMENE.\nThis name dates from the 1970s: it is the return to land.\nAs the desertification of the countryside continues, a population movement reverses.\nIt concerns young people, without children, bearing the contestative values of May 68. From all social classes, they do not specifically seek comfort.\nAbove all, they want to have an experience, which distinguishes them from the local population and does not facilitate their integration.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Accéder à la propriété privée",
+          "en": "Access to private property"
+        },
+        {
+          "key": "B",
+          "fr": "Avoir un mode de vie économique",
+          "en": "Having an economic lifestyle"
+        },
+        {
+          "key": "C",
+          "fr": "Participer à la vie associative",
+          "en": "Participate in the association life"
+        },
+        {
+          "key": "D",
+          "fr": "Tenter une nouvelle aventure",
+          "en": "Trying a new adventure"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST8-Q22",
+      "num": 22,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Qu’est-ce qui a guidé l’auteur dans ses choix professionnels ?",
+      "promptEn": "What guided the author in his professional choices?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Un jour, en réfléchissant aux raisons qui m’avaient éloigné d’une carrière universitaire pourtant bien partie afin de me consacrer à mon travail de médecin praticien, j’ai compris que mon choix tenait en partie du fait que l’on rirait beaucoup plus au contact des êtres humains plongés dans la vie qu’à celui des chercheurs.\nComme un animal qui migre vers le sud en hiver, j’avais suivi le soleil de cette vibration qui fabrique du bonheur, du lien, de la santé.\nJe ne l’ai jamais regretté.",
+      "passageEn": "One day, thinking about the reasons why I had moved away from a university career, which had gone so far as to devote myself to my work as a medical practitioner, I realized that my choice was in part due to the fact that there would be a lot more fun in contact with human beings immersed in life than with researchers.\nAs an animal migrating south in winter, I had followed the sun with this vibration that makes happiness, bond, health.\nI never regretted it.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’attirance pour les études",
+          "en": "The attraction to studies"
+        },
+        {
+          "key": "B",
+          "fr": "L’appel des pays chauds",
+          "en": "The call of hot countries"
+        },
+        {
+          "key": "C",
+          "fr": "Le besoin d’interaction social",
+          "en": "The need for social interaction"
+        },
+        {
+          "key": "D",
+          "fr": "Le désir de reconnaissance",
+          "en": "The desire for recognition"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST8-Q23",
+      "num": 23,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Que pense cette personne de ce film ?",
+      "promptEn": "What does this person think of this movie?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Difficile d’affirmer qu’on attendait beaucoup de ce film.\nEn effet, avec le réalisateur du très moyen Maison bleue aux commandes, Franck Christian et Articus dans les rôles principaux, cette comédie partait avec plusieurs handicaps du côté du capital sympathie.\nDes handicaps qui allaient demander un bon paquet de qualités pour nous convaincre qu’Imperturbable n’était pas juste un énième bouche-trou pour prime time télévisuel tel que l’on continue à en voir toutes les semaines.\nRésultat : ô miracle, les qualités d’un bon film sont là ! Et même plus encore !",
+      "passageEn": "Hard to say that much was expected of this film.\nIndeed, with the director of the very medium Blue House in charge, Franck Christian and Articus in the main roles, this comedy left with several handicaps on the side of sympathy capital.\nhandicaps that were going to ask for a good package of qualities to convince us that Imperturbable was not just an umpteenth hole for TV prime time such as we keep seeing every week.\nResult: O miracle, the qualities of a good film are there! And even more!",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle le trouve juste bon pour la télévision",
+          "en": "She just thinks it's good for TV."
+        },
+        {
+          "key": "B",
+          "fr": "Elle trouve certaines scènes très amusantes",
+          "en": "She finds some scenes very fun"
+        },
+        {
+          "key": "C",
+          "fr": "Elle trouve l’ensemble très réussi",
+          "en": "She finds the whole very successful"
+        },
+        {
+          "key": "D",
+          "fr": "Elle trouve les acteurs très peu crédibles",
+          "en": "She finds the actors very unbelievable"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST8-Q24",
+      "num": 24,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Sur quel point porte la critique négative faite à ce restaurant ?",
+      "promptEn": "What is the negative review about this restaurant about?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La Maison de campagne\nCe restaurant offre à sa clientèle un bel espace articulé en trois salles : cuisine, salle à manger et salon, décorés dans un joli style provençal.\nOn choisit même sa bouteille de vin à la cave, comme à la maison !\nMalheureusement, bien que les plats proposés soient élaborés à partir de produits frais sélectionnés au marché, la cuisine reste une cuisine vue et revue, tellement prévisible qu’il vaudra mieux choisir un restaurant en ville plutôt que se perdre dans cette campagne-là.",
+      "passageEn": "The Country House\nThis restaurant offers its clients a beautiful articulated space in three rooms: kitchen, dining room and living room, decorated in a nice Provencal style.\nWe even choose his bottle of wine from the cellar, like at home!\nUnfortunately, although the dishes offered are made from fresh produce selected from the market, the cuisine remains a sighted and revised cuisine, so predictable that it will be better to choose a restaurant in the city rather than get lost in that countryside.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’originalité des plats",
+          "en": "Original dishes"
+        },
+        {
+          "key": "B",
+          "fr": "La qualité des produits",
+          "en": "Quality of products"
+        },
+        {
+          "key": "C",
+          "fr": "Le cadre du restaurant",
+          "en": "The restaurant setting"
+        },
+        {
+          "key": "D",
+          "fr": "Le prix des menus",
+          "en": "The price of menus"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST8-Q25",
+      "num": 25,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Qu’apprend-on sur l’enseignement du code à l’école ?",
+      "promptEn": "What do we learn about school code teaching?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "L’éducation nationale française vient d’inscrire aux programmes scolaires une initiation à la programmation informatique, appelée « code ».\nLe but n’est pas de faire de tous les enfants des informaticiens, mais il est clair que se limiter à être uniquement un utilisateur passif constituera, par la suite, un handicap professionnel.\nLe chantier est immense, car il faut introduire cette nouvelle matière sans compter sur suffisamment de professeurs formés pour cela.\nEn effet, la vitesse à laquelle les technologies numériques ont changé a été bien supérieure à celle de l’évolution de la formation des équipes pédagogiques.",
+      "passageEn": "French national education has just enrolled in school curricula an introduction to computer programming, called \"code\".\nThe aim is not to make all children computer specialists, but it is clear that being limited to being only a passive user will subsequently be a professional handicap.\nThe project is immense, because we must introduce this new subject without counting on enough teachers trained for it.\nIndeed, the speed at which digital technologies have changed has been much higher than that of the evolution of training of teaching teams.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les enfants ont des difficultés de concentration dans ce domaine",
+          "en": "Children have difficulty concentrating in this area"
+        },
+        {
+          "key": "B",
+          "fr": "Les équipements informatiques des écoles sont devenus obsolètes",
+          "en": "Computer equipment in schools has become obsolete"
+        },
+        {
+          "key": "C",
+          "fr": "Les établissements doivent se doter d’une connexion illimitée",
+          "en": "Institutions must have unlimited connection"
+        },
+        {
+          "key": "D",
+          "fr": "Les professeurs avec des compétences nécessaires sont rares",
+          "en": "Teachers with necessary skills are rare"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST8-Q26",
+      "num": 26,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel est l’objectif de ce projet ?",
+      "promptEn": "What is the objective of this project?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Suite au peu d’intérêt porté à la formation professionnelle à Montréal, cinq comités scolaires ont décidé de lancer un projet pour encourager les élèves à choisir cette voie plutôt que celle des études longues.\nIls ont ainsi créé un guide organisationnel et pédagogique régional, un outil qui servira aux enseignants pour faire connaître aux élèves les différentes possibilités de carrière dans la formation en apprentissage.\n« D’ici dix ans, 30 % des besoins de main-d’œuvre vont exiger des compétences professionnelles, pas des diplômes universitaires », a rappelé Antonio Bernard, l’un des principaux créateurs du projet.",
+      "passageEn": "Following the lack of interest in vocational training in Montreal, five school committees decided to launch a project to encourage students to choose this route rather than that of long-term studies.\nThey have created a regional organizational and pedagogical guide, a tool that will be used by teachers to educate students about different career opportunities in apprenticeship training.\n\" Within ten years, 30% of labour needs will require professional skills, not university degrees,\" said Antonio Bernard, one of the project's main creators.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Faire la promotion de l’apprentissage d’un métier auprès des jeunes",
+          "en": "Promoting apprenticeship in a trade among young people"
+        },
+        {
+          "key": "B",
+          "fr": "Former les professeurs à de nouvelles méthodes d’enseignement",
+          "en": "Train teachers in new teaching methods"
+        },
+        {
+          "key": "C",
+          "fr": "Présenter les opportunités de stages en entreprise dans la région",
+          "en": "Present business internship opportunities in the region"
+        },
+        {
+          "key": "D",
+          "fr": "Proposer aux étudiants des stratégies de recherche d’emploi",
+          "en": "Offer students employment search strategies"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST8-Q27",
+      "num": 27,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Qu’apprend-on sur la communication numérique ?",
+      "promptEn": "What do we learn about digital communication?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "En écrivant à la main, chacun trouve son moyen de tracer son rythme et choisit son moment et ses mots.\nLe monde de la communication par texto, lui, est celui d’une communication homogène.\nAvec la numérisation des échanges, on ne connaît plus l’attente d’une lettre ou d’une carte postale.\nRendez-vous avec un ami : un SMS pour dire qu’on arrive dans cinq minutes, un autre dès qu’on est arrivé, un autre si on est en retard.\nBienvenue dans un monde sans attente où tous les vides doivent être comblés.",
+      "passageEn": "By writing by hand, everyone finds their way to plot their rhythm and chooses their time and words.\nThe world of text communication is that of homogeneous communication.\nWith the digitisation of exchanges, we no longer know how to expect a letter or postcard.\nMeet a friend: one text message to say we're coming in five minutes, another as soon as we get there, another if we're late.\nWelcome to a world without waiting where all voids must be filled.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle appauvrit le lexique courant",
+          "en": "It impoverishes the current lexicon"
+        },
+        {
+          "key": "B",
+          "fr": "Elle modifie le rapport au temps",
+          "en": "It modifies the relationship to time"
+        },
+        {
+          "key": "C",
+          "fr": "Elle provoque la fin du courrier postal",
+          "en": "It causes the end of postal mail"
+        },
+        {
+          "key": "D",
+          "fr": "Elle transforme le geste graphique",
+          "en": "It transforms the graphic gesture"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST8-Q28",
+      "num": 28,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Selon l’auteur, qu’est-ce qui explique la passion du public pour l’actrice Marilyn Monroe ?",
+      "promptEn": "According to the author, what explains the public's passion for the actress Marilyn Monroe?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Marilyn Monroe\nétait une grande actrice, mais aussi une énigme.\nCe qui est frappant, c’est que tout le monde l’aime.\nIl y a toujours, toutes générations confondues, une tendresse, une compréhension, un attachement à son égard.\nSon souvenir reste vif. Elle voulait que ce soit toujours mieux. Toujours plus intense.\nElle était en quête de l’absolu, ce qui se traduisait à l’écran par un don de soi total.\nElle ne comptait pas.\nEt Marilyn Monroe continue de hanter les consciences parce qu’elle a donné plus que d’autres.",
+      "passageEn": "Marilyn Monroe\nwas a great actress, but also a riddle.\nWhat's striking is that everyone loves him.\nThere is always, all generations combined, tenderness, understanding and attachment to him.\nHis memory remains alive. She wanted it to be always better. More intense.\nShe was in search of the absolute, which translated on the screen into a total self-giving.\nShe didn't count.\nAnd Marilyn Monroe continues to haunt consciences because she gave more than others.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’affectation qu’elle portait à ses admirateurs",
+          "en": "The assignment she carried to her admirers"
+        },
+        {
+          "key": "B",
+          "fr": "L’originalité qui caractérisait le choix de ses rôles",
+          "en": "The originality that characterized the choice of his roles"
+        },
+        {
+          "key": "C",
+          "fr": "La générosité qu’elle manifestait dans sa vie",
+          "en": "The generosity she showed in her life"
+        },
+        {
+          "key": "D",
+          "fr": "La séduction qui était son principal atout",
+          "en": "The seduction which was its main asset"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST8-Q29",
+      "num": 29,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quelle relation Claude Lévi-Strauss a-t-il avec la photographie ?",
+      "promptEn": "What relationship does Claude Lévi-Strauss have with photography?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Je photographiais parce qu’il le fallait, mais avec toujours le sentiment que cela représentait une perte de temps, une perte d’attention.\nPourtant, j’ai beaucoup aimé et pas mal pratiqué la photographie dans mon adolescence.\nMon père était artiste peintre et bricolait beaucoup la photo.\nMais la photographie constitue un métier à part, si je puis dire.\nCe que j’ai fait est un travail de photographe au niveau zéro.\nJ’ai publié un livre de photos (Saudades do Brazil, que l’on peut traduire par Nostalgie du Brésil) parce qu’autour de moi, on a beaucoup insisté.\nL’éditeur a choisi un peu moins de 200 clichés parmi tant d’autres.",
+      "passageEn": "I was photographing because it was necessary, but always with the feeling that it was a waste of time, a loss of attention.\nYet I loved and did not practice photography badly in my teens.\nMy father was a painter and made a lot of pictures.\nBut photography is a separate profession, if I may say so.\nWhat I did was a photographer's job at the zero level.\nI have published a photo book (Saudades do Brazil, which can be translated by Nostalgia of Brazil) because around me there was a lot of emphasis.\nThe publisher chose a little less than 200 photos from so many others.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il a hérité de son père cette fascination qui ne l’a jamais quitté",
+          "en": "He inherited from his father this fascination that never left him"
+        },
+        {
+          "key": "B",
+          "fr": "Il a longtemps souhaité la publication de ses photographies",
+          "en": "He longed for the publication of his photographs"
+        },
+        {
+          "key": "C",
+          "fr": "Il n’a jamais aimé la photographie qu’il considère comme une perte de temps",
+          "en": "He never liked the photography he considered a waste of time"
+        },
+        {
+          "key": "D",
+          "fr": "Il déclare que la photographie était une part nécessaire, mais non essentielle à son travail",
+          "en": "He states that photography was a necessary part, but not essential to his work."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST8-Q30",
+      "num": 30,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Qu’explique le texte au sujet de l’éducation des enfants ?",
+      "promptEn": "What does the text explain about child education?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Dans une éducation qui prône l’épanouissement de l’enfant, l’obéissance a mauvaise presse.\nEn partie parce qu’elle est confondue avec la soumission.\nMais ça n’en est pas une.\nC’est une construction culturelle qui demande aussi aux parents de se contrôler.\nC’est de ce mouvement de retenue que naît l’obéissance intelligente qui fait appel à la participation active de l’enfant et qui est basée sur le respect réciproque, contrairement à celle obtenue par la contrainte et la menace.\nL’obéissance intelligente demande de réajuster en permanence ses exigences en fonction de l’âge de l’enfant, car le rôle des parents est d’accompagner leur enfant jusqu’au point où il va conquérir sa liberté.\nOr ce passage ne se fait jamais dans la soumission.",
+      "passageEn": "In an education that advocates child development, obedience has bad press.\nPartly because it is confused with submission.\nBut it's not.\nIt is a cultural construction that also requires parents to control themselves.\nIt is from this movement of restraint that intelligent obedience is born that calls for the active participation of the child and is based on mutual respect, contrary to that obtained by coercion and threat.\nSmart obedience requires constant adjustment of its requirements according to the child's age, as the role of parents is to accompany their child to the point where he or she will conquer his or her freedom.\nThis passage is never made in submission.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle doit se fonder sur l’estime mutuelle",
+          "en": "It must be based on mutual esteem"
+        },
+        {
+          "key": "B",
+          "fr": "Elle s’obtient par le recours à l’autorité",
+          "en": "It is obtained by recourse to the authority"
+        },
+        {
+          "key": "C",
+          "fr": "Elle passe par le suivi de règles immuables",
+          "en": "It goes through the monitoring of immutable rules"
+        },
+        {
+          "key": "D",
+          "fr": "Elle repose sur la quête du bonheur",
+          "en": "It rests on the quest for happiness"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST8-Q31",
+      "num": 31,
+      "level": "C1",
+      "points": 26,
+      "prompt": "À quelle difficulté se heurtent les spécialistes ?",
+      "promptEn": "What difficulties do specialists face?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Solitude, conflits avec les parents, difficultés scolaires : les adolescents peuvent se confier sur des sites spécialisés, où leur parole sera prise en compte.\nFil Santé Jeune a vu ses visites augmenter de 313 % ces dernières années.\nDe l’autre côté de l’écran, animateurs et psychologues s’efforcent de maintenir le contact et de prolonger la discussion.\nL’entreprise est délicate puisque les regards et les gestes ne peuvent être pris en compte par les professionnels.\nLe réconfort naît aussi, et peut-être avant tout, des autres internautes qui vivent une situation similaire.",
+      "passageEn": "Solitude, conflicts with parents, difficulties in school: adolescents can rely on specialized sites where their words will be taken into account.\nFil Santé Jeune has seen its visits increase by 313% in recent years.\nOn the other side of the screen, facilitators and psychologists try to maintain contact and prolong the discussion.\nThe company is delicate since the eyes and gestures cannot be taken into account by professionals.\nComfort also arises, and perhaps above all, from other Internet users who experience a similar situation.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’absence totale des signes visuels du langage",
+          "en": "The total absence of visual signs of language"
+        },
+        {
+          "key": "B",
+          "fr": "L’opposition des parents à leur intervention",
+          "en": "Parents' opposition to their intervention"
+        },
+        {
+          "key": "C",
+          "fr": "La nécessité de modérer le ton des échanges",
+          "en": "The need to moderate the tone of exchanges"
+        },
+        {
+          "key": "D",
+          "fr": "Les nombreuses remarques des participants",
+          "en": "The many comments from the participants"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST8-Q32",
+      "num": 32,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Selon cet article, pourquoi l’Islande avait-elle souhaité entrer dans l’Union européenne ?",
+      "promptEn": "According to this article, why did Iceland wish to enter the European Union?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La Commission européenne s’était penchée sur la demande d’adhésion à l’Union de l’Islande moins de deux semaines après la requête, preuve que le pays possédait des atouts indéniables.\nJusqu’alors, l’Islande avait été peu disposée à entrer dans l’Union.\nToutefois, suite à l’effondrement de ses principaux établissements financiers et à la chute du cours de la couronne, la monnaie islandaise, le pays avait vu dans cette adhésion et dans l’adoption de l’euro un moyen de stabiliser son économie.\nPour le président de l’Union, cette volonté d’intégrer l’espace européen renforçait la crédibilité du projet communautaire de l’ancien continent.\nL’Islande avait fini par retirer sa demande suite à un changement de gouvernement et pour éviter des sujets épineux comme les quotas de pêche.",
+      "passageEn": "The European Commission had considered the application for membership of the Iceland Union less than two weeks after the application, proof that the country had undeniable advantages.\nUntil then, Iceland had been reluctant to enter the Union.\nHowever, following the collapse of its main financial institutions and the fall in the price of the crown, the Icelandic currency, the country had seen in the accession and adoption of the euro as a means of stabilizing its economy.\nFor the President of the Union, this desire to integrate the European area strengthened the credibility of the EU project in the former continent.\nIceland had eventually withdrawn its request following a change of government and to avoid thorny issues such as fishing quotas.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour bénéficier des aides financières de l’Union",
+          "en": "To benefit from Union financial aid"
+        },
+        {
+          "key": "B",
+          "fr": "Pour mieux contrôler ses établissements financiers",
+          "en": "To better control its financial institutions"
+        },
+        {
+          "key": "C",
+          "fr": "Pour redonner de la valeur à la monnaie nationale",
+          "en": "To restore value to the national currency"
+        },
+        {
+          "key": "D",
+          "fr": "Pour sortir de la crise que son économie subissait",
+          "en": "To get out of the economic crisis"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST8-Q33",
+      "num": 33,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quelle est l’idée abordée par le texte ?",
+      "promptEn": "What is the idea addressed by the text?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le terme « famille monoparentale » évoque le plus souvent les mères qui élèvent seules leurs enfants, éludant la réalité des pères confrontés à cette situation.\nLe développement de la garde alternée a conduit les pères à faire face à des situations auxquelles ils n’étaient pas forcément préparés.\nDe même que les femmes qui élèvent seules leurs enfants sont parfois démunies par l’absence du père, notamment pour exercer leur autorité.\nCertains hommes ont du mal à trouver leur juste place.\nCes hommes font encore l’objet d’un regard particulier de la société.\nContrairement aux mères, ils doivent très souvent justifier leur statut.\nOn considère encore qu’un enfant, dans les premières années de sa vie, ne peut grandir correctement qu’en présence d’une figure maternelle.",
+      "passageEn": "The term \"single parent family\" most often refers to mothers who raise their children alone, avoiding the reality of fathers facing this situation.\nThe development of alternating custody has led fathers to face situations that they were not necessarily prepared for.\nJust as women who raise their children alone are sometimes deprived by the absence of the father, especially in order to exercise their authority.\nSome men find it hard to find their right place.\nThese men are still the subject of a special look at society.\nUnlike mothers, they often have to justify their status.\nIt is still considered that a child, in the early years of his or her life, can only grow properly in the presence of a maternal figure.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’absence du père oblige les mères à mettre leur vie affective entre parenthèses",
+          "en": "The absence of a father forces mothers to put their emotional lives on hold"
+        },
+        {
+          "key": "B",
+          "fr": "La société actuelle accepte mal qu’un enfant soit élevé uniquement par son père",
+          "en": "Current society does not accept that a child is raised only by his father"
+        },
+        {
+          "key": "C",
+          "fr": "Les pères considèrent que l’absence de la mère doit être absolument compensée",
+          "en": "Fathers consider that the absence of the mother must be absolutely compensated"
+        },
+        {
+          "key": "D",
+          "fr": "Les pères seuls reconstruisent vite une vie de couple après une séparation",
+          "en": "Single fathers quickly rebuild a life as a couple after a separation"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST8-Q34",
+      "num": 34,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quel est le résultat de l’étude présentée par ce texte ?",
+      "promptEn": "What is the result of the study presented by this text?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Des chercheurs mettent en doute l’idée répandue que la langue que nous parlons influence notre façon de penser.\nIls présentent une recherche sur l’ordre des mots dans la phrase : sujet, verbe, objet pour certaines langues ; sujet, objet et verbe pour d’autres.\nLeurs 40 sujets, locuteurs d’anglais, d’espagnol, de mandarin, de turc, ont décrit des séquences vidéo dans leur langue d’abord, puis en utilisant des gestes.\nSi les descriptions verbales diffèrent dans l’ordre des mots selon la langue, les descriptions faites avec les mains reprenaient toutes le même ordre (sujet, objet, verbe), suivant celui des langues des signes inventés par des locuteurs sourds.",
+      "passageEn": "Researchers question the widespread idea that the language we speak influences our thinking.\nThey present a search on the order of words in the sentence: subject, verb, object for certain languages; subject, object and verb for others.\nTheir 40 subjects, speakers of English, Spanish, Mandarin, Turkish, described video sequences in their language first, then using gestures.\nIf the verbal descriptions differ in the order of the words according to the language, the descriptions made with the hands all took the same order (subject, object, verb), following that of the languages of signs invented by deaf speakers.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les gestes révèleraient systématiquement la langue maternelle des locuteurs",
+          "en": "Gestures would systematically reveal the native language of the speakers"
+        },
+        {
+          "key": "B",
+          "fr": "Il existerait un ordre universel de la pensée indépendamment de l’ordre linguistique",
+          "en": "There would be a universal order of thought independently of the linguistic order"
+        },
+        {
+          "key": "C",
+          "fr": "Il y aurait autant de façons de penser que de structures de langue différentes",
+          "en": "There would be as many ways of thinking as there are different language structures"
+        },
+        {
+          "key": "D",
+          "fr": "Les structures des langues seraient dépendantes de notre expérience du monde",
+          "en": "The structures of languages would depend on our experience of the world"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST8-Q35",
+      "num": 35,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Que reprochent les députés à la semaine de quatre jours ?",
+      "promptEn": "What do Members of Parliament blame for the four-day week?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Très controversée, la semaine des quatre jours à l’école est dénoncée dans un rapport parlementaire.\nLes députés proposent de revenir à la semaine de quatre journées et demie ainsi que de réduire la période des vacances estivales.\nLa mission parlementaire livre des conclusions sévères à l’encontre du rythme scolaire actuel, qui serait « aberrant » et « délirant » pour les écoliers.\nSelon un député, on peut dire a posteriori que ce fut une erreur de privilégier le rythme des parents et des enseignants au détriment de celui des enfants.\nDit-il : « En France, la scolarisation annuelle est de 144 jours contre une moyenne de 180 jours pour les pays développés ».\nIl faut laisser le temps scolaire, estime une experte.",
+      "passageEn": "Very controversial, the week of four days at school is denounced in a parliamentary report.\nMEPs propose returning to the week of four and a half days and reducing the summer holiday period.\nThe parliamentary mission offers harsh conclusions against the current school rhythm, which would be \"aberrant\" and \"delusive\" for schoolchildren.\nAccording to one MP, it was a mistake to favour the rhythm of parents and teachers at the expense of children.\nHe says: \"In France, the annual enrolment is 144 days, compared to an average of 180 days for developed countries\".\nOne expert believes that school time should be allowed.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De laisser trop de temps à l’oisiveté",
+          "en": "Leave too much time for idleness"
+        },
+        {
+          "key": "B",
+          "fr": "De s’écarter du modèle éducatif légal",
+          "en": "Moving away from the legal education model"
+        },
+        {
+          "key": "C",
+          "fr": "De satisfaire avant tout les adultes",
+          "en": "To satisfy above all adults"
+        },
+        {
+          "key": "D",
+          "fr": "D’être à l’origine de l’échec scolaire",
+          "en": "Being at the origin of school failure"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST8-Q36",
+      "num": 36,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Que fait l’écrivain dans cet extrait ?",
+      "promptEn": "What is the writer doing in this extract?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "J’ai commencé ma vie comme je la finirai sans doute : au milieu des livres.\nDans le bureau de mon grand-père, il y en avait partout ; défense était faite de les épousseter sauf une fois l’an, avant la rentrée d’octobre.\nJe ne savais pas encore lire que, déjà, je les révérais.\nJe les touchais en cachette pour honorer mes mains de leur poussière, mais je ne savais trop qu’en faire.\nMon grand-père maniait ses objets culturels avec une dextérité d’officiant.\nJe l’ai vu mille fois se lever d’un air absent, faire le tour de sa table, traverser la pièce en deux enjambées, prendre un volume sans hésiter, le feuilleter en regagnant son fauteuil puis, à peine assis, l’ouvrir d’un coup sec à la bonne page.",
+      "passageEn": "I started my life as I will probably finish it: in the middle of the books.\nIn my grandfather's office, they were everywhere; The defence was to dust them except once a year, before the beginning of October.\nI still couldn't read that I was already revering them.\nI used to touch them in hiding to honor my hands with their dust, but I only knew how to do it.\nMy grandfather was handling his cultural objects with a dexterity of officiality.\nI've seen him get up a thousand times from an absent air, walk around his table, cross the room in two strides, take a volume without hesitation, slip him back into his chair and then barely sit, open it with a dry blow to the right page.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il revit les souvenirs lointains dans le bureau de la maison familiale",
+          "en": "He saw the distant memories in the office of the family house"
+        },
+        {
+          "key": "B",
+          "fr": "Il se rappelle une pièce de travail poussiéreuse interdite aux enfants",
+          "en": "He remembers a dusty piece of work forbidden to children"
+        },
+        {
+          "key": "C",
+          "fr": "Il raconte son apprentissage de la lecture auprès de son grand-père",
+          "en": "He talks about learning to read from his grandfather"
+        },
+        {
+          "key": "D",
+          "fr": "Il évoque ses rentrées scolaires alors qu’il ne savait pas encore lire",
+          "en": "He talks about his return to school when he did not yet know how to read"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST8-Q37",
+      "num": 37,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Qu’est-ce qui a justifié la transformation du Monde de l’Éducation ?",
+      "promptEn": "What justified the transformation of the world of education?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le monde de l’éducation a atteint son ambition : devenir la référence nationale en matière d’enseignement.\nUn succès confirmé par une récente enquête qui nous crédite d’un taux de satisfaction exceptionnellement élevé.\nMais nos abonnés sont souvent des établissements scolaires, où Le Monde de l’Éducation est le magazine français le plus « photocopié ».\nEnviron 4 000 exemplaires vendus pour plus d’un million cent mille lecteurs !\nUn écart vente-lectorat devenu insupportable.\nDepuis 1974, Le Monde de l’Éducation a accompli de nombreuses transformations.\nAprès 34 ans au service de l’éducation, votre magazine va vivre sa mue la plus importante.\nDe mensuel payant vendu en kiosques ou par abonnement, il va devenir un supplément gratuit proposé avec le quotidien.",
+      "passageEn": "The world of education has achieved its ambition of becoming the national reference in education.\nA success confirmed by a recent survey that credits us with an exceptionally high satisfaction rate.\nBut our subscribers are often schools, where The World of Education is the most \"photocopied\" French magazine.\nAbout 4,000 copies sold for more than one million hundred thousand readers!\nA sales-election gap that has become unbearable.\nSince 1974, Le Monde de l'Éducation has made many changes.\nAfter 34 years in the service of education, your magazine will live its most important moult.\nFrom paid monthly sold in kiosks or by subscription, it will become a free supplement offered with daily.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Une adéquation avec l’attente des lecteurs",
+          "en": "A match with readers' expectations"
+        },
+        {
+          "key": "B",
+          "fr": "Une diffusion abusive de copies illégales",
+          "en": "Improper distribution of illegal copies"
+        },
+        {
+          "key": "C",
+          "fr": "Une offre promotionnelle provisoire",
+          "en": "A provisional promotional offer"
+        },
+        {
+          "key": "D",
+          "fr": "Une perte croissante du nombre d’abonnés",
+          "en": "A growing loss in the number of subscribers"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST8-Q38",
+      "num": 38,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Quel est l’objectif poursuivi par les Pierrots de la Nuit ?",
+      "promptEn": "What is the goal pursued by the Pierrots de la Nuit?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Utiliser la comédie, le mime ou la danse pour sensibiliser les riverains, les responsables des établissements, les usagers de la nuit aux nuisances sonores.\nTelle est la mission des Pierrots de la Nuit.\nCes nouvelles « brigades d’intervention artistique nocturnes » sensibilisent le public de nuit.\nL’originalité de la méthode interpelle les noctambules, qui s’interrogent : qui sont les Pierrots de la Nuit ? Que font-ils et pourquoi ?\nL’art de rue n’est pas ressenti comme une agression ; en revanche, il force l’écoute et le respect.\nLe silence n’est pas une répression, mais une forme de partage.",
+      "passageEn": "Use comedy, mime or dance to raise awareness among residents, school managers, night users of noise.\nThis is the mission of the Pierrots de la Nuit.\nThese new \"nocturnal artistic intervention brigades\" raise awareness among the night audience.\nThe originality of the method calls to the noctambules, who ask: who are the Pierrots of the Night? What do they do and why?\nStreet art is not perceived as aggression; However, it forces listening and respect.\nSilence is not a repression, but a form of sharing.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Améliorer la cohabitation entre les habitants et les noctambules",
+          "en": "Improving cohabitation between inhabitants and noctambules"
+        },
+        {
+          "key": "B",
+          "fr": "Attirer les spectateurs parisiens vers les spectacles de rue",
+          "en": "Attracting Parisian spectators to street shows"
+        },
+        {
+          "key": "C",
+          "fr": "Développer un nouveau concept des lieux silencieux",
+          "en": "Develop a new concept of silent places"
+        },
+        {
+          "key": "D",
+          "fr": "Relancer la fréquentation nocturne des quartiers réservés",
+          "en": "Relaunching night traffic in reserved areas"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST8-Q39",
+      "num": 39,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Quelles règles établies sont dénoncées dans ce texte ?",
+      "promptEn": "What rules are laid down in this text?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Si vous pensez pouvoir comprendre un poème, pourvu que l’on vous laisse le temps d’y réfléchir, ou que l’on vous laisse en paix pour vous y absorber, et si vous refusez de voir les choses autrement, alors vous pourriez bien vous priver d’un texte qui a peut-être été écrit expressément pour n’être lu ou récité que dans des circonstances bien précises.\nCes circonstances peuvent elles-mêmes réclamer l’absence des conditions que vous vous efforcez d’imposer.\nCe qu’on appelle « l’usage » — que vous l’ayez institué ou adopté par imitation — peut ainsi aller à l’encontre de l’efficacité.\nIl ne suffit pas d’affirmer que « ses règles sont sacro-saintes » : elles ne le sont pas, ne peuvent pas l’être et personne n’apportera la preuve qu’elles le sont.",
+      "passageEn": "If you think you can understand a poem, if you are given time to think about it, or if you are left in peace to absorb it, and if you refuse to see things differently, then you may well deprive yourself of a text that may have been written expressly to be read or recited only in specific circumstances.\nThese circumstances can themselves claim the absence of the conditions you are trying to impose.\nWhat is called \"use\" — whether instituted or adopted by imitation — can thus go against efficiency.\nIt is not enough to say that \"his rules are sacrosanct\": they are not, cannot be, and no one will prove that they are.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Celles des critiques",
+          "en": "Those of critics"
+        },
+        {
+          "key": "B",
+          "fr": "Celles des auteurs",
+          "en": "Those of the authors"
+        },
+        {
+          "key": "C",
+          "fr": "Celles des éditeurs",
+          "en": "Publishers'"
+        },
+        {
+          "key": "D",
+          "fr": "Celles des lecteurs",
+          "en": "Readers'"
+        }
+      ],
+      "correct": "D"
+    }
+  ]
+}

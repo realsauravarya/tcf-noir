@@ -1,0 +1,1579 @@
+{
+  "id": "freetcf_reading_test1",
+  "section": "reading",
+  "title": "FreeTCF — Test 1",
+  "code": "OP-FREETCF-R-T1",
+  "sourcePdf": "",
+  "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test1&qnumber=1",
+  "questionCount": 39,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "questions": [
+    {
+      "id": "CE-TEST1-Q1",
+      "num": 1,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Qu’est-ce que Patrick fait chez Louise ?",
+      "promptEn": "What is Patrick doing at Louise’s house?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Maman,\nJe fais mes devoirs de mathématiques chez Louise. Je rentre à 21 heures. Bises et à ce soir.\nPatrick",
+      "passageEn": "Mom,\nI do my math homework at Louise's house. I come home at 9 p.m. Kisses and see you tonight.\nPatrick",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il dort",
+          "en": "He sleeps"
+        },
+        {
+          "key": "B",
+          "fr": "Il travaille",
+          "en": "He works"
+        },
+        {
+          "key": "C",
+          "fr": "Il joue",
+          "en": "He plays"
+        },
+        {
+          "key": "D",
+          "fr": "Il mange",
+          "en": "He eats"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST1-Q2",
+      "num": 2,
+      "level": "A1",
+      "points": 3,
+      "prompt": "À quoi sert cette affiche ?",
+      "promptEn": "What is this poster for?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Attention,\nCette semaine, l’accueil de l’université est fermé lundi toute la journée et vendredi après-midi.",
+      "passageEn": "Be careful,\nThis week, the university reception is closed all day Monday and Friday afternoon.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Annoncer un changement",
+          "en": "Announce a change"
+        },
+        {
+          "key": "B",
+          "fr": "Décrire un endroit",
+          "en": "Describe a place"
+        },
+        {
+          "key": "C",
+          "fr": "Donner un rendez-vous",
+          "en": "Make an appointment"
+        },
+        {
+          "key": "D",
+          "fr": "Organiser une réunion",
+          "en": "Organize a meeting"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST1-Q3",
+      "num": 3,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Quelles sont les relations entre Aline et Yvette ?",
+      "promptEn": "What are the relationships between Aline and Yvette?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Alen, bonjour,\nC’est d’accord, RV avec les copines chez moi le 30 avril pour déjeuner.\nBisous,\nYvette",
+      "passageEn": "Alen, hello,\nOkay, meet my friends at my place on April 30 for lunch.\nKisses,\nYvette",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Professionnelles",
+          "en": "Professionals"
+        },
+        {
+          "key": "B",
+          "fr": "Familiales",
+          "en": "Family"
+        },
+        {
+          "key": "C",
+          "fr": "Amicales",
+          "en": "Friendly"
+        },
+        {
+          "key": "D",
+          "fr": "Commerciales",
+          "en": "Commercial"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST1-Q4",
+      "num": 4,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Qu’apprend-on sur le magasin ?",
+      "promptEn": "What do we learn about the store?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Nous informons notre aimable clientèle que nous sommes actuellement en vacances jusqu’au dimanche 1er septembre.\nNous aurons le plaisir de vous retrouver à partir du 2. Le magasin ouvrira comme tous les lundis à 11 h.\nBonnes vacances à tous.",
+      "passageEn": "We inform our kind customers that we are currently on vacation until Sunday September 1st.\nWe will have the pleasure of seeing you from the 2nd. The store will open like every Monday at 11 a.m.\nHappy holidays everyone.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il va avoir de nouveaux horaires",
+          "en": "He will have new schedules"
+        },
+        {
+          "key": "B",
+          "fr": "Il va changer de propriétaire",
+          "en": "It will change ownership"
+        },
+        {
+          "key": "C",
+          "fr": "Il va déménager en septembre",
+          "en": "He will be moving in September"
+        },
+        {
+          "key": "D",
+          "fr": "Il va fermer pendant l’été",
+          "en": "It will close during the summer"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST1-Q5",
+      "num": 5,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Quelle est la nationalité d’Elsa ?",
+      "promptEn": "What is Elsa’s nationality?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Salut Paul,\nJe t’écris du Canada. J’ai rencontré un étudiant mexicain. Je suis contente de parler ma langue avec lui, car l’Espagne me manque beaucoup.\nEn juin, nous suivons ensemble une formation en Italie.\nJe t’appelle bientôt.\nBisous,\nElsa",
+      "passageEn": "Hi Paul,\nI am writing to you from Canada. I met a Mexican student. I'm happy to speak my language with him, because I miss Spain a lot.\nIn June, we are following training together in Italy.\nI'll call you soon.\nKisses,\nElsa",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Canadienne",
+          "en": "Canadian"
+        },
+        {
+          "key": "B",
+          "fr": "Espagnole",
+          "en": "Spanish"
+        },
+        {
+          "key": "C",
+          "fr": "Italienne",
+          "en": "Italian"
+        },
+        {
+          "key": "D",
+          "fr": "Mexicaine",
+          "en": "Mexican"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST1-Q6",
+      "num": 6,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Qu’est-ce que M. et Mme Garnier écrivent à leurs voisins ?",
+      "promptEn": "What do Mr. and Mrs. Garnier write to their neighbors?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Nous avons prévu quelques réparations dans l’appartement à la fin de la semaine.\nVeuillez nous excuser pour le bruit.\nM. et Mme Garnier 7 avenue du Général Leclerc, Appt. 307",
+      "passageEn": "We have some repairs planned in the apartment at the end of the week.\nWe apologize for the noise.\nMr. and Mrs. Garnier 7 avenue du Général Leclerc, Apt. 307",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils vont bientôt déménager",
+          "en": "They will be moving soon"
+        },
+        {
+          "key": "B",
+          "fr": "Ils vont faire des travaux",
+          "en": "They are going to do work"
+        },
+        {
+          "key": "C",
+          "fr": "Ils vont organiser une soirée",
+          "en": "They are going to organize a party"
+        },
+        {
+          "key": "D",
+          "fr": "Ils vont recevoir de la visite",
+          "en": "They will receive visitors"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST1-Q7",
+      "num": 7,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Qu’est-ce que Lésa va fêter ?",
+      "promptEn": "What will Lésa celebrate?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Chère Cathy,\nAprès six mois de travaux, Pierre et moi avons quitté la maison de ses parents et nous sommes enfin installés chez nous !\nNous fêtons l’événement le dimanche 23 juin à partir de 19 h 30.\nJ’espère que tu pourras venir !\nLésa",
+      "passageEn": "Dear Cathy,\nAfter six months of work, Pierre and I left his parents' house and finally settled in!\nWe celebrate the event on Sunday June 23 from 7:30 p.m.\nI hope you can come!\nLesa",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La retraite de ses parents",
+          "en": "His parents' retirement"
+        },
+        {
+          "key": "B",
+          "fr": "Son anniversaire de mariage",
+          "en": "Her wedding anniversary"
+        },
+        {
+          "key": "C",
+          "fr": "Un nouveau logement",
+          "en": "A new accommodation"
+        },
+        {
+          "key": "D",
+          "fr": "Une création d’entreprise",
+          "en": "A business creation"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST1-Q8",
+      "num": 8,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que peuvent faire les associations sur ce site Internet ?",
+      "promptEn": "What can associations do on this website?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Un poste est libre dans votre association.\nLe site www.place-publique.fr vous propose de publier une annonce.\nEnvoyez-nous la description du poste, le salaire et vos coordonnées.\nVotre annonce sera visible pendant un mois.",
+      "passageEn": "A position is available in your association.\nThe site www.place-publique.fr invites you to publish an ad.\nSend us the job description, salary and your contact details.\nYour ad will be visible for one month.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Offrir des emplois",
+          "en": "Offer jobs"
+        },
+        {
+          "key": "B",
+          "fr": "Participer à un forum",
+          "en": "Participate in a forum"
+        },
+        {
+          "key": "C",
+          "fr": "Présenter leur action",
+          "en": "Present their action"
+        },
+        {
+          "key": "D",
+          "fr": "Trouver de l’argent",
+          "en": "Find money"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST1-Q9",
+      "num": 9,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Quel document doit fournir la femme ?",
+      "promptEn": "What document must the woman provide?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Madame,\nNous avons bien reçu votre demande de remboursement pour un billet de train (voyage professionnel).\nVous nous avez envoyé le ticket de carte bancaire, mais nous avons aussi besoin d’une attestation de votre employeur.\nMerci de nous l’adresser par courrier postal ou sous format électronique.\nCordialement,\nLe service financier.",
+      "passageEn": "Madam,\nWe have received your reimbursement request for a train ticket (business trip).\nYou have sent us the bank card receipt, but we also need a certificate from your employer.\nPlease send it to us by post or in electronic format.\nSincerely,\nThe financial department.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un document professionnel",
+          "en": "A professional document"
+        },
+        {
+          "key": "B",
+          "fr": "Un titre de transport",
+          "en": "A transport ticket"
+        },
+        {
+          "key": "C",
+          "fr": "Une enveloppe timbrée",
+          "en": "A stamped envelope"
+        },
+        {
+          "key": "D",
+          "fr": "Une somme d’argent",
+          "en": "A sum of money"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST1-Q10",
+      "num": 10,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que propose le restaurant du 6 au 10 septembre ?",
+      "promptEn": "What is the restaurant offering from September 6 to 10?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Semaine du 6 au 10 septembre :\nLe restaurant universitaire vous propose des recettes régionales variées au tarif normal.\nRendez-vous de 11 h 15 à 13 h dans la salle du premier étage.\nBon appétit !",
+      "passageEn": "Week of September 6 to 10:\nThe university restaurant offers you varied regional recipes at normal prices.\nMeet from 11:15 a.m. to 1 p.m. in the first floor room.\nEnjoy your food !",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des cours de cuisine",
+          "en": "Cooking classes"
+        },
+        {
+          "key": "B",
+          "fr": "Des menus différents",
+          "en": "Different menus"
+        },
+        {
+          "key": "C",
+          "fr": "Des plats à emporter",
+          "en": "Takeaway meals"
+        },
+        {
+          "key": "D",
+          "fr": "Des tickets bon marché",
+          "en": "Cheap tickets"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST1-Q11",
+      "num": 11,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que propose cette annonce aux entreprises ?",
+      "promptEn": "What does this announcement offer businesses?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Vous voulez faire connaître votre entreprise ?\nNous vous proposons de très bons prix pour mettre une annonce sur notre site Internet.\nEnvoyez-nous votre texte, nous vous contacterons pour vous informer sur nos prix.",
+      "passageEn": "Do you want to promote your business?\nWe offer you very good prices for placing an ad on our website.\nSend us your text, we will contact you to inform you about our prices.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un service de création de site",
+          "en": "A site creation service"
+        },
+        {
+          "key": "B",
+          "fr": "Une aide informatique rapide",
+          "en": "Fast IT help"
+        },
+        {
+          "key": "C",
+          "fr": "Une formation sur Internet",
+          "en": "Training on the Internet"
+        },
+        {
+          "key": "D",
+          "fr": "Une publicité à faible coût",
+          "en": "Low-cost advertising"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST1-Q12",
+      "num": 12,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Pourquoi la librairie a-t-elle récolté de l’argent ?",
+      "promptEn": "Why did the bookstore raise money?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La librairie des Orques à Paris a récolté 9000 euros de ses clients afin de financer son déménagement.\nUn résultat inespéré qui a permis à la librairie de s’agrandir.\nLors de l’inauguration, la librairie a offert un verre à ses généreux donateurs.\nEn fonction du montant de leur participation, ils ont reçu un livre de leur choix ou ont obtenu le statut de client d’or, signifié par une plaque à leur nom sur le mobilier de la librairie.",
+      "passageEn": "The Orques bookstore in Paris collected 9,000 euros from its customers to finance its move.\nAn unexpected result which allowed the bookstore to expand.\nDuring the inauguration, the bookstore offered a drink to its generous donors.\nDepending on the amount of their participation, they received a book of their choice or obtained gold customer status, signified by a plaque with their name on the bookstore furniture.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour acheter des meubles de bibliothèque",
+          "en": "To buy library furniture"
+        },
+        {
+          "key": "B",
+          "fr": "Pour organiser un concours de lecture",
+          "en": "To organize a reading competition"
+        },
+        {
+          "key": "C",
+          "fr": "Pour ouvrir un salon de thé littéraire",
+          "en": "To open a literary tea room"
+        },
+        {
+          "key": "D",
+          "fr": "Pour s’installer dans un local plus vaste",
+          "en": "To move to a larger location"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST1-Q13",
+      "num": 13,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que doit faire Madame Guilbert ?",
+      "promptEn": "What should Madame Guilbert do?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Madame Guilbert,\nL’imprimante de mon bureau ne fonctionne pas.\nMes consultations commencent demain à 14 h.\nPourriez-vous commander rapidement du papier et de l’encre, s’il vous plaît ?\nMerci,\nDocteur Philippe",
+      "passageEn": "Mrs Guilbert,\nMy office printer is not working.\nMy consultations start tomorrow at 2 p.m.\nCould you quickly order some paper and ink, please?\nThank you,\nDoctor Philippe",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Acheter du matériel",
+          "en": "Buy equipment"
+        },
+        {
+          "key": "B",
+          "fr": "Appeler un réparateur",
+          "en": "Call a repairer"
+        },
+        {
+          "key": "C",
+          "fr": "Imprimer un document",
+          "en": "Print a document"
+        },
+        {
+          "key": "D",
+          "fr": "Noter un rendez-vous",
+          "en": "Make an appointment"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST1-Q14",
+      "num": 14,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Dans quelle ville se trouve Mathilde d’après cette lettre ?",
+      "promptEn": "In which city is Mathilde located according to this letter?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Cher Paul,\nJe suis désolée de t’avoir laissé sans nouvelle.\nJe pensais t’écrire de Fès, mais notre séjour ne s’est pas déroulé comme nous l’espérions.\nNous avons passé trois nuits supplémentaires à Tanger à cause d’un problème technique sur une de nos lignes touristiques.\nNous avons aussi annulé le rendez-vous prévu aujourd’hui avec notre client de Casablanca, car nous avons dû nous rendre à Marrakech pour régler les frais occasionnés par cet incident.\nNous rentrons demain à Paris.\nBises,\nMathilde",
+      "passageEn": "Dear Paul,\nI'm sorry I left you without news.\nI thought I would write to you from Fez, but our stay did not go as we hoped.\nWe spent three extra nights in Tangier due to a technical problem on one of our tourist lines.\nWe also canceled the meeting scheduled for today with our client in Casablanca, because we had to go to Marrakech to settle the costs caused by this incident.\nWe are returning to Paris tomorrow.\nKisses,\nMathilde",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Fès",
+          "en": "Fez"
+        },
+        {
+          "key": "B",
+          "fr": "Casablanca",
+          "en": "Casablanca"
+        },
+        {
+          "key": "C",
+          "fr": "Marrakech",
+          "en": "Marrakesh"
+        },
+        {
+          "key": "D",
+          "fr": "Tanger",
+          "en": "Tangier"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST1-Q15",
+      "num": 15,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quelle est la particularité du tourisme scientifique ?",
+      "promptEn": "What is special about scientific tourism?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Olivier Pollet, co-fondateur d’Escursia, veut développer le tourisme scientifique.\nC’est un tourisme permettant de découvrir et d’apprendre sur la nature, la faune et la flore, au cours de treks ou de randonnées guidées par des accompagnateurs scientifiques professionnels désirant faire partager leurs connaissances.\nCes séjours sont ouverts à tous les publics et pour y prendre part, il ne faut pas nécessairement disposer d’une excellente condition physique, il faut juste une pointe de curiosité et le sens de l’observation.",
+      "passageEn": "Olivier Pollet, co-founder of Escursia, wants to develop scientific tourism.\nIt is a tourism allowing you to discover and learn about nature, fauna and flora, during treks or hikes guided by professional scientific guides wishing to share their knowledge.\nThese stays are open to all audiences and to take part, you do not necessarily need to be in excellent physical condition, you just need a touch of curiosity and a sense of observation.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il fait observer la nature de façon différente",
+          "en": "He observes nature in a different way"
+        },
+        {
+          "key": "B",
+          "fr": "Il aide au développement de la recherche",
+          "en": "It helps in the development of research"
+        },
+        {
+          "key": "C",
+          "fr": "Il nécessite un bon entrainement sportif",
+          "en": "It requires good sports training"
+        },
+        {
+          "key": "D",
+          "fr": "Il s’adresse à des spécialistes passionnés",
+          "en": "It is aimed at passionate specialists"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST1-Q16",
+      "num": 16,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Qu’est-il arrivé aux lapins de l’aéroport d’Orly ?",
+      "promptEn": "What happened to the rabbits at Orly airport?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les gardes-chasse d’Orly ont lancé une campagne de capture des lapins vivant sur l’aéroport, afin de les expatrier vers le sud de la France, dont la faune et la flore ont été dévastées par les grands incendies de l’été dernier.\nLe lapin élevé au kérosène va donc se refaire une santé auprès des romarins et des thyms de Provence.\nOn connaît des riverains qui aimeraient bien être des petits lapins !",
+      "passageEn": "Orly game wardens have launched a campaign to capture rabbits living at the airport, in order to expatriate them to the south of France, whose fauna and flora were devastated by the major fires of last summer.\nThe rabbit raised on kerosene will therefore regain its health with rosemary and thyme from Provence.\nWe know local residents who would love to be little bunnies!",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "On les a tués afin de les manger",
+          "en": "We killed them in order to eat them"
+        },
+        {
+          "key": "B",
+          "fr": "On les a attrapés et emmenés ailleurs",
+          "en": "We caught them and took them somewhere else"
+        },
+        {
+          "key": "C",
+          "fr": "On les a chassés de l’aéroport",
+          "en": "They were kicked out of the airport"
+        },
+        {
+          "key": "D",
+          "fr": "On les a soignés et relâchés",
+          "en": "They were treated and released"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST1-Q17",
+      "num": 17,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quel avantage présente l’enseignement supérieur dans ce pays ?",
+      "promptEn": "What advantage does higher education have in this country?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Il y a beaucoup d’avantages démontrés par les faits à choisir la Suisse pour y effectuer ses études ou une partie de celles-ci.\nLa qualité de vie, celle des formations dispensées, même si elles sont souvent chères, la situation géographique et l’ouverture internationale du pays.\nDu côté des défauts, mentionnons le fait que toutes les filières et formations ne sont pas représentées, ce qui est le cas dans la plupart des petits pays.",
+      "passageEn": "There are many advantages demonstrated by the facts of choosing Switzerland to carry out your studies or part of them.\nThe quality of life, that of the training provided, even if it is often expensive, the geographical location and the international openness of the country.\nOn the downside, let us mention the fact that not all sectors and training are represented, which is the case in most small countries.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Le choix des matières est vaste",
+          "en": "The choice of materials is vast"
+        },
+        {
+          "key": "B",
+          "fr": "Le nombre d’étudiants est limité",
+          "en": "The number of students is limited"
+        },
+        {
+          "key": "C",
+          "fr": "Le prix des études est peu élevé",
+          "en": "The price of studies is low"
+        },
+        {
+          "key": "D",
+          "fr": "L’enseignement est d’un bon niveau",
+          "en": "The teaching is of a good level"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST1-Q18",
+      "num": 18,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Aujourd’hui, quel est l’inconvénient du métier de secrétaire ?",
+      "promptEn": "Today, what is the disadvantage of being a secretary?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "On croyait leur métier en voie de disparition et pourtant le nombre de secrétaires a doublé en vingt ans.\nCeux qui avaient dit que l’informatique les remplacerait se sont trompés.\nAu contraire, elles n’ont jamais été aussi recherchées.\nLeurs tâches classiques ont tendance à diminuer au profit de nouvelles responsabilités.\nElles sont de moins en moins rattachées à une seule personne, mais à une équipe.\nToutefois, malgré l’importance qu’elles ont prise, elles souffrent toujours d’un certain manque de reconnaissance.",
+      "passageEn": "Their profession was thought to be disappearing and yet the number of secretaries has doubled in twenty years.\nThose who said that IT would replace them were wrong.\nOn the contrary, they have never been so sought after.\nTheir traditional tasks tend to diminish in favor of new responsibilities.\nThey are less and less attached to a single person, but to a team.\nHowever, despite the importance they have gained, they still suffer from a certain lack of recognition.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La quantité de travail est importante",
+          "en": "The amount of work is significant"
+        },
+        {
+          "key": "B",
+          "fr": "Le rôle est peu valorisé",
+          "en": "The role is undervalued"
+        },
+        {
+          "key": "C",
+          "fr": "Les postes sont supprimés",
+          "en": "Positions are deleted"
+        },
+        {
+          "key": "D",
+          "fr": "Les tâches sont limitées",
+          "en": "Tasks are limited"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST1-Q19",
+      "num": 19,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que dit-on de la langue anglaise dans cet article ?",
+      "promptEn": "What do we say about the English language in this article?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "L’anglais est arrivé au vingtième siècle, à la première place du palmarès des langues internationales.\nPrès de la moitié de l’humanité est concernée par cette langue, car elle est quasi obligatoire dans de nombreux secteurs d’activité.\nPourtant, cette situation a des limites et l’anglais devra faire face à la progression d’autres langues dans les années à venir.\nLes raisons sont la montée en puissance économique et industrielle de grands pays émergents, le développement d’échanges régionaux et ceux entre pays voisins.",
+      "passageEn": "English arrived in the twentieth century, at first place in the list of international languages.\nNearly half of humanity is affected by this language, because it is almost obligatory in many sectors of activity.\nHowever, this situation has limits and English will have to face the progression of other languages ​​in the years to come.\nThe reasons are the rise in economic and industrial power of large emerging countries, the development of regional trade and those between neighboring countries.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle doit devenir la langue de l’administration publique",
+          "en": "It must become the language of public administration"
+        },
+        {
+          "key": "B",
+          "fr": "Elle peut perdre son statut de langue dominante",
+          "en": "It may lose its status as a dominant language"
+        },
+        {
+          "key": "C",
+          "fr": "Elle restera la langue privilégiée dans le commerce",
+          "en": "It will remain the preferred language in commerce"
+        },
+        {
+          "key": "D",
+          "fr": "Elle va provoquer la disparition de langues minoritaires",
+          "en": "It will cause the disappearance of minority languages"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST1-Q20",
+      "num": 20,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Selon l’article, que faut-il faire pour trouver un job d’été ?",
+      "promptEn": "According to the article, what should you do to find a summer job?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Job d’été, la première expérience\nQuand une entreprise fait appel pour la première fois à un jeune, elle n’a pas d’attente vis-à-vis de ses compétences professionnelles, c’est donc sur son comportement que vont se porter ses critères d’évaluation.\nMême saisonnier, il faut montrer qu’on a vraiment envie de décrocher un job.\nLes jeunes sans expérience ont tout intérêt à parler de leur passion et à démontrer leur motivation.\nPour un employeur, c’est ce qui reste souvent le critère le plus important.",
+      "passageEn": "Summer job, the first experience\nWhen a company calls on a young person for the first time, it has no expectations regarding their professional skills, so its evaluation criteria will focus on their behavior.\nEven seasonal, you have to show that you really want to get a job.\nYoung people with no experience have every interest in talking about their passion and demonstrating their motivation.\nFor an employer, this is often the most important criterion.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Exposer l’ensemble de ses qualités professionnelles",
+          "en": "Showcase all of your professional qualities"
+        },
+        {
+          "key": "B",
+          "fr": "Faire la preuve de son désir de travailler",
+          "en": "Demonstrate your desire to work"
+        },
+        {
+          "key": "C",
+          "fr": "Parler avec enthousiasme de ses projets de formation",
+          "en": "Talk enthusiastically about your training projects"
+        },
+        {
+          "key": "D",
+          "fr": "Parler des emplois qu’on a déjà occupés",
+          "en": "Talk about jobs you've already had"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST1-Q21",
+      "num": 21,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Qu’apprend-on sur les grands chefs ?",
+      "promptEn": "What do we learn about great chefs?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le jour viendra où un fonds de pension ou un groupe alimentaire mondial investira dans l’entreprise d’un cuisinier reconnu pour orchestrer son développement international.\nBien sûr, on ne peut qu’avoir de la nostalgie pour les temps héroïques où une bande de copains inventait les codes de la nouvelle cuisine.\nAujourd’hui, n’importe quel jeune cuisinier est prêt à payer très cher pour le privilège d’un stage de six mois chez un « Grand chef ».\nIl rentabilisera vite cet investissement en s’autoproclamant élève de, car les marques des grands chefs ne cessent de prendre de la valeur.",
+      "passageEn": "The day will come when a pension fund or a global food group will invest in the company of a renowned chef to orchestrate its international development.\nOf course, we can only feel nostalgia for the heroic times when a group of friends invented the codes of nouvelle cuisine.\nToday, any young cook is ready to pay a lot of money for the privilege of a six-month internship with a “Great Chef”.\nHe will quickly make this investment profitable by proclaiming himself a student of, because the brands of great chefs continue to increase in value.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Leur conception de la cuisine est passée de mode",
+          "en": "Their kitchen design has gone out of fashion"
+        },
+        {
+          "key": "B",
+          "fr": "Leur créativité leur assure une célébrité mondiale",
+          "en": "Their creativity ensures them worldwide fame"
+        },
+        {
+          "key": "C",
+          "fr": "Leur nom s’est transformé en label de prestige",
+          "en": "Their name has become a prestigious label"
+        },
+        {
+          "key": "D",
+          "fr": "Leurs établissements sont cotes en bourse",
+          "en": "Their establishments are listed on the stock exchange"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST1-Q22",
+      "num": 22,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Que présente l’auteur de l’article ?",
+      "promptEn": "What does the author of the article present?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Non, Maupassant n’est pas qu’un écrivain pour cours de français.\nComme tout bon auteur culte, ses thématiques sont percutantes, grinçantes, toujours d’actualité.\nEt tellement vraies dans le fond : hypocrisie de la bourgeoisie, monde paysan décrit sans artifice, rapports humains aliénés par le contexte social et culturel.\nDu pain bénit pour les auteurs de « Chez Maupassant », une collection de huit téléfilms tirés des contes et nouvelles du grand Guy.",
+      "passageEn": "No, Maupassant is not just a writer for French classes.\nLike any good cult author, his themes are punchy, gripping, always relevant.\nAnd so true in essence: hypocrisy of the bourgeoisie, peasant world described without artifice, human relationships alienated by the social and cultural context.\nBlessed bread for the authors of “Chez Maupassant”, a collection of eight TV films based on the tales and short stories of the great Guy.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des adaptations télévisées de Maupassant",
+          "en": "Television adaptations of Maupassant"
+        },
+        {
+          "key": "B",
+          "fr": "Des programmes d’études littéraires",
+          "en": "Literary study programs"
+        },
+        {
+          "key": "C",
+          "fr": "Une exposition consacrée à Maupassant",
+          "en": "An exhibition dedicated to Maupassant"
+        },
+        {
+          "key": "D",
+          "fr": "Un ouvrage critique récemment paru",
+          "en": "A recently published critical work"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST1-Q23",
+      "num": 23,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Selon cet article, quelle décision a été prise ?",
+      "promptEn": "According to this article, what decision was made?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Elle devait être démolie et un nouveau lieu de culte reconstruit à l’arrière de l’église actuelle, le long du boulevard.\nLe projet, qui prévoyait la restructuration complète de l’îlot avec la création de logements sociaux, ne verra finalement pas le jour.\nLa Ville et le diocèse ont pris la décision de conserver l’église Sainte-Madeleine considérant avec certains experts que sa démolition aurait causé la perte regrettable d’un élément important du patrimoine nantais.\nDes travaux d’urgence vont être réalisés avant le lancement d’un véritable programme de restauration et de mise en valeur du bâtiment.",
+      "passageEn": "It was to be demolished and a new place of worship rebuilt at the rear of the current church, along the boulevard.\nThe project, which provided for the complete restructuring of the block with the creation of social housing, will ultimately not see the light of day.\nThe City and the diocese took the decision to preserve the Sainte-Madeleine church considering with certain experts that its demolition would have caused the regrettable loss of an important element of Nantes heritage.\nEmergency work will be carried out before the launch of a real program of restoration and enhancement of the building.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Bâtir une église identique dans le quartier",
+          "en": "Build an identical church in the neighborhood"
+        },
+        {
+          "key": "B",
+          "fr": "Débuter le réaménagement du boulevard",
+          "en": "Start the redevelopment of the boulevard"
+        },
+        {
+          "key": "C",
+          "fr": "Entreprendre une rénovation du lieu",
+          "en": "Undertake a renovation of the place"
+        },
+        {
+          "key": "D",
+          "fr": "Réhabiliter les logements sociaux existants",
+          "en": "Rehabilitate existing social housing"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST1-Q24",
+      "num": 24,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Qu’apprend-on sur la production d’insectes ?",
+      "promptEn": "What do we learn about insect production?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "L’insecte pourrait devenir une solution économique à notre appétit de protéines.\nVous attrapez trois grillons déshydratés et les enfournez dans votre bouche : vous voilà mangeur d’insectes.\nVous contribuez à la préservation des ressources.\nEn effet, il faut 10 kg de céréales pour produire 1 kg de bœuf ou 9 kg d’insectes.\nLa demande mondiale de protéines va doubler et les insectes, c’est riche en protéines.\nDepuis l’an dernier, la communauté européenne subventionne les projets de recherche dans ce secteur.\nLes grands groupes alimentaires s’intéressent au sujet, mais attendent que les citoyens soient psychologiquement prêts.",
+      "passageEn": "The insect could become an economical solution to our appetite for protein.\nYou grab three dehydrated crickets and put them in your mouth: you're an insect eater.\nYou contribute to the preservation of resources.\nIn fact, it takes 10 kg of cereals to produce 1 kg of beef or 9 kg of insects.\nGlobal demand for protein will double and insects are rich in protein.\nSince last year, the European community has been subsidizing research projects in this sector.\nThe big food groups are interested in the subject, but are waiting for citizens to be psychologically ready.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "C’est une réponse à des besoins alimentaires accrus",
+          "en": "It is a response to increased dietary needs"
+        },
+        {
+          "key": "B",
+          "fr": "Des recherches remettent en cause l’intérêt nutritif",
+          "en": "Research calls into question the nutritional value"
+        },
+        {
+          "key": "C",
+          "fr": "Elle s’avère moins rentable que les cultures de céréales",
+          "en": "It turns out to be less profitable than cereal crops"
+        },
+        {
+          "key": "D",
+          "fr": "Les citoyens exigent des garanties sanitaires",
+          "en": "Citizens demand health guarantees"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST1-Q25",
+      "num": 25,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quelle constatation ce journaliste fait-il sur le cinéma contemporain ?",
+      "promptEn": "What observation does this journalist make about contemporary cinema?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Ces dernières années, les nouvelles versions de films à succès se sont multipliées et ce mouvement ne semble pas près de s’arrêter.\nComme si l’industrie cinématographique ne parvenait plus à inventer de nouvelles histoires, de nouveaux concepts qui pourraient éveiller la curiosité d’un large public.\nPourtant, de nouvelles idées, de nouvelles sensibilités, il y en aura toujours, encore faut-il qu’elles trouvent un relais financier pour voir le jour.\nEt l’industrie cinématographique hésite à investir dans du « neuf », alors elle se tourne vers les valeurs sûres des succès passés.",
+      "passageEn": "In recent years, new versions of successful films have multiplied and this movement does not seem to be stopping any time soon.\nAs if the film industry was no longer able to invent new stories, new concepts that could arouse the curiosity of a wide audience.\nHowever, there will always be new ideas, new sensibilities, but they still need to find financial support to see the light of day.\nAnd the film industry is hesitant to invest in “new”, so it turns to the sure values ​​of past successes.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les producteurs évitent de prendre des risques",
+          "en": "Producers avoid taking risks"
+        },
+        {
+          "key": "B",
+          "fr": "Les réalisateurs sont à la recherche d’idées neuves",
+          "en": "Directors are looking for new ideas"
+        },
+        {
+          "key": "C",
+          "fr": "Les scénaristes font preuve d’une imagination limitée",
+          "en": "The screenwriters show limited imagination"
+        },
+        {
+          "key": "D",
+          "fr": "Les spectateurs privilégient les créations classiques",
+          "en": "Spectators favor classic creations"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST1-Q26",
+      "num": 26,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Pourquoi le droit à l’oubli sur internet est-il important ?",
+      "promptEn": "Why is the right to be forgotten on the internet important?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le droit à l’oubli sur internet est fondamental.\nAujourd’hui, internet nous expose à des risques, en mettant à portée d’institutions ou d’entreprises des informations personnelles que nous avons oubliées ou que nous souhaitons oublier.\nOr l’oubli, autant que la mémoire, est essentiel à l’humain pour être capable d’agir et de fonctionner dans le présent.\nUn spécialiste de la question propose une solution : si les gens ont envie de sauvegarder des informations les concernant, ils y attacheront une date d’expiration.\nLes citoyens doivent choisir eux-mêmes ce qui, de leurs informations personnelles, sera retenu ou effacé ; cela ne doit pas résulter du choix de grosses sociétés ou de gouvernements.",
+      "passageEn": "The right to be forgotten on the internet is fundamental.\nToday, the internet exposes us to risks, by putting within the reach of institutions or companies personal information that we have forgotten or that we wish to forget.\nHowever, forgetting, as much as memory, is essential for humans to be able to act and function in the present.\nA specialist on the issue suggests a solution: if people want to save information about themselves, they will attach an expiration date to it.\nCitizens must choose for themselves what of their personal information will be retained or deleted; this should not be the result of the choice of big corporations or governments.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour aider à faire le deuil du passé",
+          "en": "To help mourn the past"
+        },
+        {
+          "key": "B",
+          "fr": "Pour alléger le stockage des données",
+          "en": "To reduce data storage"
+        },
+        {
+          "key": "C",
+          "fr": "Pour faire obstacle aux multinationales",
+          "en": "To obstruct multinationals"
+        },
+        {
+          "key": "D",
+          "fr": "Pour rester maitre de sa vie privée",
+          "en": "To remain in control of your private life"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST1-Q27",
+      "num": 27,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel danger représentent ces déchets ?",
+      "promptEn": "What danger does this waste represent?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Une étude récente révèle que la concentration de déchets plastiques flottant à la surface du Pacifique nord a été multipliée par cent en quarante ans.\nCe constat, émis par les pêcheurs en haute mer, est alarmant, car cette pollution a des conséquences écologiques.\nLa gigantesque plaque de déchets flottant sur l’océan Pacifique, épaisse par endroits de plusieurs dizaines de mètres, constitue un milieu favorable à la reproduction d’une espèce d’araignée d’eau.\nCet insecte est en train de se multiplier dans le Pacifique nord.\nSi la densité des plastiques continue à augmenter, certaines espèces pourraient continuer à se multiplier, risquant de déséquilibrer l’écosystème du Pacifique.",
+      "passageEn": "A recent study reveals that the concentration of plastic waste floating on the surface of the North Pacific has increased a hundredfold in forty years.\nThis observation, made by fishermen on the high seas, is alarming, because this pollution has ecological consequences.\nThe gigantic patch of waste floating on the Pacific Ocean, several tens of meters thick in places, constitutes a favorable environment for the reproduction of a species of water spider.\nThis insect is multiplying in the North Pacific.\nIf the density of plastics continues to increase, certain species could continue to multiply, risking unbalancing the Pacific ecosystem.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un obstacle pour les bateaux de pêche.",
+          "en": "An obstacle for fishing boats."
+        },
+        {
+          "key": "B",
+          "fr": "Un réchauffement dramatique des eaux.",
+          "en": "A dramatic warming of the waters."
+        },
+        {
+          "key": "C",
+          "fr": "Un risque d’intoxication des populations du Pacifique.",
+          "en": "A risk of poisoning of populations in the Pacific."
+        },
+        {
+          "key": "D",
+          "fr": "Une diminution de la diversité de la faune océanique.",
+          "en": "A decrease in the diversity of ocean fauna."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST1-Q28",
+      "num": 28,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel est l’objectif des élèves de seconde ?",
+      "promptEn": "What is the goal of second graders?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les jeunes du lycée professionnel hôtelier Paul-Valéry ont des idées.\nAfin de pallier la faiblesse des moyens de l’Éducation nationale pour financer leurs voyages d’études, ils n’arrêtent pas de mobiliser les bonnes volontés à coups d’initiatives originales et qui font mouche.\nAprès l’exemple donné par les terminales de restauration qui proposent un repas « tout citron » pour un voyage d’études à Barcelone, c’est au tour des élèves de seconde de battre le rappel.\nCeux-ci bénéficieront des retombées d’un vide-grenier, organisé par le Lions Club, pour boucler le budget de leur voyage d’études en Corse à la rentrée.",
+      "passageEn": "The young people from the Paul-Valéry professional hotel school have ideas.\nIn order to compensate for the weak resources of National Education to finance their study trips, they continue to mobilize goodwill with original and successful initiatives.\nAfter the example given by the senior catering students who offered an “all lemon” meal for a study trip to Barcelona, ​​it is the turn of the second year students to follow suit.\nThey will benefit from the benefits of a garage sale, organized by the Lions Club, to cover the budget for their study trip to Corsica at the start of the school year.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Élaborer le budget de leur voyage à Barcelone",
+          "en": "Develop the budget for their trip to Barcelona"
+        },
+        {
+          "key": "B",
+          "fr": "Gagner de l’argent pour payer leur séjour",
+          "en": "Earn money to pay for their stay"
+        },
+        {
+          "key": "C",
+          "fr": "Montrer aux autres classes leurs talents culinaires",
+          "en": "Show other classes their culinary skills"
+        },
+        {
+          "key": "D",
+          "fr": "Soutenir le futur projet des élèves de terminale",
+          "en": "Support the future project of final year students"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST1-Q29",
+      "num": 29,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Dans cet extrait, qu’apprend-on sur les acheteurs ?",
+      "promptEn": "In this extract, what do we learn about buyers?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les gens empilaient les objets dans les chariots de métal avec frénésie.\nIls avaient des visages sérieux, contractés, et leurs paupières battaient de façon anormalement lente.\nLes femmes tendaient les mains vers les étals.\nOn aurait dit que les gens ne savaient plus ce qu’ils faisaient.\nComment l’auraient-ils su ?\nCe n’étaient pas eux qui saisissaient la marchandise.\nC’est la marchandise qui se collait d’elle-même à leurs mains, elle entrait directement dans les caddies.\nLa nourriture n’était plus que des formes, études de couleurs.\nLes yeux dévoraient les couleurs rouge, blanche, verte, orange ; les yeux avaient faim de sphères et de pyramides, faim de plastiques lisses et de capsules de fer-blanc.",
+      "passageEn": "People were frantically piling items into the metal carts.\nTheir faces were serious, contracted, and their eyelids fluttered unusually slowly.\nWomen held out their hands towards the stalls.\nIt seemed like people no longer knew what they were doing.\nHow would they have known?\nThey were not the ones seizing the goods.\nIt was the merchandise that stuck to their hands by itself, it went directly into the shopping carts.\nFood was nothing more than shapes, studies of colors.\nThe eyes devoured the colors red, white, green, orange; eyes were hungry for spheres and pyramids, hungry for smooth plastics and tin caps.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils donnent l’impression de vénérer les produits",
+          "en": "They give the impression of worshiping the products"
+        },
+        {
+          "key": "B",
+          "fr": "Ils ont l’air éblouis par le gigantisme des magasins",
+          "en": "They seem dazzled by the gigantism of the stores"
+        },
+        {
+          "key": "C",
+          "fr": "Ils paraissent manipulés par une force supérieure",
+          "en": "They seem manipulated by a superior force"
+        },
+        {
+          "key": "D",
+          "fr": "Ils semblent perdus dans le labyrinthe des rayons",
+          "en": "They seem lost in the labyrinth of rays"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST1-Q30",
+      "num": 30,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Qu’est-ce que les scientifiques ont découvert concernant le manque de sommeil ?",
+      "promptEn": "What have scientists discovered about lack of sleep?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Ne pas assez dormir plusieurs nuits de suite perturbe tout le monde, s’en rend compte.\nCe qui est moins visible, c’est comment cela affecte notre santé.\nDes scientifiques ont montré que le manque de sommeil modifiait l’intensité de l’activité de plus de 700 gènes, parmi eux ceux liés au stress et à la lutte contre les maladies.\nMais ils ne peuvent encore dire si ces modifications des gènes sont une réponse de court terme et sans danger à un sommeil de mauvaise qualité, un signe d’adaptation du corps à la privation de sommeil, ou un danger potentiel pour la santé.",
+      "passageEn": "Not getting enough sleep several nights in a row bothers everyone, they realize.\nWhat is less visible is how it affects our health.\nScientists have shown that lack of sleep modifies the intensity of activity of more than 700 genes, including those linked to stress and the fight against disease.\nBut they cannot yet say whether these gene changes are a short-term and harmless response to poor sleep quality, a sign of the body's adaptation to sleep deprivation, or a potential health hazard.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La gestion du stress est difficile",
+          "en": "Managing stress is difficult"
+        },
+        {
+          "key": "B",
+          "fr": "La santé est mise en péril",
+          "en": "Health is at risk"
+        },
+        {
+          "key": "C",
+          "fr": "Le corps est moins réactif",
+          "en": "The body is less responsive"
+        },
+        {
+          "key": "D",
+          "fr": "Le système génétique est affecté",
+          "en": "The genetic system is affected"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST1-Q31",
+      "num": 31,
+      "level": "C1",
+      "points": 26,
+      "prompt": "À quelle difficulté se heurtent les spécialistes ?",
+      "promptEn": "What difficulties do specialists face?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Solitude, conflit avec les parents, difficultés scolaires.\nLes adolescents peuvent se confier sur des sites spécialisés où leur parole sera prise en compte.\nFil Santé Jeunes a vu ses visites augmenter de 313 % ces dernières années.\nDe l’autre côté de l’écran, animateurs et psychologues s’efforcent de maintenir le contact et de prolonger la discussion.\nL’entreprise est délicate puisque les regards et les gestes ne peuvent être pris en compte par le professionnel.\nLe réconfort naît aussi, et peut-être avant tout, des autres internautes qui vivent une situation similaire.",
+      "passageEn": "Loneliness, conflict with parents, academic difficulties.\nAdolescents can confide on specialized sites where their words will be taken into account.\nFil Santé Jeunes has seen its visits increase by 313% in recent years.\nOn the other side of the screen, facilitators and psychologists strive to maintain contact and prolong the discussion.\nThe undertaking is delicate since looks and gestures cannot be taken into account by the professional.\nComfort also comes, and perhaps above all, from other Internet users who are experiencing a similar situation.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’absence totale des signes visuels du langage",
+          "en": "The total absence of visual signs of language"
+        },
+        {
+          "key": "B",
+          "fr": "L’opposition des familles à leurs interventions",
+          "en": "Families’ opposition to their interventions"
+        },
+        {
+          "key": "C",
+          "fr": "La nécessité de modérer le ton des échanges",
+          "en": "The need to moderate the tone of exchanges"
+        },
+        {
+          "key": "D",
+          "fr": "Les nombreuses remarques des participants",
+          "en": "The many comments from the participants"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST1-Q32",
+      "num": 32,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Comment la perception des événements permet-elle d’accéder au bonheur ?",
+      "promptEn": "How does the perception of events provide access to happiness?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Méthode originale, la psychologie narrative propose les clés d’un nouvel art de vivre pour renoncer définitivement aux comportements susceptibles de brider notre propension au bonheur.\nCette pratique, loin de vanter le bienfait de vaines chimères, repose sur une prise de conscience : celle que le monde tel que je le pense n’est pas tel que je le vis.\nLe travestissement de la réalité est incessant.\nIl y a d’un côté la réalité des faits, et de l’autre, ma représentation, explique Yves-Alexandre Thalmann.\nAvec notre cerveau, nous passons notre temps à organiser les liens de cause à effet de façon à ce que ça prenne une signification à nos yeux.\nOr, selon le psychologue, la manière dont nous appréhendons les choses détermine davantage notre qualité de vie que les événements eux-mêmes.\nÀ ce titre, nos représentations mentales ont donc la capacité de nous procurer une vie plus agréable.",
+      "passageEn": "An original method, narrative psychology offers the keys to a new art of living to definitively renounce behaviors likely to limit our propensity for happiness.\nThis practice, far from extolling the benefits of vain chimeras, is based on an awareness: that the world as I think it is not as I experience it.\nThe distortion of reality is incessant.\nOn the one hand, there is the reality of the facts, and on the other, my representation, explains Yves-Alexandre Thalmann.\nWith our brain, we spend our time organizing the cause and effect links so that they take on meaning in our eyes.\nHowever, according to the psychologist, the way we perceive things determines our quality of life more than the events themselves.\nAs such, our mental representations therefore have the capacity to provide us with a more pleasant life.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Si on les prend en compte avec lucidité",
+          "en": "If we take them into account lucidly"
+        },
+        {
+          "key": "B",
+          "fr": "Si on les remodèle à travers l’Imagination",
+          "en": "If we reshape them through Imagination"
+        },
+        {
+          "key": "C",
+          "fr": "Si on modifie la façon dont on les perçoit",
+          "en": "If we change the way we perceive them"
+        },
+        {
+          "key": "D",
+          "fr": "Si on recherche leur signification profonde",
+          "en": "If we look for their deeper meaning"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST1-Q33",
+      "num": 33,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Sur quel point porte la critique négative faite à ce livre ?",
+      "promptEn": "What is the negative review of this book about?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le Fait du Roi, un roman d’A. Thonon.\nC’est l’histoire d’un homme qui prend l’identité d’un autre, mort, en se glissant dans sa peau, dans sa vie, dans sa maison…\nRien ne sert de raconter l’intrigue de ce roman tant elle est simple et sans surprise.\nL’écriture de l’auteur reste cependant toujours aussi piquante et agréable à lire.\nLe héros principal, quant à lui, est dépeint avec une certaine profondeur.",
+      "passageEn": "The King's Fact, a novel by A. Thonon.\nIt’s the story of a man who takes on the identity of another, dead, by slipping into his skin, into his life, into his house…\nThere is no point in telling the plot of this novel as it is so simple and without surprises.\nHowever, the author's writing remains as spicy and pleasant to read as ever.\nThe main hero, for his part, is portrayed with a certain depth.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La description du personnage",
+          "en": "Character description"
+        },
+        {
+          "key": "B",
+          "fr": "La longueur du texte",
+          "en": "The length of the text"
+        },
+        {
+          "key": "C",
+          "fr": "La qualité de l’écriture",
+          "en": "The quality of the writing"
+        },
+        {
+          "key": "D",
+          "fr": "Le déroulement des événements",
+          "en": "The course of events"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST1-Q34",
+      "num": 34,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Pourquoi Virginie Sassoon est-elle choquée par les exercices proposés dans la classe de sa fille ?",
+      "promptEn": "Why is Virginie Sassoon shocked by the exercises offered in her daughter's class?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Monsieur et Madame Martin n’ont pas un emploi du temps également captivant.\nQuand Monsieur se rend au travail, Madame manie l’aspirateur.\nQuand il est au bureau, elle achète des surgelés au supermarché.\nQuand il se cale devant la télé, l’épouse modèle se colle aux fourneaux.\nUne illustration exhumée d’un manuel des années 1950 ?\nNon, les images d’un exercice pour une classe de CP afin de « comprendre la simultanéité » en étudiant les moments de la journée d’une famille.\nQuand Virginie Sassoon est tombée sur ce document ultra-stéréotypé dans le classeur de sa fille, cette maman est tombée des nues.\n« Cette fiche dévoile une forme de violence symbolique qui persiste dans notre société et qui relève, selon moi, de la responsabilité collective. »",
+      "passageEn": "Mr. and Mrs. Martin do not have an equally captivating schedule.\nWhen Monsieur goes to work, Madame uses the vacuum cleaner.\nWhen he is at the office, she buys frozen foods at the supermarket.\nWhen he sits in front of the TV, the model wife sticks to the stove.\nAn illustration unearthed from a textbook from the 1950s?\nNo, images of an exercise for a first grade class to “understand simultaneity” by studying the moments of a family’s day.\nWhen Virginie Sassoon came across this ultra-stereotyped document in her daughter's binder, this mother was stunned.\n“This sheet reveals a form of symbolic violence which persists in our society and which, in my opinion, is a matter of collective responsibility. »",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils correspondent à des programmes scolaires obsolètes",
+          "en": "They correspond to obsolete school programs"
+        },
+        {
+          "key": "B",
+          "fr": "Ils méconnaissent l’existence des familles recomposées",
+          "en": "They ignore the existence of blended families"
+        },
+        {
+          "key": "C",
+          "fr": "Ils présentent un partage sexiste des tâches dans le couple",
+          "en": "They present a sexist sharing of tasks within the couple"
+        },
+        {
+          "key": "D",
+          "fr": "Ils se moquent du quotidien des personnes sans emploi",
+          "en": "They make fun of the daily life of unemployed people"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST1-Q35",
+      "num": 35,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quel est le résultat de l’expérience présentée dans cet article ?",
+      "promptEn": "What is the result of the experiment presented in this article?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Des chercheurs mettent en doute l’idée répandue que la langue que nous parlons influence notre façon de penser.\nIls présentent une recherche sur l’ordre des mots dans la phrase : Sujet, Verbe, Objet pour certaines langues ; Sujet, Objet, Verbe pour d’autres.\nLeurs 40 sujets, locuteurs d’anglais, d’espagnol, de mandarin, de turc, ont décrit des séquences vidéo dans leur langue d’abord, puis en utilisant des gestes.\nSi les descriptions verbales différaient dans l’ordre des mots selon les langues, les descriptions faites avec les mains reprenaient toutes le même ordre (Sujet, Objet, Verbe), suivant celui des langues des signes inventées par des locuteurs sourds.",
+      "passageEn": "Researchers are challenging the common belief that the language we speak influences the way we think.\nThey present a search on the order of words in the sentence: Subject, Verb, Object for certain languages; Subject, Object, Verb for others.\nTheir 40 subjects, speakers of English, Spanish, Mandarin, Turkish, described video sequences first in their language, then using gestures.\nIf the verbal descriptions differed in the order of the words depending on the language, the descriptions made with the hands all took the same order (Subject, Object, Verb), following that of the sign languages ​​invented by deaf speakers.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les gestes révèleraient systématiquement la langue maternelle des locuteurs",
+          "en": "Gestures would systematically reveal the native language of the speakers"
+        },
+        {
+          "key": "B",
+          "fr": "Il existerait un ordre universel de la pensée, indépendant de l’ordre linguistique",
+          "en": "There would exist a universal order of thought, independent of the linguistic order"
+        },
+        {
+          "key": "C",
+          "fr": "Il y aurait autant de façons de penser que de structures de langue différentes",
+          "en": "There would be as many ways of thinking as there are different language structures"
+        },
+        {
+          "key": "D",
+          "fr": "Les structures des langues seraient dépendantes de notre expérience du monde",
+          "en": "The structures of languages would depend on our experience of the world"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST1-Q36",
+      "num": 36,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Quel constat est dressé sur les jeux vidéo ?",
+      "promptEn": "What findings are made about video games?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Sexistes, les jeux vidéo ?\nPeut-être que oui, peut-être que non.\nEn tout cas, à parcourir les allées de la Paris Games Week, l’œil avisé aura lui-même bien du mal à trouver un personnage principal féminin de jeu vidéo.\nIl y a bien la célébrissime Lara Croft du jeu vidéo Tomb Raider, aux attributs particulièrement imposants, conçus presque sur mesure pour plaire aux publics masculins.\nPour le reste, circulez, il n’y a presque rien d’autre à voir, si l’on balaye d’un coup de manette de jeu, au mieux, les princesses à sauver, au pire, les call-girls de mafioso.\nPourtant, l’industrie du jeu vidéo a pris conscience ces dernières années du potentiel du marché des joueuses.",
+      "passageEn": "Sexist, video games?\nMaybe yes, maybe no.\nIn any case, browsing the aisles of Paris Games Week, the discerning eye will have a hard time finding a female main character in a video game.\nThere is the extremely famous Lara Croft from the video game Tomb Raider, with particularly imposing attributes, almost tailor-made to appeal to male audiences.\nFor the rest, move on, there is almost nothing else to see, if you sweep away with a flick of the game controller, at best, the princesses to be saved, at worst, the mafioso call girls.\nHowever, the video game industry has become aware in recent years of the potential of the female gamer market.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La quasi-absence d’héroïnes",
+          "en": "The virtual absence of heroines"
+        },
+        {
+          "key": "B",
+          "fr": "L’appel constant à la violence",
+          "en": "The constant call for violence"
+        },
+        {
+          "key": "C",
+          "fr": "L’uniformité des scénarios",
+          "en": "Uniformity of scenarios"
+        },
+        {
+          "key": "D",
+          "fr": "L’atténuation des clichés",
+          "en": "The attenuation of clichés"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST1-Q37",
+      "num": 37,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Pourquoi peut-on dire que l’UNESCO est active dans le domaine des TIC ?",
+      "promptEn": "Why can we say that UNESCO is active in the field of ICT?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les technologies de l’information et de la communication (TIC) sont de plus en plus utilisées et adoptées de façon variable par les établissements d’enseignement supérieur à travers le monde.\nLes TIC apparaissent autant comme une prestation en présence sur le campus que comme un enseignement ouvert et à distance.\nLes actions de l’UNESCO se concentrent sur l’aide aux États membres afin de développer des politiques durables dans le domaine des TIC dans l’enseignement supérieur.\nLes plans d’action et les investissements positifs en matière de TIC sont clairement bénéfiques pour les institutions d’enseignement supérieur (IES), même si les TIC n’ont pas remplacé les modes d’apprentissage ou d’enseignement classiques telles que les salles de classe.",
+      "passageEn": "Information and communication technologies (ICT) are increasingly used and adopted to varying degrees by higher education institutions around the world.\nICT appears as much as a face-to-face service on campus as well as open and distance learning.\nUNESCO's actions focus on helping Member States to develop sustainable policies in the field of ICT in higher education.\nPositive ICT action plans and investments are clearly beneficial for higher education institutions (HEIs), even if ICT has not replaced traditional modes of learning or teaching such as classrooms.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Parce qu’elle finance les programmes de développement des TIC",
+          "en": "Because it finances ICT development programs"
+        },
+        {
+          "key": "B",
+          "fr": "Parce qu’elle organise des débats entre États membres sur les TIC",
+          "en": "Because it organizes debates between Member States on ICT"
+        },
+        {
+          "key": "C",
+          "fr": "Parce qu’elle sensibilise les établissements d’enseignement aux TIC",
+          "en": "Because it raises awareness of ICT in educational establishments"
+        },
+        {
+          "key": "D",
+          "fr": "Parce qu’elle habilite des formateurs à l’utilisation des TIC",
+          "en": "Because it empowers trainers in the use of ICT"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST1-Q38",
+      "num": 38,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Que permet la structure d’entreprise présentée ?",
+      "promptEn": "What does the presented business structure allow?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Travailler avec son mari ou son petit ami, sa sœur ou sa mère n’est pas une punition pour tout le monde !\nPour certains, c’est même la condition du bien-être professionnel.\nSi cette idée évoquait jadis une petite entreprise conservatrice, transmise de père en fils, aujourd’hui, travailler en famille relève de réalités très différentes.\nCritères retenus : confiance, valeurs et goûts communs ; et surtout, besoin de réaliser ses projets plutôt que ceux des autres.\nDepuis toujours, la majorité des entreprises en France, toutes tailles confondues, sont familiales ; et de plus en plus de créations sont le fait de femmes.\nCe sont d’ailleurs des entreprises où l’on vit mieux et qui durent plus longtemps que les autres.\nAujourd’hui, la création d’une entreprise est plus souvent motivée par le désir d’assurer un travail à ses enfants ou d’échapper à des structures jugées déshumanisantes.",
+      "passageEn": "Working with your husband or boyfriend, sister or mother is not a punishment for everyone!\nFor some, it is even the condition of professional well-being.\nIf this idea once evoked a small, conservative business, passed down from father to son, today, working as a family involves very different realities.\nCriteria selected: trust, shared values ​​and tastes; and above all, need to carry out your own projects rather than those of others.\nHistorically, the majority of businesses in France, all sizes combined, have been family-owned; and more and more creations are the work of women.\nThese are also companies where we live better and which last longer than others.\nToday, the creation of a business is more often motivated by the desire to provide work for one's children or to escape structures considered dehumanizing.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De concrétiser des objectifs personnels",
+          "en": "To achieve personal goals"
+        },
+        {
+          "key": "B",
+          "fr": "De fonctionner dans un cadre innovant",
+          "en": "To operate in an innovative framework"
+        },
+        {
+          "key": "C",
+          "fr": "De limiter la répartition des gains",
+          "en": "To limit the distribution of gains"
+        },
+        {
+          "key": "D",
+          "fr": "De renforcer les liens entre les générations",
+          "en": "To strengthen ties between generations"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST1-Q39",
+      "num": 39,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Que soutient l’auteur de ce texte à propos du contrôle ?",
+      "promptEn": "What does the author of this text argue about control?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le contrôle, en toute matière, aboutit à pervertir l’action.\nDès qu’une action est soumise à un contrôle, le but profond de celui qui agit n’est plus l’action, mais la prévision du contrôle, la mise en échec des moyens de contrôle.\nLe contrôle des études n’est qu’un cas particulier et une démonstration éclatante de cette observation très générale.\nLe diplôme donne à la société un fantôme de garantie, et aux diplômés des fantômes de droits.\nLe diplômé passe officiellement pour détenir un savoir : il garde toute sa vie ce brevet d’une science momentanée.\nC’est pour accéder au diplôme qu’on a vu se substituer à la lecture des auteurs l’usage des résumés, des manuels, des recueils de questions et de réponses toutes faites et autres abominations.",
+      "passageEn": "Control, in all matters, results in perverting action.\nAs soon as an action is subject to control, the deep goal of the person who acts is no longer the action, but the anticipation of control, the defeat of the means of control.\nThe control of studies is only a particular case and a striking demonstration of this very general observation.\nThe diploma gives society a ghost of guarantee, and graduates a ghost of rights.\nThe graduate is officially considered to have knowledge: he keeps this certificate of a momentary science all his life.\nIt is to access the diploma that we have seen the use of summaries, manuals, collections of questions and ready-made answers and other abominations replace the reading of authors.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il contribue à améliorer les méthodes d’apprentissage",
+          "en": "It helps to improve learning methods"
+        },
+        {
+          "key": "B",
+          "fr": "Il est indispensable pour accéder au monde professionnel",
+          "en": "It is essential to access the professional world"
+        },
+        {
+          "key": "C",
+          "fr": "Il permet de certifier les compétences réelles d’un candidat",
+          "en": "It allows you to certify the real skills of a candidate"
+        },
+        {
+          "key": "D",
+          "fr": "Il perturbe le processus d’acquisition des connaissances",
+          "en": "It disrupts the process of acquiring knowledge"
+        }
+      ],
+      "correct": "D"
+    }
+  ]
+}

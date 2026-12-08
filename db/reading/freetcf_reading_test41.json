@@ -1,0 +1,1579 @@
+{
+  "id": "freetcf_reading_test41",
+  "section": "reading",
+  "title": "FreeTCF — Test 41",
+  "code": "OP-FREETCF-R-T41",
+  "sourcePdf": "",
+  "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test41&qnumber=1",
+  "questionCount": 39,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "questions": [
+    {
+      "id": "CE-TEST41-Q1",
+      "num": 1,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Où Sofia est-elle invitée ?",
+      "promptEn": "Where is Sofia invited?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Sofia, rejoins-nous samedi matin au jardin partagé des Lilas. Nous planterons les tomates, puis nous déjeunerons sous la pergola.\nÀ bientôt !\nLucia",
+      "passageEn": "Sofia, join us Saturday morning at the shared garden of the Lilas. We'll plant the tomatoes, then we'll have lunch under the pergola.\nSee you soon!\nLucia",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Dans une ferme.",
+          "en": "On a farm."
+        },
+        {
+          "key": "B",
+          "fr": "Au marché.",
+          "en": "At the market."
+        },
+        {
+          "key": "C",
+          "fr": "Dans un jardin collectif.",
+          "en": "In a collective garden."
+        },
+        {
+          "key": "D",
+          "fr": "Chez Lucia.",
+          "en": "Lucia's."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST41-Q2",
+      "num": 2,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Que doit faire monsieur Moreau avant vendredi ?",
+      "promptEn": "What must Mr Moreau do before Friday?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Message de la pharmacie Centrale\nMonsieur Moreau, votre commande est arrivée. Merci de venir la chercher avant vendredi à 18 h.",
+      "passageEn": "Message from the Central Pharmacy\nMr Moreau, your order has arrived. Thanks for picking her up before Friday at 6:00.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Retirer sa commande.",
+          "en": "Remove your order."
+        },
+        {
+          "key": "B",
+          "fr": "Appeler son médecin traitant.",
+          "en": "Call your attending doctor."
+        },
+        {
+          "key": "C",
+          "fr": "Payer une facture en ligne.",
+          "en": "Pay an invoice online."
+        },
+        {
+          "key": "D",
+          "fr": "Changer de pharmacie.",
+          "en": "Change pharmacy."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST41-Q3",
+      "num": 3,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Pourquoi ce message a-t-il été envoyé ?",
+      "promptEn": "Why was this message sent?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Votre colis est arrivé au point Relais Soleil, 14 rue des Fleurs.\nPrésentez le code 5841 et une pièce d'identité avant samedi à 18 h.\nAprès cette date, le paquet sera renvoyé à l'expéditeur.",
+      "passageEn": "Your parcel arrived at Relais Soleil, 14 rue des Fleurs.\nPresent code 5841 and identification before Saturday at 6:00 p.m.\nAfter that date, the package will be returned to the sender.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour annoncer une nouvelle commande.",
+          "en": "To announce a new order."
+        },
+        {
+          "key": "B",
+          "fr": "Pour demander une adresse complète.",
+          "en": "To request a full address."
+        },
+        {
+          "key": "C",
+          "fr": "Pour signaler un retard de livraison.",
+          "en": "To report a delay in delivery."
+        },
+        {
+          "key": "D",
+          "fr": "Pour informer qu’un colis peut être retiré.",
+          "en": "To inform that a package can be removed."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST41-Q4",
+      "num": 4,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Qu'apprennent les élèves grâce à ce projet ?",
+      "promptEn": "What do students learn from this project?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Cette année, les élèves de l'école des Tilleuls photographient chaque semaine le même arbre de la cour. En classe, ils comparent les images, notent la couleur des feuilles et observent l'arrivée des fleurs. Leur album sera présenté aux familles en juin.",
+      "passageEn": "This year, students of the Tilleuls school photograph the same tree in the courtyard every week. In class, they compare images, note the colour of the leaves and observe the arrival of flowers. Their album will be presented to families in June.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les changements de la nature au fil des saisons.",
+          "en": "Changes in nature over the seasons."
+        },
+        {
+          "key": "B",
+          "fr": "Les techniques professionnelles de la photographie.",
+          "en": "Professional techniques of photography."
+        },
+        {
+          "key": "C",
+          "fr": "L’histoire des arbres de leur quartier.",
+          "en": "The history of trees in their neighbourhood."
+        },
+        {
+          "key": "D",
+          "fr": "La manière d’organiser une exposition.",
+          "en": "How to organize an exhibition."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST41-Q5",
+      "num": 5,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Quel établissement a envoyé ce message ?",
+      "promptEn": "Which institution sent this message?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Cinéma Le Palace\nVotre carte annuelle expire le 30 juin. Renouvelez-la avant cette date pour conserver vos avantages.",
+      "passageEn": "Cinema Le Palace\nYour annual card expires on June 30th. Renew it before this date to keep your benefits.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Une bibliothèque.",
+          "en": "A library."
+        },
+        {
+          "key": "B",
+          "fr": "Un cinéma.",
+          "en": "A movie."
+        },
+        {
+          "key": "C",
+          "fr": "Une agence de voyages.",
+          "en": "A travel agency."
+        },
+        {
+          "key": "D",
+          "fr": "Une salle de sport.",
+          "en": "A gym."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST41-Q6",
+      "num": 6,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que conseille cette annonce aux visiteurs ?",
+      "promptEn": "What does this announcement recommend to visitors?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le festival Saveurs du monde réunit dimanche vingt restaurateurs sur la place des Halles. Des portions à petit prix permettront de découvrir leurs spécialités. Pour éviter l'attente, achetez dès maintenant vos tickets sur le site de l'événement.",
+      "passageEn": "The Saveurs du Monde festival gathers on Sunday twenty restaurateurs on Place des Halles. Servings at low prices will allow you to discover their specialties. To avoid waiting, buy your tickets now on the event website.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’apporter leur repas.",
+          "en": "Bring their meals."
+        },
+        {
+          "key": "B",
+          "fr": "D’acheter leurs tickets en ligne.",
+          "en": "Buy their tickets online."
+        },
+        {
+          "key": "C",
+          "fr": "De réserver une table au restaurant.",
+          "en": "Reserve a table at the restaurant."
+        },
+        {
+          "key": "D",
+          "fr": "De participer à un concours de cuisine.",
+          "en": "To participate in a cooking contest."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST41-Q7",
+      "num": 7,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Quel profil recherche l'association ?",
+      "promptEn": "What profile is the association looking for?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Association Lire Ensemble recherche une personne disponible deux heures le mercredi.\nSa mission : aider des enfants de 8 à 10 ans à choisir un livre, puis écouter chacun raconter sa lecture. Patience et goût des histoires indispensables. Formation assurée par l'association.",
+      "passageEn": "Association Read Together is looking for a person available two hours on Wednesday.\nIts mission: to help children aged 8 to 10 choose a book, then listen to each one tell their own reading. Patience and taste of indispensable stories. Training provided by the association.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "À un libraire expérimenté.",
+          "en": "To an experienced bookseller."
+        },
+        {
+          "key": "B",
+          "fr": "À un bénévole qui aime lire.",
+          "en": "To a volunteer who likes to read."
+        },
+        {
+          "key": "C",
+          "fr": "À un parent cherchant une garderie.",
+          "en": "To a parent looking for a daycare."
+        },
+        {
+          "key": "D",
+          "fr": "À un enfant qui veut emprunter des livres.",
+          "en": "To a child who wants to borrow books."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST41-Q8",
+      "num": 8,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Quelle expérience cette personne raconte-t-elle ?",
+      "promptEn": "What experience does this person tell?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Je ne voulais pas acheter une tente pour un seul week-end. Sur Camp-Partage, j'ai réservé tout l'équipement nécessaire auprès d'une famille de mon quartier. J'ai vérifié le matériel avec elle au départ, puis je l'ai rendu propre le lundi. Cette location m'a coûté beaucoup moins cher qu'un achat.",
+      "passageEn": "I didn't want to buy a tent for one weekend. On Camp-Partage, I booked all the necessary equipment from a family in my neighbourhood. I checked the equipment with her at first, and then I made it clean on Monday. This rental cost me a lot less than a purchase.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La location de matériel de camping entre particuliers.",
+          "en": "Rental of camping equipment between individuals."
+        },
+        {
+          "key": "B",
+          "fr": "L’achat d’une tente dans un commerce local.",
+          "en": "Purchase of a tent in a local business."
+        },
+        {
+          "key": "C",
+          "fr": "Un week-end organisé par une association.",
+          "en": "A weekend organized by an association."
+        },
+        {
+          "key": "D",
+          "fr": "La réparation d’un équipement abîmé.",
+          "en": "Repair of damaged equipment."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST41-Q9",
+      "num": 9,
+      "level": "A2",
+      "points": 9,
+      "prompt": "À quoi sert le dispositif présenté ?",
+      "promptEn": "What is the purpose of the device presented?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "HUILE USAGÉE\nNe versez plus votre huile de cuisson dans l'évier. Placez-la dans une bouteille fermée et déposez-la dans l'un de nos conteneurs. Elle sera transformée en combustible. Consultez la carte des points de collecte sur le site municipal.",
+      "passageEn": "USER OIL\nDo not pour your cooking oil into the sink. Place it in a closed bottle and place it in one of our containers. It will be converted into fuel. See the map of collection points on the municipal site.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "À distribuer de l’huile alimentaire.",
+          "en": "To distribute food oil."
+        },
+        {
+          "key": "B",
+          "fr": "À récupérer l’huile de cuisson usagée.",
+          "en": "To be recovered used cooking oil."
+        },
+        {
+          "key": "C",
+          "fr": "À nettoyer les canalisations.",
+          "en": "Clean the pipes."
+        },
+        {
+          "key": "D",
+          "fr": "À vendre du combustible aux habitants.",
+          "en": "Selling fuel to residents."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST41-Q10",
+      "num": 10,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que permettra le billet Culture ?",
+      "promptEn": "What will the Culture ticket allow?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "À partir de janvier, la région remettra un billet Culture aux jeunes qui fêtent leurs dix-huit ans. Valable pendant six mois, il donnera accès à trois spectacles au choix parmi les cinémas, théâtres et salles de concert partenaires.",
+      "passageEn": "Starting in January, the region will give a Culture ticket to young people celebrating their 18th birthday. Valid for six months, it will give access to three shows of choice among the cinemas, theatres and concert halls partners.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De suivre des cours artistiques.",
+          "en": "To take art classes."
+        },
+        {
+          "key": "B",
+          "fr": "D’assister à plusieurs spectacles.",
+          "en": "Attend several shows."
+        },
+        {
+          "key": "C",
+          "fr": "De voyager gratuitement dans la région.",
+          "en": "To travel free in the area."
+        },
+        {
+          "key": "D",
+          "fr": "De rencontrer des artistes professionnels.",
+          "en": "Meet professional artists."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST41-Q11",
+      "num": 11,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que doit faire Daniel demain matin ?",
+      "promptEn": "What does Daniel have to do tomorrow morning?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Daniel, monsieur Perrot attend la version signée du contrat demain matin. Vérifie la date sur la dernière page, puis envoie-lui le document par courriel avant 10 h.\nMerci.\nClaire",
+      "passageEn": "Daniel, Mr. Perrot is waiting for the signed version of the contract tomorrow morning. Check the date on the last page and send the document by email before 10:00.\nThank you.\nClaire",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Rencontrer monsieur Perrot.",
+          "en": "Meet Mr. Perrot."
+        },
+        {
+          "key": "B",
+          "fr": "Envoyer un contrat vérifié.",
+          "en": "Send an verified contract."
+        },
+        {
+          "key": "C",
+          "fr": "Modifier la date d’une réunion.",
+          "en": "Change the date of a meeting."
+        },
+        {
+          "key": "D",
+          "fr": "Imprimer plusieurs documents.",
+          "en": "Print several documents."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST41-Q12",
+      "num": 12,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quelle difficulté rencontrent les utilisateurs de ces voitures ?",
+      "promptEn": "What difficulties do users of these cars encounter?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les nouvelles voitures électriques de location fonctionnent bien en ville, mais leur autonomie diminue fortement sur autoroute par temps froid. Le chauffage consomme une partie de l'énergie et les bornes sont rares sur certains trajets. Des clients ont dû modifier leur itinéraire ou attendre longtemps avant de repartir. Le loueur conseille désormais de réserver un modèle doté d'une batterie plus grande pour les déplacements hivernaux.",
+      "passageEn": "The new electric rental cars work well in the city, but their autonomy decreases sharply on the highway in cold weather. Heating consumes part of the energy and terminals are rare on some routes. Customers had to change their itinerary or wait long before leaving. The lessor now recommends to reserve a model with a larger battery for winter travel.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elles sont interdites sur les autoroutes.",
+          "en": "They are forbidden on motorways."
+        },
+        {
+          "key": "B",
+          "fr": "Leur autonomie devient insuffisante dans certaines conditions.",
+          "en": "Their autonomy becomes insufficient under certain conditions."
+        },
+        {
+          "key": "C",
+          "fr": "Elles ne peuvent pas être louées en hiver.",
+          "en": "They cannot be rented in winter."
+        },
+        {
+          "key": "D",
+          "fr": "Le chauffage ne fonctionne jamais.",
+          "en": "The heating never works."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST41-Q13",
+      "num": 13,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quel est l'objectif de l'association Passerelle ?",
+      "promptEn": "What is the goal of the Passerelle association?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "L'association Passerelle accompagne les parents récemment installés dans la ville. Elle organise des rencontres dans les écoles, explique les services disponibles et met en relation les familles qui habitent le même quartier. Des bénévoles peuvent aussi accompagner une personne à son premier rendez-vous administratif. L'objectif n'est pas de faire les démarches à sa place, mais de lui permettre de créer des contacts et de devenir rapidement autonome.",
+      "passageEn": "The Passerelle association accompanies parents recently settled in the city. It organizes meetings in schools, explains the services available and connects families living in the same neighbourhood. Volunteers can also accompany a person to their first administrative appointment. The aim is not to take steps in his place, but to enable him to create contacts and quickly become self-sufficient.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Garder les enfants après l’école.",
+          "en": "Keep children after school."
+        },
+        {
+          "key": "B",
+          "fr": "Aider de nouvelles familles à construire un réseau local.",
+          "en": "Help new families build a local network."
+        },
+        {
+          "key": "C",
+          "fr": "Trouver un logement à chaque parent.",
+          "en": "Find accommodation for each parent."
+        },
+        {
+          "key": "D",
+          "fr": "Remplacer les services administratifs.",
+          "en": "Replace administrative services."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST41-Q14",
+      "num": 14,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quelle particularité ont ces cours de natation ?",
+      "promptEn": "What particularity do these swimming classes have?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La piscine municipale propose des cours pour adultes qui savent déjà flotter mais souhaitent améliorer leur technique. Les groupes sont limités à huit personnes et répartis après une courte évaluation. On peut s'inscrire pour dix séances le soir ou le samedi matin. Le matériel est fourni, mais l'entrée à la piscine reste à la charge du participant.",
+      "passageEn": "The municipal swimming pool offers courses for adults who already know how to float but want to improve their technique. The groups are limited to eight people and distributed after a short evaluation. You can register for ten sessions in the evening or Saturday morning. The equipment is provided, but the entrance to the pool remains at the participant's expense.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils sont destinés aux nageurs professionnels.",
+          "en": "They are intended for professional swimmers."
+        },
+        {
+          "key": "B",
+          "fr": "Ils s’adaptent au niveau des participants.",
+          "en": "They adapt to the level of participants."
+        },
+        {
+          "key": "C",
+          "fr": "Ils comprennent toujours l’entrée à la piscine.",
+          "en": "They always include the entrance to the pool."
+        },
+        {
+          "key": "D",
+          "fr": "Ils ont lieu uniquement le samedi.",
+          "en": "They only take place on Saturdays."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST41-Q15",
+      "num": 15,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quel séjour est présenté dans cette publicité ?",
+      "promptEn": "What stay is presented in this advertisement?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Vous rêvez d'une escapade sans voiture ?\nÀ la gare de Valmont, nous vous remettons un vélo équipé de sacoches et un carnet d'itinéraires. Votre bagage principal est transporté jusqu'à l'hôtel suivant. Vous pédalez à votre rythme et profitez pleinement des villages traversés.",
+      "passageEn": "Are you dreaming of a getaway without a car?\nAt Valmont station, we give you a bike equipped with bags and a route book. Your main baggage is transported to the next hotel. You pedal at your own pace and enjoy the villages crossed.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un séjour itinérant à vélo.",
+          "en": "A cycling trip."
+        },
+        {
+          "key": "B",
+          "fr": "Une compétition entre villages.",
+          "en": "A competition between villages."
+        },
+        {
+          "key": "C",
+          "fr": "Un service de réparation automobile.",
+          "en": "A car repair service."
+        },
+        {
+          "key": "D",
+          "fr": "Une randonnée avec un groupe sportif.",
+          "en": "A hike with a sports group."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST41-Q16",
+      "num": 16,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que peut-on trouver dans ce guide ?",
+      "promptEn": "What can be found in this guide?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Changer de métier ne s'improvise pas. Un nouveau guide invite d'abord le lecteur à identifier les compétences acquises dans ses expériences, y compris bénévoles. Il propose ensuite des exercices pour confronter ses envies aux réalités d'un secteur : horaires, revenus, formations nécessaires. Enfin, des témoignages montrent comment tester un projet à petite échelle avant de quitter son emploi. L'objectif n'est pas de fournir une liste de professions à la mode, mais d'aider chacun à construire une décision réaliste.",
+      "passageEn": "Change of profession does not improvise. A new guide first invites the reader to identify the skills acquired in their experiences, including volunteers. He then proposes exercises to confront his desires to the realities of a sector: schedules, incomes, necessary training. Finally, evidence shows how to test a small-scale project before leaving employment. The aim is not to provide a list of fashionable professions, but to help everyone build a realistic decision.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un classement des métiers les mieux payés.",
+          "en": "A ranking of the best paid trades."
+        },
+        {
+          "key": "B",
+          "fr": "Des offres d’emploi immédiatement disponibles.",
+          "en": "Job offers immediately available."
+        },
+        {
+          "key": "C",
+          "fr": "Une méthode pour préparer une reconversion.",
+          "en": "A method for preparing a conversion."
+        },
+        {
+          "key": "D",
+          "fr": "Des cours complets pour obtenir un diplôme.",
+          "en": "Full courses to graduate."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST41-Q17",
+      "num": 17,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quelle est la particularité de ce sac à dos ?",
+      "promptEn": "What is the peculiarity of this backpack?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les cyclistes connaissent le problème : indiquer un changement de direction oblige à lâcher le guidon d'une main, parfois dans l'obscurité. Ce sac à dos comporte des flèches lumineuses visibles de loin. Une petite commande fixée au guidon permet d'allumer la flèche gauche ou droite sans modifier sa trajectoire. Rechargeable par câble USB, le dispositif résiste à la pluie. Il ne remplace pas la prudence, mais rend les intentions du cycliste beaucoup plus claires pour les automobilistes.",
+      "passageEn": "Cyclists are aware of the problem: indicating a change of direction forces the handlebars to be released with one hand, sometimes in the dark. This backpack has bright arrows visible from afar. A small control attached to the handlebar allows you to turn on the left or right arrow without changing its trajectory. Rechargeable by USB cable, the device resists rain. It does not replace caution, but makes the intentions of the cyclist much clearer for motorists.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il recharge le téléphone du cycliste.",
+          "en": "He's charging the cyclist's phone."
+        },
+        {
+          "key": "B",
+          "fr": "Il signale la direction que le cycliste va prendre.",
+          "en": "He points out the direction the cyclist will take."
+        },
+        {
+          "key": "C",
+          "fr": "Il protège entièrement son contenu de la pluie.",
+          "en": "It fully protects its contents from rain."
+        },
+        {
+          "key": "D",
+          "fr": "Il corrige automatiquement la trajectoire du vélo.",
+          "en": "It automatically corrects the path of the bike."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST41-Q18",
+      "num": 18,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Dans quel lieu Laura a-t-elle séjourné ?",
+      "promptEn": "Where did Laura stay?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Laura voulait découvrir la vie agricole sans quitter la France. Elle a passé une semaine dans une ferme familiale du Jura. Le matin, elle aidait à nourrir les chèvres et observait la fabrication du fromage. L'après-midi, elle parcourait les sentiers ou visitait les villages voisins. Elle dormait dans une petite chambre aménagée au-dessus de l'étable et partageait les repas avec les propriétaires. Ce séjour simple lui a permis de comprendre leur travail quotidien.",
+      "passageEn": "Laura wanted to discover agricultural life without leaving France. She spent a week at a family farm in Jura. In the morning she helped feed the goats and observed the making of cheese. In the afternoon, she travelled the trails or visited neighbouring villages. She slept in a small room above the barn and shared meals with the owners. This simple stay allowed him to understand their daily work.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Dans un hôtel au bord de la mer.",
+          "en": "In a hotel by the sea."
+        },
+        {
+          "key": "B",
+          "fr": "Dans un refuge de haute montagne.",
+          "en": "In a high mountain shelter."
+        },
+        {
+          "key": "C",
+          "fr": "Dans un appartement en ville.",
+          "en": "In an apartment in town."
+        },
+        {
+          "key": "D",
+          "fr": "Dans une ferme familiale.",
+          "en": "On a family farm."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST41-Q19",
+      "num": 19,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que révèle cet article sur le pois chiche ?",
+      "promptEn": "What does this article on chickpea reveal?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Longtemps associé aux repas très simples, le pois chiche séduit aujourd'hui les chefs. Sa texture permet de préparer aussi bien des purées que des desserts, tandis que son eau de cuisson peut remplacer les blancs d'œufs dans certaines recettes. Pour qu'il soit tendre, il faut toutefois le faire tremper plusieurs heures avant une cuisson lente. Les ventes progressent, portées par l'intérêt pour les protéines végétales et par la créativité des restaurateurs, qui l'intègrent désormais à des plats raffinés.",
+      "passageEn": "For a long time, combined with very simple meals, chickpeas today seduce the chefs. Its texture makes it possible to prepare both purées and desserts, while its cooking water can replace egg whites in some recipes. To be tender, however, it must be soaked several hours before slow cooking. Sales are growing, driven by the interest in vegetable proteins and the creativity of restorers, which now integrates it into refined dishes.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Son origine géographique exacte.",
+          "en": "Its exact geographical origin."
+        },
+        {
+          "key": "B",
+          "fr": "La diversité de ses usages en cuisine.",
+          "en": "The diversity of its uses in cooking."
+        },
+        {
+          "key": "C",
+          "fr": "L’explication de son coût important.",
+          "en": "The explanation of its significant cost."
+        },
+        {
+          "key": "D",
+          "fr": "Les risques liés à sa consommation.",
+          "en": "The risks associated with consumption."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST41-Q20",
+      "num": 20,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel service original cet hôtel propose-t-il ?",
+      "promptEn": "What original service does this hotel offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "L'hôtel Chemins légers propose aux voyageurs un itinéraire de cinq jours entre plusieurs villages reliés par le train. Chaque matin, les clients déposent leur valise à la réception ; elle est transportée jusqu'à l'hébergement suivant. Ils voyagent avec un petit sac, descendent dans la gare de leur choix et suivent les promenades suggérées dans un carnet. Les billets de train, les nuits et le transport des bagages sont compris. Cette formule permet de changer de lieu sans louer de voiture ni porter toutes ses affaires.",
+      "passageEn": "The Hotel Chemins légères offers travellers a five-day itinerary between several villages connected by the train. Each morning, guests drop their suitcase at the reception; it is transported to the next accommodation. They travel with a small bag, go down to the station of their choice and follow the suggested walks in a notebook. Train tickets, nights and baggage transportation are included. This formula allows you to change places without renting a car or carrying all your belongings.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des excursions quotidiennes en autocar.",
+          "en": "Daily bus trips."
+        },
+        {
+          "key": "B",
+          "fr": "Un voyage itinérant avec transfert des bagages.",
+          "en": "A traveling trip with luggage transfer."
+        },
+        {
+          "key": "C",
+          "fr": "La location gratuite d’une voiture.",
+          "en": "Free rental of a car."
+        },
+        {
+          "key": "D",
+          "fr": "Un séjour fixe avec des repas inclus.",
+          "en": "A fixed stay with meals included."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST41-Q21",
+      "num": 21,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel est le but de ces recommandations ?",
+      "promptEn": "What is the purpose of these recommendations?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Avant d'acheter un objet à un particulier en ligne, examinez l'ancienneté du compte, les évaluations et les photographies. Méfiez-vous d'un prix très inférieur au marché et d'un vendeur qui refuse la messagerie de la plateforme. Utilisez le paiement sécurisé proposé par le site et ne transmettez jamais le code reçu par téléphone. Pour un objet coûteux, demandez une preuve d'achat et privilégiez une remise dans un lieu public. Ces précautions ne suppriment pas tout risque, mais elles rendent les fraudes plus difficiles et facilitent un éventuel recours.",
+      "passageEn": "Before purchasing an item from an individual online, review the age of the account, appraisals and photographs. Beware of a price that is much lower than the market and of a seller who refuses the platform's messaging. Use the secure payment offered by the site and never send the received code over the phone. For an expensive item, ask for proof of purchase and prefer a discount in a public place. These precautions do not eliminate any risk, but they make fraud more difficult and facilitate possible recourse.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Accélérer la livraison des objets.",
+          "en": "Accelerate delivery of items."
+        },
+        {
+          "key": "B",
+          "fr": "Aider les vendeurs à fixer leur prix.",
+          "en": "Help sellers set their prices."
+        },
+        {
+          "key": "C",
+          "fr": "Comparer plusieurs plateformes commerciales.",
+          "en": "Compare several commercial platforms."
+        },
+        {
+          "key": "D",
+          "fr": "Limiter les risques d’escroquerie en ligne.",
+          "en": "Limit the risk of online fraud."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST41-Q22",
+      "num": 22,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel rôle les participants jouent-ils dans cette recherche ?",
+      "promptEn": "What role do participants play in this research?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Des chercheurs veulent établir une carte des oiseaux présents dans les parcs urbains. Les volontaires reçoivent chaque semaine de courts enregistrements réalisés automatiquement à l'aube. Ils doivent écouter, identifier les chants qu'ils reconnaissent et signaler les extraits incertains. Plusieurs réponses sont comparées avant qu'un ornithologue valide l'espèce. Les participants ne se rendent donc pas sur le terrain et ne remplacent pas les spécialistes. Leur travail permet de trier rapidement des milliers d'heures de son et de sélectionner les passages qui nécessitent une analyse plus précise.",
+      "passageEn": "Researchers want to map the birds in urban parks. Volunteers receive weekly short recordings made automatically at dawn. They must listen, identify the songs they recognize and report uncertain excerpts. Several responses are compared before an ornithologist validates the species. Participants therefore do not go to the field and do not replace specialists. Their work allows to quickly sort thousands of hours of sound and select passages that require more accurate analysis.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils installent les appareils dans tous les parcs.",
+          "en": "They install the aircraft in all parks."
+        },
+        {
+          "key": "B",
+          "fr": "Ils apprennent aux oiseaux de nouveaux chants.",
+          "en": "They teach birds new songs."
+        },
+        {
+          "key": "C",
+          "fr": "Ils rédigent seuls les conclusions scientifiques.",
+          "en": "They only write scientific conclusions."
+        },
+        {
+          "key": "D",
+          "fr": "Ils contribuent à identifier les sons enregistrés.",
+          "en": "They help identify recorded sounds."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST41-Q23",
+      "num": 23,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Comment le public a-t-il finalement réagi à cette expérience ?",
+      "promptEn": "How did the public finally react to this experience?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La chanteuse Mell a demandé au public de garder le silence complet pendant une chanson interprétée sans micro. Les premières secondes ont surpris : quelques personnes ont ri et d'autres ont continué à parler. Puis la salle s'est progressivement tue. À la fin, personne n'a applaudi immédiatement, comme si le morceau n'était pas terminé. Ce bref silence collectif a été suivi d'une ovation. Les spectateurs interrogés ont décrit un moment fragile qui les obligeait à écouter autrement, bien loin de l'ambiance bruyante habituelle des concerts.",
+      "passageEn": "The singer Mell asked the audience to remain silent during a song performed without a microphone. The first seconds surprised: some people laughed and others continued to talk. Then the room gradually died. At the end, no one immediately applauded, as if the song were not finished. This brief collective silence was followed by an ovation. The audience interviewed described a fragile moment that required them to listen differently, far from the usual noisy atmosphere of the concerts.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il a répondu par une écoute attentive puis une ovation.",
+          "en": "He responded by listening attentively and then an ovation."
+        },
+        {
+          "key": "B",
+          "fr": "Il a quitté la salle avant la fin.",
+          "en": "He left the room before the end."
+        },
+        {
+          "key": "C",
+          "fr": "Il a chanté avec l’artiste.",
+          "en": "He sang with the artist."
+        },
+        {
+          "key": "D",
+          "fr": "Il a demandé le remboursement des billets.",
+          "en": "He requested reimbursement of the tickets."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST41-Q24",
+      "num": 24,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel est l'objectif principal de cette journée ?",
+      "promptEn": "What is the main objective of this day?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "SAMEDI DES MÉTIERS D'ART\nLe 9 avril, les ateliers du quartier Saint-Paul accueilleront le public sans rendez-vous. Relieurs, verriers et restaurateurs de tableaux présenteront leurs gestes et répondront aux questions sur leur parcours. Des démonstrations auront lieu toute la journée ; les visiteurs pourront aussi essayer certaines techniques sur de petites pièces. Un espace d'information réunira les écoles et les organismes qui financent les formations. L'événement vise notamment les personnes qui envisagent une orientation ou une reconversion.",
+      "passageEn": "SATURDAY, ART METERS\nOn April 9, the workshops in the Saint-Paul district will welcome the public without an appointment. Binders, glassmakers and restorers of paintings will present their gestures and answer questions about their journey. Demonstrations will take place all day long; Visitors can also try some techniques on small pieces. An information space will bring together schools and organizations that finance training. The event is aimed in particular at persons considering orientation or retraining.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Vendre des œuvres à des collectionneurs.",
+          "en": "Selling works to collectors."
+        },
+        {
+          "key": "B",
+          "fr": "Faire découvrir des métiers et leurs formations.",
+          "en": "Discover trades and their training."
+        },
+        {
+          "key": "C",
+          "fr": "Recruter des artisans pour restaurer le quartier.",
+          "en": "Recruit artisans to restore the neighborhood."
+        },
+        {
+          "key": "D",
+          "fr": "Inaugurer de nouveaux ateliers municipaux.",
+          "en": "Inaugurate new municipal workshops."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST41-Q25",
+      "num": 25,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quelle mission remplit ce comité ?",
+      "promptEn": "What mission does this committee perform?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "De nombreux créateurs de contenu collectent des dons pour une association lors d'une diffusion en direct. Le Comité Transparence Solidaire ne choisit pas les causes à leur place. Il vérifie que l'association existe, que le montant annoncé lui est effectivement versé et que les frais éventuels sont clairement présentés. Les influenceurs qui respectent ces règles peuvent afficher un label pendant leur campagne. Le comité publie ensuite un bilan accessible au public. Son objectif est d'éviter que l'émotion et l'urgence servent de prétexte à des collectes opaques, sans décourager la générosité ni imposer un intermédiaire unique.",
+      "passageEn": "Many content creators collect donations for an association during a live broadcast. The Solidarity Transparency Committee does not choose the causes for them. It verifies that the association exists, that the amount announced is actually paid and that any costs are clearly presented. Influencers who respect these rules can display a label during their campaign. The committee then publishes a report which is accessible to the public. Its aim is to avoid emotion and urgency as a pretext for opaque collections, without discouraging generosity or imposing a single intermediary.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Organiser lui-même toutes les collectes de dons.",
+          "en": "Organize all donations themselves."
+        },
+        {
+          "key": "B",
+          "fr": "Décider quelles associations méritent un soutien.",
+          "en": "Decide which associations deserve support."
+        },
+        {
+          "key": "C",
+          "fr": "Rémunérer les influenceurs bénévoles.",
+          "en": "Remuneration of volunteer influencers."
+        },
+        {
+          "key": "D",
+          "fr": "Contrôler la transparence des campagnes solidaires.",
+          "en": "Monitoring the transparency of solidarity campaigns."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST41-Q26",
+      "num": 26,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Que recommande l'auteur aux parents concernant les écrans ?",
+      "promptEn": "What does the author recommend to parents about screens?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les parents fixent souvent des règles précises sur le temps d'écran tout en consultant eux-mêmes leur téléphone pendant les repas. Or, les enfants apprennent moins par les consignes que par les habitudes qu'ils observent. Cela ne signifie pas que toute la famille doit utiliser les mêmes appareils ni respecter exactement les mêmes horaires. Les adultes peuvent expliquer les différences liées au travail, mais ils doivent aussi montrer qu'ils savent interrompre une conversation numérique, poser le téléphone et supporter un moment d'attente. Une éducation cohérente associe donc des limites adaptées à l'âge, des espaces communs sans écran et un exemple crédible donné par les parents.",
+      "passageEn": "Parents often set specific rules on screen time while consulting their own phones during meals. Children learn less by the instructions than by the habits they observe. This does not mean that the whole family should use the same devices or exactly the same schedules. Adults can explain work-related differences, but they also need to show that they know how to interrupt a digital conversation, put the phone down, and take a moment to wait. Consistent education therefore combines age-appropriate limits, common spaces without screens and a credible example given by parents.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’interdire tout appareil à la maison.",
+          "en": "To ban all appliances at home."
+        },
+        {
+          "key": "B",
+          "fr": "D’appliquer les mêmes horaires à tous.",
+          "en": "Apply the same timetable to all."
+        },
+        {
+          "key": "C",
+          "fr": "De laisser les enfants choisir seuls leurs règles.",
+          "en": "Let children choose their rules alone."
+        },
+        {
+          "key": "D",
+          "fr": "D’accorder leur comportement aux limites qu’ils posent.",
+          "en": "To accord their behaviour to the limits they pose."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST41-Q27",
+      "num": 27,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Que souligne l'article au sujet des applications de santé ?",
+      "promptEn": "What does the article say about health applications?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Lorsqu'une application de santé recommande de marcher davantage, l'utilisateur ignore souvent comment ce conseil a été établi. Les données viennent-elles d'une mesure fiable ? Le programme distingue-t-il une journée de travail d'une période de maladie ? En confiant une partie du suivi à un outil, le patient ne doit pas perdre la possibilité de comprendre ni de contester une recommandation. Les concepteurs et les professionnels qui proposent ces applications ont donc une responsabilité commune : expliquer leurs limites, protéger les informations recueillies et maintenir un dialogue humain autour des résultats.",
+      "passageEn": "When a health application recommends more walking, the user often does not know how this advice was established. Do the data come from a reliable measurement? Does the programme distinguish a working day from a period of illness? By assigning part of the follow-up to a tool, the patient should not lose the opportunity to understand or challenge a recommendation. The designers and professionals who propose these applications therefore have a common responsibility: to explain their limitations, to protect the information collected and to maintain a human dialogue around the results.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Leur efficacité dépend du prix des appareils.",
+          "en": "Their efficiency depends on the price of the appliances."
+        },
+        {
+          "key": "B",
+          "fr": "Leur usage exige transparence et accompagnement.",
+          "en": "Their use requires transparency and support."
+        },
+        {
+          "key": "C",
+          "fr": "Elles doivent remplacer les consultations ordinaires.",
+          "en": "They should replace regular consultations."
+        },
+        {
+          "key": "D",
+          "fr": "Les patients refusent généralement de partager leurs données.",
+          "en": "Patients generally refuse to share their data."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST41-Q28",
+      "num": 28,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Qu'apprend-on sur le sentiment d'appartenance ?",
+      "promptEn": "What do we learn about belonging?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Peut-on mesurer le sentiment d'appartenance à un quartier ? Les urbanistes ont longtemps compté les équipements ou observé la fréquentation des espaces publics. Ils complètent désormais ces données par des entretiens répétés, des cartes dessinées par les habitants et l'étude des réseaux d'entraide. Aucun indicateur ne résume à lui seul une réalité aussi intime. En croisant les méthodes, les chercheurs peuvent toutefois repérer si les habitants se sentent reconnus, s'ils disposent de lieux pour se rencontrer et s'ils pensent pouvoir agir sur leur environnement.",
+      "passageEn": "Can we measure the sense of belonging to a neighbourhood? Planners have long counted the equipment or observed the use of public spaces. They now complement this data with repeated interviews, maps drawn by the inhabitants and the study of self-help networks. No indicator alone sums up such an intimate reality. By crossing methods, however, researchers can identify whether people feel recognized, have places to meet and think they can act on their environment.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il dépend essentiellement du nombre de commerces.",
+          "en": "It depends mainly on the number of shops."
+        },
+        {
+          "key": "B",
+          "fr": "Plusieurs méthodes permettent de mieux l’évaluer.",
+          "en": "Several methods make it possible to evaluate better."
+        },
+        {
+          "key": "C",
+          "fr": "Les habitants refusent d’en parler aux chercheurs.",
+          "en": "The inhabitants refuse to tell the researchers."
+        },
+        {
+          "key": "D",
+          "fr": "Il reste identique malgré les transformations urbaines.",
+          "en": "It remains the same despite urban transformations."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST41-Q29",
+      "num": 29,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quelle est l'intention de l'auteur ?",
+      "promptEn": "What is the author's intention?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Avant de louer une voiture à l'étranger, vérifiez ce que couvre réellement le contrat. Dans certains pays, le prix affiché n'inclut ni le second conducteur ni l'assistance en cas de panne. Le montant bloqué sur votre carte bancaire peut également être très élevé. Photographiez le véhicule au départ, conservez le reçu du plein de carburant et demandez un document signé lors de la restitution. Ces précautions paraissent fastidieuses, mais elles facilitent toute contestation ultérieure.",
+      "passageEn": "Before renting a car abroad, check what the contract actually covers. In some countries, the price displayed does not include the second driver or assistance in the event of a breakdown. The amount blocked on your credit card can also be very high. Photograph the vehicle at the start, keep the fuel receipt and request a signed document at the time of the return. These precautions seem tedious, but they facilitate any subsequent challenge.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il critique le tourisme automobile.",
+          "en": "He criticises motor travel."
+        },
+        {
+          "key": "B",
+          "fr": "Il donne des conseils aux locataires de voitures.",
+          "en": "He gives advice to car tenants."
+        },
+        {
+          "key": "C",
+          "fr": "Il raconte un conflit avec une agence.",
+          "en": "He tells of a conflict with an agency."
+        },
+        {
+          "key": "D",
+          "fr": "Il compare les prix de plusieurs pays.",
+          "en": "It compares prices from several countries."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST41-Q30",
+      "num": 30,
+      "level": "C1",
+      "points": 26,
+      "prompt": "D'après l'auteur, que faut-il éviter pendant l'apprentissage d'une langue ?",
+      "promptEn": "According to the author, what should be avoided while learning a language?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Pour progresser dans une langue, accumuler des listes de mots ne suffit pas. Un terme mémorisé sans contexte reste souvent inaccessible au moment de parler. Il vaut mieux le rencontrer dans plusieurs phrases, essayer de l'employer, puis revenir dessus après un intervalle croissant. L'erreur joue également un rôle utile : lorsqu'elle est comprise et corrigée, elle oblige à préciser la règle que l'on croyait maîtriser. Enfin, alterner lecture, écoute et conversation crée des chemins différents vers la même connaissance. La régularité compte davantage qu'une longue séance isolée pratiquée la veille d'un examen.",
+      "passageEn": "To progress in a language, accumulating word lists is not enough. A contextless memorized term often remains inaccessible when speaking. It is better to meet him in several sentences, try to use him, then come back on after a growing interval. Error also plays a useful role: when understood and corrected, it requires clarification of the rule that was thought to be controlled. Finally, alternating reading, listening and conversation creates different paths to the same knowledge. Regularity counts more than a long, isolated session on the eve of an examination.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Mémoriser des mots sans les replacer en contexte.",
+          "en": "Memorize words without putting them in context."
+        },
+        {
+          "key": "B",
+          "fr": "Revenir plusieurs fois sur la même notion.",
+          "en": "To return several times to the same notion."
+        },
+        {
+          "key": "C",
+          "fr": "Varier les activités de compréhension et d’expression.",
+          "en": "Variant understanding and expression activities."
+        },
+        {
+          "key": "D",
+          "fr": "Analyser les erreurs commises en parlant.",
+          "en": "Analyze errors by speaking."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST41-Q31",
+      "num": 31,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Qu'apprend-on sur les jeunes ingénieurs dans l'entreprise ?",
+      "promptEn": "What do we learn about young engineers in the company?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les jeunes ingénieurs ne choisissent plus seulement un poste en fonction du salaire ou du prestige de l'entreprise. Beaucoup demandent à connaître l'utilité concrète du projet, ses conséquences environnementales et la marge de décision accordée à l'équipe. Cette exigence ne signifie pas qu'ils refusent toute contrainte : ils acceptent un cadre lorsqu'il est expliqué et cohérent. En revanche, une consigne justifiée uniquement par l'habitude suscite vite des questions. Les responsables doivent donc partager davantage les arbitrages et reconnaître que l'autorité ne dispense plus de rendre des comptes. Ce changement oblige les organisations à clarifier leurs choix plutôt qu'à simplement les imposer.",
+      "passageEn": "Young engineers no longer choose only one position based on the company's salary or prestige. Many ask about the concrete usefulness of the project, its environmental consequences and the margin of decision given to the team. This requirement does not mean that they refuse any constraint: they accept a framework when it is explained and consistent. On the other hand, there are quick questions as to what is justified only by habit. As a result, managers need to share arbitration more closely and recognize that the authority is no longer exempt from accountability. This change requires organizations to clarify their choices rather than simply impose them.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils demandent que les décisions soient justifiées.",
+          "en": "They ask that decisions be justified."
+        },
+        {
+          "key": "B",
+          "fr": "Ils privilégient systématiquement le salaire.",
+          "en": "They always prefer pay."
+        },
+        {
+          "key": "C",
+          "fr": "Ils refusent les projets comportant des contraintes.",
+          "en": "They refuse projects with constraints."
+        },
+        {
+          "key": "D",
+          "fr": "Ils souhaitent travailler sans responsable.",
+          "en": "They want to work without responsibility."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST41-Q32",
+      "num": 32,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Selon Clara Rossi, quel rôle l'enseignant doit-il assumer ?",
+      "promptEn": "According to Clara Rossi, what role should the teacher play?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les systèmes capables de rédiger une réponse fluide donnent l'impression que le savoir est immédiatement disponible. Pour la philosophe Clara Rossi, l'enseignant ne doit ni les ignorer ni se transformer en simple surveillant. Son rôle devient celui d'un organisateur de l'enquête : demander d'où vient une affirmation, confronter plusieurs formulations, repérer ce qui manque et relier une réponse à des connaissances plus larges. Les élèves doivent apprendre qu'une phrase convaincante n'est pas automatiquement vraie. L'enseignant apporte aussi le temps du désaccord et de la reprise, que l'outil tend à effacer en fournissant aussitôt un texte achevé.",
+      "passageEn": "Systems capable of writing a fluid response give the impression that knowledge is immediately available. For the philosopher Clara Rossi, the teacher should not ignore them or become a mere overseer. His role becomes that of a survey organizer: to ask where a statement comes from, to confront several formulations, to identify what is missing and to link a response to broader knowledge. Students must learn that a convincing sentence is not automatically true. The teacher also brings time for disagreement and recovery, which the tool tends to erase by immediately providing a completed text.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Guider la vérification et la mise en perspective des réponses.",
+          "en": "Guide the verification and perspective of responses."
+        },
+        {
+          "key": "B",
+          "fr": "Interdire tous les outils de rédaction automatique.",
+          "en": "Prohibit all automatic writing tools."
+        },
+        {
+          "key": "C",
+          "fr": "Rédiger les réponses à la place des élèves.",
+          "en": "Write the answers instead of the students."
+        },
+        {
+          "key": "D",
+          "fr": "Évaluer seulement la qualité du style.",
+          "en": "Only assess the quality of the style."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST41-Q33",
+      "num": 33,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quel constat est établi au sujet de ce syndrome ?",
+      "promptEn": "What is the finding about this syndrome?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le syndrome de l'imposteur décrit le sentiment de ne pas mériter sa place malgré des réussites reconnues. Les personnes concernées attribuent leurs résultats à la chance, à une erreur d'évaluation ou à un effort exceptionnel qu'elles ne pourront pas répéter. Les enquêtes montrent que ce sentiment touche des profils très différents et n'indique pas une absence réelle de compétence. Il apparaît souvent dans les périodes de transition ou dans un environnement où l'on dispose de peu de modèles auxquels s'identifier. Le terme est utile pour nommer une expérience, mais certains psychologues craignent qu'il transforme en défaut individuel des conditions de travail réellement excluantes.",
+      "passageEn": "The impostor syndrome describes the feeling of not earning its place despite recognized successes. The data subjects attribute their results to chance, error of assessment or exceptional effort which they cannot repeat. Surveys show that this feeling affects very different profiles and does not indicate a real lack of competence. It often appears in transition periods or in an environment where few models are available to identify. The term is useful to name an experience, but some psychologists fear that it will transform working conditions that are actually excluded into an individual defect.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il prouve un manque objectif de compétences.",
+          "en": "It proves an objective lack of skills."
+        },
+        {
+          "key": "B",
+          "fr": "Il touche uniquement les jeunes diplômés.",
+          "en": "It only affects young graduates."
+        },
+        {
+          "key": "C",
+          "fr": "Il peut exister malgré des réussites réelles.",
+          "en": "It can exist despite real successes."
+        },
+        {
+          "key": "D",
+          "fr": "Il disparaît dès qu’une personne change d’emploi.",
+          "en": "He disappears as soon as a person changes his job."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST41-Q34",
+      "num": 34,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quelle particularité caractérise Adrien ?",
+      "promptEn": "What particularity characterizes Adrien?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Chaque nuit, Adrien conduit le dernier autobus qui traverse la ville du nord au sud. Il connaît les horaires des infirmières, le silence des agents d'entretien et les habitudes de ceux qui rentrent après un spectacle. À chaque terminus, il note une phrase entendue ou un détail aperçu. De ces fragments naissent de courts poèmes qu'il publie anonymement dans le journal du dépôt. Ses collègues ont longtemps ignoré qu'il en était l'auteur. Adrien ne cherche pas à transformer les voyageurs en personnages reconnaissables ; il veut conserver la musique particulière d'une ville qui continue de vivre lorsque la majorité dort.",
+      "passageEn": "Every night, Adrien drives the last bus that crosses the city from north to south. He knows the nurses' schedules, the silence of maintenance workers, and the habits of those returning after a show. At each terminus, he notes a sentence heard or an outline detail. From these fragments come short poems which he anonymously publishes in the deposit journal. His colleagues have long ignored that he was the author. Adrien does not seek to transform travellers into recognizable characters; He wants to preserve the particular music of a city that continues to live when the majority sleeps.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il organise des spectacles dans son autobus.",
+          "en": "He organizes shows on his bus."
+        },
+        {
+          "key": "B",
+          "fr": "Il travaille uniquement pour rencontrer des artistes.",
+          "en": "He works only to meet artists."
+        },
+        {
+          "key": "C",
+          "fr": "Il publie les confidences privées des voyageurs.",
+          "en": "It publishes the private confidences of travellers."
+        },
+        {
+          "key": "D",
+          "fr": "Il transforme ses observations nocturnes en poésie.",
+          "en": "He turns his night observations into poetry."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST41-Q35",
+      "num": 35,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Pourquoi le réseau risque-t-il d'être surchargé ?",
+      "promptEn": "Why is the network likely to be overloaded?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le développement des pompes à chaleur réduit l'usage du gaz, mais il déplace une partie de la demande vers le réseau électrique. Lors d'une vague de froid, des milliers d'appareils fonctionnent au même moment, précisément lorsque les logements consomment déjà davantage. Si les bâtiments restent mal isolés, la puissance appelée peut dépasser les prévisions et obliger le gestionnaire à activer des moyens de production coûteux. Le risque de coupure ne vient donc pas de chaque appareil pris séparément, mais de la simultanéité des usages. Les ingénieurs recommandent d'accélérer l'isolation, de piloter certains équipements et de renforcer localement le réseau avant les pics hivernaux.",
+      "passageEn": "The development of heat pumps reduces the use of gas, but shifts part of the demand to the power grid. During a cold wave, thousands of appliances operate at the same time, precisely when housing is already consuming more. If the buildings remain poorly insulated, the power called may exceed the forecast and require the manager to activate expensive means of production. The risk of shutting down therefore does not come from each device taken separately, but from the simultaneous use. Engineers recommend accelerating insulation, piloting certain equipment and strengthening the network locally before winter peaks.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les appareils cessent de fonctionner quand il fait froid.",
+          "en": "The devices stop working when it's cold."
+        },
+        {
+          "key": "B",
+          "fr": "De nombreux chauffages électriques démarrent simultanément.",
+          "en": "Many electric heaters start simultaneously."
+        },
+        {
+          "key": "C",
+          "fr": "Le gaz devient trop abondant dans les logements.",
+          "en": "Gas is becoming too abundant in housing."
+        },
+        {
+          "key": "D",
+          "fr": "Les bâtiments isolés consomment davantage.",
+          "en": "Isolated buildings consume more."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST41-Q36",
+      "num": 36,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Quelle critique l'auteur formule-t-il ?",
+      "promptEn": "What criticism does the author make?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les réunions hybrides prétendent placer sur un pied d'égalité ceux qui sont dans la salle et ceux qui participent à distance. En pratique, les premiers échangent des regards, commentent entre eux et prennent la parole plus spontanément ; les seconds attendent qu'on remarque une main levée sur l'écran. Ajouter une caméra performante ne corrige pas cette asymétrie. Tant que l'organisation considère la présence physique comme la situation normale et la connexion comme une exception, les participants éloignés restent périphériques. Il faut repenser les règles : documents partagés avant la séance, tours de parole explicites, décisions consignées et animation assurée depuis l'interface commune.",
+      "passageEn": "Hybrid meetings claim to place on an equal footing those who are in the room and those who are taking part at a distance. In practice, the former exchange views, comment among themselves and speak more spontaneously; The second ones wait for us to notice a hand raised on the screen. Adding a powerful camera does not correct this asymmetry. As long as the organization considers physical presence as the normal situation and connection as an exception, remote participants remain peripheral. We need to rethink the rules: shared documents before the session, explicit speaking tricks, recorded decisions and animation provided from the common interface.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Le coût croissant des équipements audiovisuels.",
+          "en": "The increasing cost of audiovisual equipment."
+        },
+        {
+          "key": "B",
+          "fr": "La multiplication inutile des réunions d’équipe.",
+          "en": "The unnecessary proliferation of team meetings."
+        },
+        {
+          "key": "C",
+          "fr": "Le refus des salariés de revenir au bureau.",
+          "en": "The refusal of employees to return to the office."
+        },
+        {
+          "key": "D",
+          "fr": "Une organisation qui désavantage les participants à distance.",
+          "en": "An organization that puts remote participants at a disadvantage."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST41-Q37",
+      "num": 37,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Quelle conséquence des recommandations automatiques l'auteur met-il en évidence ?",
+      "promptEn": "What is the consequence of the author's automatic recommendations?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les algorithmes de recommandation promettent de nous faire gagner du temps en sélectionnant musiques, films ou articles. Pourtant, leur efficacité produit un effet discret : ce qui ressemble à nos choix passés devient plus visible, tandis que l'inattendu disparaît de l'écran. Il serait excessif d'affirmer que la machine enferme mécaniquement chacun dans ses goûts, car l'utilisateur peut chercher ailleurs. Mais l'interface transforme l'effort nécessaire : accepter la proposition est immédiat, s'en écarter demande une démarche volontaire. À long terme, cette architecture peut rétrécir l'horizon culturel sans aucune interdiction explicite.",
+      "passageEn": "Recommendation algorithms promise to save us time by selecting music, movies or articles. Yet their effectiveness produces a discreet effect: what looks like our past choices becomes more visible, while the unexpected disappears from the screen. It would be excessive to say that the machine mechanically locks everyone in its tastes, as the user can look elsewhere. But the interface transforms the necessary effort: accepting the proposal is immediate, leaving it requires a voluntary approach. In the long term, this architecture can narrow the cultural horizon without any explicit prohibition.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elles rendent les contenus culturels plus coûteux.",
+          "en": "They make cultural content more expensive."
+        },
+        {
+          "key": "B",
+          "fr": "Elles améliorent la mémoire des utilisateurs.",
+          "en": "They improve user memory."
+        },
+        {
+          "key": "C",
+          "fr": "Elles suppriment toute liberté de recherche.",
+          "en": "They remove all research freedom."
+        },
+        {
+          "key": "D",
+          "fr": "Elles peuvent limiter l’exposition à la nouveauté.",
+          "en": "They may limit exposure to novelty."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST41-Q38",
+      "num": 38,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Quelle position l'équipe de rédaction défend-elle ?",
+      "promptEn": "What position does the editorial team defend?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Plusieurs musées européens commencent à restituer des objets acquis pendant la période coloniale. L'équipe de rédaction estime que ces retours ne doivent pas être présentés comme une perte sèche pour la connaissance. Une restitution peut s'accompagner de recherches communes, de prêts réciproques, de numérisation et d'expositions conçues avec les institutions du pays d'origine. Refuser tout retour au nom de l'accès universel revient à oublier que cet accès s'est souvent construit sans consentement. Les procédures doivent examiner l'histoire de chaque objet, sans transformer la restitution en geste automatique. Mais la complexité ne peut pas servir d'excuse à l'immobilité : elle oblige à documenter, dialoguer et partager l'autorité sur les collections.",
+      "passageEn": "Several European museums are beginning to return objects acquired during the colonial period. The editorial team believes that these returns should not be presented as a dry loss for knowledge. A restitution can be accompanied by joint research, reciprocal loans, digitisation and exhibitions designed with the institutions of the country of origin. Refusing to return in the name of universal access means forgetting that access has often been built without consent. Procedures must examine the history of each object, without turning restitution into an automatic gesture. But complexity cannot be used as an excuse for immobility: it requires documenting, dialogue and sharing authority over collections.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les restitutions peuvent enrichir la coopération entre musées.",
+          "en": "Refunds can enrich cooperation between museums."
+        },
+        {
+          "key": "B",
+          "fr": "Tous les objets doivent être rendus sans examen.",
+          "en": "All objects must be returned without examination."
+        },
+        {
+          "key": "C",
+          "fr": "La numérisation remplace définitivement les œuvres.",
+          "en": "Digitization permanently replaces works."
+        },
+        {
+          "key": "D",
+          "fr": "Les collections coloniales doivent rester inchangées.",
+          "en": "Colonial collections must remain unchanged."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST41-Q39",
+      "num": 39,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Quelle idée centrale cet article développe-t-il ?",
+      "promptEn": "What central idea does this article develop?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le succès des repair cafés est souvent présenté comme une victoire contre le gaspillage. On y apporte un grille-pain ou une lampe, et des bénévoles aident à diagnostiquer la panne. Leur apport le plus durable n'est pourtant pas le nombre d'objets sauvés. En ouvrant les appareils et en expliquant leurs gestes, ils rendent aux usagers une compréhension que la conception industrielle avait progressivement confisquée. Tout ne peut pas être réparé, faute de pièces ou parce que certains produits sont scellés. Mais même un échec documenté transforme le consommateur : il sait désormais poser des questions sur la solidité, la disponibilité des composants et la possibilité d'entretien avant d'acheter.",
+      "passageEn": "The success of repair cafes is often presented as a victory against waste. They bring a toaster or lamp, and volunteers help diagnose the breakdown. Yet their most lasting contribution is not the number of objects saved. By opening the devices and explaining their actions, they give users an understanding that industrial design had gradually confiscated. Not everything can be repaired because of lack of parts or because some products are sealed. But even a documented failure transforms the consumer: he can now ask questions about the strength, availability of components and the possibility of maintenance before buying.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La rentabilité des ateliers de réparation associatifs.",
+          "en": "Cost-effectiveness of community repair workshops."
+        },
+        {
+          "key": "B",
+          "fr": "Le pouvoir d’agir que procure la compréhension des objets.",
+          "en": "The power of action provided by understanding objects."
+        },
+        {
+          "key": "C",
+          "fr": "La nécessité d’interdire les appareils impossibles à réparer.",
+          "en": "The need to ban equipment that cannot be repaired."
+        },
+        {
+          "key": "D",
+          "fr": "La concurrence entre bénévoles et réparateurs professionnels.",
+          "en": "Competition between volunteers and professional repairers."
+        }
+      ],
+      "correct": "B"
+    }
+  ]
+}

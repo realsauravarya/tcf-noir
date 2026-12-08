@@ -1,0 +1,1579 @@
+{
+  "id": "freetcf_reading_test24",
+  "section": "reading",
+  "title": "FreeTCF — Test 24",
+  "code": "OP-FREETCF-R-T24",
+  "sourcePdf": "",
+  "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test24&qnumber=1",
+  "questionCount": 39,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "questions": [
+    {
+      "id": "CE-TEST24-Q1",
+      "num": 1,
+      "level": "A1",
+      "points": 3,
+      "prompt": "De quel évènement s’agit-il ?",
+      "promptEn": "What event is this about?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Chers amis,\nNous sommes heureux de vous annoncer l’arrivée d’un nouveau membre dans notre famille.\nIl se nomme Adnen et a vu le jour le 1er septembre au matin.\nBien à vous,\nAlina et Paul",
+      "passageEn": "Dear friends,\nWe are happy to announce the arrival of a new member to our family.\nHis name is Adnen and he was born on the morning of September 1st.\nYours sincerely,\nAlina and Paul",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’un anniversaire.",
+          "en": "Of a birthday."
+        },
+        {
+          "key": "B",
+          "fr": "D’un décès.",
+          "en": "Of a death."
+        },
+        {
+          "key": "C",
+          "fr": "D’un mariage.",
+          "en": "Of a marriage."
+        },
+        {
+          "key": "D",
+          "fr": "D’une naissance.",
+          "en": "Of a birth."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST24-Q2",
+      "num": 2,
+      "level": "A1",
+      "points": 3,
+      "prompt": "De quoi parle la critique ?",
+      "promptEn": "What is the review about?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "« DRÔLE ET TRÈS BEAU ! »\n« DES ACTEURS MAGNIFIQUES ! »\n« À VOIR ABSOLUMENT ! »",
+      "passageEn": "“FUNNY AND VERY BEAUTIFUL!” »\n“MAGNIFICENT ACTORS! »\n“A MUST SEE! »",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’un concert.",
+          "en": "From a concert."
+        },
+        {
+          "key": "B",
+          "fr": "D’un film.",
+          "en": "From a movie."
+        },
+        {
+          "key": "C",
+          "fr": "D’un livre.",
+          "en": "From a book."
+        },
+        {
+          "key": "D",
+          "fr": "D’un tableau.",
+          "en": "From a painting."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST24-Q3",
+      "num": 3,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Que peut-on acheter à Évangélisa ?",
+      "promptEn": "What can you buy in Évangélisa?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Évangélisa\n• Choux\n• Paris-Brest\n• Éclairs au café\n• Tartes aux pommes\nSur place ou à emporter. Faites votre choix !",
+      "passageEn": "Evangelisa\n• Cabbages\n• Paris-Brest\n• Coffee eclairs\n• Apple pies\nOn site or to take away. Make your choice!",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des billets de train.",
+          "en": "Train tickets."
+        },
+        {
+          "key": "B",
+          "fr": "Des légumes.",
+          "en": "Vegetables."
+        },
+        {
+          "key": "C",
+          "fr": "Des pâtisseries.",
+          "en": "Pastries."
+        },
+        {
+          "key": "D",
+          "fr": "Des vêtements.",
+          "en": "Clothes."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST24-Q4",
+      "num": 4,
+      "level": "A1",
+      "points": 3,
+      "prompt": "À qui est destinée cette annonce ?",
+      "promptEn": "Who is this announcement for?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Prière de n’emporter ni les draps de bain, ni les objets appartenant au bar de la chambre.\nNous vous remercions de votre compréhension.\nLa direction de l’hôtel",
+      "passageEn": "Please do not take bath towels or items belonging to the room bar.\nWe thank you for your understanding.\nHotel management",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Aux clients de l’hôtel.",
+          "en": "To hotel guests."
+        },
+        {
+          "key": "B",
+          "fr": "Au service de nettoyage.",
+          "en": "At the cleaning service."
+        },
+        {
+          "key": "C",
+          "fr": "Au directeur de l’hôtel.",
+          "en": "To the hotel manager."
+        },
+        {
+          "key": "D",
+          "fr": "Aux serveurs du bar.",
+          "en": "To the bar servers."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST24-Q5",
+      "num": 5,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Qui va faire les photocopies pendant que la photocopieuse est en réparation ?",
+      "promptEn": "Who will make the photocopies while the photocopier is being repaired?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Prière de ne pas toucher à la photocopieuse.\nLe réparateur arrive demain à la première heure.\nEn attendant, donnez vos documents à ma secrétaire qui les photocopiera au bureau de la comptable.\nMerci,\nLe directeur",
+      "passageEn": "Please do not touch the photocopier.\nThe repairman is arriving first thing tomorrow.\nIn the meantime, give your documents to my secretary who will photocopy them at the accountant's office.\nThank you,\nThe director",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La comptable.",
+          "en": "The accountant."
+        },
+        {
+          "key": "B",
+          "fr": "La secrétaire.",
+          "en": "The secretary."
+        },
+        {
+          "key": "C",
+          "fr": "Le directeur.",
+          "en": "The director."
+        },
+        {
+          "key": "D",
+          "fr": "Le réparateur.",
+          "en": "The repairman."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST24-Q6",
+      "num": 6,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Qu’est-ce que cette association voudrait faire ?",
+      "promptEn": "What would this association want to do?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "ASSOCIATION En route pour l’école\nPour 92 euros, aidez des enfants à aller à l’école !\nPour beaucoup d’entre eux, le collège est très loin : ils se lèvent très tôt et rentrent tard.\nAvec une bicyclette, ils pourraient y aller plus facilement.\nFaites un don à notre association pour leur offrir une bicyclette !",
+      "passageEn": "ASSOCIATION On the way to school\nFor 92 euros, help children go to school!\nFor many of them, college is very far away: they get up very early and come home late.\nWith a bicycle, they could get there more easily.\nMake a donation to our association to give them a bicycle!",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Aider des familles en difficulté.",
+          "en": "Helping families in difficulty."
+        },
+        {
+          "key": "B",
+          "fr": "Donner un vélo à des élèves.",
+          "en": "Give a bike to students."
+        },
+        {
+          "key": "C",
+          "fr": "Ouvrir de nouveaux collèges.",
+          "en": "Open new colleges."
+        },
+        {
+          "key": "D",
+          "fr": "Réparer de vieilles bicyclettes.",
+          "en": "Repairing old bicycles."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST24-Q7",
+      "num": 7,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Pourquoi est-ce que le concierge écrit aux locataires ?",
+      "promptEn": "Why does the concierge write to the tenants?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Chers locataires,\nLa société « Ville propre » nous demande de faire plus attention quand on jette nos déchets.\nIl faut séparer le plastique et le carton et les mettre dans les poubelles jaunes.\nVous pouvez jeter les autres déchets dans les poubelles grises.\nMerci,\nVotre gardien",
+      "passageEn": "Dear tenants,\nThe “Clean City” company asks us to be more careful when we throw away our waste.\nPlastic and cardboard must be separated and placed in the yellow bins.\nYou can throw other waste into the gray bins.\nThank you,\nYour guardian",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour annoncer un changement de couleur des poubelles.",
+          "en": "To announce a change in color of the trash cans."
+        },
+        {
+          "key": "B",
+          "fr": "Pour informer de l’ouverture du nouveau local poubelle.",
+          "en": "To inform of the opening of the new trash room."
+        },
+        {
+          "key": "C",
+          "fr": "Pour présenter l’entreprise de tri des poubelles.",
+          "en": "To present the trash sorting company."
+        },
+        {
+          "key": "D",
+          "fr": "Pour rappeler l’utilisation correcte des poubelles.",
+          "en": "To remind people of the correct use of trash cans."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST24-Q8",
+      "num": 8,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que propose la bibliothèque ?",
+      "promptEn": "What does the library offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Votre bibliothèque vous invite à venir écouter une sélection de CD à l’occasion du festival de musique.\n« Le printemps du Jazz »\nqui commence le mois prochain dans tout le département.",
+      "passageEn": "Your library invites you to come and listen to a selection of CDs during the music festival.\n“The Spring of Jazz”\nwhich begins next month throughout the department.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De découvrir une sélection de livres.",
+          "en": "To discover a selection of books."
+        },
+        {
+          "key": "B",
+          "fr": "De gagner des places pour un festival.",
+          "en": "To win tickets to a festival."
+        },
+        {
+          "key": "C",
+          "fr": "De participer à une discussion sur le jazz.",
+          "en": "To participate in a discussion about jazz."
+        },
+        {
+          "key": "D",
+          "fr": "De passer un moment agréable en musique.",
+          "en": "To have a pleasant time listening to music."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST24-Q9",
+      "num": 9,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Qu’est-ce que « Nuit Sommeil » ?",
+      "promptEn": "What is “Night Sleep”?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le soin d’origine naturelle « Nuit sommeil » est étudié pour les peaux fragiles.\nIl corrige les signes de fatigue et réveille votre visage.\nVotre peau est parfaite, même en plein hiver.",
+      "passageEn": "The natural “Night Sleep” treatment is designed for fragile skin.\nIt corrects signs of fatigue and wakes up your face.\nYour skin is perfect, even in the middle of winter.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un savon pour le corps.",
+          "en": "A body soap."
+        },
+        {
+          "key": "B",
+          "fr": "Un shampoing aux herbes.",
+          "en": "Herbal shampoo."
+        },
+        {
+          "key": "C",
+          "fr": "Une boisson pour dormir.",
+          "en": "A drink to sleep."
+        },
+        {
+          "key": "D",
+          "fr": "Une crème de beauté.",
+          "en": "A beauty cream."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST24-Q10",
+      "num": 10,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Qu’est-ce qu’on apprend sur ce grand magasin ?",
+      "promptEn": "What do we learn about this department store?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "LE SAVIEZ-VOUS ?\nLes Galeries Lafayette sont aujourd’hui le site le plus visité à Paris après le Musée du Louvre !\nVous pouvez y trouver des vêtements à la mode, des objets pour la maison ou encore des articles de cuisine.",
+      "passageEn": "DID YOU KNOW?\nThe Galeries Lafayette are today the most visited site in Paris after the Louvre Museum!\nYou can find fashionable clothing, household items and even kitchen items there.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Beaucoup de personnes le visitent.",
+          "en": "Many people visit it."
+        },
+        {
+          "key": "B",
+          "fr": "Il vend des articles bon marché.",
+          "en": "He sells cheap items."
+        },
+        {
+          "key": "C",
+          "fr": "Il y a un célèbre musée à l’intérieur.",
+          "en": "There is a famous museum inside."
+        },
+        {
+          "key": "D",
+          "fr": "On y donne des cours de cuisine.",
+          "en": "We give cooking classes there."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST24-Q11",
+      "num": 11,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Pourquoi est-ce que les gens vont à la « Maison de la bicyclette » ?",
+      "promptEn": "Why do people go to the “Bicycle House”?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "À Perpignan, le vélo est bien pratique.\nLa « Maison de la bicyclette » encourage ce type de transport.\nElle a ouvert un atelier où les personnes parlent de vélos et peuvent les réparer gratuitement.\nIl y a aujourd’hui 800 personnes dans l’association.",
+      "passageEn": "In Perpignan, cycling is very practical.\nThe “Maison de la bicyclette” encourages this type of transport.\nShe opened a workshop where people talk about bikes and can repair them for free.\nToday there are 800 people in the association.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour échanger des conseils sur le vélo.",
+          "en": "To exchange advice on cycling."
+        },
+        {
+          "key": "B",
+          "fr": "Pour échanger des promenades à vélo.",
+          "en": "To exchange bike rides."
+        },
+        {
+          "key": "C",
+          "fr": "Pour s’entrainer aux courses de vélo.",
+          "en": "To train for bike races."
+        },
+        {
+          "key": "D",
+          "fr": "Pour trouver des vélos bon marché.",
+          "en": "To find cheap bikes."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST24-Q12",
+      "num": 12,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que propose cette agence ?",
+      "promptEn": "What does this agency offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Finir les souvenirs de voyages trop flous.\nPour s’entraîner, direction Lyon pour le week-end.\nSur place, une jeune agence spécialisée vous propose un stage pour découvrir la ville autrement.\nL’objectif : sur une journée, travailler la photographie et découvrir en même temps avec un guide les monuments historiques de la ville.\nVous profitez toute la journée des conseils d’un professionnel qui vous montre les endroits secrets de Lyon.\nIl vous explique comment utiliser la lumière naturelle.",
+      "passageEn": "Put an end to travel memories that are too vague.\nTo train, head to Lyon for the weekend.\nOn site, a young specialized agency offers you an internship to discover the city differently.\nThe objective: over one day, work on photography and at the same time discover the city's historic monuments with a guide.\nYou benefit all day from the advice of a professional who shows you the secret places of Lyon.\nHe explains how to use natural light.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’apprendre à s’orienter dans la ville.",
+          "en": "To learn how to navigate the city."
+        },
+        {
+          "key": "B",
+          "fr": "De se former au métier de guide.",
+          "en": "To train as a guide."
+        },
+        {
+          "key": "C",
+          "fr": "De visiter des expositions photo.",
+          "en": "To visit photo exhibitions."
+        },
+        {
+          "key": "D",
+          "fr": "De voir Lyon d’une façon différente.",
+          "en": "To see Lyon in a different way."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST24-Q13",
+      "num": 13,
+      "level": "B1",
+      "points": 15,
+      "prompt": "De quoi Clément et Pierre ont-ils besoin ?",
+      "promptEn": "What do Clément and Pierre need?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Clément et Pierre vont participer au tour automobile 4L Trophy au Maroc.\nIls vont apporter 40 kg de matériel et 10 kg de nourriture à une école.\nLes deux amis recherchent des solutions pour payer leur voyage.\nVous voulez les aider : c&p@4Ltrophy.fr",
+      "passageEn": "Clément and Pierre will participate in the 4L Trophy automobile tour in Morocco.\nThey will bring 40 kg of equipment and 10 kg of food to a school.\nThe two friends are looking for solutions to pay for their trip.\nYou want to help them: c&p@4Ltrophy.fr",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’argent pour la course.",
+          "en": "Money for the race."
+        },
+        {
+          "key": "B",
+          "fr": "De livres pour les enfants.",
+          "en": "Books for children."
+        },
+        {
+          "key": "C",
+          "fr": "De produits pour les repas.",
+          "en": "Products for meals."
+        },
+        {
+          "key": "D",
+          "fr": "D’une voiture pour le transport.",
+          "en": "A car for transportation."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST24-Q14",
+      "num": 14,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quelle information ce texte donne-t-il sur la foire de Nantes ?",
+      "promptEn": "What information does this text give about the Nantes fair?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La foire internationale de Nantes va fermer ses portes dimanche.\nL’occasion de ne rien manquer de ce rendez-vous populaire.\nLa foire, c’est une ambiance à part, où se mélangent trois grands univers : maison, loisirs et gastronomie.\nCette année, la foire emmène le visiteur au pays du soleil levant, avec une très belle expo consacrée aux traditions japonaises et aussi de nombreuses animations en lien avec ce pays d’Asie.",
+      "passageEn": "The Nantes international fair will close its doors on Sunday.\nThe opportunity not to miss anything from this popular event.\nThe fair is a unique atmosphere, where three major worlds mix: home, leisure and gastronomy.\nThis year, the fair takes visitors to the land of the rising sun, with a very beautiful exhibition devoted to Japanese traditions and also numerous activities linked to this Asian country.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle accueille plus de visiteurs cette année.",
+          "en": "It welcomes more visitors this year."
+        },
+        {
+          "key": "B",
+          "fr": "Pourquoi elle a eu un chèque de réduction.",
+          "en": "Why did she get a discount check?"
+        },
+        {
+          "key": "C",
+          "fr": "Elle propose une découverte du Japon.",
+          "en": "It offers a discovery of Japan."
+        },
+        {
+          "key": "D",
+          "fr": "Elle s’est terminée dimanche dernier.",
+          "en": "It ended last Sunday."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST24-Q15",
+      "num": 15,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Pourquoi les députés utilisent-ils des tablettes numériques ?",
+      "promptEn": "Why do MPs use digital tablets?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Une page se tourne ou plutôt ne se tournera plus pour les députés.\nDes tablettes numériques remplacent désormais les épaisses liasses de papier.\nDepuis leur arrivée en juin, beaucoup de nouveaux députés se sont émus de la quantité de papier utilisée pendant l’examen des textes, avec des amendements systématiquement imprimés.\nAvec environ 52 000 paquets utilisés chaque année, l’Assemblée est gourmande en feuilles, même si ce chiffre a déjà énormément diminué depuis cinq ans avec la dématérialisation de certains travaux.",
+      "passageEn": "A page is turning or rather will no longer turn for the deputies.\nDigital tablets now replace thick wads of paper.\nSince their arrival in June, many new deputies have been concerned about the quantity of paper used during the examination of texts, with amendments systematically printed.\nWith around 52,000 packages used each year, the Assembly is greedy for sheets, even if this figure has already decreased enormously over the past five years with the dematerialization of certain work.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour diminuer l’empreinte carbone.",
+          "en": "To reduce the carbon footprint."
+        },
+        {
+          "key": "B",
+          "fr": "Pour donner une image moderne de l’Assemblée.",
+          "en": "To give a modern image of the Assembly."
+        },
+        {
+          "key": "C",
+          "fr": "Pour étudier plus rapidement les amendements.",
+          "en": "To study the amendments more quickly."
+        },
+        {
+          "key": "D",
+          "fr": "Pour faire des économies de papier.",
+          "en": "To save paper."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST24-Q16",
+      "num": 16,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Qu’est-ce que ce message annonce ?",
+      "promptEn": "What does this message announce?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Cher client,\nVotre achat en ligne est validé.\nVous pourrez aller dans un bureau de poste chercher votre commande dans deux à trois jours.\nN’oubliez pas votre carte d’identité et votre reçu.\nMerci d’avoir choisi notre site.\nLe service client.",
+      "passageEn": "Dear customer,\nYour online purchase is validated.\nYou will be able to go to a post office to pick up your order in two to three days.\nDon’t forget your ID card and receipt.\nThank you for choosing our site.\nCustomer service.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un lieu de livraison.",
+          "en": "A delivery location."
+        },
+        {
+          "key": "B",
+          "fr": "Un problème de colis.",
+          "en": "A package problem."
+        },
+        {
+          "key": "C",
+          "fr": "Une date d’envoi.",
+          "en": "A sending date."
+        },
+        {
+          "key": "D",
+          "fr": "Une facture à payer.",
+          "en": "A bill to pay."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST24-Q17",
+      "num": 17,
+      "level": "B1",
+      "points": 15,
+      "prompt": "De quoi est-il question dans cet article ?",
+      "promptEn": "What is this article about?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Dans les quartiers populaires de Kinshasa, il crée des tableaux en relief à partir des déchets trouvés dans la ville.\nCertains le prennent pour un fou, d’autres pour un génie.\nYeux perçants, mains agiles, jambes déformées par la polio, Emmanuel Botalatala est appelé le « ministre des poubelles ».\nCe poste n’est pas officiel, c’est son nom d’artiste.\nLe documentaire qui lui est consacré présente le rôle qu’un artiste et sa vision peuvent jouer dans une capitale en pleine mutation.",
+      "passageEn": "In the working-class neighborhoods of Kinshasa, he creates relief paintings from waste found in the city.\nSome people think he's crazy, others think he's a genius.\nSharp eyes, agile hands, legs deformed by polio, Emmanuel Botalatala is called the “minister of trash”.\nThis post is not official, it is his artist name.\nThe documentary dedicated to him presents the role that an artist and his vision can play in a rapidly changing capital.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’un comédien qui tourne dans les bidonvilles.",
+          "en": "About an actor who works in the slums."
+        },
+        {
+          "key": "B",
+          "fr": "D’un homme qui produit des œuvres originales.",
+          "en": "From a man who produces original works."
+        },
+        {
+          "key": "C",
+          "fr": "De la santé d’un membre du gouvernement.",
+          "en": "The health of a member of the government."
+        },
+        {
+          "key": "D",
+          "fr": "De mesures écologiques prises par une mairie.",
+          "en": "Ecological measures taken by a town hall."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST24-Q18",
+      "num": 18,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Qu’explique l’auteur à propos des œuvres d’art urbain ?",
+      "promptEn": "What does the author explain about works of urban art?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Lors des premiers pas de l’art urbain (connu aussi sous le nom de street art), il y a plus de cinquante ans, personne ne portait vraiment intérêt à cette expression artistique éphémère.\nLes tags étaient destinés à disparaître, mais avec le temps, cela a changé : désormais on va jusqu’à découper les murs pour les vendre aux enchères et en garder une trace, car la conservation des œuvres d’art urbain dans l’espace public pose de sérieux défis.\nIl faut les protéger des agressions du temps, de la température, des dégradations humaines.\nOn peut mettre une protection en plexiglas, mais un jour le mur finira aussi peut-être par tomber.",
+      "passageEn": "During the first steps of urban art (also known as street art), more than fifty years ago, no one was really interested in this ephemeral artistic expression.\nThe tags were destined to disappear, but over time this has changed: now we go so far as to cut up the walls to sell them at auction and keep track of them, because the conservation of works of urban art in public spaces poses serious challenges.\nThey must be protected from the attacks of time, temperature and human damage.\nWe can put up Plexiglas protection, but one day the wall may also end up falling.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des musées sont prêts à les accueillir.",
+          "en": "Museums are ready to welcome them."
+        },
+        {
+          "key": "B",
+          "fr": "Le marché voit sa cote grimper.",
+          "en": "The market sees its rating rise."
+        },
+        {
+          "key": "C",
+          "fr": "Leurs auteurs sont devenus célèbres.",
+          "en": "Their authors became famous."
+        },
+        {
+          "key": "D",
+          "fr": "On veut les préserver durablement.",
+          "en": "We want to preserve them sustainably."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST24-Q19",
+      "num": 19,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Qu’est-ce qu’on apprend sur cette exposition ?",
+      "promptEn": "What do we learn from this exhibition?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "L’exposition des sculptures de César s’est terminée hier.\nPour la première fois, les visiteurs ont pu voir une centaine d’œuvres de l’artiste, exposées pendant trois semaines dans un large espace, au dernier étage du Centre Pompidou.",
+      "passageEn": "The exhibition of Caesar's sculptures ended yesterday.\nFor the first time, visitors were able to see around a hundred works by the artist, exhibited for three weeks in a large space on the top floor of the Center Pompidou.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "C’est un succès.",
+          "en": "It's a success."
+        },
+        {
+          "key": "B",
+          "fr": "Elle changera de lieu.",
+          "en": "She will change location."
+        },
+        {
+          "key": "C",
+          "fr": "Elle est déjà finie.",
+          "en": "It's already finished."
+        },
+        {
+          "key": "D",
+          "fr": "L’entrée est gratuite.",
+          "en": "Entrance is free."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST24-Q20",
+      "num": 20,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Qu’apprend-on dans cet article ?",
+      "promptEn": "What do we learn in this article?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "À l’ère des réseaux sociaux, il n’y a pas une table où les convives ne dégainent leur smartphone pour « poster » immédiatement leur assiette.\nPeu importe qu’elle refroidisse, que ce soit bon ou pas.\nSur la toile, la cuisine est devenue l’univers le plus plébiscité avec le voyage.\nEt même si la vue des mets est un avant-goût du plaisir, réduire la cuisine à une galerie de natures mortes, aussi belles soient-elles, n’est pas sans interroger.\n« Pour moi, la bonne cuisine, c’est quand on soulève le couvercle, que ça fume, que ça sent bon et qu’on peut se resservir », disait le grand cuisinier Paul Bocuse.\nPour les réseaux sociaux, c’est un plat qui en met plein la vue et qu’on vous sert sur écran plat.",
+      "passageEn": "In the age of social networks, there is not a table where guests do not take out their smartphones to immediately “post” their plate.\nIt doesn't matter if it gets cold, whether it's good or not.\nOn the web, cooking has become the most popular universe alongside travel.\nAnd even if the sight of the food is a foretaste of pleasure, reducing the kitchen to a gallery of still lifes, as beautiful as they are, is not without questions.\n“For me, good cooking is when you lift the lid, it smokes, it smells good and you can serve yourself again,” said the great chef Paul Bocuse.\nFor social networks, it’s an eye-catching dish served to you on a flat screen.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La réputation de restaurants touristiques est menacée par internet.",
+          "en": "The reputation of tourist restaurants is threatened by the internet."
+        },
+        {
+          "key": "B",
+          "fr": "La technologie modifie la relation à la gastronomie.",
+          "en": "Technology is changing the relationship with gastronomy."
+        },
+        {
+          "key": "C",
+          "fr": "Les grands chefs livrent leurs secrets sur des sites.",
+          "en": "Great chefs reveal their secrets on sites."
+        },
+        {
+          "key": "D",
+          "fr": "Les traditions culinaires peuvent se perpétuer grâce au numérique.",
+          "en": "Culinary traditions can be perpetuated thanks to digital technology."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST24-Q21",
+      "num": 21,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Pourquoi certains jeunes consacrent-ils du temps aux personnes âgées ?",
+      "promptEn": "Why do some young people spend time with older people?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "SOCIÉTÉ\nPlus que jamais peut-être, des lycéens, étudiants, jeunes travailleurs sont nombreux à consacrer une partie de leur activité, souvent bénévolement, aux plus âgés.\nTout au long de la semaine, ils passent faire un brin de causette, histoire de tenir compagnie à ces personnes isolées, délaissées par leur famille.\nRencontrer des jeunes n’est-il pas le plus sûr moyen de conserver un semblant de vie sociale ?",
+      "passageEn": "COMPANY\nPerhaps more than ever, many high school students, students and young workers are devoting part of their activity, often voluntarily, to older people.\nThroughout the week, they stop by for a chat, just to keep these isolated people company, abandoned by their families.\nIsn’t meeting young people the surest way to maintain some semblance of a social life?",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour créer un lien entre générations.",
+          "en": "To create a link between generations."
+        },
+        {
+          "key": "B",
+          "fr": "Pour compléter leurs études.",
+          "en": "To complete their studies."
+        },
+        {
+          "key": "C",
+          "fr": "Pour améliorer leurs revenus.",
+          "en": "To improve their income."
+        },
+        {
+          "key": "D",
+          "fr": "Parce qu’ils ne veulent plus être seuls.",
+          "en": "Because they don't want to be alone anymore."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST24-Q22",
+      "num": 22,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel est le rôle des participants à cette expérience ?",
+      "promptEn": "What is the role of the participants in this experience?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "En Belgique, un studio de technologie créative propose au public de se livrer à une expérience artistique d’un genre inédit : coiffés d’un casque spécial, les participants doivent se remémorer une histoire personnelle durant trente à soixante secondes.\nDes données ressortent alors sous forme d’algorithmes et sont analysées par un système de mesure émotionnelle, ce qui permet de leur donner forme et couleur.\nAinsi, des peintures virtuelles sont créées à partir des émotions de chacun.\nEt comme chaque histoire est unique, chaque œuvre l’est aussi !",
+      "passageEn": "In Belgium, a creative technology studio offers the public the opportunity to indulge in a unique artistic experience: wearing a special helmet, participants must remember a personal story for thirty to sixty seconds.\nData then emerges in the form of algorithms and is analyzed by an emotional measurement system, which allows them to be given shape and color.\nThus, virtual paintings are created from each person's emotions.\nAnd as each story is unique, so is each work!",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Effectuer un calcul.",
+          "en": "Perform a calculation."
+        },
+        {
+          "key": "B",
+          "fr": "Évoquer un fait divers.",
+          "en": "Bring up a news item."
+        },
+        {
+          "key": "C",
+          "fr": "Fournir un support.",
+          "en": "Provide support."
+        },
+        {
+          "key": "D",
+          "fr": "Sélectionner un souvenir.",
+          "en": "Select a memory."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST24-Q23",
+      "num": 23,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Comment le public a-t-il réagi lors du concert de Mell ?",
+      "promptEn": "How did the audience react to Mell’s concert?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Hier soir, lors du dernier concert du Festival de Jazz organisé par la ville de Nancy, une chanteuse lorraine, Mell, a enthousiasmé le public lors de la première partie.\nÀ tel point que le groupe prévu ensuite a dû décaler son horaire.\nEn effet, lorsque la chanteuse a quitté la scène, la salle, noire de monde, s’est mise à hurler afin de l’empêcher de partir.",
+      "passageEn": "Yesterday evening, during the last concert of the Jazz Festival organized by the city of Nancy, a singer from Lorraine, Mell, excited the audience during the first part.\nSo much so that the group scheduled next had to shift their schedule.\nIndeed, when the singer left the stage, the room, packed with people, started screaming to prevent her from leaving.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il a acclamé de toutes ses forces la chanteuse.",
+          "en": "He cheered with all his might for the singer."
+        },
+        {
+          "key": "B",
+          "fr": "Il a demandé l’annulation du concert.",
+          "en": "He asked for the concert to be canceled."
+        },
+        {
+          "key": "C",
+          "fr": "Il a invité le groupe suivant à partir.",
+          "en": "He invited the next group to leave."
+        },
+        {
+          "key": "D",
+          "fr": "Il l’a retenue prisonnière toute la nuit.",
+          "en": "He held her prisoner all night."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST24-Q24",
+      "num": 24,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Que projette le gouvernement australien ?",
+      "promptEn": "What is the Australian government planning?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Fixer des limites strictes à la pêche, c’est l’action que va mener l’Australie afin de protéger la vie aquatique.\n« Il est temps que la planète franchisse une nouvelle étape dans la protection des océans », a déclaré le ministre australien de l’Environnement.\nLa création d’un réseau de parcs naturels aura un impact sur le secteur de la pêche commerciale qui devrait recevoir 79,2 millions d’euros en contrepartie.\nLa fondation australienne pour la protection de l’environnement a qualifié cette annonce d’« historique », mais elle a souligné que plusieurs zones restaient menacées par l’exploitation humaine des ressources naturelles.",
+      "passageEn": "Setting strict limits on fishing is the action that Australia will take to protect aquatic life.\n“It is time for the planet to take a new step in protecting the oceans,” said Australia’s Environment Minister.\nThe creation of a network of natural parks will have an impact on the commercial fishing sector which should receive 79.2 million euros in compensation.\nThe Australian Environmental Protection Foundation called the announcement \"historic\", but stressed that several areas remained threatened by human exploitation of natural resources.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’aménager des réserves restreignant la pêche.",
+          "en": "To establish reserves restricting fishing."
+        },
+        {
+          "key": "B",
+          "fr": "D’encourager une politique mondiale de la pêche.",
+          "en": "To encourage a global fisheries policy."
+        },
+        {
+          "key": "C",
+          "fr": "D’organiser des contrôles pour surveiller la pêche.",
+          "en": "To organize controls to monitor fishing."
+        },
+        {
+          "key": "D",
+          "fr": "De créer des taxes sur les produits de la pêche.",
+          "en": "To create taxes on fishing products."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST24-Q25",
+      "num": 25,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Que devrait permettre l’intelligence artificielle dans le monde professionnel ?",
+      "promptEn": "What should artificial intelligence enable in the professional world?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Comment recruter la bonne personne, baby-sitter ou collaborateur ?\nSi le bouche-à-oreille ou les tests constituent des méthodes largement répandues, difficile pour autant d’être sûr à 100% que la personne choisie soit vraiment la bonne.\nC’est pourquoi, pour une somme modique, une entreprise californienne, Predictim, promet une analyse complète de la personnalité des candidats via les réseaux sociaux : grâce à un algorithme, toutes leurs publications sont étudiées en seulement quelques secondes.\nCependant, l’usage de l’intelligence artificielle pour la sélection de candidats a rapidement montré ses limites.\nL’entreprise Amazon, par exemple, a dû renoncer à son logiciel de recrutement, car celui-ci avait tendance à privilégier les hommes.",
+      "passageEn": "How to recruit the right person, babysitter or employee?\nAlthough word of mouth or tests are widely used methods, it is still difficult to be 100% sure that the person chosen is really the right one.\nThis is why, for a modest fee, a Californian company, Predictim, promises a complete analysis of the personality of candidates via social networks: thanks to an algorithm, all their publications are studied in just a few seconds.\nHowever, the use of artificial intelligence for candidate selection quickly showed its limits.\nAmazon, for example, had to abandon its recruitment software because it tended to favor men.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De protéger les droits du personnel.",
+          "en": "To protect the rights of staff."
+        },
+        {
+          "key": "B",
+          "fr": "De vérifier le profil des postulants.",
+          "en": "To check the profile of the applicants."
+        },
+        {
+          "key": "C",
+          "fr": "D’encourager la création d’emplois.",
+          "en": "To encourage job creation."
+        },
+        {
+          "key": "D",
+          "fr": "D’éviter la discrimination à l’embauche.",
+          "en": "To avoid discrimination in hiring."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST24-Q26",
+      "num": 26,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Sur quoi repose le travail photographique de Malick Sidibé ?",
+      "promptEn": "What is Malick Sidibé’s photographic work based on?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La rétrospective Mali Twist montre comment, par sa diversité et son éclat, l’œuvre de Malick Sidibé s’inscrit dans le champ contemporain de la photographie.\nTour à tour reporter et portraitiste, Malick Sidibé a construit, depuis l’ouverture de son studio à Bamako en 1962, un ensemble photographique en noir et blanc exceptionnel.\nMali Twist révèle son regard attentif et son talent pour mettre en lumière le meilleur de chacun, sa singularité.\nMalick Sidibé a fait de la photographie un art de l’échange.\nS’il a eu pour règle d’or d’embellir ses modèles, il témoigne aussi de la joie de vivre de la jeunesse bamakoise, peu après l’indépendance du Mali.\nEntre visages anonymes et corps en mouvement, poseurs élégants et flâneurs, Mali Twist offre plus de 250 photographies.",
+      "passageEn": "The Mali Twist retrospective shows how, through its diversity and brilliance, the work of Malick Sidibé fits into the contemporary field of photography.\nAlternately reporter and portraitist, Malick Sidibé has built, since the opening of his studio in Bamako in 1962, an exceptional black and white photographic ensemble.\nMali Twist reveals his attentive gaze and his talent for highlighting the best in everyone, their singularity.\nMalick Sidibé has made photography an art of exchange.\nIf his golden rule was to embellish his models, he also testifies to the joie de vivre of Bamako youth, shortly after the independence of Mali.\nBetween anonymous faces and moving bodies, elegant poseurs and strollers, Mali Twist offers more than 250 photographs.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un engagement politique.",
+          "en": "A political commitment."
+        },
+        {
+          "key": "B",
+          "fr": "Une contemplation abstraite.",
+          "en": "An abstract contemplation."
+        },
+        {
+          "key": "C",
+          "fr": "Une mise en valeur de l’autre.",
+          "en": "An enhancement of the other."
+        },
+        {
+          "key": "D",
+          "fr": "Une technique de retouche.",
+          "en": "A retouching technique."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST24-Q27",
+      "num": 27,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Qu’apprend-on sur la communication numérique ?",
+      "promptEn": "What do we learn about digital communication?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "En écrivant à la main, chacun trouve sa manière de tracer son rythme et choisit son moment, ses mots.\nLe monde de la communication par textos, lui, est celui d’une communication homogène.\nAvec la numérisation des échanges, on ne connaît plus l’attente d’une lettre ou d’une carte postale.\nRendez-vous avec un ami ? Un SMS pour prévenir qu’on arrive dans cinq minutes, un autre dès qu’on est arrivé, un autre si on est en retard.\nBienvenue dans un monde sans attente, où tous les vides doivent être comblés.",
+      "passageEn": "By writing by hand, everyone finds their own way of tracing their rhythm and choosing their moment, their words.\nThe world of communication by text message is that of homogeneous communication.\nWith the digitalization of exchanges, we no longer have to wait for a letter or a postcard.\nMeeting with a friend? A text message to let you know we'll be arriving in five minutes, another as soon as we arrive, another if we're late.\nWelcome to a world without expectations, where all voids must be filled.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle appauvrit le lexique courant.",
+          "en": "It impoverishes the current lexicon."
+        },
+        {
+          "key": "B",
+          "fr": "Elle modifie le rapport au temps.",
+          "en": "It modifies the relationship to time."
+        },
+        {
+          "key": "C",
+          "fr": "Elle provoque la fin du courrier postal.",
+          "en": "It causes the end of postal mail."
+        },
+        {
+          "key": "D",
+          "fr": "Elle transforme le geste graphique.",
+          "en": "It transforms the graphic gesture."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST24-Q28",
+      "num": 28,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quelle est la nouvelle priorité de Kelly H. ?",
+      "promptEn": "What is Kelly H.'s new priority?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Elle écrivait récemment sa dernière chronique, lancée comme un appel à la résistance : « Je m’en vais et je pense que vous devriez me rejoindre. ».\nLa journaliste Kelly H. annonçait trois choses : qu’elle démissionnait après une longue carrière dans un prestigieux quotidien, qu’elle devenait professeure de mathématiques et qu’elle créait une fondation pour encourager d’anciens entrepreneurs à devenir enseignants.\n« Vous avez eu une carrière à succès. Maintenant, faites quelque chose de plus important ! Enseignez ! ».\nEn tant que journaliste, elle avait effectué des enquêtes sur la vie des cadres supérieurs, en ridiculisant le plus souvent l’engouement pour les concepts managériaux en vogue et en soulignant les crises existentielles des cadres.",
+      "passageEn": "She recently wrote her last column, launched as a call to resistance: “I’m leaving and I think you should join me. \".\nJournalist Kelly H. announced three things: that she was resigning after a long career in a prestigious daily newspaper, that she was becoming a mathematics professor and that she was creating a foundation to encourage former entrepreneurs to become teachers.\n“You have had a successful career. Now do something more important! Teach! \".\nAs a journalist, she had carried out investigations into the lives of senior executives, most often ridiculing the craze for fashionable managerial concepts and highlighting the existential crises of executives.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Changer la façon de gérer des équipes.",
+          "en": "Change the way we manage teams."
+        },
+        {
+          "key": "B",
+          "fr": "Compenser le manque de formateurs.",
+          "en": "Compensate for the lack of trainers."
+        },
+        {
+          "key": "C",
+          "fr": "Réussir au sein d’une société.",
+          "en": "Succeed within a society."
+        },
+        {
+          "key": "D",
+          "fr": "Transmettre des connaissances.",
+          "en": "Transmit knowledge."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST24-Q29",
+      "num": 29,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Qu’explique ce texte sur Vincent Van Gogh ?",
+      "promptEn": "What does this text explain about Vincent Van Gogh?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Vincent Van Gogh (1853-1890), un fou génial et sans le sou, s’est coupé l’oreille ; il n’a pas été reconnu de son vivant.\nVoilà à peu près l’image qu’on se fait du célèbre peintre néerlandais, du moins à en croire les livres, les films et les anecdotes dont il est le héros.\nUn mythe difficile à effacer s’est construit autour du peintre à partir d’une histoire romancée.\nOr, une étude approfondie de l’ensemble de la correspondance de Vincent Van Gogh - échangée essentiellement avec son frère Théo, mais aussi avec Gauguin - donne une impression beaucoup plus nuancée.\nVan Gogh n’était pas si pauvre, il n’était pas si fou et il a bénéficié d’une certaine notoriété de son vivant, même si ce n’était pas auprès du grand public.\nForte personnalité, dans ses lettres il savait raconter merveilleusement et de façon captivante ce qui l’occupait et pourquoi il peignait un sujet de telle ou telle manière.",
+      "passageEn": "Vincent Van Gogh (1853-1890), a brilliant and penniless madman, cut off his ear; he was not recognized during his lifetime.\nThis is roughly the image we have of the famous Dutch painter, at least if we are to believe the books, films and anecdotes of which he is the hero.\nA myth that is difficult to erase has been built around the painter based on a fictionalized story.\nHowever, an in-depth study of all of Vincent Van Gogh's correspondence - exchanged mainly with his brother Théo, but also with Gauguin - gives a much more nuanced impression.\nVan Gogh was not that poor, he was not that crazy and he enjoyed a certain notoriety during his lifetime, even if it was not among the general public.\nA strong personality, in his letters he knew how to tell wonderfully and captivatingly what was occupying him and why he painted a subject in this or that way.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Que sa biographie aide à mieux comprendre ses tableaux.",
+          "en": "May his biography help to better understand his paintings."
+        },
+        {
+          "key": "B",
+          "fr": "Que sa correspondance avec ses proches a influencé sa peinture.",
+          "en": "That his correspondence with those close to him influenced his painting."
+        },
+        {
+          "key": "C",
+          "fr": "Que ses écrits permettent de mieux cerner qu’il était.",
+          "en": "That his writings allow us to better understand who he was."
+        },
+        {
+          "key": "D",
+          "fr": "Que ses textes confortent l’image que l’on avait de lui.",
+          "en": "May his texts reinforce the image we had of him."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST24-Q30",
+      "num": 30,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Qu’explique cet article à propos des chaînes d’informations en continu ?",
+      "promptEn": "What does this article explain about 24-hour news channels?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les chaînes d’information en continu nous montrent la vie en temps réel, comme si nous y étions.\nLes informations y sont plus vraies que nature, elles palpitent et nous prennent aux tripes, analyse le journaliste Hubert Huertas.\nAvec le direct, nous pouvons imaginer qu’il peut toujours se passer quelque chose.\nC’est plus fort que le différé et plus fort que la fiction : nous sommes dans le concret, en contact avec le monde, et cela devient addictif, ajoute Virginie Spies, spécialiste des médias.\nÀ cela s’ajoute une impression d’insécurité.\nLe direct présente dans ces moments un côté hypnotique et tient le téléspectateur en haleine.",
+      "passageEn": "24-hour news channels show us life in real time, as if we were there.\nThe information there is larger than life, it thrills and grabs us in the gut, analyzes journalist Hubert Huertas.\nWith live, we can imagine that something can always happen.\nIt’s stronger than the deferred and stronger than fiction: we are in the concrete, in contact with the world, and it becomes addictive, adds Virginie Spies, media specialist.\nAdded to this is a feeling of insecurity.\nIn these moments, the live broadcast has a hypnotic side and keeps the viewer in suspense.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elles captivent l’instantanéité.",
+          "en": "They capture immediacy."
+        },
+        {
+          "key": "B",
+          "fr": "Elles exigent un sens du discernement.",
+          "en": "They require a sense of discernment."
+        },
+        {
+          "key": "C",
+          "fr": "Elles modifient le rapport au temps.",
+          "en": "They modify the relationship with time."
+        },
+        {
+          "key": "D",
+          "fr": "Elles nourrissent une curiosité naissance.",
+          "en": "They nourish a natural curiosity."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST24-Q31",
+      "num": 31,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Selon cet article, sur quoi la déforestation a-t-elle un impact ?",
+      "promptEn": "According to this article, what does deforestation impact?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Quarante terrains de football.\nC’est la superficie que les forêts perdent chaque minute à travers le monde.\nLa destruction de la forêt tropicale provoque chaque année plus de rejet dans l’atmosphère que l’ensemble du secteur des transports.\nL’imaginaire collectif rendrait volontiers le commerce du bois principal responsable de la déforestation, alors qu’il n’en est rien.\nL’acteur majeur de ce phénomène est l’agriculture, responsable à 80 % des déboisements dans les zones tropicales.\nLe marché illégal du bois a aussi sa part de responsabilité.\nIl est un facteur déclenchant, et s’alimente des autres activités.\nQuelque 1,6 milliard d’habitants dépendent directement des forêts, et contribuent pourtant à leur raréfaction, voire à leur disparition.",
+      "passageEn": "Forty football fields.\nThis is the area that forests are losing every minute across the world.\nThe destruction of the tropical forest causes more emissions into the atmosphere each year than the entire transport sector.\nThe collective imagination would readily make the main timber trade responsible for deforestation, when this is not the case.\nThe major player in this phenomenon is agriculture, responsible for 80% of deforestation in tropical areas.\nThe illegal timber market also has its share of responsibility.\nIt is a triggering factor, and feeds off other activities.\nSome 1.6 billion inhabitants directly depend on forests, and yet contribute to their depletion, or even their disappearance.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Sur l’industrie des bois rares.",
+          "en": "On the rare wood industry."
+        },
+        {
+          "key": "B",
+          "fr": "Sur la démographie dans ces zones.",
+          "en": "On the demographics in these areas."
+        },
+        {
+          "key": "C",
+          "fr": "Sur la pollution atmosphérique.",
+          "en": "On air pollution."
+        },
+        {
+          "key": "D",
+          "fr": "Sur la progression des cultures tropicales.",
+          "en": "On the progression of tropical cultures."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST24-Q32",
+      "num": 32,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quel est l’intérêt des mentorats décrits ?",
+      "promptEn": "What is the point of the mentoring described?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Dans le monde de l’entreprise, les jeunes et les seniors éprouvent des sentiments analogues d’éviction et de dévalorisation.\nPourtant, des actions de mentorat, menées par des seniors pour guider les jeunes sur le marché du travail ou lors de la création de leur entreprise, existent depuis de nombreuses années.\nPlus étonnant, est apparu récemment le mentorat renversé, où les jeunes habitués aux outils numériques initient les seniors à leur usage.\nLes seniors y gagnent de nouvelles compétences, et les jeunes élargissent leur réseau.\nEn période de crise, cette coopération peut constituer un moyen de désamorcer les tensions sociales.\nFavoriser les échanges intergénérationnels, c’est contribuer à établir des relations où chacun prend conscience qu’il peut apporter quelque chose à l’autre.",
+      "passageEn": "In the business world, young people and seniors experience similar feelings of exclusion and devaluation.\nHowever, mentoring actions, carried out by seniors to guide young people on the job market or when creating their business, have existed for many years.\nMore surprisingly, reverse mentoring has recently appeared, where young people accustomed to digital tools introduce seniors to their use.\nSeniors gain new skills, and young people expand their network.\nIn times of crisis, this cooperation can constitute a means of defusing social tensions.\nPromoting intergenerational exchanges means helping to establish relationships where everyone realizes that they can bring something to the other.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Créer de nouvelles sources d’emploi.",
+          "en": "Create new sources of employment."
+        },
+        {
+          "key": "B",
+          "fr": "Éviter la solitude des personnes âgées.",
+          "en": "Avoiding loneliness among the elderly."
+        },
+        {
+          "key": "C",
+          "fr": "Instaurer des rapports de réciprocité.",
+          "en": "Establish reciprocal relationships."
+        },
+        {
+          "key": "D",
+          "fr": "Répondre à l’allongement de la durée de vie.",
+          "en": "Respond to the extension of lifespan."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST24-Q33",
+      "num": 33,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Selon ce texte, quelle est l’une des raisons qui découragent les enfants de lire ?",
+      "promptEn": "According to this text, what is one of the reasons that discourages children from reading?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le désintérêt pour la lecture chez un grand nombre d’enfants peut être expliqué par plusieurs facteurs.\nTout d’abord, beaucoup d’enfants abandonnent la lecture lorsqu’ils réalisent que d’autres élèves sont plus avancés qu’eux.\nDe plus, lorsqu’on demande à l’enfant non seulement de lire, mais aussi de comprendre, il peut perdre son intérêt.\nEn général, l’absence de compréhension est associée à un manque de plaisir.\nSelon certains psychologues, les enfants ont du mal à comprendre parce qu’ils ont des lacunes en culture générale.\nCependant, la culture générale s’acquiert justement en lisant.\nCela crée un cercle vicieux difficile à briser.\nPour sortir de ce cercle vicieux, les psychologues recommandent de mettre à la disposition des enfants des livres adaptés à leur niveau de compréhension et à leurs centres d’intérêt.\nDe plus, il est important de proposer des méthodes d’enseignement de la lecture qui encouragent l’interaction entre les élèves et qui renforcent la confiance en soi.\nEnfin, il est important que les parents et les enseignants encouragent la lecture chez les enfants en leur offrant des livres adaptés à leur âge et à leur niveau de compréhension.",
+      "passageEn": "The lack of interest in reading among a large number of children can be explained by several factors.\nFirst, many children give up reading when they realize that other students are more advanced than them.\nFurthermore, when the child is asked not only to read, but also to understand, he may lose interest.\nIn general, a lack of understanding is associated with a lack of pleasure.\nAccording to some psychologists, children have difficulty understanding because they have gaps in general knowledge.\nHowever, general knowledge is acquired precisely by reading.\nThis creates a vicious cycle that is difficult to break.\nTo escape this vicious circle, psychologists recommend providing children with books adapted to their level of understanding and their interests.\nIn addition, it is important to provide reading teaching methods that encourage interaction between students and build self-confidence.\nFinally, it is important that parents and teachers encourage reading in children by offering them books appropriate to their age and level of understanding.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La difficulté d’accéder au sens.",
+          "en": "The difficulty of accessing meaning."
+        },
+        {
+          "key": "B",
+          "fr": "La pression exercée par la famille.",
+          "en": "Pressure from family."
+        },
+        {
+          "key": "C",
+          "fr": "Les méthodes d’enseignement.",
+          "en": "Teaching methods."
+        },
+        {
+          "key": "D",
+          "fr": "Les moqueries de leurs camarades.",
+          "en": "The mockery of their comrades."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST24-Q34",
+      "num": 34,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Qu’apprend-on sur le cerveau humain ?",
+      "promptEn": "What do we learn about the human brain?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "De plus en plus, des scientifiques s’intéressent au fonctionnement du cerveau des tout-petits.\nEn effet, comprendre le développement normal du cerveau permettra d’aider les bébés touchés par des troubles.\nAu-delà, l’ambition est de découvrir les racines de l’intelligence humaine : pourquoi l’homme, à la différence des autres espèces animales, peut parler, compter et même envoyer des fusées dans l’espace.\nPendant longtemps, ces capacités uniques ont été attribuées à la taille de notre encéphale.\nUne idée finalement battue en brèche : le cerveau du bébé est bien moins gros que le nôtre ou que celui de nombreux animaux.\nEt pourtant, les tout-petits apprennent beaucoup de choses, bien plus vite et bien plus facilement que n’importe quel animal ou même que les adultes.",
+      "passageEn": "Increasingly, scientists are interested in the functioning of the brain of toddlers.\nIndeed, understanding normal brain development will help babies affected by disorders.\nBeyond that, the ambition is to discover the roots of human intelligence: why man, unlike other animal species, can speak, count and even send rockets into space.\nFor a long time, these unique abilities were attributed to the size of our brain.\nAn idea finally defeated: the baby's brain is much smaller than ours or that of many animals.\nAnd yet, toddlers learn many things, much faster and much more easily than any animal or even adults.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Sa structure est identique chez l’homme et l’animal.",
+          "en": "Its structure is identical in humans and animals."
+        },
+        {
+          "key": "B",
+          "fr": "Sa taille influe sur les compétences cognitives.",
+          "en": "Its size influences cognitive skills."
+        },
+        {
+          "key": "C",
+          "fr": "Son développement est ralenti les premiers mois.",
+          "en": "Its development is slowed down in the first months."
+        },
+        {
+          "key": "D",
+          "fr": "Son fonctionnement est encore mystérieux.",
+          "en": "How it works is still mysterious."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST24-Q35",
+      "num": 35,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quelle est la position de l’auteur de l’article ?",
+      "promptEn": "What is the position of the author of the article?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Il faut se rendre à l’évidence : le « jour » n’est plus l’unité de temps d’un journal.\nUn quotidien papier ne peut pas rivaliser avec la vitesse à laquelle les sites, les blogs, les réseaux sociaux, les journaux en ligne, les radios et télés, les « news » des grands serveurs diffusent les nouvelles du jour.\nAussi, au moment où il est en kiosques, se condamne-t-il à apparaître comme « le journal de la veille », perdant progressivement ses lecteurs qui, bombardés de scoops tous azimuts, sont déçus de n’y trouver que ce qu’ils savent déjà.",
+      "passageEn": "We must face the facts: the “day” is no longer the unit of time in a newspaper.\nA paper daily cannot compete with the speed at which sites, blogs, social networks, online newspapers, radios and televisions, and “news” from large servers broadcast the news of the day.\nAlso, at the moment when it is on newsstands, it condemns itself to appearing as \"the newspaper of the day before\", gradually losing its readers who, bombarded with scoops from all directions, are disappointed to find only what they already know.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il conteste la fiabilité des sources d’internet.",
+          "en": "He challenges the reliability of internet sources."
+        },
+        {
+          "key": "B",
+          "fr": "Il critique la surabondance de l’information.",
+          "en": "He criticizes the overabundance of information."
+        },
+        {
+          "key": "C",
+          "fr": "Il dénonce la médiocrité de la presse écrite.",
+          "en": "He denounces the mediocrity of the written press."
+        },
+        {
+          "key": "D",
+          "fr": "Il doute de l’intérêt des médias traditionnels.",
+          "en": "He doubts the interest of traditional media."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST24-Q36",
+      "num": 36,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Quel est le parti pris de ces journalistes ?",
+      "promptEn": "What is the bias of these journalists?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Il est rare que les journalistes de notre mensuel ou moi-même rentrions de reportage en renonçant à rédiger un article.\nLa plupart du temps, les découvertes que nous faisons sont comme de grands bols d’air : elles annihilent tout défaitisme, font disparaître la fatalité ambiante et ouvrent de nouveaux horizons.\nNous rencontrons des hommes et des femmes qui nous expliquent leurs envies, leurs rêves, leur utopie, et comment ils s’y prennent pour, à leur échelle, faire évoluer le monde.\nC’est simple, c’est lent, c’est « proprement humain ».\nIl est tellement jouissif de pouvoir se dire que nous allons pouvoir partager tous ces « petits riens » avec nos abonnés !",
+      "passageEn": "It is rare for the journalists from our monthly magazine or myself to return from a report and give up writing an article.\nMost of the time, the discoveries we make are like great breaths of fresh air: they annihilate all defeatism, make the ambient inevitability disappear and open up new horizons.\nWe meet men and women who explain to us their desires, their dreams, their utopia, and how they go about changing the world on their own scale.\nIt’s simple, it’s slow, it’s “properly human”.\nIt is so enjoyable to be able to say that we will be able to share all these “little things” with our subscribers!",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Être au plus près de l’actualité.",
+          "en": "Be as close as possible to current events."
+        },
+        {
+          "key": "B",
+          "fr": "Présenter des histoires positives.",
+          "en": "Present positive stories."
+        },
+        {
+          "key": "C",
+          "fr": "Proposer des anecdotes amusantes.",
+          "en": "Suggest amusing anecdotes."
+        },
+        {
+          "key": "D",
+          "fr": "Recenser des dérives de la société.",
+          "en": "Identify excesses in society."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST24-Q37",
+      "num": 37,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Que pense Éliane Viennot de l’écriture inclusive ?",
+      "promptEn": "What does Éliane Viennot think of inclusive writing?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Défenseur.e.s et détracteur.e.s de l’écriture inclusive, qui consiste à féminiser les mots en plaçant entre des points la terminaison du féminin, s’écharpent sur cet épineux sujet.\nPour Éliane Viennot, il est important de défendre l’écriture inclusive qui, en remaniant l’orthographe, vise à combattre les stéréotypes sexistes.\nSelon elle, la langue structure notre représentation du monde.\nApprendre aux plus jeunes que le masculin l’emporte sur le féminin ne peut guère contribuer à forger des consciences égalitaristes.\nElle rappelle de surcroît que la langue française a longtemps été plus égalitaire qu’elle ne l’est aujourd’hui : il y a eu une masculinisation délibérée du langage à partir du XVIIe siècle.\nCeux qui se piquaient alors de définir le bon usage en ont profité pour renforcer l’ordre masculin.",
+      "passageEn": "Defenders and detractors of inclusive writing, which consists of feminizing words by placing the ending of the feminine between periods, are struggling on this thorny subject.\nFor Éliane Viennot, it is important to defend inclusive writing which, by reworking spelling, aims to combat sexist stereotypes.\nAccording to her, language structures our representation of the world.\nTeaching young people that the masculine prevails over the feminine can hardly contribute to forging egalitarian consciousnesses.\nIt also reminds us that the French language has long been more egalitarian than it is today: there has been a deliberate masculinization of the language from the 17th century.\nThose who prided themselves on defining good usage took the opportunity to strengthen the masculine order.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle favorise l’évolution des mentalités.",
+          "en": "It promotes the evolution of mentalities."
+        },
+        {
+          "key": "B",
+          "fr": "Elle incarne une première historique.",
+          "en": "It embodies a historic first."
+        },
+        {
+          "key": "C",
+          "fr": "Elle permet de moderniser le lexique.",
+          "en": "It allows us to modernize the lexicon."
+        },
+        {
+          "key": "D",
+          "fr": "Elle reflète les clivages de la société.",
+          "en": "It reflects the divisions in society."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST24-Q38",
+      "num": 38,
+      "level": "C2",
+      "points": 33,
+      "prompt": "D’après la critique, quel est l’atout principal du roman d’Agnès Ledig ?",
+      "promptEn": "According to critics, what is the main advantage of Agnès Ledig's novel?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Ça pourrait être une tragédie, avec les meilleurs ingrédients du genre : rencontres hasardeuses de personnages abîmés par un lourd passé, malheurs successifs et révélations inattendues.\nSauf qu’entre le jeune pompier Roméo et l’infirmière Juliette victime de la cruauté de son compagnon, le chemin tracé par Agnès Ledig dans son roman Pars avec lui est plein de pudeur, riche de personnages ordinaires, mais surprenants, vrais, mais imprévisibles, dans une France provinciale qu’on décrit trop peu.\nIl y a chez eux une envie de dire, d’avouer ce qui fut trop longtemps caché.\nAinsi, l’histoire se fait-elle peu à peu libération et rédemption.\nAvec un art direct et familier de conteuse, l’auteure offre à ses personnages un espoir, un bonheur encore possible.",
+      "passageEn": "It could be a tragedy, with the best ingredients of the genre: chance encounters of characters damaged by a heavy past, successive misfortunes and unexpected revelations.\nExcept that between the young firefighter Romeo and the nurse Juliette, victim of her companion's cruelty, the path traced by Agnès Ledig in her novel Leave with Him is full of modesty, rich in ordinary, but surprising, true, but unpredictable characters, in a provincial France that is described too little.\nThere is a desire among them to say, to admit what has been hidden for too long.\nThus, history gradually becomes liberated and redeemed.\nWith a direct and familiar art of storytelling, the author offers her characters hope, a happiness that is still possible.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’alternance entre le comique et le drame.",
+          "en": "The alternation between comedy and drama."
+        },
+        {
+          "key": "B",
+          "fr": "L’atmosphère énigmatique et inquiétante.",
+          "en": "The enigmatic and disturbing atmosphere."
+        },
+        {
+          "key": "C",
+          "fr": "La présentation de particularités régionales.",
+          "en": "The presentation of regional particularities."
+        },
+        {
+          "key": "D",
+          "fr": "L’émancipation des héros au cours du récit.",
+          "en": "The emancipation of the heroes during the story."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST24-Q39",
+      "num": 39,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Sur quoi Michel Serres attire-t-il l’attention ?",
+      "promptEn": "What does Michel Serres draw attention to?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La révolution numérique aura, selon le philosophe Michel Serres, des effets au moins aussi considérables qu’en leur temps l’invention de l’écriture, puis celle de l’imprimerie.\nLes notions de temps et d’espace en sont transformées et les façons d’accéder à la connaissance profondément modifiées.\nÀ cet égard, chaque grande rupture dans l’histoire de l’humanité conduit à priver l’homme de facultés (« il perd »), mais chaque révolution lui en apporte de nouvelles (« il gagne »).\nPour chaque perte d’une part de mémoire et de capacité de traitement de l’information liée à la diffusion des technologies numériques, l’homme gagne une possibilité nouvelle de mise en relation (entre les individus et entre les savoirs) ainsi qu’une faculté décuplée d’invention et de création.",
+      "passageEn": "The digital revolution will, according to the philosopher Michel Serres, have effects at least as considerable as the invention of writing, then that of printing, in their time.\nThe notions of time and space are transformed and the ways of accessing knowledge are profoundly modified.\nIn this regard, each great rupture in the history of humanity leads to the deprivation of man of faculties (“he loses”), but each revolution brings him new ones (“he wins”).\nFor each loss of a part of memory and information processing capacity linked to the diffusion of digital technologies, man gains a new possibility of connection (between individuals and between knowledge) as well as a tenfold faculty of invention and creation.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’évolution des aptitudes mentales.",
+          "en": "The evolution of mental abilities."
+        },
+        {
+          "key": "B",
+          "fr": "La mondialisation de la recherche scientifique.",
+          "en": "The globalization of scientific research."
+        },
+        {
+          "key": "C",
+          "fr": "La transformation des savoirs fondamentaux.",
+          "en": "The transformation of fundamental knowledge."
+        },
+        {
+          "key": "D",
+          "fr": "Le maintien du patrimoine culturel.",
+          "en": "Maintaining cultural heritage."
+        }
+      ],
+      "correct": "A"
+    }
+  ]
+}

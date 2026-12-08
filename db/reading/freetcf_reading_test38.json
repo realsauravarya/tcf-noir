@@ -1,0 +1,1579 @@
+{
+  "id": "freetcf_reading_test38",
+  "section": "reading",
+  "title": "FreeTCF — Test 38",
+  "code": "OP-FREETCF-R-T38",
+  "sourcePdf": "",
+  "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test38&qnumber=1",
+  "questionCount": 39,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "questions": [
+    {
+      "id": "CE-TEST38-Q1",
+      "num": 1,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Où Marion est-elle invitée ?",
+      "promptEn": "Where is Marion invited?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Marion,\nTu veux passer à la maison ce soir pour boire un verre ?\nOn peut aussi dîner ensemble et regarder un film\nBisous, Stéphane",
+      "passageEn": "Marion,\nYou want to come home tonight for a drink?\nWe can also have dinner together and watch a movie\nKisses, Stéphane",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Au cinéma.",
+          "en": "At the cinema."
+        },
+        {
+          "key": "B",
+          "fr": "Au restaurant.",
+          "en": "At the restaurant."
+        },
+        {
+          "key": "C",
+          "fr": "Chez son ami.",
+          "en": "At his friend's."
+        },
+        {
+          "key": "D",
+          "fr": "Dans un bar.",
+          "en": "In a bar."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST38-Q2",
+      "num": 2,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Que doit faire la destinataire de ce message ?",
+      "promptEn": "What should the recipient of this message do?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "De: standard@entreprise.fr\nÀ: duvaljulie@entreprise.fr\nObjet: message urgent\nRappelez monsieur Durand au 0147389188",
+      "passageEn": "From: standard@company.fr\nTo: duvaljulie@entreprise.fr\nSubject: urgent message\nCall Mr. Durand at 0147389188",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Téléphoner au numéro donné.",
+          "en": "Call the number."
+        },
+        {
+          "key": "B",
+          "fr": "Écrire un courriel de réponse.",
+          "en": "Write a response email."
+        },
+        {
+          "key": "C",
+          "fr": "Écouter le répondeur.",
+          "en": "Listen to the answering machine."
+        },
+        {
+          "key": "D",
+          "fr": "Contacter le standard.",
+          "en": "Contact the standard."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST38-Q3",
+      "num": 3,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Comment est-ce qu'on peut s'inscrire à cette activité ?",
+      "promptEn": "How can you register for this activity?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Cours de cuisine au restaurant Chez nous !\nOuverts aux petits et grands Pour réserver, appelez le 04 25 69 35 14.\nRendez-vous tous les mercredis de 16h30 à 18h, au 25 rue de la Grange, Bagneu.",
+      "passageEn": "Cooking classes at the restaurant Chez nous !\nOpen to young and old To book, call 04 25 69 35 14.\nSee you every Wednesday from 4:30 pm to 6 pm, at 25 rue de la Grange, Bagneu.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Par courrier.",
+          "en": "By mail."
+        },
+        {
+          "key": "B",
+          "fr": "Par téléphone.",
+          "en": "By phone."
+        },
+        {
+          "key": "C",
+          "fr": "Sur Internet.",
+          "en": "On the Internet."
+        },
+        {
+          "key": "D",
+          "fr": "Sur place.",
+          "en": "On the spot."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST38-Q4",
+      "num": 4,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Qu'est-ce que ces élèves font avec les cartes postales ?",
+      "promptEn": "What are these students doing with postcards?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Des élèves français ont envoyé un message sur internet afin de recevoir des cartes postales du monde entier.\nIls ont reçu 8000 réponses. L'instituteur explique: « En classe, les élèves cherchent d'où viennent les cartes et ils découvrent des capitales et des pays. »",
+      "passageEn": "French students sent a message on the Internet to receive postcards from around the world.\nThey received 8,000 responses. The teacher explains: \"In class, students look for where the maps come from and discover capitals and countries. »",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils apprennent la géographie.",
+          "en": "They learn geography."
+        },
+        {
+          "key": "B",
+          "fr": "Ils invitent des amis à l’école.",
+          "en": "They invite friends to school."
+        },
+        {
+          "key": "C",
+          "fr": "Ils pratiquent des langues étrangères.",
+          "en": "They practice foreign languages."
+        },
+        {
+          "key": "D",
+          "fr": "Ils préparent un voyage de classe.",
+          "en": "They're planning a class trip."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST38-Q5",
+      "num": 5,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Quelle est l'information affichée sur ce panneau ?",
+      "promptEn": "What information is displayed on this panel?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "VISITE DU CHATEAU\nGratuit pour les moins de 12 ans.",
+      "passageEn": "CATEGORIES VISIT\nFree for children under 12.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Une adresse.",
+          "en": "An address."
+        },
+        {
+          "key": "B",
+          "fr": "Une date.",
+          "en": "A date."
+        },
+        {
+          "key": "C",
+          "fr": "Un horaire.",
+          "en": "A schedule."
+        },
+        {
+          "key": "D",
+          "fr": "Un tarif.",
+          "en": "A price."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST38-Q6",
+      "num": 6,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Qu'est-ce qui est proposé aux lecteurs de cette annonce ?",
+      "promptEn": "What is available to readers of this announcement?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le 21 mars prochain, l'événement Goût de France sera organisé dans des restaurants du monde entier.\n2000 chefs préparent un dîner avec les meitleures spécialités de la cuisine française.\nChoisissez vite votre table sur: http://france.fr/fr/gout-france-good-france",
+      "passageEn": "On March 21, the Goût de France event will be held in restaurants around the world.\n2000 chefs prepare a dinner with the best French cuisine specialties.\nChoose your table quickly on: http://france.fr/en/gout-france-good-france",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De cuisiner avec des professionnels.",
+          "en": "To cook with professionals."
+        },
+        {
+          "key": "B",
+          "fr": "De faire une réservation par Internet.",
+          "en": "Make an Internet reservation."
+        },
+        {
+          "key": "C",
+          "fr": "De gagner un repas gratuit pour deux.",
+          "en": "To win a free meal for two."
+        },
+        {
+          "key": "D",
+          "fr": "De recevoir des recettes typiques.",
+          "en": "To receive typical recipes."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST38-Q7",
+      "num": 7,
+      "level": "A2",
+      "points": 9,
+      "prompt": "À qui s'adresse cette annonce ?",
+      "promptEn": "Who is this announcement?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Je propose un 3 pièces en colocation à partir du septembre.\nProche de la gare Montparnasse, chauffage au gaz, un salon et 2 chambres.\nJe recherche une personne sérieuse, de préférence en école de commerce pour préparer les examens ensemble.\nSi vous êtes intéressé(e), appelez Rémi au 01.56.84.92.37.",
+      "passageEn": "I propose a 3-room apartment for rent from September.\nClose to Montparnasse station, gas heating, a living room and 2 bedrooms.\nI'm looking for a serious person, preferably in business school to prepare the exams together.\nIf you are interested, call Rémi at 01.56.84.92.37.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "À un commerçant.",
+          "en": "To a merchant."
+        },
+        {
+          "key": "B",
+          "fr": "À un étudiant.",
+          "en": "To a student."
+        },
+        {
+          "key": "C",
+          "fr": "À un professeur.",
+          "en": "To a teacher."
+        },
+        {
+          "key": "D",
+          "fr": "À un propriétaire.",
+          "en": "To a landlord."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST38-Q8",
+      "num": 8,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Dans ce message, que propose-t-on aux étudiants ?",
+      "promptEn": "In this message, what are we offering students?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Chers étudiants,\nNous avons le plaisir de vous informer que notre centre vous offre moins de 10% sur le prix de ses cours de français.\nVous pouvez bénéficier de cette offre spéciale pour un stage d'une ou plusieurs semaines de juin à septembre.\nVous trouverez le calendrier et le programme des formations sur notre site: www.coursdefrançais.org\nCordialement,\nLa responsable des cours",
+      "passageEn": "Dear students,\nWe are pleased to inform you that our center offers you less than 10% on the price of its French courses.\nYou can benefit from this special offer for an internship of one or more weeks from June to September.\nThe training schedule and programme can be found on our website: www.Frenchcourse.org\nRegrettably,\nThe course manager",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Une formation adaptée pendant les vacances.",
+          "en": "A suitable training during the holidays."
+        },
+        {
+          "key": "B",
+          "fr": "Une grande variété de cours intensifs.",
+          "en": "A wide variety of intensive courses."
+        },
+        {
+          "key": "C",
+          "fr": "Une promotion spéciale pour un voyage.",
+          "en": "A special promotion for a trip."
+        },
+        {
+          "key": "D",
+          "fr": "Une réduction sur des stages pendant.",
+          "en": "A reduction on internships during."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST38-Q9",
+      "num": 9,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Qu'est-ce que cette école de danse propose ?",
+      "promptEn": "What does this dance school offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Studio Céline\nL'école de danse « Studio Céline » ouvre ses portes au public le 16 septembre.\nC'EST GRATUIT: venez essayer nos cours toute la journée.\nAu programme: salsa, tango, danse moderne et un goûter (boissons et gâteaux) !",
+      "passageEn": "Studio Céline\nThe \"Studio Céline\" dance school opens its doors to the public on September 16.\nIt's FREE: come and try our classes all day.\nOn the programme: salsa, tango, modern dance and a snack (drinks and cakes)!",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De participer à un concours.",
+          "en": "To participate in a competition."
+        },
+        {
+          "key": "B",
+          "fr": "De s’inscrire à un stage.",
+          "en": "To register for an internship."
+        },
+        {
+          "key": "C",
+          "fr": "De tester des activités",
+          "en": "Testing activities"
+        },
+        {
+          "key": "D",
+          "fr": "Voir un spectacle.",
+          "en": "See a show."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST38-Q10",
+      "num": 10,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Qu'est-ce qui est proposé aux jeunes Européens ?",
+      "promptEn": "What is available to young Europeans?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "L'Union européenne va offrir « une Carte Jeunes » aux étudiants du continent qui ont vingt ans cette année.\nPendant un mois maximum, les jeunes pourront prendre le train gratuitement pour visiter plus de quinze pays.",
+      "passageEn": "The European Union will offer \"a Youth Card\" to students from the continent who are twenty years old this year.\nFor a maximum of one month, young people will be able to take the train for free to visit more than fifteen countries.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des visites de musées.",
+          "en": "Museum visits."
+        },
+        {
+          "key": "B",
+          "fr": "Des voyages en Europe.",
+          "en": "Travels in Europe."
+        },
+        {
+          "key": "C",
+          "fr": "Un mois de vacances.",
+          "en": "A month's vacation."
+        },
+        {
+          "key": "D",
+          "fr": "Un semestre d’études.",
+          "en": "A semester of study."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST38-Q11",
+      "num": 11,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Qu'est-ce que cette annonce propose ?",
+      "promptEn": "What does this ad offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Vous souhaitez vivre une expérience qui sort de l'ordinaire ?\nRéservez une nuit dans l'une de nos maisons dans les arbres !\nIntérieur confortable, sensation d'aventure, réveil aux bruits de la nature, tout est prévu pour un séjour inoubliable !",
+      "passageEn": "Do you want to experience something out of the ordinary?\nBook a night in one of our tree houses!\nComfortable interior, feeling of adventure, awakening to the sounds of nature, everything is planned for an unforgettable stay!",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De dormir au milieu de la nature.",
+          "en": "To sleep in the middle of nature."
+        },
+        {
+          "key": "B",
+          "fr": "Faire un parcours dans les arbres.",
+          "en": "Make a course in the trees."
+        },
+        {
+          "key": "C",
+          "fr": "De participer à une aventure sportive.",
+          "en": "To participate in a sporting adventure."
+        },
+        {
+          "key": "D",
+          "fr": "De passer une nuit sous la tente.",
+          "en": "To spend a night in a tent."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST38-Q12",
+      "num": 12,
+      "level": "B1",
+      "points": 15,
+      "prompt": "D'après ce texte, pourquoi les Français consomment-ils des produits bio ?",
+      "promptEn": "According to this text, why do French people consume organic products?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Selon les résultats d'un sondage, 7 Français sur 10 déclarent acheter régulièrement des produits bio.\nAvec, par ordre de préférence, les fruits et légumes, le lait et les produits laitiers, les œufs, l'épicerie puis la viande.\nPour les deux tiers des personnes interrogées, la santé est l'argument prioritaire, devant les considérations écologiques.\nCe bond de la vente des produits bio doit beaucoup à l'intérêt des grandes surfaces pour ce marché qui rapporte, mais aussi au développement des enseignes spécialisées.\nCet appétit des Français a de quoi rassurer tous ceux qui pouvaient s'inquiéter des débouchés de la filière bio, suite aux nombreuses reconversions agricoles.",
+      "passageEn": "According to the results of a survey, 7 out of 10 French people report buying organic products regularly.\nWith, in order of preference, fruits and vegetables, milk and dairy products, eggs, groceries and meat.\nFor two thirds of respondents, health is the priority argument, given environmental considerations.\nThis surge in sales of organic products owes a great deal to the interest of large areas in this market, which brings not only to the development of specialized brands.\nThis appetite of the French has to reassure all those who could worry about the outlets of the organic sector, following numerous agricultural conversions.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour éviter de tomber malade.",
+          "en": "To avoid getting sick."
+        },
+        {
+          "key": "B",
+          "fr": "Pour profiter de tarifs avantageux.",
+          "en": "To take advantage of advantageous rates."
+        },
+        {
+          "key": "C",
+          "fr": "Pour protéger l’environnement.",
+          "en": "To protect the environment."
+        },
+        {
+          "key": "D",
+          "fr": "Pour soutenir les paysans locaux.",
+          "en": "To support local farmers."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST38-Q13",
+      "num": 13,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Qu'est-ce qui est proposé aux agents de la mairie ?",
+      "promptEn": "What's available to City Hall agents?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Vous travaillez à la mairie de Rouen, vous êtes musicien et vous jouez d'un instrument depuis plusieurs années ?\nRejoignez l'orchestre des agents de la ville de Rouen !\nLes répétitions reprennent en septembre (à la fin des congés d'été) et ont lieu les jeudis entre 12h et 13h30 au conservatoire de la ville.",
+      "passageEn": "You work at Rouen City Hall, you're a musician and you've been playing an instrument for several years?\nJoin the orchestra of agents of the city of Rouen!\nThe rehearsals resume in September (at the end of the summer holidays) and take place on Thursdays between 12h and 13h30 at the conservatory of the city.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’assister à un concert à Rouen.",
+          "en": "To attend a concert in Rouen."
+        },
+        {
+          "key": "B",
+          "fr": "De devenir membre de l’orchestre municipal.",
+          "en": "To become a member of the municipal orchestra."
+        },
+        {
+          "key": "C",
+          "fr": "De suivre des cours de musique à la rentrée.",
+          "en": "To take music lessons at the start of the school year."
+        },
+        {
+          "key": "D",
+          "fr": "De visiter le conservatoire.",
+          "en": "To visit the conservatory."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST38-Q14",
+      "num": 14,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que peut-on faire avec la carte Scène+ ?",
+      "promptEn": "What can you do with the Scène+ card?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Après les cartes de cinéma illimitées,la carte Scène+ !\nParis est la première ville à tester cette formule: des placesà tarifs réduits à utiliser quand on veut, dans quarante théâtres environ, pour aller voir plus de 150 pièces.\nOn achète la carte, valable un mois ou un semestre et on peut aller dans les petites scènes de théâtre parisiennes qui accueillent surtout des comédies populaires plutôt que des pièces classiques.\nD'après Télérarna",
+      "passageEn": "After unlimited cinema cards, the Scene+ card!\nParis is the first city to test this formula: low-cost places to use when you want to see more than 150 plays in forty theatres.\nWe buy the card, valid for a month or a semester, and we can go to the little Parisian theatre scenes that mainly host popular comedy rather than classical plays.\nAccording to Telerarna",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Assister à des spectacles.",
+          "en": "Attend shows."
+        },
+        {
+          "key": "B",
+          "fr": "Obtenir de meilleures places.",
+          "en": "Get better places."
+        },
+        {
+          "key": "C",
+          "fr": "Rencontrer des comédiens.",
+          "en": "Meet actors."
+        },
+        {
+          "key": "D",
+          "fr": "Suivre des visites guidées.",
+          "en": "Take guided tours."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST38-Q15",
+      "num": 15,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Qu'est-ce que cette publicité propose?",
+      "promptEn": "What does this advertisement offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Vous voulez aller à la montagne en hiver mais vous n'aimez pas skier ?\nCe n'est pas un problème: il y a d'autres possibilités !\nVenez chez nous à Seillac: paysages magnifiques, marches dans la neige, piscine et installations sportives disponibles.",
+      "passageEn": "You want to go to the mountains in winter but you don't like skiing?\nThis is no problem: there are other possibilities!\nCome to us in Seillac: beautiful landscapes, snow walks, swimming pool and sports facilities available.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des activités de loisir.",
+          "en": "Leisure activities."
+        },
+        {
+          "key": "B",
+          "fr": "Des vacances à la campagne.",
+          "en": "A holiday in the country."
+        },
+        {
+          "key": "C",
+          "fr": "Un cours de natation.",
+          "en": "Swimming class."
+        },
+        {
+          "key": "D",
+          "fr": "Une promenade avec un guide.",
+          "en": "A walk with a guide."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST38-Q16",
+      "num": 16,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que vont faire les deux femmes ce soir ?",
+      "promptEn": "What will the two women do this evening?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Amélie,\nPour le concert de ce soir, on se retrouve à 19 h 30 devant le bar rue Daunou.\nIl y a un grand restaurant à côté, tout près du théâtre de l'Odéon. Le concert commence à 20 h 30.\nSarah",
+      "passageEn": "Amelia,\nFor tonight's concert, we meet at 7:30 p.m. in front of the Daunou Street bar.\nThere is a large restaurant next door, close to the Odéon Theatre. The concert starts at 8:30.\nSarah",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Aller dans un bar.",
+          "en": "Go to a bar."
+        },
+        {
+          "key": "B",
+          "fr": "Assister à un spectacle.",
+          "en": "Attend a show."
+        },
+        {
+          "key": "C",
+          "fr": "Dîner au restaurant",
+          "en": "Dinner at the restaurant"
+        },
+        {
+          "key": "D",
+          "fr": "Voir une pièce de théâtre.",
+          "en": "See a play."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST38-Q17",
+      "num": 17,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quelle est la particularité de ces gants ?",
+      "promptEn": "What is the particularity of these gloves?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "En hiver et à l'extérieur, pour piloter n'importe quel appareil à écran tactile, il faut enlever ses gants, au risque d'attraper des engelures par les temps de grand froid.\nPlus de risque de se geler les mains désormais avec ce modèle de gants en chevreau doubléde soie.\nLes perforations au niveau de l'index permettent un meilleur contact avec l'écran tactile.\nOn pourra être à la pointe de la technologie et de la mode. Mais être à la page à un prix, la paire de gants est plus chère que l'appareil à écran tactile 370 euros.",
+      "passageEn": "In winter and outdoors, to fly any touch screen device, it is necessary to remove its gloves, at the risk of catching frostbite in cold weather.\nMore risk of freezing your hands now with this model of kids gloves lined with silk.\nPerforations at the index level allow better contact with the touch screen.\nWe can be at the cutting edge of technology and fashion. But be on the page at a price, the pair of gloves is more expensive than the touch screen device 370 euros.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils évitent de rayer les appareils à écran tactile.",
+          "en": "They avoid scratching touchscreen devices."
+        },
+        {
+          "key": "B",
+          "fr": "Ils permettent un contact direct avec un écran tactile.",
+          "en": "They allow direct contact with a touch screen."
+        },
+        {
+          "key": "C",
+          "fr": "Ils sont équipés de capteurs reliés à un écran tactile.",
+          "en": "They are equipped with sensors connected to a touch screen."
+        },
+        {
+          "key": "D",
+          "fr": "Ils sont offerts lors de l’achat d’un écran tactile",
+          "en": "They are offered when buying a touch screen"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST38-Q18",
+      "num": 18,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que peut-on trouver dans ce livre ?",
+      "promptEn": "What can you find in this book?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La question de l'orientation est fondamentale et se pose inévitablement au moment de commencer des études universitaires.\nComment faire le bon choix ?\nSur quelles bases ?\nQuel parcours sera le mieux adapté à la personnalité scolaire et psychologique, aux capacités de l'étudiant ?\nUn livre, édité par le magazine l'Étudiant, propose une démarche progressive qui aide à définir un projet en fonction des goûts et d'un objectif professionnel.",
+      "passageEn": "The issue of guidance is fundamental and inevitably arises when starting university studies.\nHow to make the right choice?\nOn what basis?\nWhat course will be best suited to the student's academic and psychological personality and abilities?\nA book, published by the Student magazine, proposes a progressive approach that helps define a project according to tastes and a professional goal.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des idées de stages en entreprise.",
+          "en": "Ideas for business internships."
+        },
+        {
+          "key": "B",
+          "fr": "Un guide des démarches d’inscription.",
+          "en": "A guide to the registration process."
+        },
+        {
+          "key": "C",
+          "fr": "Une méthode pour choisir une formation.",
+          "en": "A method for choosing a course."
+        },
+        {
+          "key": "D",
+          "fr": "Une sélection des meilleures universités.",
+          "en": "A selection of the best universities."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST38-Q19",
+      "num": 19,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que révèle cet article sur les frites ?",
+      "promptEn": "What does this article reveal about fries?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Des études de marché récentes\nmontrent que les frites signent leur grand retour. Leur cote de popularité ne se dément pas mais elles doivent être préparées dans les règles de l'art pour des frites dorées, moelleuses dedans, croquantes dehors il faut les cuire, puis les frire en deux temps.\nSi la Belgique et la France s'en disputent la paternité, on n'en a toujours pas trouvé l'origine. Aveo le bond spectaculaire du burger dont elles sont l'accompagnement idéal, les frites sont fortement consommées au restaurant.",
+      "passageEn": "Recent market studies\nshow that the fries sign their great return. Their popularity rating doesn't deny itself, but they must be prepared according to the rules of art for golden fries, mellow inside, crunchy outside they must be cooked, then fry in two steps.\nIf Belgium and France dispute fatherhood, the origin has not yet been found. Aveo the spectacular burger leap of which they are the ideal accompaniment, the fries are strongly consumed in the restaurant.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’origine historique de la recette",
+          "en": "The historical origin of the recipe"
+        },
+        {
+          "key": "B",
+          "fr": "Le secret d’une bonne préparation.",
+          "en": "The secret to good preparation."
+        },
+        {
+          "key": "C",
+          "fr": "Les adresses où les consommer.",
+          "en": "The addresses where to consume them."
+        },
+        {
+          "key": "D",
+          "fr": "Les raisons de leur popularité.",
+          "en": "The reasons for their popularity."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST38-Q20",
+      "num": 20,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Qu'offrent ces centres de vacances ?",
+      "promptEn": "What do these holiday centres offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les jours rallongent, la température monte, les arbres sont en fleurs, bref... l'été approche, et les grandes vacances aussi. Mais savez-vous déjà comment vos enfants vont passer ces deux mois ? Ils ont un besoin vital de se détendre et ils sont curieux de tout. De votre côté, vous cherchez des solutions pratiques et des vacances intelligentes et sûres. Nous vous proposons des ateliers scientifiques passionnants dans des centres de vacances rigoureusement sélectionnés.\nAlors, appelez-nous vite!",
+      "passageEn": "The days lengthen, the temperature rises, the trees are in bloom, in short... the summer approaches, and the big holidays too. But do you already know how your children will spend these two months? They have a vital need to relax and are curious about everything. For your part, you are looking for practical solutions and smart and safe holidays. We offer exciting scientific workshops in carefully selected holiday centres.\nThen call us quickly!",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des cours de rattrapage scolaire en sciences.",
+          "en": "School remedial courses in science."
+        },
+        {
+          "key": "B",
+          "fr": "Des activités de découverte de la nature.",
+          "en": "Nature discovery activities."
+        },
+        {
+          "key": "C",
+          "fr": "Des stages de travail en laboratoire.",
+          "en": "Laboratory work placements."
+        },
+        {
+          "key": "D",
+          "fr": "Des séjours alliant détente et découvertes.",
+          "en": "Stays combining relaxation and discovery."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST38-Q21",
+      "num": 21,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quelle est l'originalité de ce projet ?",
+      "promptEn": "What is the originality of this project?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les bons vieux bancs verts sur les trottoirs parisiens ont de la concurrence. Depuis le mois de décembre, sur certains boulevards, un nouveau mobilier urbain a fait son apparition, avec 12 modèles de banquettes, chaises et tabourets. Pour la première fois, la Ville de Paris. recueille l'avis des usagers et des riverains. Le traditionnel band en fonte et bois a-t-il encore de l'avenir au milieu de ce mobilier futuriste?",
+      "passageEn": "Good old green benches on Parisian sidewalks have competition. Since December, on some boulevards, a new urban furniture has appeared, with 12 models of benches, chairs and stools. For the first time, Paris City. collects the views of users and residents. Does the traditional cast iron and wood band still have a future in the middle of this futuristic furniture?",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La priorité donnée à l’aspect écologique.",
+          "en": "Priority given to the ecological aspect."
+        },
+        {
+          "key": "B",
+          "fr": "La prise en compte de l’opinion publique.",
+          "en": "Taking public opinion into account."
+        },
+        {
+          "key": "C",
+          "fr": "Le caractère provisoire de l’installation.",
+          "en": "The temporary nature of the installation."
+        },
+        {
+          "key": "D",
+          "fr": "Le choix des matériaux de fabrication.",
+          "en": "The choice of manufacturing materials."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST38-Q22",
+      "num": 22,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel est le constat de Greta Taubert après cetteexpérience ?",
+      "promptEn": "What is Greta Taubert's finding after this experience?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Pendant un an, la journaliste allemande Greta Taubert a décidé de quitter la société de consommation sans quitter. son appartement berlinois. Pendant cette expérience, elle a bu, mangé, s'est habillée sans payer: elle a échangé jupes et pantalons avec ses voisines, planté des légumes dans un jardin collectif. Pour ses vacances, elle est allée chez des amis en faisant de l'auto-stop. « Aujourd'hui, je suis contente de ne plus vivre aussi radicalement, c'était difficile mais je cherche à intégrer dans mon quotidien ce que j'ai appris », explique-t-elle.",
+      "passageEn": "For a year, German journalist Greta Taubert decided to leave the consumer society without leaving. Her Berlin apartment. During this experiment, she drank, ate, dressed herself without paying: she exchanged skirts and pants with her neighbors, planted vegetables in a collective garden. For her vacation, she went to some friends' house on her own. \"Today, I'm glad I don't live so radically, it was difficult, but I'm trying to integrate what I've learned into my daily life,\" she explains.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "C’est possible à la campagne.",
+          "en": "It’s possible in the countryside."
+        },
+        {
+          "key": "B",
+          "fr": "C’est possible avec du temps.",
+          "en": "It is possible with time."
+        },
+        {
+          "key": "C",
+          "fr": "C’est possible mais pénible.",
+          "en": "It's possible but painful."
+        },
+        {
+          "key": "D",
+          "fr": "C’est possible pour tous.",
+          "en": "It’s possible for everyone."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST38-Q23",
+      "num": 23,
+      "level": "B2",
+      "points": 21,
+      "prompt": "D'après cet article, pourquoi certains salariés travaillent-ils pendant la pause déjeuner ?",
+      "promptEn": "According to this article, why do some employees work during the lunch break?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Un salarié qui avale un sandwich devant l'écran en guise de pause déjeuner offre à son employeur 128 heures de travail non rémunéré, soit seize jours pleins, ont calculé des chercheurs britanniques.\nInterrogés sur leurs motivations, ces salariés expliquent se sentir tropl coupables de s'arrêter de travailler. En ces temps de compétition exacerbéel entre les salariés, ce serait interprété comme un manque d'efficacité. Un médecin rappelle pourtant que « faire des pauses régulières, se lever et marcher aide à s'aérer l'esprit » pendant sa journée de travail. « Prendre une pause déjeuner préparé à une après-midi productive », poursuit-il.\nD'après lexpress.fr",
+      "passageEn": "An employee who swallows a sandwich in front of the screen as a lunch break offers his employer 128 hours of unpaid work, or sixteen full days, calculated British researchers.\nWhen asked about their motivations, these employees explain that they feel too guilty to stop working. In these times of intense competition between employees, this would be interpreted as a lack of efficiency. However, a doctor recalls that \"taking regular breaks, getting up and walking helps to aerate the mind\" during his working day. \"Take a lunch break prepared for a productive afternoon,\" he continues.\nAccording to lexpress.fr",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour améliorer leur situation financière.",
+          "en": "To improve their financial situation."
+        },
+        {
+          "key": "B",
+          "fr": "Pour donner une bonne image d’eux.",
+          "en": "To give a good picture of them."
+        },
+        {
+          "key": "C",
+          "fr": "Pour exécuter les ordres de la direction.",
+          "en": "To execute management orders."
+        },
+        {
+          "key": "D",
+          "fr": "Pour quitter leur entreprise plus tôt.",
+          "en": "To leave their business earlier."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST38-Q24",
+      "num": 24,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel est l'objectif de cette journée ?",
+      "promptEn": "What is the purpose of this day?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Journée « Portes Ouvertes » à Polytech Tours.\nVenez rencontrer les étudiants, enseignants et associations de Polytech Tours le samedi 12 février, de 9h à 16h sans interruption.\n-Espaces d'information présents sur les trois sites de l'école.\n-Présentation des études et des métiers d'ingénieur par les responsables des spécialités sur chaque site.\n-Visites guidées des salles de travaux pratiques, des centres de documentation, des laboratoires de recherche et de langues.\n-Démonstrations de projets réalisés dans nos cursus.\nPrésentation des associations étudiantes.",
+      "passageEn": "Open Doors Day at Polytech Tours.\nCome and meet the students, teachers and associations of Polytech Tours on Saturday, February 12, from 9am to 4pm without interruption.\n-Information spaces on the school's three sites.\n-Presentation of engineering studies and occupations by specialists at each site.\n-Guided tours of practical work rooms, documentation centres, research laboratories and languages.\n-Demonstrations of projects carried out in our curricula.\nPresentation of student associations.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Découvrir le travail de recherche en laboratoire",
+          "en": "Discover laboratory research"
+        },
+        {
+          "key": "B",
+          "fr": "Faire découvrir les formations pour devenir ingénieur",
+          "en": "Discover the formations to become an engineer"
+        },
+        {
+          "key": "C",
+          "fr": "Inaugurer l’ouverture d’un campus universitaire",
+          "en": "Inaugurating the opening of a university campus"
+        },
+        {
+          "key": "D",
+          "fr": "Obtenir des conseils afin de créer une association",
+          "en": "Get advice to create an association"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST38-Q25",
+      "num": 25,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Qu'apprend-on à propos du syndrome d'épuisement professionnel ?",
+      "promptEn": "What do we learn about burnout syndrome?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le syndrome d'épuisement professionnel est-il uniquement lié au monde du travail ? Si l'on considère la sphère privée, certains médecins préfèrent utiliser le terme de surcharge mentale. Pour le docteur Marie-Pierre Guilho-Bailly, médecin-psychiatre spécialisée en pathologie professionnelle, il est indispensable de ne pas étendre le concept de ce syndrome à toutes les situations d'épuisement engendrées par la vie personnelle, familiale ou sociale.\nÀ son sens, le seul syndrome d'épuisement professionnel qui puisse être retenu concernant le milieu familial renvoie au travail des aidants familiaux. Toutefois, des études tendent à montrer que les symptômes peuvent survenir également dans la vie personnelle, notamment chez certains parents particulièrement épuisés.",
+      "passageEn": "Is occupational exhaustion syndrome solely related to the world of work? If one considers the private sphere, some doctors prefer to use the term mental overload. For Dr Marie-Pierre Guilho-Bailly, a physician-psychiatrist specializing in occupational pathology, it is essential not to extend the concept of this syndrome to all situations of exhaustion caused by personal, family or social life.\nIn his view, the only occupational exhaustion syndrome that can be retained in the family environment refers to the work of family caregivers. However, studies tend to show that symptoms can also occur in personal life, especially in some particularly exhausted parents.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il demande une prise charge médicale.",
+          "en": "He's asking for medical attention."
+        },
+        {
+          "key": "B",
+          "fr": "Il peut s’étendre au domaine personnel.",
+          "en": "It can extend to the personal domain."
+        },
+        {
+          "key": "C",
+          "fr": "Il suscite un consensus parmi les spécialistes.",
+          "en": "There is consensus among experts."
+        },
+        {
+          "key": "D",
+          "fr": "Il touche surtout les aides-soignants.",
+          "en": "It mainly affects caregivers."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST38-Q26",
+      "num": 26,
+      "level": "B2",
+      "points": 21,
+      "prompt": "De quoi traite le documentaire sur les femmes berbères ?",
+      "promptEn": "What is the documentary about Berber women about?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "FILM DOCUMENTAIRE « TISSEUSES DE RÊVES »\nMères, filles, grand-mères, une poignée de femme berbères travaillent dur auxl tâches domestiques comme à la fabrication de tapis traditionnels. Dans une économie autarcique, elles restent sans autonomie financière, ni reconnaissance de leur talent. Elles veulent farouchement s'arracher à leur condition et offrir études et avenir à leurs enfants. D'Essaouira, sur la côte atlantique, leur parviennent les nouvelles de femmes, semblables à celles, qui ont créé des coopératives de production d'huile d'Argan et changé leurs vies.l Taaborth et Erkia partent en exploratrices et, éblouies, rapportent à leurs scurs les images de ce premier voyage hors de leurs montagnes et un espoir.\nD'après amc2-production",
+      "passageEn": "DOCUMENTARY FILM \"WESTING TISSES\"\nMothers, daughters, grandmothers, a handful of Berber women work hard at domestic tasks as well as in the manufacture of traditional carpets. In an autarchic economy, they remain without financial autonomy or recognition of their talent. They eagerly want to tear themselves apart and offer their children education and future. From Essaouira, on the Atlantic coast, they receive news of women, similar to those who have created cooperatives for the production of Argan oil and changed their lives. l Taaborth and Erkia leave as explorers and, dazzled, bring back to their scurs the images of this first journey out of their mountains and hope.\nBased on amc2-production",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De l’éducation des plus jeunes.",
+          "en": "On the education of the youngest."
+        },
+        {
+          "key": "B",
+          "fr": "De la transmission d’un savoir-faire.",
+          "en": "The transmission of know-how."
+        },
+        {
+          "key": "C",
+          "fr": "De la volonté d’émancipation.",
+          "en": "The will to emancipate."
+        },
+        {
+          "key": "D",
+          "fr": "Du rapport entre les générations.",
+          "en": "The relationship between generations."
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST38-Q27",
+      "num": 27,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Que souligne l'article au sujet des prothèses ?",
+      "promptEn": "What does the article say about prosthetics?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Quand on choisit une voiture, on compare les prix et les performances avant de faire son choix. Mais quand il s'agit d'une prothèse de hanche ou de sein, on prend ce que le spécialiste impose. On ne se sent souvent ni le droit, ni le courage, ni la capacité de vérifier si le matériel proposé est le plus adapté ou si le médecin est sous influence des fabricants. Ce qui explique cette confiance totale accordée au médecin. Cet abandon du patient à son médecin ou à l'hôpital exigent donc en retour une éthique et un professionnalisme sans faille de l'univers médical qui doit notamment se protéger du marketing très agressif des fabricants du matériel.\nD'après Le Soir",
+      "passageEn": "When choosing a car, compare prices and performance before making your choice. But when it comes to hip or breast prosthesis, you take what the specialist imposes. There is often no sense of right, courage, or ability to check whether the proposed equipment is the most suitable or whether the physician is under the influence of manufacturers. This explains the total confidence in the doctor. This abandonment of the patient to his doctor or hospital, therefore, requires in return an unwavering ethics and professionalism in the medical world, which must protect itself from the aggressive marketing of equipment manufacturers.\nAccording to Le Soir",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Le coût des dispositifs pose un problème d’éthique.",
+          "en": "The cost of devices poses an ethical problem."
+        },
+        {
+          "key": "B",
+          "fr": "Le respect de la déontologie médicale est primordial.",
+          "en": "Respect for medical ethics is essential."
+        },
+        {
+          "key": "C",
+          "fr": "Les fabricants d’implants doivent signer une charte",
+          "en": "Implant manufacturers must sign a charter"
+        },
+        {
+          "key": "D",
+          "fr": "Les patients ont le devoir de s’informer davantage.",
+          "en": "Patients have a duty to learn more."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST38-Q28",
+      "num": 28,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Qu'apprend-on sur le bien-être dans cet article ?",
+      "promptEn": "What do we learn about well-being in this article?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Est-on plus heureux\nquand on est riche?\nquand on croit en Dieu?\nquand on vit en couple?\nDepuis quelques décennies, de nombreuses recherches concernant le bien-être sont menées sur les facteurs sociaux et psychologiques quil favorisent ou non le bonheur. On pourrait penser que le bien- être est un phénomène subjectif, inaccessible donc à l'investigation scientifique et à la mesure. Or, grâce à des instruments divers mis en place depuis plus de trente ans pour mesurer le niveau de satisfaction de vie des individus et des populations, des méthodologies diverses ont été mises au point pour permettre de mesurer la qualité de vie telle qu'elle est perçue.",
+      "passageEn": "Are we happier?\nWhen you're rich?\nwhen you believe in God?\nWhen we live together?\nIn recent decades, much research on well-being has been conducted on the social and psychological factors that promote happiness or not. One might think that well-being is a subjective phenomenon, therefore inaccessible to scientific investigation and measurement. However, through a variety of instruments that have been in place for over 30 years to measure the level of satisfaction of individuals and populations, various methodologies have been developed to measure the perceived quality of life.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "C’est un état difficile à évaluer chez une personne.",
+          "en": "It is a difficult condition to assess in a person."
+        },
+        {
+          "key": "B",
+          "fr": "Des outils ont été élaborés pour en estimer l’intensité.",
+          "en": "Tools have been developed to estimate its intensity."
+        },
+        {
+          "key": "C",
+          "fr": "Les enquêtes dont c’est le sujet sont innombrables.",
+          "en": "There are countless investigations on this subject."
+        },
+        {
+          "key": "D",
+          "fr": "Malgré des études sérieuses, l’analyse est impossible.",
+          "en": "Despite serious studies, analysis is impossible."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST38-Q29",
+      "num": 29,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Que fait l'auteur de cet article ?",
+      "promptEn": "What is the author of this article doing?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Parcourir les routes d'Europe l'été, beaucoup de touristes le font sans forcément connaître les règles en vigueur dans chacun des pays. Ce qu'il faut savoir, c'est qu'il existe des différences qui peuvent être notables selon les législations. Alors que la vitesse maximale sur autoroute est de 130 km/h en France, elle n'est que de 120 km/h en Belgique, en Espagne ou au Portugal. Quant au taux d'alcoolémie toléré, il varie de 0,8 g/l en Irlande à zéro en République tchèque.",
+      "passageEn": "Visiting Europe's roads in the summer, many tourists do so without necessarily knowing the rules in each country. What we need to know is that there are differences that can be significant depending on the legislation. While the maximum speed on motorway is 130 km/h in France, it is only 120 km/h in Belgium, Spain or Portugal. The level of blood alcohol tolerated varies from 0.8 g/l in Ireland to zero in the Czech Republic.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il commente une loi.",
+          "en": "He comments on a law."
+        },
+        {
+          "key": "B",
+          "fr": "Il donne un conseil.",
+          "en": "He gives advice."
+        },
+        {
+          "key": "C",
+          "fr": "Il formule une plainte.",
+          "en": "He makes a complaint."
+        },
+        {
+          "key": "D",
+          "fr": "Il raconte une anecdote.",
+          "en": "He tells an anecdote."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST38-Q30",
+      "num": 30,
+      "level": "C1",
+      "points": 26,
+      "prompt": "D'après cette personne, que faut-il éviter de faire lorsque l'on révise ?",
+      "promptEn": "According to this person, what should be avoided when revising?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Quelques astuces pour optimiser les révisions.\nLors des révisions pour un examen, l'acquisition des connaissances s'opère plus facilement en jonglant avec la mémoire visuelle et la mémoire auditive. Comme la part des deux peut varier d'une personne à l'autre, c'est à chacun de mesurer la méthode qui lui paraît la plus efficace. Il est inutile d'intégrer des notions par cœur: mieux vaut se détacher des termes employés, pour s'approprier les connaissances et les exprimer différemment. Enfin, une bonne hygiène de vie et des activités variéesl constituent un gage de réussite et permettent de limiter le stress : il est indispensable de s'aérer l'esprit et de faire des pauses.",
+      "passageEn": "Some tips to optimize revisions.\nWhen revising for an examination, the acquisition of knowledge takes place more easily by juggling with visual memory and hearing memory. Since the share of the two may vary from person to person, it is up to each person to measure the method that he or she considers most effective. It is unnecessary to integrate notions by heart: it is better to separate from the terms used, to appropriate knowledge and express it differently. Finally, good hygiene and varied activities are a guarantee of success and reduce stress: it is essential to aerate your mind and take breaks.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Mémoriser des concepts sans les comprendre.",
+          "en": "Remember concepts without understanding them."
+        },
+        {
+          "key": "B",
+          "fr": "Multiplier les méthodes d’apprentissage.",
+          "en": "Multiply learning methods."
+        },
+        {
+          "key": "C",
+          "fr": "S’autoriser des pauses fréquemment.",
+          "en": "Allow frequent breaks."
+        },
+        {
+          "key": "D",
+          "fr": "Se disperser dans de nombreuses activités",
+          "en": "Disperse in many activities"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST38-Q31",
+      "num": 31,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Qu'apprend-on sur les Millennials dans le monde du travail ?",
+      "promptEn": "What do we learn about Millennials in the world of work?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Là où leurs prédécesseurs rêvaient d'un contrat à durée indéterminée, les Millennials (génération née entre 1980 et 2000) sont en quête d'expériences diversifiées. Beaucoup ont déjà connu le chômage et ont conscience de l'obsolescence de leurs compétences et de leur diplôme, d'où leur sentiment del n'avoir rien à perdre. L'heure n'est plus à la relation de subordination, mais à la coopération. Au quotidien, il y a de quoi déconcerter les managers... Un Millennial accepte qu'on lui explique le sens du travail mais pas la manière de le faire. Face à ces collaborateurs qui font rimer bien-être professionnel avec connexion, confiance, autonomie et flexibilité, il faut en finir avec le syndrome de la hiérarchie pyramidale.\nD'aorès lesechos.fr",
+      "passageEn": "Where their predecessors dreamed of an indefinite contract, the Millennials (generation born between 1980 and 2000) are looking for diverse experiences. Many have already experienced unemployment and are aware of the obsolescence of their skills and diploma, hence their feeling of having nothing to lose. Now is not the time for subordination, but for cooperation. Every day, there is something to disconcert managers... A Millennial accepts that he is told the meaning of the job but not how to do it. In the face of these employees who make professional well-being rhyme with connection, confidence, autonomy and flexibility, we must stop the pyramidal hierarchy syndrome.\nD'aores lesechos.fr",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils bouleversent les rapports d’autorité.",
+          "en": "They disrupt authority relationships."
+        },
+        {
+          "key": "B",
+          "fr": "Ils évitent les postes à responsabilité.",
+          "en": "They avoid positions of responsibility."
+        },
+        {
+          "key": "C",
+          "fr": "Ils sont moins motivés que leurs aînés.",
+          "en": "They are less motivated than their elders."
+        },
+        {
+          "key": "D",
+          "fr": "Ils tiennent à la stabilité de l’emploi.",
+          "en": "They care about job stability."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST38-Q32",
+      "num": 32,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Selon Marcel Gauchet, quel va être le róle de l'enseignant auprès des élèves ?",
+      "promptEn": "According to Marcel Gauchet, what will be the teacher's role with the students?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le numérique bouleverse profondément l'enseignement mais, d'après le philosophe Marcel Gauchet, on aura plus que jamais besoin de professeurs et d'écoles.\nExcellent moyen de stimuler la curiosité, le numérique pousse à chercher, à creuser encore. Surtout, il enseigne une chose essentielle: personne neI sait et, nulle part, il n'existe de détenteur ultime du savoir. Ainsi, les élèves sont de plus en plus en contact avec des sources hétéroclites et cela constitue un changement majeur en termes pédagogiques. L'enseignant est alors celui qui va expliquer qu'il existe plusieurs versions d'une mêmel chose et que savoir, c'est se confronter à l'incertitude et non réciter bêtement des connaissances.",
+      "passageEn": "Digitalism profoundly upsets teaching, but according to philosopher Marcel Gauchet, teachers and schools will be needed more than ever.\nExcellent way to stimulate curiosity, digital pushes to search, to dig again. Above all, he teaches one essential thing: no one knows and nowhere does there exist an ultimate owner of knowledge. Thus, students are increasingly in contact with heteroclite sources and this is a major change in pedagogical terms. The teacher is then the one who will explain that there are several versions of the same thing and that to know is to confront uncertainty and not stupidly recite knowledge.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Développer leur esprit critique.",
+          "en": "Develop their critical thinking."
+        },
+        {
+          "key": "B",
+          "fr": "Encourager les débats entre eux.",
+          "en": "Encourage debates between them."
+        },
+        {
+          "key": "C",
+          "fr": "Enrichir leur capacité mémorielle.",
+          "en": "Enrich their memory capacity."
+        },
+        {
+          "key": "D",
+          "fr": "Évaluer régulièrement leurs acquis.",
+          "en": "Regularly evaluate their achievements."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST38-Q33",
+      "num": 33,
+      "level": "C1",
+      "points": 26,
+      "prompt": "D'après ces spécialistes, quel est le fond du problème de la gratuité des transports ?",
+      "promptEn": "According to these specialists, what is the root of the problem of free transport?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Certains économistes spécialisés dans la politique en matière de mobilité estiment que la gratuité des transports en commun n'est pas souhaitable. Pour eux, la question de savoir qui va les financer est un peu simpliste: « La gratuité existe déjà dans notre pays. Il y a une quinzaine de réseaux en dehors de l'île-de-France qui le font déjà totalement. Le problème actuel est celui des ressources. En effet, les réseaux des grandes métropoles ne sont pas formatés pour pouvoir absorber ce supplément de fréquentation.\nEt donc de ce point de vue, il n'est pas possible de se poser la question de la gratuité, avant de savoir quelle offre sera proposée aux usagers qui voyagent sur le réseau. »",
+      "passageEn": "Some mobility policy economists believe that free public transport is not desirable. For them, the question of who will finance them is somewhat simplistic: \"Freedom already exists in our country. There are about fifteen networks outside the Ile-de-France that are already doing so completely. The current problem is that of resources. In fact, the networks of the major cities are not formatted to be able to absorb this additional attendance.\nAnd so from this point of view, it is not possible to ask the question of free access, before knowing what offer will be offered to users who travel on the network. »",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’absence de modèle comparatif de mobilité.",
+          "en": "The absence of a comparative mobility model."
+        },
+        {
+          "key": "B",
+          "fr": "La déresponsabilisation des usagers.",
+          "en": "The disempowerment of users."
+        },
+        {
+          "key": "C",
+          "fr": "Le déficit provoqué par son financement.",
+          "en": "The deficit caused by its financing."
+        },
+        {
+          "key": "D",
+          "fr": "Le risque de saturation des réseaux.",
+          "en": "The risk of network saturation."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST38-Q34",
+      "num": 34,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Selon l'auteur, quel est le défi de la bio-construction ?",
+      "promptEn": "According to the author, what is the challenge of bioconstruction?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "SUR LE CHEMIN DE LA BIO-CONSTRUCTION\nDepuis quelque temps, la conscience écologique s'est considérablement aiguisée. Les particuliers ont même une idée précise de ce qu'ils veulent commel habitat. En conséquence, les projets de logements 100% écologiques deviennent l'obsession de tous les cabinets d'architectes: construction basse consommation, rénovation énergétique, maison passive... Il s'agit maintenant d'adapter l'offre du marché et d'élargir les domaines de compétences des professionnels, notamment au sein des entreprises de construction. D'autant plus selon un grand nombre de spécialistes, la construction - quand elle est mise en œuvre - représente un gain pour tout le monde, pour le promoteur comme pour l'acheteur.",
+      "passageEn": "ON BIO-CONSTRUCTION\nFor some time now, the ecological consciousness has increased considerably. Individuals even have a clear idea of what they want as habitat. As a result, 100% green housing projects become the obsession of all architectural firms: low-consumption construction, energy renovation, passive house... The aim now is to adapt the market offer and to expand the skills of professionals, particularly in construction companies. Even more so, according to a large number of specialists, construction - when implemented - represents a gain for everyone, for both the developer and the buyer.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Convaincre la clientèle cible.",
+          "en": "Convince the target clientele."
+        },
+        {
+          "key": "B",
+          "fr": "Former les spécialistes du secteur.",
+          "en": "Train sector specialists."
+        },
+        {
+          "key": "C",
+          "fr": "Rentabiliser les projets à venir.",
+          "en": "Make future projects profitable."
+        },
+        {
+          "key": "D",
+          "fr": "Restaurer d’anciens bâtiments.",
+          "en": "Restoring old buildings."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST38-Q35",
+      "num": 35,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quelle particularité de Jean Nouvel est louée danscet article ?",
+      "promptEn": "What particularity of Jean Nouvel is praised in this article?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "L'homme est de noir vêtu. Son crâne, nu, joue avec la lumière. Tout est dit, tout est là, dans ce jeu d'ombre et de clarté qui fait d'un bâtisseur un poète. Jean Nouvel façonne le mystère pour insuffler du vivant aux édifices au cour de pierre et bâtit sans dénaturer. Cet architecte éclairé n'exige rien, il convie cette émotion, suscite une apparition. Pour sa dernière création, l'eil découvre une ville-musée aux formes douces, un dôme qui semble né des mains d'une dentellière. Le dôme repose sur quatre piliers pour gagner en légèreté et s'allier au paysage, trait d'union avec les nuages.",
+      "passageEn": "The man is dressed in black. His skull, naked, plays with light. Everything is said, everything is there, in this game of shadow and clarity that makes a builder a poet. Jean Nouvel shaped the mystery in order to breathe life into buildings in the courtyard of stone and built without distorting. This enlightened architect demands nothing, he invites this emotion, provokes an appearance. For its latest creation, the eil discovers a city-museum of soft forms, a dome that seems to be born from the hands of a toothblower. The dome rests on four pillars to gain lightness and to combine with the landscape, trait of union with the clouds.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Sa technique puise dans divers mouvements artistiques.",
+          "en": "His technique draws from various artistic movements."
+        },
+        {
+          "key": "B",
+          "fr": "Ses œuvres se fondent dans leur environnement.",
+          "en": "His works blend into their environment."
+        },
+        {
+          "key": "C",
+          "fr": "Son inspiration provient de ses nombreuses lectures.",
+          "en": "His inspiration comes from his numerous readings."
+        },
+        {
+          "key": "D",
+          "fr": "Son savoir-faire met en valeur des proc connus.",
+          "en": "His know-how highlights known procedures."
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST38-Q36",
+      "num": 36,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Que dénonce l'auteur de l'article ?",
+      "promptEn": "What does the author of the article denounce?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Imaginez un instant que nos espaces de travail soient inadaptés à la moitié des salariés: vous trouverez cela pour le moins troublant, voire inacceptable. C'est pourtant le cas pour les personnes introverties qui, selon des recherches, représentent entre un tiers et la moitié de la population mondiale. Travail de groupe, réseaux sociaux, « open space » l'économie moderne exige d'interagir, faisant de l'aisance en public un avantage non négligeable dans le milieu professionnel. Les cultures d'entreprises qui mettent constamment en avant les échanges avec autrui finissent par dévaloriser l'identité des introvertis dont les capacités ne sont pas suffisamment sollicitées.\nD'après actualitrs du our.eu",
+      "passageEn": "Imagine for a moment that our workspaces are not suitable for half of the employees: you will find this at least disturbing, if not unacceptable. However, this is the case for introverted people who, according to research, account for between one third and half of the world's population. Group work, social networks, \"open space\" the modern economy requires interaction, making ease in public a significant advantage in the professional environment. Business cultures that constantly emphasize exchanges with others end up devalued the identity of introverts whose capacities are not sufficiently sought.\nAccording to actualizs of our. had",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La primauté de l’apparence sur les compétences.",
+          "en": "The primacy of appearance over skills."
+        },
+        {
+          "key": "B",
+          "fr": "Le corporatisme poussé de certaines sociétés.",
+          "en": "The strong corporatism of some societies."
+        },
+        {
+          "key": "C",
+          "fr": "Le manque de formation aux nouvelles technologies.",
+          "en": "Lack of training in new technologies."
+        },
+        {
+          "key": "D",
+          "fr": "Les principes actuels d’organisation du travail.",
+          "en": "Current principles of work organization."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST38-Q37",
+      "num": 37,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Quelle est la conséquence de la robotisation dans le monde professionnel ?",
+      "promptEn": "What is the consequence of robotization in the professional world?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les champs de mise en œuvre des robots sont légion: production, services, gestion des données, vie urbaine, sécurité, loisirs, domotique... Leur arrivée donne lieu à des transformations inédites et à des problématiques nouvelles, souvent mythiques. Un univers professionnel où tout serait régi par des robots? Voilà qui est encore loin de la réalité. Si l'automatisation a fait disparaître des emplois, elle en a aussi créé d'autres. Surtout, elle a bouleversé lei fonctionnement de l'entreprise, faisant peser une forte pression sur les salariés, tenus de maintenir la continuité de la production dans des processus toujours plus complexes.",
+      "passageEn": "The fields of implementation of robots are legion: production, services, data management, urban life, safety, leisure, home automation... Their arrival gives rise to new transformations and new, often mythical, problems. A professional universe where everything would be governed by robots? That is still far from reality. While automation has eliminated jobs, it has also created others. Above all, it has upset the functioning of the company, putting a strong pressure on employees, who are obliged to maintain the continuity of production in increasingly complex processes.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle a accru la compétitivité industrielle.",
+          "en": "It increased industrial competitiveness."
+        },
+        {
+          "key": "B",
+          "fr": "Elle a amélioré les conditions de travail.",
+          "en": "It improved working conditions."
+        },
+        {
+          "key": "C",
+          "fr": "Elle a enrayé la hausse du chômage.",
+          "en": "It stopped the rise in unemployment."
+        },
+        {
+          "key": "D",
+          "fr": "Elle a modifié l’organisation du travail.",
+          "en": "It changed the organization of work."
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST38-Q38",
+      "num": 38,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Quel est l'objectif poursuivi par les pierrots de la nuit ?",
+      "promptEn": "What is the objective of night pierrots?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Utiliser la comédie, le mime ou la danse pour sensibiliser les riverains, les responsables des établissements, les usagers de la nuit aux nuisances sonores?\nTelle est la mission novatrice des Pierrots de la nuit, ces nouvelles « brigades d'intervention artistiques nocturnes » qui sensibilisent le public de nuit. L'originalité de la méthode interpelle, les noctambules s'interrogent: qui sont les Pierrots de la nuit? Que font-ils et pourquoi? L'art de rue n'est pas ressenti comme une agression, en revanche il force l'écoute et le respect. Le silence n'est pas une répression mais une forme de partage.",
+      "passageEn": "Use comedy, mime or dance to raise awareness of noise nuisances among residents, school managers, night users?\nThis is the innovative mission of the Pierrots de la nuit, these new \"nocturnal artistic intervention brigades\" that raise awareness among the night audience. The originality of the method questions, the noctambules ask: Who are the Pierrots of the night? What do they do and why? Street art is not perceived as aggression, but it forces listening and respect. Silence is not a repression but a form of sharing.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Améliorer la cohabitation entre les habitants et les noctambules.",
+          "en": "Improve cohabitation between inhabitants and noctambules."
+        },
+        {
+          "key": "B",
+          "fr": "Attirer les spectateurs parisiens vers les spectacles de rue.",
+          "en": "Attract Parisian spectators to street shows."
+        },
+        {
+          "key": "C",
+          "fr": "Développer un nouveau concept de lieux silencieux.",
+          "en": "Develop a new concept of silent places."
+        },
+        {
+          "key": "D",
+          "fr": "Relancer la fréquentation nocturne des quartiers réservés.",
+          "en": "Relaunching night traffic in reserved areas."
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST38-Q39",
+      "num": 39,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Sur quoi cet article insiste-t-il?",
+      "promptEn": "What does this article insist on?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le nombre de travailleurs indépendants progresse. Il devient simple d'être à son compte, avec pour unique outil un ordinateur. Mais le risque est de se retrouver coupé des autres. Or, notre créativité et notre productivité sont dépendantes des rencontres que nous faisons. Conserver un lien social est indispensable à notre bien-être, donc à notre travail. L'espace partagé de travail se présente comme une solution: il favorise les moments de détente et les contacts professionnels.l D'ailleurs, les travailleurs utilisant ces espaces s'associent souvent temporairement pour répondre à une mission. Ces aménagements pourraient donc devenir essentiels à de nombreux jeunes diplômés.",
+      "passageEn": "The number of self-employed workers is increasing. It becomes simple to be on his own, with a computer as the only tool. But the risk is to be cut off from others. However, our creativity and productivity depend on the encounters we make. Maintaining a social bond is essential to our well-being, therefore to our work. The shared work space is presented as a solution: it promotes relaxation moments and professional contacts.l In fact, workers using these spaces often associate temporarily to respond to a mission. These adjustments could therefore become essential for many young graduates.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’importance de la gestion des ressources humaines.",
+          "en": "The importance of human resources management."
+        },
+        {
+          "key": "B",
+          "fr": "L’intérêt d’éviter les inconvénients liés à l’isolement.",
+          "en": "The advantage of avoiding the disadvantages linked to isolation."
+        },
+        {
+          "key": "C",
+          "fr": "La facilité de réaliser des projets communs à distance.",
+          "en": "The ease of carrying out joint projects remotely."
+        },
+        {
+          "key": "D",
+          "fr": "La nécessité de souder les équipes dans une entreprise.",
+          "en": "The need to unite teams in a company."
+        }
+      ],
+      "correct": "B"
+    }
+  ]
+}

@@ -1,0 +1,1579 @@
+{
+  "id": "freetcf_reading_test35",
+  "section": "reading",
+  "title": "FreeTCF — Test 35",
+  "code": "OP-FREETCF-R-T35",
+  "sourcePdf": "",
+  "sourceUrl": "https://freetcf.com/question?pageType=learn-test&category=reading&paperId=test35&qnumber=1",
+  "questionCount": 39,
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "questions": [
+    {
+      "id": "CE-TEST35-Q1",
+      "num": 1,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Pourquoi Robert écrit à Sophie ?",
+      "promptEn": "Why does Robert write to Sophie?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Sophie,\nTu es jolie, intelligente, merveilleuse.\nJe t’aime ! Marions-nous !\nRobret",
+      "passageEn": "Sophie,\nYou're pretty, smart, wonderful.\nI love you! Let's get married!\nRobret",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Pour lui demander d’être sa femme",
+          "en": "To ask him to be his wife"
+        },
+        {
+          "key": "B",
+          "fr": "Pour lui donner du courage",
+          "en": "To give him courage"
+        },
+        {
+          "key": "C",
+          "fr": "Pour lui offrir un emploi",
+          "en": "To offer him a job"
+        },
+        {
+          "key": "D",
+          "fr": "Pour lui proposer un voyage",
+          "en": "To offer her a trip"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST35-Q2",
+      "num": 2,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Où est Camilo ?",
+      "promptEn": "Where's Camilo?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Salut tout le monde,\nCamilo est né. Le bébé et la maman vont bien. Ils vous attendent dans la chambre 335 au 3e étage.\nGabin",
+      "passageEn": "Hey, everybody,\nCamilo was born. The baby and the mom are fine. They're waiting for you in room 335 on the third floor.\nGabin",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "À la maison",
+          "en": "At home"
+        },
+        {
+          "key": "B",
+          "fr": "À l’hôpital",
+          "en": "In hospital"
+        },
+        {
+          "key": "C",
+          "fr": "À l’hôtel",
+          "en": "At the hotel"
+        },
+        {
+          "key": "D",
+          "fr": "Au bureau",
+          "en": "In the office"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST35-Q3",
+      "num": 3,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Qu'est-ce que cette association propose ?",
+      "promptEn": "What does this association offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Ne jetez pas vos vieux jouets, livres, ou vêtements d'enfants !\nL'association « Un Noël pour tous » les offre en cadeau à des enfants pour les fêtes de fin d'année. Vous pouvez les apporter tous les mercredis matin à la mairie.",
+      "passageEn": "Don't throw away your old toys, books, or children's clothes!\nThe association \"A Christmas for All\" offers them as a gift to children for the holidays. You can bring them every Wednesday morning to the town hall.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’échanger des livres",
+          "en": "Exchange books"
+        },
+        {
+          "key": "B",
+          "fr": "De donner des cadeaux",
+          "en": "Giving Gifts"
+        },
+        {
+          "key": "C",
+          "fr": "De réparer des jouets",
+          "en": "Repairing toys"
+        },
+        {
+          "key": "D",
+          "fr": "De vendre des vêtements",
+          "en": "Selling clothes"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST35-Q4",
+      "num": 4,
+      "level": "A1",
+      "points": 3,
+      "prompt": "Qu’est-ce que cette annonce explique ?",
+      "promptEn": "What does this announcement explain?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Vous n'avez pas pu voyager pendant la grève ? Vous pouvez demander le remboursement de votre billet de train sur notre site Internet à l'adresse : « www.montrain.fr ». Vous recevrez un virement sur votre compte en banque. Pour un remboursement en espèces, allez à un guichet dans une gare. Il n'y aura pas de remboursement par chèques ou par carte bancaire.",
+      "passageEn": "You couldn't travel during the strike? You can request a refund of your train ticket on our website at www.montrain.fr. You will receive a transfer to your bank account. For a cash refund, go to a counter in a station. There will be no refund by cheque or credit card.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Comment envoyer un don aux conducteurs",
+          "en": "How to send a donation to drivers"
+        },
+        {
+          "key": "B",
+          "fr": "Comment faire un paiement en ligne.",
+          "en": "How to make a payment online."
+        },
+        {
+          "key": "C",
+          "fr": "Comment modifier un forfait de transport",
+          "en": "How to modify a transport package"
+        },
+        {
+          "key": "D",
+          "fr": "Comment récupérer de l’argent",
+          "en": "How to recover money"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST35-Q5",
+      "num": 5,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Quel média va donner des informations sur le général de Gaulle ?",
+      "promptEn": "Which media will provide information on General de Gaulle?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Les silences du Général\nDécouvrez les secrets de la vie du général de Gaulle sur Politike, la chaîne de la vie politique française, vendredi à 20 h. Un documentaire étonnant, suivi de la diffusion du film L'Armée des ombres réalisé par Jean-Pierre Melville.",
+      "passageEn": "The silences of the General\nDiscover the secrets of General de Gaulle's life on Politike, the French political chain, Friday at 8 p.m. An amazing documentary, followed by the release of the film L'Armée des ombres directed by Jean-Pierre Melville.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’Internet",
+          "en": "Internet"
+        },
+        {
+          "key": "B",
+          "fr": "La presse",
+          "en": "The press"
+        },
+        {
+          "key": "C",
+          "fr": "La radio",
+          "en": "Radio"
+        },
+        {
+          "key": "D",
+          "fr": "La télévision",
+          "en": "Television"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST35-Q6",
+      "num": 6,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que veut faire Lali ?",
+      "promptEn": "What does Lali want to do?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Salut Samira,\nLa fête du cinéma commence samedi prochain, ça t'intéresse ? Viens chez moi après le travail vendredi, on choisira ce qu'on ira voir samedi ou dimanche. Réponds-moi vite !\nLali",
+      "passageEn": "Hi Samira,\nThe movie party starts next Saturday, do you care? Come to my place after work Friday, we'll choose what we'll see Saturday or Sunday. Answer me quickly!\nLali",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Aller à un anniversaire",
+          "en": "Go to a birthday"
+        },
+        {
+          "key": "B",
+          "fr": "Diner avec son amie",
+          "en": "Dinner with her friend"
+        },
+        {
+          "key": "C",
+          "fr": "Partir en week-end",
+          "en": "Going on weekends"
+        },
+        {
+          "key": "D",
+          "fr": "Regarder des films",
+          "en": "Watch movies"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST35-Q7",
+      "num": 7,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Qu'est-ce que l'association “Immeubles en fête” propose ?",
+      "promptEn": "What does the association",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Dimanche 21 mai, venez Faire Connaissance avec Les HABITANTS DU QUARTIER !!\nL'association « Immeubles en fête » vous donne rendez-vous vers midi. Apportez un plat et une boisson et partageons-les ensemble !\nAnimaTion : Tennis De Table à 15 H, Place De La Victoire.",
+      "passageEn": "Sunday, May 21st, come and get to know Les HABITANTS DU QUARTIER !!\nThe association \"Festival buildings\" gives you an appointment around noon. Bring a dish and a drink and share them together!\nAnimaTion : Table tennis at 15 h, Place De La Victoire.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De cuisiner tous ensemble",
+          "en": "To cook together"
+        },
+        {
+          "key": "B",
+          "fr": "De faire un repas entre voisins",
+          "en": "To have a meal with neighbors"
+        },
+        {
+          "key": "C",
+          "fr": "De s’inscrire à des activités",
+          "en": "To register for activities"
+        },
+        {
+          "key": "D",
+          "fr": "De visiter de nouveaux logements",
+          "en": "To visit new accommodation"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST35-Q8",
+      "num": 8,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Qu'est-ce que cette affiche propose ?",
+      "promptEn": "What does this poster offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "PREMIER FESTIVAL « TOUT EN MUSIQUE » DE Strasbourg\nUne compétition de danse traditionnelle est organisée par la mairie de notre belle ville…\nNous invitons les personnes intéressées à aller au centre culturel pour les inscriptions. Les gagnants partiront une semaine à Berlin.",
+      "passageEn": "FIRST FESTIVAL \"ALL IN MUSIC\" OF Strasbourg\nA traditional dance competition is organized by the town hall of our beautiful city...\nWe invite interested people to go to the cultural centre for registration. The winners will leave for a week in Berlin.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un événement à la mairie",
+          "en": "An event at the Town Hall"
+        },
+        {
+          "key": "B",
+          "fr": "Un séjour touristique à Berlin",
+          "en": "A tourist holiday in Berlin"
+        },
+        {
+          "key": "C",
+          "fr": "Une compétition artistique",
+          "en": "An artistic competition"
+        },
+        {
+          "key": "D",
+          "fr": "Une formation à la musique",
+          "en": "Music training"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST35-Q9",
+      "num": 9,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Que doit faire mademoiselle Brun ?",
+      "promptEn": "What should Miss Brun do?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "À: slira@perso.fr\nObjet: Formation à l'informatique\nMademoiselle Brun,\nNous avons bien enregistré votre dossier en ligne. Pour votre participation à notre prochain stage de formation, nous vous attendons donc le 12 octobre à 9 heures. Nous vous rappelons que la présentation de vos diplômes est obligatoire.\nCordialement,\nMuriel Simonet",
+      "passageEn": "To: slira@perso.fr\nSubject: Computer training\nMiss Brun,\nWe have saved your file online. For your participation in our next training course, we are waiting for you on 12 October at 9 a.m. We remind you that the presentation of your diplomas is mandatory.\nRegrettably,\nMuriel Simonet",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Apporter des documents",
+          "en": "Bringing Documents"
+        },
+        {
+          "key": "B",
+          "fr": "Confirmer son inscription",
+          "en": "Confirm registration"
+        },
+        {
+          "key": "C",
+          "fr": "Remplir un formulaire",
+          "en": "Fill out a form"
+        },
+        {
+          "key": "D",
+          "fr": "Réserver un ordinateur",
+          "en": "Book a computer"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST35-Q10",
+      "num": 10,
+      "level": "A2",
+      "points": 9,
+      "prompt": "Qu'est-ce que ce message propose à Alice ?",
+      "promptEn": "What does this message offer Alice?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Nouveau message\nBonjour Alice,\nVotre facture d'électricité du mois de novembre est disponible sur Internet. Pour vous connecter à votre compte, consulter et régler votre facture, utilisez votre numéro de client et le mot de passe reçu par message téléphonique.\nCordialement.\nL'entreprise Electrica.",
+      "passageEn": "New message\nHello Alice.\nYour November electricity bill is available on the Internet. To log in to your account, view and pay your bill, use your customer number and password received by phone message.\nRegards.\nThe Electrica company.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Un paiement en ligne",
+          "en": "Online payment"
+        },
+        {
+          "key": "B",
+          "fr": "Un remboursement immédiat",
+          "en": "An immediate refund"
+        },
+        {
+          "key": "C",
+          "fr": "Une promotion spéciale",
+          "en": "Special promotion"
+        },
+        {
+          "key": "D",
+          "fr": "Une réponse à une réclamation",
+          "en": "A response to a claim"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST35-Q11",
+      "num": 11,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que veut faire la jeune fille ?",
+      "promptEn": "What does the girl want to do?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Étudiante donne cours d'anglais.\nRenseignements au 06 35 75 67 80.",
+      "passageEn": "Student teaches English.\nInformation at 06 35 75 67 80.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Demander une information",
+          "en": "Request information"
+        },
+        {
+          "key": "B",
+          "fr": "Enseigner une langue",
+          "en": "Teaching a language"
+        },
+        {
+          "key": "C",
+          "fr": "Étudier l’anglais",
+          "en": "Study English"
+        },
+        {
+          "key": "D",
+          "fr": "Partir en voyage",
+          "en": "Traveling"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST35-Q12",
+      "num": 12,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Qu'est-ce qui est proposé aux agents de la mairie ?",
+      "promptEn": "What's available to City Hall agents?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Vous travaillez à la mairie de Rouen, vous êtes musicien et vous jouez d'un instrument depuis plusieurs années ?\nRejoignez l'orchestre des agents de la ville de Rouen !\nLes répétitions reprennent en septembre (à la fin des congés d'été) et ont lieu les jeudis entre 12 h et 13 h 30 au conservatoire de la ville.",
+      "passageEn": "You work at Rouen City Hall, you're a musician and you've been playing an instrument for several years?\nJoin the orchestra of agents of the city of Rouen!\nThe rehearsals are repeated in September (at the end of the summer holidays) and take place on Thursdays between 12:00 and 1:30 p.m. at the conservatory of the city.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’assister à un concert à Rouen",
+          "en": "Attend a concert in Rouen"
+        },
+        {
+          "key": "B",
+          "fr": "De devenir membre de l’orchestre municipal",
+          "en": "To become a member of the municipal orchestra"
+        },
+        {
+          "key": "C",
+          "fr": "De suivre des cours de musique à la rentrée",
+          "en": "To take music classes in the fall"
+        },
+        {
+          "key": "D",
+          "fr": "De visiter le conservatoire",
+          "en": "To visit the conservatory"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST35-Q13",
+      "num": 13,
+      "level": "B1",
+      "points": 15,
+      "prompt": "De quoi parle cet article ?",
+      "promptEn": "What is this article about?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Un projet surprenant : José, 13 ans, a gagné le Prix du Climat l'an dernier. Il a imaginé une banque écologique dans son pays. Si chaque mois, un enfant ramasse une certaine quantité de déchets (plastique, carton...), on lui donne une monnaie qu'il peut échanger contre de l'argent réel.",
+      "passageEn": "A surprising project: 13-year-old José won the Climate Award last year. He imagined an ecological bank in his country. If every month a child picks up a certain amount of waste (plastic, cardboard, etc.), he is given a currency that he can exchange for real money.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "D’une banque pour les mineurs",
+          "en": "A bank for minors"
+        },
+        {
+          "key": "B",
+          "fr": "D’une idée nouvelle de recyclage",
+          "en": "A new idea for recycling"
+        },
+        {
+          "key": "C",
+          "fr": "Des enfants qui doivent travailler",
+          "en": "Children who have to work"
+        },
+        {
+          "key": "D",
+          "fr": "Du problème créé par les déchets",
+          "en": "The problem created by waste"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST35-Q14",
+      "num": 14,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Qu'est-ce qui est annoncé ?",
+      "promptEn": "What is being announced?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Attention : la bibliothèque sera fermée l'après-midi pour un mois pendant les travaux. Les réservations de livres sont possibles en ligne sur labiblio.fr. Vous pouvez venir sur place seulement pour chercher ou déposer vos livres entre 9 h et 12 h 30. Les inscriptions ne seront pas possibles.\nLa direction",
+      "passageEn": "Attention: The library will be closed in the afternoon for a month during the work. Book reservations are available online at labiblio.fr. You can only come to the site to pick up or drop off your books between 9:00 a.m. and 12:30 p.m. Registration will not be possible.\nManagement",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De nouveaux horaires",
+          "en": "New schedules"
+        },
+        {
+          "key": "B",
+          "fr": "De nouveaux tarifs",
+          "en": "New tariffs"
+        },
+        {
+          "key": "C",
+          "fr": "Un nouveau site Internet",
+          "en": "A new website"
+        },
+        {
+          "key": "D",
+          "fr": "Une nouvelle adresse",
+          "en": "A new address"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST35-Q15",
+      "num": 15,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que peut-on faire à cet événement ?",
+      "promptEn": "What can we do at this event?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La troisième édition du Grand Culturo aura lieu le premier dimanche de mai. Le Grand Culturo c'est l'échange entre particuliers de livres, de bandes dessinées, de disques, de DVD, de petits objets design, de jeux vidéo, d'affiches, de tableaux ou d'instruments de musique... Les échanges se font sans intermédiaire et sans argent. Un rendez-vous culturel ouvert à tous et entièrement gratuit.",
+      "passageEn": "The third edition of the Grand Culturo will take place on the first Sunday in May. The Grand Culturo is the exchange between individuals of books, comic books, discs, DVDs, small design objects, video games, posters, paintings or musical instruments... Exchanges are made without intermediaries and without money. A cultural event open to all and completely free.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Acheter des produits bon marché",
+          "en": "Buying Cheap Products"
+        },
+        {
+          "key": "B",
+          "fr": "Admirer des collections rares",
+          "en": "Admire Rare Collections"
+        },
+        {
+          "key": "C",
+          "fr": "Obtenir des articles variés",
+          "en": "Getting Various Articles"
+        },
+        {
+          "key": "D",
+          "fr": "Rencontrer des artisans d’art",
+          "en": "Meet artisans of art"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST35-Q16",
+      "num": 16,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Que propose la mairie de Paris au public ?",
+      "promptEn": "What does Paris City Hall offer the public?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La Ville de Paris lance un concours mondial de créations urbaines innovantes. Ouvert à tous, professionnel ou citoyen, du moment qu'un architecte est associé au projet, le concours a pour objectif d'imaginer le Paris de demain en innovant. Faire autrement, explique l'adjoint en charge de l'urbanisme, c'est utiliser plus de matière grise pour consommer moins de matière première, sélectionner les bons matériaux, tendre vers le zéro déchet, produire localement, co-construire la ville avec les citoyens en s'inspirant des idées des riverains.",
+      "passageEn": "The City of Paris is launching a global competition for innovative urban creations. Open to all, professional or citizen, as long as an architect is associated with the project, the aim of the contest is to imagine the Paris of tomorrow by innovation. To do otherwise, explains the Urban Planning Assistant, is to use more grey matter to consume less raw material, select the right materials, tend to zero waste, produce locally, co-build the city with citizens based on the ideas of the residents.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De développer des projets collectifs pour la ville",
+          "en": "Developing collective projects for the city"
+        },
+        {
+          "key": "B",
+          "fr": "De donner un avis sur les nouveaux bâtiments",
+          "en": "Providing advice on new buildings"
+        },
+        {
+          "key": "C",
+          "fr": "De participer à des débats sur l’environnement",
+          "en": "To participate in environmental debates"
+        },
+        {
+          "key": "D",
+          "fr": "De visiter des expositions dans des lieux insolites",
+          "en": "Visiting exhibitions in unusual places"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST35-Q17",
+      "num": 17,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Qu'est-ce que cette annonce propose ?",
+      "promptEn": "What does this ad offer?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Du 4 au 26 juin, venez visiter le salon de l'agriculture à Strasbourg.\n- Ateliers pour les adultes, balades avec des animaux pour les enfants.\n- Stands de nourriture et boissons sur place.\n- Tarif spécial pour les groupes et enfants de moins de 12 ans.\nInformations sur salon-agriculture-strasbourg.fr",
+      "passageEn": "From June 4th to 26th, come visit the Agriculture Fair in Strasbourg.\n- Workshops for adults, walks with animals for children.\n- Food and beverage stalls on site.\n- Special rate for groups and children under the age of 12.\nInformations about salon-agriculture-strasburg.fr",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "De découvrir un parc d’animation",
+          "en": "Discover an animation park"
+        },
+        {
+          "key": "B",
+          "fr": "De gagner un séjour en famille",
+          "en": "Winning a family stay"
+        },
+        {
+          "key": "C",
+          "fr": "De se promener dans une ferme",
+          "en": "Walking on a farm"
+        },
+        {
+          "key": "D",
+          "fr": "De visiter une grande exposition",
+          "en": "To visit a large exhibition"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST35-Q18",
+      "num": 18,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quel est l'objet de cette lettre ?",
+      "promptEn": "What is the purpose of this letter?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Mme Aline Vaquet\nGérante du service locations\nAgence Immo Paris Tél. : 01 48 55 21 36\nChers locataires,\nComme chaque année, nous vous demandons de bien vouloir nous adresser votre nouvelle attestation d'assurance responsabilité civile locataire pour l'année à venir. Ce document nous permettra de mettre à jour votre dossier.\nSi toutefois vous nous l'avez déjà adressée, merci de ne pas tenir compte de ce courrier. Vous remerciant par avance, nous vous prions d'accepter nos sincères salutations.\nAline Vaquet",
+      "passageEn": "Mrs. Aline Vaquet\nRental Manager\nAgence Immo Paris Tel. : 01 48 55 21 36\nDear tenants,\nAs every year, we ask you to send us your new tenant liability insurance certificate for the coming year. This document will allow us to update your file.\nIf, however, you have already sent it to us, please disregard this letter. Thanking you in advance, we ask you to accept our sincere greetings.\nAline Vaquet",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Communiquer une adresse",
+          "en": "Communicate an address"
+        },
+        {
+          "key": "B",
+          "fr": "Demander un justificatif",
+          "en": "Request proof"
+        },
+        {
+          "key": "C",
+          "fr": "Proposer une assurance",
+          "en": "Offer insurance"
+        },
+        {
+          "key": "D",
+          "fr": "Réclamer un paiement",
+          "en": "Claiming payment"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST35-Q19",
+      "num": 19,
+      "level": "B1",
+      "points": 15,
+      "prompt": "Quel est le but des « villes apprenantes » ?",
+      "promptEn": "What is the purpose of \"learning cities\"?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La ville de Clermont-Ferrand fait maintenant partie des « villes apprenantes » de l’UNESCO. Cette organisation apporte son aide aux projets pour une éducation de qualité tout au long de la vie. Clermont-Ferrand devient ainsi la première cité française de cette association mondiale réunissant 177 autres villes, situées dans 41 pays, qui partagent leur expérience sur ce type d’apprentissage.",
+      "passageEn": "The city of Clermont-Ferrand is now one of UNESCO's \"learning cities\". This organisation supports projects for quality lifelong education. Clermont-Ferrand thus became the first French city in this global association of 177 other cities, located in 41 countries, sharing their experience on this type of learning.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Créer des lieux d’échanges culturels",
+          "en": "Creating cultural exchanges"
+        },
+        {
+          "key": "B",
+          "fr": "Développer la formation continue",
+          "en": "Developing further training"
+        },
+        {
+          "key": "C",
+          "fr": "Favoriser la mobilité professionnelle",
+          "en": "Promoting professional mobility"
+        },
+        {
+          "key": "D",
+          "fr": "Standardiser les programmes scolaires",
+          "en": "Standardize school curricula"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST35-Q20",
+      "num": 20,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Que constate l’auteur concernant la nouvelle tendance de la restauration lyonnaise ?",
+      "promptEn": "What does the author observe about the new trend in Lyon restaurants?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "C’est une tendance qui a envahi Lyon ces derniers mois. Dorénavant, les végétariens (voire végétaliens) peuvent sortir dans des restaurants et commander des plats originaux et goûteux. Terminé le remplacement des viandes par une poêlée de légumes sans âme. « Maintenant, un végétarien peut vraiment manger à Lyon qui a longtemps été une ville viandante ! Il existe de véritables alternatives aux plats carnés » assure Stéphanie Iguna, spécialiste des tendances en matière de nourriture à Lyon. Le point d’orgue de cette évolution réside probablement dans le succès du restaurant Culina Hortus, qui a ouvert il y a un peu plus d’un an. Ce restaurant gastronomique végétarien pourrait concourir à l’obtention d’une étoile sans rougir. Un grand pas dans une ville qui ne jure historiquement que par la cochonnaille.",
+      "passageEn": "This is a trend that has invaded Lyon in recent months. From now on, vegetarians (even vegans) can go out to restaurants and order original and tasty dishes. Finished the meat replacement with a pan of soulless vegetables. \"Now, a vegetarian can really eat in Lyon, which has long been a meat town! There are real alternatives to meat dishes,\" assures Stéphanie Iguna, specialist in food trends in Lyon. The highlight of this evolution probably lies in the success of the Culina Hortus restaurant, which opened a little more than a year ago. This vegetarian gourmet restaurant could help get a star without blushing. A big step in a city that historically swears only by dirty.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’adaptation de l’offre culinaire à la mode actuelle",
+          "en": "Adapting the culinary offer to the current fashion"
+        },
+        {
+          "key": "B",
+          "fr": "La baisse de la qualité des établissements",
+          "en": "The decline in the quality of establishments"
+        },
+        {
+          "key": "C",
+          "fr": "La disparition graduelle de la cuisine traditionnelle",
+          "en": "The gradual disappearance of traditional cuisine"
+        },
+        {
+          "key": "D",
+          "fr": "L’hostilité des critiques spécialisés locaux",
+          "en": "Hostileness of local specialist critics"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST35-Q21",
+      "num": 21,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quel est l’objet de la lettre de monsieur Cellier ?",
+      "promptEn": "What is the subject of Mr. Cellier’s letter?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Paris, le 13 mars\nMadame, Monsieur,\nCe courrier fait suite à mon achat d'un téléphone le 5 mars dernier. Après réflexion, je souhaiterais le rendre car j'ai finalement décidé d'acheter un appareil avec messagerie intégrée.\nAinsi, je vous prie de bien vouloir me restituer la somme de 80 euros, correspondant à la somme versée le 5 mars par chèque.\nDans l'attente de votre réponse, je vous transmets, Madame, Monsieur, mes meilleures salutations.\nAndré Cellier",
+      "passageEn": "Paris, 13 March\nMadam, sir,\nThis post follows my purchase of a phone on March 5. After reflection, I would like to return it because I finally decided to buy a device with integrated messaging.\nTherefore, please return the sum of 80 euros, corresponding to the sum paid on 5 March by cheque.\nPending your reply, I convey to you, Madam, Sir, my best greetings.\nAndré Cellier",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Le remboursement de son article",
+          "en": "The reimbursement of its article"
+        },
+        {
+          "key": "B",
+          "fr": "L’échange de son téléphone",
+          "en": "The exchange of his phone"
+        },
+        {
+          "key": "C",
+          "fr": "L’envoi de son téléphone par la poste",
+          "en": "Sending your phone by mail"
+        },
+        {
+          "key": "D",
+          "fr": "Une réclamation sur son achat",
+          "en": "A claim on its purchase"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST35-Q22",
+      "num": 22,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Qu'apprend-on sur le présentéisme ?",
+      "promptEn": "What do we learn about presentationism?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Faire des horaires à rallonge, venir travailler même malade… Depuis quelques années, le présentéisme - une présence excessive au travail - s'étend dans les entreprises. En cause : une idée typiquement française selon laquelle la valeur de son travail dépend du nombre d'heures qu'on y passe. Favorisé par la crainte de perdre son emploi, le présentéisme est un phénomène difficile à repérer, mais qui représente un vrai danger pour les salariés et les entreprises. Contrairement à ce que l'on croit souvent, un salarié trop présent risque d'être moins efficace, car il s'épuisera avec des horaires trop importants, perdra sa concentration et sera démotivé.",
+      "passageEn": "Working longer hours, coming to work even sick... In recent years, the presentationism - excessive presence at work - spreads in enterprises. In question: a typical French idea that the value of his work depends on the number of hours spent there. Promoted by the fear of losing one's job, presentationism is a difficult phenomenon to identify, but it is a real danger for employees and businesses. Contrary to what is often believed, an employee who is too present may be less effective because he or she will exhaust himself or herself with too many hours, lose his or her concentration and be demotivated.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "C’est un phénomène mondial",
+          "en": "It's a global phenomenon"
+        },
+        {
+          "key": "B",
+          "fr": "Il influence la productivité des salariés",
+          "en": "It influences the productivity of employees"
+        },
+        {
+          "key": "C",
+          "fr": "On peut facilement le repérer",
+          "en": "You can easily spot it."
+        },
+        {
+          "key": "D",
+          "fr": "Ses effets sont néfastes pour l’emploi",
+          "en": "Its effects are harmful to employment"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST35-Q23",
+      "num": 23,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Que déplore l'auteur du texte ?",
+      "promptEn": "What does the author of the text regret?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "En dix ans le nombre de sources lumineuses sur la voie publique - panneaux publicitaires, lampadaires - a progressé en France de 30%. Première conséquence de cette consommation électrique : 50% de la population ne peut plus voir les étoiles. Seconde conséquence : la disparition des papillons, moustiques et autres insectes, qui tournent jusqu'à épuisement la nuit sous les lampadaires ou meurent grillés.",
+      "passageEn": "In ten years the number of light sources on the public road - billboards, streetlights - increased in France by 30%. First consequence of this electricity consumption: 50% of the population can no longer see the stars. Second consequence: the disappearance of butterflies, mosquitoes and other insects, which rotate until exhaustion at night under streetlights or die grilled.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La multiplication des éclairages publics",
+          "en": "Increasing public lighting"
+        },
+        {
+          "key": "B",
+          "fr": "La prolifération des insectes nocturnes",
+          "en": "The proliferation of night insects"
+        },
+        {
+          "key": "C",
+          "fr": "La suppression des supports publicitaires",
+          "en": "The elimination of advertising media"
+        },
+        {
+          "key": "D",
+          "fr": "Le montant élevé des frais d’électricité",
+          "en": "High electricity costs"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST35-Q24",
+      "num": 24,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Qu'apprend-on sur l'affichage du Nutri-Score ?",
+      "promptEn": "What do we learn about the Nutri-Score display?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "C'est le défi quotidien du consommateur soucieux de son alimentation. Comment déchiffrer ce qui se cache derrière les sigles et les obscurs tableaux des étiquettes ? En France, l'État a bien décidé la mise en place d'un affichage simple, le Nutri-score, qui, avec une lettre et une couleur, informe le consommateur sur la qualité nutritionnelle d'un produit. Mais vous le verrez peu dans les rayons : son utilisation facultative est basée sur le volontariat de l'industrie agroalimentaire.",
+      "passageEn": "This is the daily challenge for consumers concerned about their diet. How can we decipher what's behind the acronyms and the dark tabs on the labels? In France, the State has decided to set up a simple display, Nutri-score, which, with a letter and colour, informs the consumer about the nutritional quality of a product. But you won't see much in the department: its optional use is based on the voluntary nature of the food industry.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il est obligatoire sur les produits",
+          "en": "It is mandatory on products"
+        },
+        {
+          "key": "B",
+          "fr": "Il facilite la lecture des étiquettes",
+          "en": "It facilitates reading labels"
+        },
+        {
+          "key": "C",
+          "fr": "II répond à une décision des fabricants",
+          "en": "It responds to a decision of the manufacturers"
+        },
+        {
+          "key": "D",
+          "fr": "II transforme l’organisation des rayons",
+          "en": "It transforms the organization of the rays"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST35-Q25",
+      "num": 25,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Que constate-t-on quand les enfants très jeunes apprennent à trier leurs déchets ?",
+      "promptEn": "What happens when very young children learn to sort their waste?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le son aigu des petites voix résonne au rythme des couverts. Chaque midi, les enfants de l'école maternelle Rochechouart à Paris s'asseyent autour des tables du restaurant scolaire avec une nouvelle habitude : trier leurs déchets à l'issue du déjeuner. Pour instaurer ce nouveau geste, les enfants ont appris ce qu'étaient les biodéchets. Ils deviennent ainsi des ambassadeurs du tri. Les parents risquent désormais de se faire rappeler à l'ordre s'ils ne trient pas leurs déchets à la maison. Plus on vieillit, plus il est difficile de changer ses habitudes, d'où l'intérêt de commencer dès le plus jeune âge.",
+      "passageEn": "The sharp sound of small voices resonates with the rhythm of the cutlery. Every lunchtime, the children of the Rochechouart kindergarten in Paris sit around the tables of the school restaurant with a new habit: sorting their waste after lunch. To create this new gesture, children learned about biowaste. They thus become ambassadors of sorting. Parents may now be reminded if they do not sort their waste at home. The older you age, the more difficult it is to change your habits, hence the interest to start at an early age.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils allègent la tâche du personnel de cantine",
+          "en": "They ease the task of the canteen staff"
+        },
+        {
+          "key": "B",
+          "fr": "Ils attendent le repas avec impatience",
+          "en": "They look forward to the meal"
+        },
+        {
+          "key": "C",
+          "fr": "Ils servent d’exemple aux élèves plus âgés",
+          "en": "They serve as an example for older students"
+        },
+        {
+          "key": "D",
+          "fr": "Ils incitent leur entourage à les imiter",
+          "en": "They encourage others to imitate them"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST35-Q26",
+      "num": 26,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Que constate Erwan Lecoeur sur la consommation collaborative ?",
+      "promptEn": "What does Erwan Lecoeur say about collaborative consumption?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "LE PARTAGE, UN NOUVEAU MODE DE CONSOMMATION\nLa consommation collaborative, basée sur l'échange, le partage, la location plutôt que la possession, n'est plus l'apanage de pionniers engagés. « Nous faisons face à un mouvement de fond, analyse le sociologue Erwan Lecoeur. Partager n'est pas nouveau. Mais cet acte, longtemps le fait d'une minorité, est récupéré par des acteurs intermédiaires : entreprises, grandes associations, institutions. Par exemple, les parkings-relais se multiplient pour favoriser le covoiturage. De telles initiatives légitiment ces pratiques. » Faut-il y voir un effet de la crise ?\n« Non, répond cet observateur, la consommation collaborative vient juste conforter une nouvelle façon d'appréhender la consommation. »\nD'après lemonde.fr",
+      "passageEn": "A NEW METHOD OF CONSUMPTION\nCollaborative consumption, based on exchange, sharing, leasing rather than possession, is no longer the prerogative of committed pioneers. \"We are facing a fundamental movement,\" says sociologist Erwan Lecoeur. Sharing is not new. But this act, long the act of a minority, is recovered by intermediate actors: companies, large associations, institutions. For example, parking-relays are increasing to promote carpooling. Such initiatives legitimize these practices. » Should this be seen as an effect of the crisis?\n\"No,\" said the observer, \"collaborative consumption just reinforces a new way of understanding consumption. »\nAccording to world.fr",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle concerne une poignée de militants",
+          "en": "It concerns a handful of activists"
+        },
+        {
+          "key": "B",
+          "fr": "Elle consolide le système en place",
+          "en": "It consolidates the system in place"
+        },
+        {
+          "key": "C",
+          "fr": "Elle répond aux tendances actuelles",
+          "en": "It responds to current trends"
+        },
+        {
+          "key": "D",
+          "fr": "Elle résulte de difficultés économiques",
+          "en": "It results from economic difficulties"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST35-Q27",
+      "num": 27,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Quelle est la particularité de la nouvelle rentrée littéraire ?",
+      "promptEn": "What is special about the new literary season?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Prenant acte des bilans économiques moroses qui se succèdent, et plus particulièrement d'un résultat catastrophique pour le chiffre d'affaire des libraires l'an dernier - au point que l'on a même entendu un éditeur suggérer de mettre fin à cette authentique institution qu'est la rentrée littéraire en France ... -, l'édition a décidé, cette année, d'opter pour la sobriété : 524 nouveaux romans paraîtront entre la mi-août et octobre parmi lesquels 336 romans français et 188 romans traduits.\nOn est certes encore loin de la diète, et même de la simple frugalité, mais il s'agit tout de même de la rentrée française la plus modeste en nombre de titres depuis vingt ans.",
+      "passageEn": "Taking note of the morose economic reviews that follow each other, and more particularly of a catastrophic result for the turnover of the booksellers last year - to the point that one has even heard a publisher suggest to put an end to this authentic institution that is the literary re-entry in France ... - the edition decided, this year, to opt for sobriety: 524 new novels will appear between mid-August and October, among which 336 French novels and 188 translated novels.\nWe are still far from the diet, and even from the simple frugality, but this is still the most modest French re-entry in number of titles in twenty years.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Des librairies menacent de fermer boutique",
+          "en": "Bookstores threaten to close shop"
+        },
+        {
+          "key": "B",
+          "fr": "La qualité des livres publiés est catastrophique",
+          "en": "The quality of published books is catastrophic"
+        },
+        {
+          "key": "C",
+          "fr": "Le nombre d’ouvrages à paraître a diminué",
+          "en": "The number of publications to be published has decreased"
+        },
+        {
+          "key": "D",
+          "fr": "Un éditeur refuse de participer à cette tradition",
+          "en": "Editor refuses to participate in this tradition"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST35-Q28",
+      "num": 28,
+      "level": "B2",
+      "points": 21,
+      "prompt": "Sur quoi les avis de ces acteurs de l'éducation différents ?",
+      "promptEn": "What are the views of these different actors in education?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Au sein du groupe des 16 - un rassemblement regroupant syndicats enseignants et représentants de parents d'élèves - l'idée d'une journée de grève n'a pas fait l'unanimité. Même si la dernière mobilisation a été bonne, les enseignants regardent désormais à deux fois dans leur portefeuille, avant de sacrifier une journée de salaire. On a la crainte de ne pas être assez nombreux », reconnaît le co-secrétaire général du Syndicat national des enseignements du second degré. Résultat, une autre forme d'action est à l'étude comme Les jeudis de l'éducation » : un rendez-vous hebdomadaire qui associerait familles et enseignants autour d'une réflexion sur le devenir de l'école.",
+      "passageEn": "Within the group of 16 - a gathering of teachers' unions and representatives of parents of pupils - the idea of a day of strike was not unanimous. Although the last mobilization was good, teachers now look twice in their wallet before sacrificing a day's pay. We are afraid of not being numerous enough\", acknowledges the Co-Secretary General of the National Union of Second Level Teachings. As a result, another form of action is being studied such as Education Thursdays: a weekly meeting that would involve families and teachers around a reflection on the future of the school.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La mise en œuvre d’une action collective",
+          "en": "The implementation of collective action"
+        },
+        {
+          "key": "B",
+          "fr": "La mission des organisations professionnelles",
+          "en": "The mission of professional organizations"
+        },
+        {
+          "key": "C",
+          "fr": "Le contenu des revendications présentées",
+          "en": "The content of the claims submitted"
+        },
+        {
+          "key": "D",
+          "fr": "Les orientations pédagogiques à soutenir",
+          "en": "Educational orientations to support"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST35-Q29",
+      "num": 29,
+      "level": "B2",
+      "points": 21,
+      "prompt": "D'après l’article, qu'est-ce qui est à l'origine de la disparition des insectes ?",
+      "promptEn": "According to the article, what is responsible for the disappearance of insects?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Plus de 40% des espèces d'insectes sont en déclin et un tiers sont menacées. Leur taux de mortalité est huit fois plus rapide que celui des mammifères. À ce rythme, s'inquiètent les scientifiques, les insectes pourraient disparaître d'ici un siècle. Cette prévision est préoccupante car ils sont essentiels au bon fonctionnement de tous les écosystèmes. Ils pollinisent les plantes, recyclent les nutriments et servent de nourriture aux autres animaux. Leur disparition « aura des conséquences catastrophiques à la fois pour les écosystèmes de la planète et pour la survie de l'humanité ». « Si les modes de production alimentaire ne changent pas, les insectes dans leur ensemble s'engageront sur la voie de l'extinction dans quelques décennies », écrivent les chercheurs.",
+      "passageEn": "More than 40% of insect species are in decline and one third are threatened. Their mortality rate is eight times faster than that of mammals. At this rate, scientists worry, insects could disappear within a century. This forecast is of concern as it is essential to the proper functioning of all ecosystems. They pollinate plants, recycle nutrients and feed other animals. Their disappearance \"will have catastrophic consequences both for the planet's ecosystems and for the survival of humanity.\" \"If food production patterns do not change, insects as a whole will be on the way to extinction in a few decades,\" the researchers say.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Les changements de climat",
+          "en": "Climate change"
+        },
+        {
+          "key": "B",
+          "fr": "Les méthodes de culture",
+          "en": "Culture methods"
+        },
+        {
+          "key": "C",
+          "fr": "Les oiseaux prédateurs",
+          "en": "Predatory birds"
+        },
+        {
+          "key": "D",
+          "fr": "Les politiques publiques",
+          "en": "Public policies"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST35-Q30",
+      "num": 30,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quelle hypothèse font les chercheurs sur les requins-houle ?",
+      "promptEn": "What hypothesis do the researchers make about the sharks?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "LES REQUINS N’ONT PAS FINI DE NOUS SURPRENDRE !\nTapis dans les fonds océaniques d'Amérique du Nord, les requins-houle possèdent une peau marron ou grisâtre à deux tons, l'un foncé et l'autre clair. Une équipe de chercheurs américains a découvert une molécule fabriquée exclusivement dans les zones claires de leur peau : elle absorbe la lumière bleue à la seule à subsister à une telle profondeur - pour émettre du vert. Les requins se parent alors, dans le noir des profondeurs, de motifs vert fluorescent auxquels ils sont particulièrement sensibles. « Comme leur vision se limite précisément aux couleurs bleu et vert, ce phénomène pourrait aider les individus à s'identifier », présume Jason Crawford, de l'université de Yale.",
+      "passageEn": "THE REQUESTS DON'T WANT TO SURPRISE US!\nCarpets in the ocean floor of North America, hoolus sharks have two-tone brown or greyish skin, one dark and the other light. A team of American researchers discovered a molecule made exclusively in the clear areas of their skin: it absorbs blue light alone to survive at such depth - to emit green. Sharks are then associated, in the dark of the depths, with fluorescent green patterns to which they are particularly sensitive. \"As their vision is precisely limited to blue and green colours, this could help individuals identify themselves,\" says Jason Crawford of Yale University.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils changent d’apparence en cas de danger",
+          "en": "They change appearance in case of danger"
+        },
+        {
+          "key": "B",
+          "fr": "Ils produisent une substance chimique nocive",
+          "en": "They produce a harmful chemical"
+        },
+        {
+          "key": "C",
+          "fr": "Ils se déplacent principalement en groupe",
+          "en": "They move mainly in groups"
+        },
+        {
+          "key": "D",
+          "fr": "Ils sont capables de se reconnaître entre eux",
+          "en": "They are able to recognize each other"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST35-Q31",
+      "num": 31,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Qu'apprend-on sur les Millennials dans le monde du travail ?",
+      "promptEn": "What do we learn about Millennials in the world of work?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Là où leurs prédécesseurs rêvaient d'un contrat à durée indéterminée, les Millennials (génération née entre 1980 et 2000) sont en quête d'expériences diversifiées. Beaucoup ont déjà connu le chômage et ont conscience de l'obsolescence de leurs compétences et de leur diplôme, d'où leur sentiment de n'avoir rien à perdre.\nL'heure n'est plus à la relation de subordination, mais à la coopération. Au quotidien, il y a de quoi déconcerté les managers... Un Millennial accepte qu'on lui explique le sens du travail mais pas la manière de le faire. Face à ces collaborateurs qui font rimer bien-être professionnel avec connexion, confiance, autonomie et flexibilité, il faut en finir avec le syndrome de la hiérarchie pyramidale.",
+      "passageEn": "Where their predecessors dreamed of an indefinite contract, the Millennials (generation born between 1980 and 2000) are looking for diverse experiences. Many have already experienced unemployment and are aware of the obsolescence of their skills and diploma, hence their feeling of having nothing to lose.\nNow is not the time for subordination, but for cooperation. Every day, there's something disconcerting about managers... A Millennial accepts that we explain the meaning of the job but not how to do it. In the face of these employees who make professional well-being rhyme with connection, confidence, autonomy and flexibility, we must stop the pyramidal hierarchy syndrome.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Ils bouleversent les rapports d’autorité",
+          "en": "They upset the relations of authority"
+        },
+        {
+          "key": "B",
+          "fr": "Ils évitent les postes à responsabilité",
+          "en": "They avoid positions of responsibility"
+        },
+        {
+          "key": "C",
+          "fr": "Ils sont moins motivés que leurs ainés",
+          "en": "They are less motivated than their elders."
+        },
+        {
+          "key": "D",
+          "fr": "Ils tiennent à la stabilité de l’emploi",
+          "en": "They are linked to employment stability"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST35-Q32",
+      "num": 32,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Qu’explique cette personne sur l’apprentissage d’une langue étrangère ?",
+      "promptEn": "What does this person explain about learning a foreign language?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Mon souci a toujours été d'inciter mes étudiants à ne pas s'enfermer dans une seule vision du monde.\nParce que finalement chacun vit dans sa prison.\nC'est à la fin de mon livre : «Il faut parler deux langues au moins pour savoir qu'on en parle une, que c'est Une langue que lon parle ».\nJ'ai toujours dit à mes étudiants que le monde ne se limitait pas à notre manière de vivre.\nAccepter de n'exister qu'avec une langue, qu'avec une culture, c'est se priver de liberté.\nEn choisissant d'étudier une autre langue, on se donne une chance inouïe : tout d'un coup, on voit apparaitre cette prison dans laquelle on vivait sans forcément s'en rendre compte.",
+      "passageEn": "My concern has always been to encourage my students not to lock themselves in one vision of the world.\nBecause eventually everyone lives in their prison.\nIt is at the end of my book: \"We must speak two languages at least to know that we speak one, that it is a language we speak\".\nI have always told my students that the world is not limited to our way of life.\nTo accept to exist only with a language, only with a culture, is to deprive oneself of freedom.\nBy choosing to study another language, we give ourselves an incredible chance: suddenly we see the prison in which we lived without necessarily realizing it.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il favorise un enrichissement lexical",
+          "en": "It promotes lexical enrichment"
+        },
+        {
+          "key": "B",
+          "fr": "Il incite à entreprendre des voyages",
+          "en": "It encourages travel"
+        },
+        {
+          "key": "C",
+          "fr": "Il met à jour un enfermement ignoré",
+          "en": "It updates an ignored lock-up"
+        },
+        {
+          "key": "D",
+          "fr": "Il permet d’élargir son réseau social",
+          "en": "It expands its social network"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST35-Q33",
+      "num": 33,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Selon ce texte, quelle est l’une des raisons qui découragent les enfants de lire ?",
+      "promptEn": "According to this text, what is one of the reasons that discourages children from reading?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Le désintérêt pour la lecture chez un grand nombre d'enfants peut être expliqué par plusieurs facteurs.\nTout d'abord, beaucoup d'enfants abandonnent la lecture lorsqu'ils réalisent que d'autres élèves sont plus avancés qu'eux.\nDe plus, lorsqu'on demande à l'enfant non seulement de lire, mais aussi de comprendre, il peut perdre son intérêt. En général, l'absence de compréhension est associée à un manque de plaisir.\nCependant, la culture générale s'acquiert justement en lisant. Cela crée un cercle vicieux difficile à briser. Pour sortir de ce cercle vicieux, les psychologues recommandent de mettre à la disposition des enfants des livres adaptés à leur niveau de compréhension et à leurs centres d'intérêt.\nDe plus, il est important de proposer des méthodes d'enseignement de la lecture qui encouragent l'interaction entre les élèves.\nEnfin, il est important que les parents et les enseignants encouragent la lecture chez les enfants en leur offrant des livres adaptés à leur âge et à leur niveau de compréhension.",
+      "passageEn": "The lack of interest in reading in many children can be explained by several factors.\nFirst, many children drop out of reading when they realize that other students are more advanced than they are.\nIn addition, when the child is asked not only to read, but also to understand, it may lose its interest. In general, lack of understanding is associated with a lack of pleasure.\nHowever, the general culture is acquired by reading. This creates a vicious circle that is difficult to break. To break this vicious circle, psychologists recommend that children be provided with books adapted to their level of understanding and interests.\nFurthermore, it is important to propose methods of teaching reading that encourage interaction between students.\nFinally, it is important that parents and teachers encourage children to read by offering them books adapted to their age and level of understanding.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La difficulté d’accéder au sens",
+          "en": "The difficulty of accessing the meaning"
+        },
+        {
+          "key": "B",
+          "fr": "La pression exercée par la famille",
+          "en": "Family pressure"
+        },
+        {
+          "key": "C",
+          "fr": "Les méthodes d’enseignement",
+          "en": "Teaching methods"
+        },
+        {
+          "key": "D",
+          "fr": "Les moqueries de leurs camarades",
+          "en": "The mockery of their comrades"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST35-Q34",
+      "num": 34,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Que déplore l’auteur de cet article ?",
+      "promptEn": "What does the author of this article deplore?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Une surenchère médiatique accable le tourisme d'activité sympathique, il devient une cible à abattre. Pourtant, depuis la généralisation des congés payés, le tourisme représente une expression positive de la société de consommation. Il a permis à des millions de personnes de visiter d'autres territoires.\nIl n'y a pas de « surtourisme », il n'y a que des personnes qui ne savent pas gérer les équilibres de leurs territoires. La cause ? L'appât du gain. Tous les maillons de la chaîne sont concernés : élus qui votent des plans de développement massifs, professionnels qui veulent leur part du gâteau sans penser à la saturation, habitants qui profitent de la flambée immobilière pour vendre leur bien à prix d'or.",
+      "passageEn": "A media auction overwhelms friendly activity tourism, it becomes a target to shoot down. However, since the generalisation of paid leave, tourism has been a positive expression of the consumer society. It allowed millions of people to visit other territories.\nThere is no \"overtourism\", there are only people who do not know how to manage the balance of their territories. The cause? The lure of gain. All the links in the chain are concerned: elected who vote for massive development plans, professionals who want their share of the cake without thinking about saturation, inhabitants who take advantage of the housing boom to sell their property at gold price.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "La pénurie de logement liée à la présence des touristes",
+          "en": "Housing shortage due to tourist presence"
+        },
+        {
+          "key": "B",
+          "fr": "L’avidité financière des acteurs du secteur touristique",
+          "en": "Financial greed of tourism stakeholders"
+        },
+        {
+          "key": "C",
+          "fr": "Le mépris des touristes pour les considérations écologiques",
+          "en": "The disregard of tourists for environmental considerations"
+        },
+        {
+          "key": "D",
+          "fr": "L’exclusion des classes populaires des activités touristiques",
+          "en": "Exclusion of popular classes from tourist activities"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST35-Q35",
+      "num": 35,
+      "level": "C1",
+      "points": 26,
+      "prompt": "Quelle est la particularité de cette BD ?",
+      "promptEn": "What is special about this comic?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "Adaptée d’un polar de Pierre Siniac, la bande dessinée « Le secret de l’étrangleur » de Jacques Tardi est un succès : sa version en feuilleton, cet été, sous la forme de cinq journaux, tirés de 50 000 exemplaires chacun, avait intrigué les premiers lecteurs, âgés de 15 à 35 ans.\nL'album, déjà vendu à 130 000 exemplaires, est remarquable par son originalité. En effet, il faut découper les dernières pages du livre pour en connaître la fin sachant que plusieurs dénouements sont possibles.",
+      "passageEn": "Adapted from Pierre Siniac's polar, Jacques Tardi's comic book \"Le secret de l'étrangleur\" is a success: its serial version, this summer, in the form of five newspapers, drawn from 50,000 copies each, had intrigued the first readers, aged 15 to 35.\nThe album, already sold at 130,000 copies, is remarkable for its originality. Indeed, you have to cut the last pages of the book to know the end knowing that several outcomes are possible.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle a été adaptée pour la télévision",
+          "en": "It has been adapted for television"
+        },
+        {
+          "key": "B",
+          "fr": "Elle s’inspire de la vie des jeunes",
+          "en": "It is inspired by the lives of young people"
+        },
+        {
+          "key": "C",
+          "fr": "La clé de l’énigme sera éditée plus tard",
+          "en": "The puzzle key will be published later"
+        },
+        {
+          "key": "D",
+          "fr": "L’auteur a imaginé différents scénarios",
+          "en": "The author imagined different scenarios"
+        }
+      ],
+      "correct": "D"
+    },
+    {
+      "id": "CE-TEST35-Q36",
+      "num": 36,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Quel est le but de cette émission sur les théories du complot ?",
+      "promptEn": "What is the purpose of this show on conspiracy theories?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "De nombreuses théories du complot circulent sur Internet. Plutôt que de purement les contredire, la première saison de « Mécaniques du complotisme » - nouveau podcast de France Culture - en décortique l'origine et les ramifications.\nLe présentateur, Roman Bornstein, nous explique : « Nous avons voulu autopsier un délire collectif et montrer qu'il ne s'agissait pas simplement de délires d'adolescents passionnés d'informatique dans une cave. Le complotisme n'est jamais innocent et son histoire explique beaucoup de notre époque ».\nEn s'appuyant sur un site Internet de surveillance des théories du complot, il raconte leur propagation, dans un discours efficace, mené à la manière d'un roman d'espionnage.",
+      "passageEn": "Many conspiracy theories are circulating on the Internet. Rather than simply contradicting them, the first season of \"Mechanics of Conspiracy\" - new podcast of France Culture - in decortic the origin and ramifications.\nThe presenter, Roman Bornstein, explains: \"We wanted to autopsy a collective delirium and show that they were not just delusions of teenagers passionate about computer science in a cellar. Conspiracy is never innocent and its history explains much of our time.\"\nUsing an Internet site to monitor conspiracy theories, he tells of their spread, in an effective discourse, conducted like an espionage novel.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elle cherche à les identifier sur Internet",
+          "en": "She seeks to identify them on the Internet"
+        },
+        {
+          "key": "B",
+          "fr": "Elle en explique les origines historiques",
+          "en": "She explains its historical origins"
+        },
+        {
+          "key": "C",
+          "fr": "Elle interviewe les personnes qui les propagent",
+          "en": "She interviews people who spread them"
+        },
+        {
+          "key": "D",
+          "fr": "Elle montre leur importance chez les adolescents",
+          "en": "It shows their importance in adolescents"
+        }
+      ],
+      "correct": "B"
+    },
+    {
+      "id": "CE-TEST35-Q37",
+      "num": 37,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Selon cet article, que fait Dominique Barthélemy ?",
+      "promptEn": "According to this article, what is Dominique Barthélemy doing?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La bataille de Bouvines, remportée le 27 juillet 1214 par le roi de France Philippe Auguste sur un empereur allemand, est l'un des actes fondateurs de la dynastie capétienne et l’un des épisodes les plus célèbres du « roman national » français.\nDu XIIIe siècle à nos jours, elle a été à l'origine de multiples légendes que le spécialiste du monde médiéval, Dominique Barthélemy, confronte à la réalité des faits.\nÀ l'issue d'une enquête approfondie, il décrit un affrontement plus modeste et moins épique que celui construit et enrichi au gré des nécessités politiques. Ainsi, il nous invite à poursuivre la réflexion sur l'idée que les Français se font d'eux-mêmes.",
+      "passageEn": "The Battle of Bouvines, won on July 27, 1214 by the King of France Philippe Auguste over a German emperor, is one of the founding acts of the Capetian dynasty and one of the most famous episodes of the French \"national novel\".\nFrom the 13th century to the present day, it has been at the origin of many legends that the medieval world specialist, Dominique Barthélemy, confronts the reality of the facts.\nAfter an in-depth investigation, he describes a more modest and less epic confrontation than that built and enriched according to political needs. Thus, he invites us to continue our reflection on the idea that the French are making themselves.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Il analyse l’établissement d’une dynastie royale",
+          "en": "He analyses the establishment of a royal dynasty"
+        },
+        {
+          "key": "B",
+          "fr": "Il explique l’origine d’une légende médiévale",
+          "en": "It explains the origin of a medieval legend"
+        },
+        {
+          "key": "C",
+          "fr": "Il explore la construction identitaire des Français",
+          "en": "He explores the identity building of the French"
+        },
+        {
+          "key": "D",
+          "fr": "Il renforce le mythe de la bataille de Bouvines",
+          "en": "It reinforces the myth of the Battle of Bouvines"
+        }
+      ],
+      "correct": "C"
+    },
+    {
+      "id": "CE-TEST35-Q38",
+      "num": 38,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Sur quoi Michel Serres attire-t-il l’attention ?",
+      "promptEn": "What does Michel Serres draw attention to?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "La révolution numérique aura, selon le philosophe Michel Serres, des effets au moins aussi considérables qu'en leur temps, l'invention de l'écriture, puis celle de l'imprimerie. Les notions de temps et d'espace en sont transformées et les façons d'accéder à la connaissance profondément modifiées.\nÀ cet égard, chaque grande rupture dans l’histoire de l'humanité conduit à priver l'homme de facultés (« il perd »), mais chaque révolution lui en apporte de nouvelles (« il gagne »).\nPour chaque perte d'une part de mémoire et de capacité de traitement de l'information liée à la diffusion des technologies numériques, l'homme gagne une possibilité nouvelle de mise en relation (entre les individus et entre les savoirs) ainsi qu'une faculté décuplée d'invention et de création.",
+      "passageEn": "The digital revolution will, according to philosopher Michel Serres, have effects at least as considerable as in their time, the invention of writing, then that of printing. The notions of time and space are transformed and ways of accessing knowledge are profoundly altered.\nIn this regard, every great break in the history of humanity leads to the depriving man of faculties (\"he loses\"), but every revolution brings him new ones (\"he wins\").\nFor each loss of a share of memory and information processing capacity related to the diffusion of digital technologies, man gains a new possibility of linking (individuals and knowledge) as well as a tenfold ability of invention and creation.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "L’évolution des aptitudes mentales",
+          "en": "The evolution of mental skills"
+        },
+        {
+          "key": "B",
+          "fr": "La mondialisation de la recherche scientifique",
+          "en": "Globalization of scientific research"
+        },
+        {
+          "key": "C",
+          "fr": "La transformation des savoirs fondamentaux",
+          "en": "The transformation of basic knowledge"
+        },
+        {
+          "key": "D",
+          "fr": "Le maintien du patrimoine culturel",
+          "en": "Maintaining cultural heritage"
+        }
+      ],
+      "correct": "A"
+    },
+    {
+      "id": "CE-TEST35-Q39",
+      "num": 39,
+      "level": "C2",
+      "points": 33,
+      "prompt": "Qu’explique l’auteur sur les inégalités sociales ?",
+      "promptEn": "What does the author explain about social inequalities?",
+      "scene": "",
+      "imageUrl": "",
+      "audioUrl": "",
+      "passage": "L'histoire des sociétés humaines tourne autour de la recherche d'un monde plus juste. Les idéologies religieuses et politiques ont toujours visé une certaine forme de justice et d'égalité.\nLes êtres humains ont besoin de donner un sens à leur existence, notamment sociale : ils se soucient forcément de la vie des autres et veulent trouver une raison d'être à l'état de la société.\nAucune élite ne peut se contenter de posséder davantage d'argent ou de pouvoir que les autres de façon explicitement arbitraire. De ce fait, l'organisation sociale est expliquée et justifiée par un discours sophistiqué.\nCe discours doit être un minimum plausible et repose souvent sur un mélange de sincérité et d'hypocrisie.",
+      "passageEn": "The history of human societies revolves around the search for a more just world. Religious and political ideologies have always targeted some form of justice and equality.\nHuman beings need to give meaning to their existence, especially social ones: they necessarily care about the lives of others and want to find a reason for being in the state of society.\nNo elite can simply possess more money or power than others in an explicitly arbitrary manner. As a result, social organization is explained and justified by sophisticated discourse.\nThis discourse must be a plausible minimum and often based on a mixture of sincerity and hypocrisy.",
+      "transcript": "",
+      "transcriptEn": "",
+      "spokenQuestion": "",
+      "spokenQuestionEn": "",
+      "options": [
+        {
+          "key": "A",
+          "fr": "Elles diminuent dans toutes les organisations",
+          "en": "They are decreasing in all organizations"
+        },
+        {
+          "key": "B",
+          "fr": "Elles résultent du fonctionnement d’une société",
+          "en": "They result from the operation of a company"
+        },
+        {
+          "key": "C",
+          "fr": "Elles se combattent mieux avec de la sincénté",
+          "en": "They're fighting better with sincente"
+        },
+        {
+          "key": "D",
+          "fr": "Elles se justifient par des arguments fallacieux",
+          "en": "They are justified by false arguments"
+        }
+      ],
+      "correct": "D"
+    }
+  ]
+}
