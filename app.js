@@ -124,6 +124,8 @@ const STORAGE_WRITING_DRAFTS_KEY = "tcf_noir_writing_drafts_v1";
 const STORAGE_WRITING_DONE_KEY = "tcf_noir_writing_done_v1";
 const STORAGE_SPEAKING_NOTES_KEY = "tcf_noir_speaking_notes_v1";
 const STORAGE_SPEAKING_DONE_KEY = "tcf_noir_speaking_done_v1";
+const STORAGE_ANSWER_META_KEY = "tcf_noir_answer_meta_v1";
+const STORAGE_RESUME_STATE_KEY = "tcf_noir_resume_v1";
 
 function loadJsonStorage(key, fallback) {
   try {
@@ -185,6 +187,16 @@ const state = {
   speechRate: 1.0,
   speakingId: null,
   loadError: "",
+  user: null,
+  authModalOpen: false,
+  authTab: "login",
+  authError: "",
+  showDashboard: false,
+  retryWrongOnly: false,
+  answerMeta: loadJsonStorage(STORAGE_ANSWER_META_KEY, {}),
+  wrongKeys: new Set(),
+  retryingKeys: new Set(),
+  restoringResume: false,
 };
 
 const els = {
@@ -192,10 +204,27 @@ const els = {
   navReadingBtn: document.getElementById("nav-reading-btn"),
   navWritingBtn: document.getElementById("nav-writing-btn"),
   navSpeakingBtn: document.getElementById("nav-speaking-btn"),
+  navDashboardBtn: document.getElementById("nav-dashboard-btn"),
+  authStatusBtn: document.getElementById("auth-status-btn"),
+  authStatusLabel: document.getElementById("auth-status-label"),
+  dashboardPanel: document.getElementById("dashboard-panel"),
   navListeningCount: document.getElementById("nav-listening-count"),
   navReadingCount: document.getElementById("nav-reading-count"),
   navWritingCount: document.getElementById("nav-writing-count"),
   navSpeakingCount: document.getElementById("nav-speaking-count"),
+  toggleWrongBtn: document.getElementById("toggle-wrong-btn"),
+  toggleWrongLabel: document.getElementById("toggle-wrong-label"),
+  authModal: document.getElementById("auth-modal"),
+  closeAuthModalBtn: document.getElementById("close-auth-modal-btn"),
+  authTabLogin: document.getElementById("auth-tab-login"),
+  authTabRegister: document.getElementById("auth-tab-register"),
+  authForm: document.getElementById("auth-form"),
+  authNameWrap: document.getElementById("auth-name-wrap"),
+  authNameInput: document.getElementById("auth-name-input"),
+  authEmailInput: document.getElementById("auth-email-input"),
+  authPasswordInput: document.getElementById("auth-password-input"),
+  authErrorMsg: document.getElementById("auth-error-msg"),
+  authSubmitBtn: document.getElementById("auth-submit-btn"),
   importJsonInput: document.getElementById("import-json-input"),
   heroSectionTag: document.getElementById("hero-section-tag"),
   heroTestTitle: document.getElementById("hero-test-title"),
@@ -630,6 +659,15 @@ function getFilteredQuestions() {
       : state.activeSection === "speaking"
         ? src.filter((q) => state.speakingCategory === "all" || q.category === state.speakingCategory)
         : src.filter((q) => state.activeLevels.has(q.level));
+  if (
+    state.retryWrongOnly &&
+    (state.activeSection === "listening" || state.activeSection === "reading")
+  ) {
+    list = list.filter((q) => {
+      const uid = questionUid(q);
+      return state.wrongKeys.has(uid) || state.retryingKeys.has(uid);
+    });
+  }
   if (state.shuffledOrder) {
     const orderMap = new Map(state.shuffledOrder.map((uid, idx) => [uid, idx]));
     list = [...list].sort(
@@ -809,14 +847,247 @@ function speakQuestionAudio(q) {
   renderStage();
 }
 
+function rebuildWrongKeysFromMeta() {
+  const wrong = new Set();
+  for (const [uid, meta] of Object.entries(state.answerMeta || {})) {
+    if (meta && meta.isCorrect === false) wrong.add(uid);
+  }
+  state.wrongKeys = wrong;
+}
+
+rebuildWrongKeysFromMeta();
+
+async function apiFetch(url, options = {}) {
+  const res = await fetch(url, {
+    credentials: "same-origin",
+    headers: { "Content-Type": "application/json", ...(options.headers || {}) },
+    ...options,
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    throw new Error(data.error || `Request failed (${res.status})`);
+  }
+  return data;
+}
+
+function buildLocalSyncPayload() {
+  const answers = {};
+  for (const [uid, chosen] of Object.entries(state.answersByKey || {})) {
+    const meta = state.answerMeta[uid] || {};
+    const [testIdPart, qIdPart] = uid.split("::");
+    const loadedTest = state.loadedTests.get(testIdPart);
+    const loadedQ = loadedTest?.questions?.find((item) => item.id === qIdPart);
+    answers[uid] = {
+      chosen,
+      correct: meta.correct || loadedQ?.correct || "",
+      section: meta.section || loadedTest?.section || (uid.includes("_reading_") ? "reading" : "listening"),
+      testId: meta.testId || testIdPart || "",
+      level: meta.level || loadedQ?.level || "",
+      points: meta.points || Number(loadedQ?.points) || 0,
+    };
+  }
+  return {
+    answers,
+    writingDrafts: state.writingDrafts || {},
+    writingDone: state.writingDone || {},
+    speakingNotes: state.speakingNotes || {},
+    speakingDone: state.speakingDone || {},
+  };
+}
+
+function hydrateProgress(progress) {
+  if (!progress) return;
+  state.answersByKey = progress.answersByKey || {};
+  state.answerMeta = progress.answerMeta || {};
+  state.wrongKeys = new Set(progress.wrongKeys || []);
+  state.retryingKeys = new Set();
+  state.writingDrafts = progress.writingDrafts || {};
+  state.writingDone = progress.writingDone || {};
+  state.speakingNotes = progress.speakingNotes || {};
+  state.speakingDone = progress.speakingDone || {};
+  saveJsonStorage(STORAGE_ANSWERS_KEY, state.answersByKey);
+  saveJsonStorage(STORAGE_ANSWER_META_KEY, state.answerMeta);
+  saveJsonStorage(STORAGE_WRITING_DRAFTS_KEY, state.writingDrafts);
+  saveJsonStorage(STORAGE_WRITING_DONE_KEY, state.writingDone);
+  saveJsonStorage(STORAGE_SPEAKING_NOTES_KEY, state.speakingNotes);
+  saveJsonStorage(STORAGE_SPEAKING_DONE_KEY, state.speakingDone);
+}
+
+function buildResumeSnapshot() {
+  return {
+    activeSection: state.activeSection,
+    activeTestId: state.activeTestId,
+    activeTestIdBySection: state.activeTestIdBySection,
+    practiceMode: state.practiceMode,
+    currentIndex: state.currentIndex,
+    activeLevels: [...state.activeLevels],
+    writingCategory: state.writingCategory,
+    speakingCategory: state.speakingCategory,
+    viewMode: state.viewMode,
+    listPage: state.listPage,
+    showEnglish: state.showEnglish,
+    showTranscript: state.showTranscript,
+    dedupeInLevel: state.dedupeInLevel,
+    dedupeInTest: state.dedupeInTest,
+    retryWrongOnly: state.retryWrongOnly,
+  };
+}
+
+let resumeSaveTimer = null;
+function scheduleResumeSave() {
+  if (state.restoringResume || state.catalog.length === 0) return;
+  const snap = buildResumeSnapshot();
+  saveJsonStorage(STORAGE_RESUME_STATE_KEY, snap);
+  if (!state.user) return;
+  clearTimeout(resumeSaveTimer);
+  resumeSaveTimer = setTimeout(() => {
+    apiFetch("/api/progress/state", {
+      method: "POST",
+      body: JSON.stringify({ state: snap }),
+    }).catch(() => {});
+  }, 250);
+}
+
+function flushResumeBeacon() {
+  if (state.restoringResume || state.catalog.length === 0) return;
+  const snap = buildResumeSnapshot();
+  saveJsonStorage(STORAGE_RESUME_STATE_KEY, snap);
+  if (state.user && navigator.sendBeacon) {
+    const blob = new Blob([JSON.stringify({ state: snap })], { type: "application/json" });
+    navigator.sendBeacon("/api/progress/state", blob);
+  }
+}
+
+const taskSyncTimers = new Map();
+function syncTaskProgress(section, uid, taskNum, draftText, practised, immediate = false) {
+  if (!state.user) return;
+  const send = () => {
+    apiFetch("/api/progress/task", {
+      method: "POST",
+      body: JSON.stringify({
+        topicUid: uid,
+        section,
+        task: Number(taskNum) || 1,
+        draftText: draftText || "",
+        practised: Boolean(practised),
+        wordCount: countFrenchWords(draftText || ""),
+      }),
+    }).catch(() => {});
+  };
+  if (immediate) {
+    clearTimeout(taskSyncTimers.get(uid));
+    send();
+    return;
+  }
+  clearTimeout(taskSyncTimers.get(uid));
+  taskSyncTimers.set(uid, setTimeout(send, 450));
+}
+
+async function restoreResumeState(snap) {
+  if (!snap || typeof snap !== "object") return false;
+  state.restoringResume = true;
+  try {
+    const validSec = ["listening", "reading", "writing", "speaking"].includes(snap.activeSection)
+      ? snap.activeSection
+      : "listening";
+    state.activeSection = validSec;
+    if (snap.activeTestIdBySection && typeof snap.activeTestIdBySection === "object") {
+      state.activeTestIdBySection = { ...state.activeTestIdBySection, ...snap.activeTestIdBySection };
+    }
+    state.practiceMode = snap.practiceMode === "level" ? "level" : "test";
+    if (Array.isArray(snap.activeLevels) && snap.activeLevels.length > 0) {
+      state.activeLevels = new Set(snap.activeLevels.filter((l) => LEVELS.includes(l)));
+    }
+    state.writingCategory = snap.writingCategory || "all";
+    state.speakingCategory = snap.speakingCategory || "all";
+    state.viewMode = snap.viewMode === "list" ? "list" : "focus";
+    if (typeof snap.showEnglish === "boolean") state.showEnglish = snap.showEnglish;
+    if (typeof snap.showTranscript === "boolean") state.showTranscript = snap.showTranscript;
+    if (typeof snap.dedupeInLevel === "boolean") state.dedupeInLevel = snap.dedupeInLevel;
+    if (typeof snap.dedupeInTest === "boolean") state.dedupeInTest = snap.dedupeInTest;
+    state.retryWrongOnly = Boolean(snap.retryWrongOnly);
+
+    if (state.practiceMode === "level") {
+      await ensureAllTestsForSection(validSec);
+    } else {
+      const targetId = snap.activeTestId || state.activeTestIdBySection[validSec];
+      const entry =
+        state.catalog.find((t) => t.id === targetId && t.section === validSec) ||
+        getSectionEntries(validSec)[0];
+      if (entry) {
+        await fetchTestEntry(entry);
+        state.activeTestId = entry.id;
+        state.activeTestIdBySection[validSec] = entry.id;
+      }
+    }
+
+    const filtered = getFilteredQuestions();
+    const maxIdx = Math.max(0, filtered.length - 1);
+    state.currentIndex = Math.min(Math.max(0, Number(snap.currentIndex) || 0), maxIdx);
+    state.listPage = Math.max(0, Number(snap.listPage) || 0);
+    if (validSec === "speaking") {
+      const activeQ = filtered[state.currentIndex] || filtered[0];
+      const tNum = Number(activeQ?.task) || 1;
+      resetSpeakingTimer(tNum, tNum === 2 ? "prep" : "speak");
+    }
+    return true;
+  } catch {
+    return false;
+  } finally {
+    state.restoringResume = false;
+  }
+}
+
 function selectOption(q, chosenKey) {
   const key = answerKey(q);
-  if (state.answersByKey[key]) return;
+  const canRetryWrong =
+    state.retryWrongOnly && state.wrongKeys.has(key) && !state.retryingKeys.has(key);
+  if (state.answersByKey[key] && !canRetryWrong) return;
+
+  const isCorrect = chosenKey === q.correct;
+  const sec = q.section || state.activeSection;
+  const testId = q._sourceId || state.activeTestId || key.split("::")[0] || "";
+  const pts = Number(q.points) || LEVEL_META[q.level]?.pts || 0;
+
   state.answersByKey[key] = chosenKey;
+  state.answerMeta[key] = {
+    section: sec,
+    testId,
+    level: q.level || "",
+    points: pts,
+    chosen: chosenKey,
+    correct: q.correct,
+    isCorrect,
+  };
+  if (isCorrect) {
+    state.wrongKeys.delete(key);
+  } else {
+    state.wrongKeys.add(key);
+  }
+  if (canRetryWrong) {
+    state.retryingKeys.add(key);
+  }
+
   saveJsonStorage(STORAGE_ANSWERS_KEY, state.answersByKey);
+  saveJsonStorage(STORAGE_ANSWER_META_KEY, state.answerMeta);
+
+  if (state.user) {
+    apiFetch("/api/progress/answer", {
+      method: "POST",
+      body: JSON.stringify({
+        questionUid: key,
+        section: sec,
+        testId,
+        level: q.level || "",
+        points: pts,
+        chosen: chosenKey,
+        correct: q.correct,
+      }),
+    }).catch(() => {});
+  }
 
   const scope = currentScopeKey();
-  if (chosenKey === q.correct) {
+  if (isCorrect) {
     state.streakByScope[scope] = (state.streakByScope[scope] || 0) + 1;
   } else {
     state.streakByScope[scope] = 0;
@@ -941,10 +1212,34 @@ async function switchSection(section) {
 
 async function initCatalog() {
   try {
-    const res = await fetch("./db/catalog.json", { cache: "no-store" });
-    if (!res.ok) throw new Error(`Failed to fetch db/catalog.json (${res.status})`);
-    const manifest = await res.json();
+    const [catRes, meRes] = await Promise.all([
+      fetch("./db/catalog.json", { cache: "no-store" }),
+      fetch("/api/auth/me", { credentials: "same-origin" }).catch(() => null),
+    ]);
+    if (!catRes.ok) throw new Error(`Failed to fetch db/catalog.json (${catRes.status})`);
+    const manifest = await catRes.json();
     state.catalog = Array.isArray(manifest.tests) ? manifest.tests : [];
+
+    let resumeSnap = loadJsonStorage(STORAGE_RESUME_STATE_KEY, null);
+    if (meRes && meRes.ok) {
+      const meData = await meRes.json().catch(() => ({}));
+      if (meData.user) {
+        state.user = meData.user;
+        try {
+          const prog = await apiFetch("/api/progress");
+          hydrateProgress(prog);
+          if (prog.resumeState) resumeSnap = prog.resumeState;
+        } catch {
+          // Fallback to local cache if progress fetch fails
+        }
+      }
+    }
+
+    const restored = await restoreResumeState(resumeSnap);
+    if (restored) {
+      render();
+      return;
+    }
 
     const defaultEntry =
       state.catalog.find((t) => t.id === "freetcf_listening_test1") ||
@@ -1704,7 +1999,9 @@ function renderQuestionCard(q, idx, total) {
   const meta = LEVEL_META[q.level] || LEVEL_META.B1;
   const uid = questionUid(q);
   const chosen = state.answersByKey[answerKey(q)];
-  const isAnswered = Boolean(chosen);
+  const isWrongRetry =
+    state.retryWrongOnly && state.wrongKeys.has(uid) && !state.retryingKeys.has(uid);
+  const isAnswered = Boolean(chosen) && !isWrongRetry;
   const isSpeaking = state.speakingId === uid;
 
   const optionsHtml = q.options
@@ -1748,7 +2045,9 @@ function renderQuestionCard(q, idx, total) {
     })
     .join("");
 
-  let feedbackHtml = '<span class="feedback-banner neutral">Select an option (or press A–D) to verify intel.</span>';
+  let feedbackHtml = isWrongRetry
+    ? `<span class="feedback-banner bad">&#10007; PREVIOUSLY MISSED (CHOSE ${escapeHtml(chosen || "?")}) &mdash; Select the correct option (A–D) to clear it.</span>`
+    : '<span class="feedback-banner neutral">Select an option (or press A–D) to verify intel.</span>';
   if (isAnswered) {
     if (chosen === q.correct) {
       feedbackHtml = `<span class="feedback-banner ok">&#10003; VERIFIED &mdash; +${q.points} PTS (${q.level})</span>`;
@@ -1790,6 +2089,7 @@ function renderQuestionCard(q, idx, total) {
           <span class="q-badge">${caseBadge}</span>
           <span class="lvl-badge">${q.level} &middot; ${meta.rank.toUpperCase()}</span>
           <span class="pts-badge">${sourceBadge}</span>
+          ${isWrongRetry ? `<span class="retry-badge">RETRYING WRONG (PREV: ${escapeHtml(chosen || "?")})</span>` : ""}
           ${dupBadgeHtml}
         </div>
 
@@ -2175,11 +2475,146 @@ function renderStage() {
   }
 }
 
+function computeDashboardStats() {
+  const totalsBySec = { listening: 0, reading: 0, writing: 0, speaking: 0 };
+  for (const t of state.catalog) {
+    if (totalsBySec[t.section] !== undefined) {
+      totalsBySec[t.section] += Number(t.questionCount) || 0;
+    }
+  }
+
+  const lrStats = {
+    listening: { answered: 0, correct: 0, wrong: 0, earnedPts: 0, maxAnsweredPts: 0 },
+    reading: { answered: 0, correct: 0, wrong: 0, earnedPts: 0, maxAnsweredPts: 0 },
+  };
+  for (const [uid, chosen] of Object.entries(state.answersByKey || {})) {
+    const meta = state.answerMeta[uid] || {};
+    const sec = meta.section || (uid.includes("_reading_") ? "reading" : "listening");
+    const bucket = lrStats[sec];
+    if (!bucket || !chosen) continue;
+    bucket.answered += 1;
+    const pts = Number(meta.points) || LEVEL_META[meta.level]?.pts || 0;
+    bucket.maxAnsweredPts += pts;
+    if (meta.isCorrect) {
+      bucket.correct += 1;
+      bucket.earnedPts += pts;
+    } else if (meta.isCorrect === false) {
+      bucket.wrong += 1;
+    }
+  }
+
+  const writing = {
+    total: totalsBySec.writing,
+    practised: Object.keys(state.writingDone || {}).filter((k) => state.writingDone[k]).length,
+    drafts: Object.values(state.writingDrafts || {}).filter((v) => String(v || "").trim()).length,
+    words: Object.values(state.writingDrafts || {}).reduce((acc, v) => acc + countFrenchWords(v || ""), 0),
+  };
+
+  const speaking = {
+    total: totalsBySec.speaking,
+    practised: Object.keys(state.speakingDone || {}).filter((k) => state.speakingDone[k]).length,
+    notes: Object.values(state.speakingNotes || {}).filter((v) => String(v || "").trim()).length,
+    words: Object.values(state.speakingNotes || {}).reduce((acc, v) => acc + countFrenchWords(v || ""), 0),
+  };
+
+  return { totalsBySec, lrStats, writing, speaking };
+}
+
+function renderDashboard() {
+  els.navDashboardBtn.setAttribute("aria-pressed", String(state.showDashboard));
+  els.navDashboardBtn.classList.toggle("active", state.showDashboard);
+  els.authStatusLabel.textContent = state.user ? state.user.displayName || state.user.email : "Sign In";
+  els.dashboardPanel.classList.toggle("hidden", !state.showDashboard);
+  if (!state.showDashboard) return;
+
+  const { totalsBySec, lrStats, writing, speaking } = computeDashboardStats();
+  const lrCard = (sec, title) => {
+    const st = lrStats[sec];
+    const total = totalsBySec[sec] || 0;
+    const pct = total ? Math.round((st.answered / total) * 100) : 0;
+    const acc = st.answered ? Math.round((st.correct / st.answered) * 100) : 0;
+    return `
+      <div class="dash-card">
+        <div class="dash-card-top">
+          <h3 class="dash-card-title">${title}</h3>
+          <span class="pts-badge">${pct}% DONE</span>
+        </div>
+        <div class="dash-kpi-row">
+          <div class="dash-kpi"><span class="dash-kpi-label">ANSWERED</span><span class="dash-kpi-val">${st.answered} / ${total}</span></div>
+          <div class="dash-kpi"><span class="dash-kpi-label">ACCURACY</span><span class="dash-kpi-val">${st.answered ? `${acc}%` : "—"}</span></div>
+          <div class="dash-kpi"><span class="dash-kpi-label">WRONG QUEUE</span><span class="dash-kpi-val" style="color:#fda4af;">${st.wrong}</span></div>
+        </div>
+        <div class="dash-bar-wrap">
+          <div class="bar-track"><div class="bar-fill" style="width:${pct}%;"></div></div>
+          <span>${st.correct} correct</span>
+        </div>
+        <div class="dash-actions">
+          <button type="button" class="nav-btn nav-btn-primary" data-dash-resume="${sec}">Open ${title} &rarr;</button>
+          <button type="button" class="nav-btn" data-dash-retry-wrong="${sec}" ${st.wrong === 0 ? "disabled" : ""}>
+            Retry Wrong (${st.wrong})
+          </button>
+        </div>
+      </div>
+    `;
+  };
+
+  const taskCard = (sec, title, info, metricLabel) => {
+    const pct = info.total ? Math.round((info.practised / info.total) * 100) : 0;
+    const saved = sec === "writing" ? info.drafts : info.notes;
+    return `
+      <div class="dash-card">
+        <div class="dash-card-top">
+          <h3 class="dash-card-title">${title}</h3>
+          <span class="pts-badge">${pct}% PRACTISED</span>
+        </div>
+        <div class="dash-kpi-row">
+          <div class="dash-kpi"><span class="dash-kpi-label">PRACTISED</span><span class="dash-kpi-val">${info.practised} / ${info.total}</span></div>
+          <div class="dash-kpi"><span class="dash-kpi-label">${metricLabel}</span><span class="dash-kpi-val">${saved}</span></div>
+          <div class="dash-kpi"><span class="dash-kpi-label">WORDS</span><span class="dash-kpi-val">${info.words}</span></div>
+        </div>
+        <div class="dash-bar-wrap">
+          <div class="bar-track"><div class="bar-fill" style="width:${pct}%;"></div></div>
+          <span>${info.practised} topics</span>
+        </div>
+        <div class="dash-actions">
+          <button type="button" class="nav-btn nav-btn-primary" data-dash-resume="${sec}">Open ${title} &rarr;</button>
+        </div>
+      </div>
+    `;
+  };
+
+  els.dashboardPanel.innerHTML = `
+    <div class="dash-header">
+      <div>
+        <span class="filter-kicker">OPERATION TELEMETRY // ALL 4 MODULES</span>
+        <h2 class="dash-title">TCF PROGRESS DASHBOARD</h2>
+      </div>
+      <div class="dash-user-bar">
+        ${
+          state.user
+            ? `<span class="dash-user-pill">Signed in as <strong>${escapeHtml(state.user.email)}</strong></span>
+               <button type="button" class="hud-btn hud-btn-danger" id="dash-logout-btn">Log Out</button>`
+            : `<span class="dash-user-pill">Guest Mode (local only)</span>
+               <button type="button" class="nav-btn nav-btn-primary" id="dash-signin-btn">Sign In / Register to Sync</button>`
+        }
+        <button type="button" class="hud-btn" id="close-dashboard-btn">Close &times;</button>
+      </div>
+    </div>
+    <div class="dash-grid">
+      ${lrCard("listening", "LISTENING")}
+      ${lrCard("reading", "READING")}
+      ${taskCard("writing", "WRITING", writing, "DRAFTS")}
+      ${taskCard("speaking", "SPEAKING", speaking, "NOTES")}
+    </div>
+  `;
+}
+
 function render() {
   const bundle = getSourceBundle();
   const sourceQuestions = bundle.questions;
   const filtered = getFilteredQuestions();
   renderNavbarAndHero();
+  renderDashboard();
   renderLibrary();
   renderModeAndLevelToggles(sourceQuestions);
   renderTelemetry(filtered);
@@ -2215,8 +2650,13 @@ function render() {
   els.toggleTranscriptBtn.classList.toggle("hidden", state.activeSection !== "listening");
   els.toggleTranscriptBtn.setAttribute("aria-pressed", String(state.showTranscript));
   els.toggleTranscriptLabel.textContent = `Transcript: ${state.showTranscript ? "ON" : "OFF"}`;
+  const isLR = state.activeSection === "listening" || state.activeSection === "reading";
+  els.toggleWrongBtn.classList.toggle("hidden", !isLR);
+  els.toggleWrongBtn.setAttribute("aria-pressed", String(state.retryWrongOnly));
+  els.toggleWrongLabel.textContent = `Wrong Only: ${state.retryWrongOnly ? "ON" : "OFF"}`;
   els.toggleViewBtn.setAttribute("aria-pressed", String(state.viewMode === "list"));
   els.toggleViewLabel.textContent = `View: ${state.viewMode === "list" ? "Full List" : "Focus"}`;
+  scheduleResumeSave();
 }
 
 // Event Listeners
@@ -2465,17 +2905,16 @@ els.shuffleBtn.addEventListener("click", () => {
 function resetActiveAnswers() {
   stopSpeech();
   const questions = getSourceQuestions();
+  const uids = questions.map((q) => questionUid(q));
   if (state.activeSection === "writing") {
-    for (const q of questions) {
-      const uid = questionUid(q);
+    for (const uid of uids) {
       delete state.writingDrafts[uid];
       delete state.writingDone[uid];
     }
     saveJsonStorage(STORAGE_WRITING_DRAFTS_KEY, state.writingDrafts);
     saveJsonStorage(STORAGE_WRITING_DONE_KEY, state.writingDone);
   } else if (state.activeSection === "speaking") {
-    for (const q of questions) {
-      const uid = questionUid(q);
+    for (const uid of uids) {
       delete state.speakingNotes[uid];
       delete state.speakingDone[uid];
     }
@@ -2483,10 +2922,21 @@ function resetActiveAnswers() {
     saveJsonStorage(STORAGE_SPEAKING_DONE_KEY, state.speakingDone);
   } else {
     for (const q of questions) {
-      delete state.answersByKey[answerKey(q)];
+      const k = answerKey(q);
+      delete state.answersByKey[k];
+      delete state.answerMeta[k];
+      state.wrongKeys.delete(k);
+      state.retryingKeys.delete(k);
     }
     saveJsonStorage(STORAGE_ANSWERS_KEY, state.answersByKey);
+    saveJsonStorage(STORAGE_ANSWER_META_KEY, state.answerMeta);
     state.streakByScope[currentScopeKey()] = 0;
+  }
+  if (state.user) {
+    apiFetch("/api/progress/reset", {
+      method: "POST",
+      body: JSON.stringify({ section: state.activeSection, questionUids: uids }),
+    }).catch(() => {});
   }
   state.currentIndex = 0;
   state.listPage = 0;
@@ -2547,6 +2997,8 @@ els.quizStage.addEventListener("click", (e) => {
     if (state.writingDone[uid]) delete state.writingDone[uid];
     else state.writingDone[uid] = true;
     saveJsonStorage(STORAGE_WRITING_DONE_KEY, state.writingDone);
+    const taskMatch = uid.match(/task(\d+)/);
+    syncTaskProgress("writing", uid, taskMatch ? Number(taskMatch[1]) : 1, state.writingDrafts[uid] || "", Boolean(state.writingDone[uid]), true);
     render();
     return;
   }
@@ -2556,6 +3008,8 @@ els.quizStage.addEventListener("click", (e) => {
     const uid = clearBtn.dataset.clearDraft;
     delete state.writingDrafts[uid];
     saveJsonStorage(STORAGE_WRITING_DRAFTS_KEY, state.writingDrafts);
+    const taskMatch = uid.match(/task(\d+)/);
+    syncTaskProgress("writing", uid, taskMatch ? Number(taskMatch[1]) : 1, "", Boolean(state.writingDone[uid]), true);
     render();
     return;
   }
@@ -2572,6 +3026,8 @@ els.quizStage.addEventListener("click", (e) => {
     if (state.speakingDone[uid]) delete state.speakingDone[uid];
     else state.speakingDone[uid] = true;
     saveJsonStorage(STORAGE_SPEAKING_DONE_KEY, state.speakingDone);
+    const taskMatch = uid.match(/task(\d+)/);
+    syncTaskProgress("speaking", uid, taskMatch ? Number(taskMatch[1]) : 1, state.speakingNotes[uid] || "", Boolean(state.speakingDone[uid]), true);
     render();
     return;
   }
@@ -2581,6 +3037,8 @@ els.quizStage.addEventListener("click", (e) => {
     const uid = spClearBtn.dataset.clearSpeakingNotes;
     delete state.speakingNotes[uid];
     saveJsonStorage(STORAGE_SPEAKING_NOTES_KEY, state.speakingNotes);
+    const taskMatch = uid.match(/task(\d+)/);
+    syncTaskProgress("speaking", uid, taskMatch ? Number(taskMatch[1]) : 1, "", Boolean(state.speakingDone[uid]), true);
     render();
     return;
   }
@@ -2663,6 +3121,8 @@ els.quizStage.addEventListener("input", (e) => {
     const uid = spTa.dataset.speakingInput;
     state.speakingNotes[uid] = spTa.value;
     saveJsonStorage(STORAGE_SPEAKING_NOTES_KEY, state.speakingNotes);
+    const taskMatch = uid.match(/task(\d+)/);
+    syncTaskProgress("speaking", uid, taskMatch ? Number(taskMatch[1]) : 1, spTa.value, Boolean(state.speakingDone[uid]), false);
     const words = countFrenchWords(spTa.value);
     const meter = document.getElementById(`speaking-meter-${uid}`);
     if (meter) {
@@ -2682,6 +3142,8 @@ els.quizStage.addEventListener("input", (e) => {
   const uid = ta.dataset.writingInput;
   state.writingDrafts[uid] = ta.value;
   saveJsonStorage(STORAGE_WRITING_DRAFTS_KEY, state.writingDrafts);
+  const taskMatch = uid.match(/task(\d+)/);
+  syncTaskProgress("writing", uid, taskMatch ? Number(taskMatch[1]) : 1, ta.value, Boolean(state.writingDone[uid]), false);
 
   const words = countFrenchWords(ta.value);
   const wmin = Number(ta.dataset.wmin) || 60;
@@ -2733,6 +3195,132 @@ window.addEventListener("keydown", (e) => {
     state.currentIndex -= 1;
     render();
   }
+});
+
+function openAuthModal(tab = "login") {
+  state.authModalOpen = true;
+  state.authTab = tab;
+  state.authError = "";
+  els.authModal.classList.remove("hidden");
+  els.authTabLogin.classList.toggle("active", tab === "login");
+  els.authTabRegister.classList.toggle("active", tab === "register");
+  els.authNameWrap.classList.toggle("hidden", tab !== "register");
+  els.authSubmitBtn.textContent = tab === "register" ? "Create Account & Sync \u2192" : "Sign In \u2192";
+  els.authErrorMsg.classList.add("hidden");
+  els.authErrorMsg.textContent = "";
+  els.authEmailInput.focus();
+}
+
+function closeAuthModal() {
+  state.authModalOpen = false;
+  els.authModal.classList.add("hidden");
+}
+
+els.navDashboardBtn.addEventListener("click", () => {
+  state.showDashboard = !state.showDashboard;
+  render();
+});
+
+els.authStatusBtn.addEventListener("click", () => {
+  if (state.user) {
+    state.showDashboard = true;
+    render();
+  } else {
+    openAuthModal("login");
+  }
+});
+
+els.toggleWrongBtn.addEventListener("click", () => {
+  state.retryWrongOnly = !state.retryWrongOnly;
+  state.retryingKeys = new Set();
+  state.currentIndex = 0;
+  state.listPage = 0;
+  state.showDebrief = false;
+  render();
+});
+
+els.closeAuthModalBtn.addEventListener("click", closeAuthModal);
+els.authModal.addEventListener("click", (e) => {
+  if (e.target === els.authModal) closeAuthModal();
+});
+els.authTabLogin.addEventListener("click", () => openAuthModal("login"));
+els.authTabRegister.addEventListener("click", () => openAuthModal("register"));
+
+els.authForm.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const email = els.authEmailInput.value.trim();
+  const password = els.authPasswordInput.value;
+  const displayName = els.authNameInput.value.trim();
+  els.authErrorMsg.classList.add("hidden");
+  els.authSubmitBtn.disabled = true;
+  try {
+    const endpoint = state.authTab === "register" ? "/api/auth/register" : "/api/auth/login";
+    const body =
+      state.authTab === "register"
+        ? { email, password, displayName, localSync: buildLocalSyncPayload() }
+        : { email, password };
+    const data = await apiFetch(endpoint, { method: "POST", body: JSON.stringify(body) });
+    state.user = data.user;
+    hydrateProgress(data.progress);
+    if (state.authTab === "login" && data.progress?.resumeState) {
+      await restoreResumeState(data.progress.resumeState);
+    }
+    closeAuthModal();
+    els.authPasswordInput.value = "";
+    render();
+  } catch (err) {
+    els.authErrorMsg.textContent = err.message || "Authentication failed.";
+    els.authErrorMsg.classList.remove("hidden");
+  } finally {
+    els.authSubmitBtn.disabled = false;
+  }
+});
+
+els.dashboardPanel.addEventListener("click", async (e) => {
+  if (e.target.id === "close-dashboard-btn") {
+    state.showDashboard = false;
+    render();
+    return;
+  }
+  if (e.target.id === "dash-signin-btn") {
+    openAuthModal("login");
+    return;
+  }
+  if (e.target.id === "dash-logout-btn") {
+    await apiFetch("/api/auth/logout", { method: "POST" }).catch(() => {});
+    state.user = null;
+    render();
+    return;
+  }
+  const resumeBtn = e.target.closest("[data-dash-resume]");
+  if (resumeBtn) {
+    const sec = resumeBtn.dataset.dashResume;
+    state.showDashboard = false;
+    state.retryWrongOnly = false;
+    await switchSection(sec);
+    render();
+    return;
+  }
+  const retryBtn = e.target.closest("[data-dash-retry-wrong]");
+  if (retryBtn) {
+    const sec = retryBtn.dataset.dashRetryWrong;
+    state.showDashboard = false;
+    state.activeSection = sec;
+    state.practiceMode = "level";
+    state.retryWrongOnly = true;
+    state.retryingKeys = new Set();
+    state.currentIndex = 0;
+    state.listPage = 0;
+    state.showDebrief = false;
+    render();
+    await ensureAllTestsForSection(sec);
+    render();
+  }
+});
+
+window.addEventListener("beforeunload", flushResumeBeacon);
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "hidden") flushResumeBeacon();
 });
 
 initCatalog();

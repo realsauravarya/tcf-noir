@@ -10,7 +10,7 @@
     href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="./styles.css?v=14" />
+  <link rel="stylesheet" href="./styles.css?v=15" />
 </head>
 <body>
   <div class="rain-backdrop" aria-hidden="true"></div>
@@ -76,6 +76,14 @@
       </div>
 
       <div class="nav-right-actions">
+        <button type="button" class="hud-btn" id="nav-dashboard-btn" aria-pressed="false">
+          <span class="hud-btn-icon">&#9636;</span>
+          <span>Dashboard</span>
+        </button>
+        <button type="button" class="hud-btn" id="auth-status-btn">
+          <span class="hud-btn-icon">&#9673;</span>
+          <span id="auth-status-label">Sign In</span>
+        </button>
         <label class="hud-btn import-label" title="Load a converted JSON test file from disk">
           <span class="hud-btn-icon">+</span>
           <span>Import JSON</span>
@@ -139,6 +147,10 @@
               <span class="hud-btn-icon">&#8645;</span>
               <span>Shuffle</span>
             </button>
+            <button type="button" class="hud-btn" id="toggle-wrong-btn" aria-pressed="false" title="Practice only questions you answered wrong">
+              <span class="hud-btn-icon">&#10007;</span>
+              <span id="toggle-wrong-label">Wrong Only: OFF</span>
+            </button>
             <button type="button" class="hud-btn hud-btn-danger" id="reset-btn">
               <span class="hud-btn-icon">&#8635;</span>
               <span>Reset Run</span>
@@ -147,6 +159,9 @@
         </div>
       </div>
     </header>
+
+    <!-- Progress Dashboard Panel -->
+    <section class="dashboard-panel hidden" id="dashboard-panel" aria-label="Progress dashboard"></section>
 
     <!-- Compact Searchable Test Library Drawer (Collapsed by default) -->
     <section class="library-panel collapsed" id="library-panel" aria-label="Available tests in selected section">
@@ -274,6 +289,40 @@
     </main>
   </div>
 
-  <script type="module" src="./app.js?v=14"></script>
+  <div class="auth-modal-backdrop hidden" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+    <div class="auth-modal-card">
+      <div class="auth-modal-head">
+        <div>
+          <span class="filter-kicker">AGENT CLEARANCE // ACCOUNT</span>
+          <h2 class="auth-modal-title" id="auth-modal-title">SIGN IN OR REGISTER</h2>
+        </div>
+        <button type="button" class="hud-btn" id="close-auth-modal-btn" aria-label="Close account dialog">Close &times;</button>
+      </div>
+
+      <div class="mode-tabs auth-tabs" role="tablist">
+        <button type="button" class="mode-tab-btn active" id="auth-tab-login" data-auth-tab="login">Sign In</button>
+        <button type="button" class="mode-tab-btn" id="auth-tab-register" data-auth-tab="register">Create Account</button>
+      </div>
+
+      <form id="auth-form" class="auth-form">
+        <label class="auth-field hidden" id="auth-name-wrap">
+          <span>Display Name (optional)</span>
+          <input type="text" id="auth-name-input" class="library-search" placeholder="e.g. Saurav" autocomplete="name" />
+        </label>
+        <label class="auth-field">
+          <span>Email</span>
+          <input type="email" id="auth-email-input" class="library-search" placeholder="you@example.com" required autocomplete="email" />
+        </label>
+        <label class="auth-field">
+          <span>Password</span>
+          <input type="password" id="auth-password-input" class="library-search" placeholder="At least 6 characters" required minlength="6" autocomplete="current-password" />
+        </label>
+        <p class="auth-error hidden" id="auth-error-msg"></p>
+        <button type="submit" class="nav-btn nav-btn-primary auth-submit-btn" id="auth-submit-btn">Sign In &rarr;</button>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="./app.js?v=15"></script>
 </body>
 </html>
