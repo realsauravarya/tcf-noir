@@ -367,6 +367,13 @@ class QuizHandler(SimpleHTTPRequestHandler):
         if path.startswith("/api/"):
             return self._send_json(HTTPStatus.NOT_FOUND, {"error": "API endpoint not found."})
 
+        if path.startswith("/db/"):
+            with get_conn() as conn:
+                if not self._get_session_user(conn):
+                    return self._send_json(
+                        HTTPStatus.UNAUTHORIZED, {"error": "Sign in required to access TCF database."}
+                    )
+
         if path in FORBIDDEN_FILES or any(path.startswith(p) for p in FORBIDDEN_PREFIXES):
             return self.send_error(HTTPStatus.FORBIDDEN, "Forbidden")
 

@@ -2246,4 +2246,54 @@ body {
   .dash-kpi-row {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+  .landing-features-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Landing Gate */
+.app-shell.hidden,
+.landing-gate.hidden {
+  display: none;
+}
+
+.landing-gate {
+  position: relative;
+  z-index: 2;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 20px 18px 60px;
+}
+
+.landing-nav {
+  margin-bottom: 18px;
+}
+
+.landing-hero {
+  margin-bottom: 18px;
+}
+
+.landing-title {
+  max-width: 780px;
+}
+
+.landing-subtitle {
+  max-width: 680px;
+}
+
+.landing-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.landing-features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.landing-features-grid .hero-subtitle {
+  margin: 0;
 }

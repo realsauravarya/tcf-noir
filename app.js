@@ -200,6 +200,12 @@ const state = {
 };
 
 const els = {
+  appShell: document.getElementById("app-shell"),
+  landingGate: document.getElementById("landing-gate"),
+  landingLoginBtn: document.getElementById("landing-login-btn"),
+  landingRegisterBtn: document.getElementById("landing-register-btn"),
+  landingCtaLogin: document.getElementById("landing-cta-login"),
+  landingCtaRegister: document.getElementById("landing-cta-register"),
   navListeningBtn: document.getElementById("nav-listening-btn"),
   navReadingBtn: document.getElementById("nav-reading-btn"),
   navWritingBtn: document.getElementById("nav-writing-btn"),
@@ -1210,51 +1216,62 @@ async function switchSection(section) {
   }
 }
 
+function syncAuthGateView() {
+  const authed = Boolean(state.user);
+  if (els.landingGate) els.landingGate.classList.toggle("hidden", authed);
+  if (els.appShell) els.appShell.classList.toggle("hidden", !authed);
+}
+
+async function loadAuthenticatedApp(progressOverride = null) {
+  syncAuthGateView();
+  const catRes = await fetch("./db/catalog.json", { cache: "no-store" });
+  if (!catRes.ok) throw new Error(`Failed to fetch db/catalog.json (${catRes.status})`);
+  const manifest = await catRes.json();
+  state.catalog = Array.isArray(manifest.tests) ? manifest.tests : [];
+
+  let resumeSnap = loadJsonStorage(STORAGE_RESUME_STATE_KEY, null);
+  const prog = progressOverride || (await apiFetch("/api/progress").catch(() => null));
+  if (prog) {
+    hydrateProgress(prog);
+    if (prog.resumeState) resumeSnap = prog.resumeState;
+  }
+
+  const restored = await restoreResumeState(resumeSnap);
+  if (restored) {
+    render();
+    return;
+  }
+
+  const defaultEntry =
+    state.catalog.find((t) => t.id === "freetcf_listening_test1") ||
+    state.catalog.find((t) => t.id === "freetcf_listening_free1") ||
+    state.catalog.find((t) => t.section === "listening") ||
+    state.catalog[0];
+
+  if (defaultEntry) {
+    await loadTestById(defaultEntry.id);
+  } else {
+    render();
+  }
+}
+
 async function initCatalog() {
   try {
-    const [catRes, meRes] = await Promise.all([
-      fetch("./db/catalog.json", { cache: "no-store" }),
-      fetch("/api/auth/me", { credentials: "same-origin" }).catch(() => null),
-    ]);
-    if (!catRes.ok) throw new Error(`Failed to fetch db/catalog.json (${catRes.status})`);
-    const manifest = await catRes.json();
-    state.catalog = Array.isArray(manifest.tests) ? manifest.tests : [];
-
-    let resumeSnap = loadJsonStorage(STORAGE_RESUME_STATE_KEY, null);
+    const meRes = await fetch("/api/auth/me", { credentials: "same-origin" }).catch(() => null);
     if (meRes && meRes.ok) {
       const meData = await meRes.json().catch(() => ({}));
       if (meData.user) {
         state.user = meData.user;
-        try {
-          const prog = await apiFetch("/api/progress");
-          hydrateProgress(prog);
-          if (prog.resumeState) resumeSnap = prog.resumeState;
-        } catch {
-          // Fallback to local cache if progress fetch fails
-        }
+        await loadAuthenticatedApp();
+        return;
       }
     }
-
-    const restored = await restoreResumeState(resumeSnap);
-    if (restored) {
-      render();
-      return;
-    }
-
-    const defaultEntry =
-      state.catalog.find((t) => t.id === "freetcf_listening_test1") ||
-      state.catalog.find((t) => t.id === "freetcf_listening_free1") ||
-      state.catalog.find((t) => t.section === "listening") ||
-      state.catalog[0];
-
-    if (defaultEntry) {
-      await loadTestById(defaultEntry.id);
-    } else {
-      render();
-    }
+    state.user = null;
+    syncAuthGateView();
   } catch (err) {
     state.loadError = err.message || "Unable to load test database.";
-    render();
+    syncAuthGateView();
+    if (state.user) render();
   }
 }
 
@@ -3245,6 +3262,10 @@ els.authModal.addEventListener("click", (e) => {
 });
 els.authTabLogin.addEventListener("click", () => openAuthModal("login"));
 els.authTabRegister.addEventListener("click", () => openAuthModal("register"));
+els.landingLoginBtn?.addEventListener("click", () => openAuthModal("login"));
+els.landingCtaLogin?.addEventListener("click", () => openAuthModal("login"));
+els.landingRegisterBtn?.addEventListener("click", () => openAuthModal("register"));
+els.landingCtaRegister?.addEventListener("click", () => openAuthModal("register"));
 
 els.authForm.addEventListener("submit", async (e) => {
   e.preventDefault();
@@ -3261,13 +3282,9 @@ els.authForm.addEventListener("submit", async (e) => {
         : { email, password };
     const data = await apiFetch(endpoint, { method: "POST", body: JSON.stringify(body) });
     state.user = data.user;
-    hydrateProgress(data.progress);
-    if (state.authTab === "login" && data.progress?.resumeState) {
-      await restoreResumeState(data.progress.resumeState);
-    }
     closeAuthModal();
     els.authPasswordInput.value = "";
-    render();
+    await loadAuthenticatedApp(data.progress || null);
   } catch (err) {
     els.authErrorMsg.textContent = err.message || "Authentication failed.";
     els.authErrorMsg.classList.remove("hidden");
@@ -3288,8 +3305,13 @@ els.dashboardPanel.addEventListener("click", async (e) => {
   }
   if (e.target.id === "dash-logout-btn") {
     await apiFetch("/api/auth/logout", { method: "POST" }).catch(() => {});
+    stopSpeech();
     state.user = null;
-    render();
+    state.showDashboard = false;
+    state.catalog = [];
+    state.loadedTests.clear();
+    state.activeTestId = null;
+    syncAuthGateView();
     return;
   }
   const resumeBtn = e.target.closest("[data-dash-resume]");
