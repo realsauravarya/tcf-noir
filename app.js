@@ -269,6 +269,7 @@ const els = {
   toggleViewBtn: document.getElementById("toggle-view-btn"),
   toggleViewLabel: document.getElementById("toggle-view-label"),
   shuffleBtn: document.getElementById("shuffle-btn"),
+  randomTopicBtn: document.getElementById("random-topic-btn"),
   resetBtn: document.getElementById("reset-btn"),
   openDebriefBtn: document.getElementById("open-debrief-btn"),
   statLabel1: document.getElementById("stat-label-1"),
@@ -1837,6 +1838,7 @@ function renderWritingCard(q, idx, total) {
             ? `
           <div class="nav-buttons">
             <button type="button" class="nav-btn" data-nav="prev" ${idx === 0 ? "disabled" : ""}>&larr; Prev</button>
+            <button type="button" class="nav-btn" data-random-topic>Random</button>
             ${
               idx < total - 1
                 ? `<button type="button" class="nav-btn nav-btn-primary" data-nav="next">Next Topic &rarr;</button>`
@@ -1992,6 +1994,7 @@ function renderSpeakingCard(q, idx, total) {
             ? `
           <div class="nav-buttons">
             <button type="button" class="nav-btn" data-nav="prev" ${idx === 0 ? "disabled" : ""}>&larr; Prev</button>
+            <button type="button" class="nav-btn" data-random-topic>Random</button>
             ${
               idx < total - 1
                 ? `<button type="button" class="nav-btn nav-btn-primary" data-nav="next">Next Topic &rarr;</button>`
@@ -2668,7 +2671,9 @@ function render() {
   els.toggleTranscriptBtn.setAttribute("aria-pressed", String(state.showTranscript));
   els.toggleTranscriptLabel.textContent = `Transcript: ${state.showTranscript ? "ON" : "OFF"}`;
   const isLR = state.activeSection === "listening" || state.activeSection === "reading";
+  const isWS = state.activeSection === "writing" || state.activeSection === "speaking";
   els.toggleWrongBtn.classList.toggle("hidden", !isLR);
+  els.randomTopicBtn?.classList.toggle("hidden", !isWS);
   els.toggleWrongBtn.setAttribute("aria-pressed", String(state.retryWrongOnly));
   els.toggleWrongLabel.textContent = `Wrong Only: ${state.retryWrongOnly ? "ON" : "OFF"}`;
   els.toggleViewBtn.setAttribute("aria-pressed", String(state.viewMode === "list"));
@@ -2904,6 +2909,33 @@ els.toggleViewBtn.addEventListener("click", () => {
   render();
 });
 
+function pickRandomTopic() {
+  const filtered = getFilteredQuestions();
+  if (filtered.length === 0) return;
+  stopSpeech();
+  let nextIdx = Math.floor(Math.random() * filtered.length);
+  if (filtered.length > 1 && nextIdx === state.currentIndex) {
+    nextIdx = (nextIdx + 1 + Math.floor(Math.random() * (filtered.length - 1))) % filtered.length;
+  }
+  state.currentIndex = nextIdx;
+  state.listPage = Math.floor(nextIdx / LIST_PAGE_SIZE);
+  state.showDebrief = false;
+  if (state.activeSection === "speaking") {
+    const picked = filtered[nextIdx];
+    const tNum = Number(picked?.task) || 1;
+    resetSpeakingTimer(tNum, tNum === 2 ? "prep" : "speak");
+  }
+  render();
+  if (state.viewMode === "list") {
+    const target = filtered[nextIdx];
+    if (target) {
+      document.getElementById(`card-${questionUid(target)}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+}
+
+els.randomTopicBtn?.addEventListener("click", pickRandomTopic);
+
 els.shuffleBtn.addEventListener("click", () => {
   const src = getSourceQuestions();
   if (src.length === 0) return;
@@ -3097,6 +3129,12 @@ els.quizStage.addEventListener("click", (e) => {
     state.listPage = Math.max(0, Number(pageBtn.dataset.listPage) || 0);
     renderStage();
     window.scrollTo({ top: 0, behavior: "smooth" });
+    return;
+  }
+
+  const randomBtn = e.target.closest("[data-random-topic]");
+  if (randomBtn) {
+    pickRandomTopic();
     return;
   }
 
