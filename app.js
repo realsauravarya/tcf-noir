@@ -192,6 +192,10 @@ const state = {
   authTab: "login",
   authError: "",
   showDashboard: false,
+  showAdmin: false,
+  adminData: null,
+  adminSearch: "",
+  siteSettings: { registrationOpen: true, maintenanceBanner: "" },
   retryWrongOnly: false,
   answerMeta: loadJsonStorage(STORAGE_ANSWER_META_KEY, {}),
   wrongKeys: new Set(),
@@ -210,10 +214,27 @@ const els = {
   navReadingBtn: document.getElementById("nav-reading-btn"),
   navWritingBtn: document.getElementById("nav-writing-btn"),
   navSpeakingBtn: document.getElementById("nav-speaking-btn"),
+  navAdminBtn: document.getElementById("nav-admin-btn"),
   navDashboardBtn: document.getElementById("nav-dashboard-btn"),
   authStatusBtn: document.getElementById("auth-status-btn"),
   authStatusLabel: document.getElementById("auth-status-label"),
   dashboardPanel: document.getElementById("dashboard-panel"),
+  adminPanel: document.getElementById("admin-panel"),
+  siteBannerLanding: document.getElementById("site-banner-landing"),
+  siteBannerApp: document.getElementById("site-banner-app"),
+  adminUserModal: document.getElementById("admin-user-modal"),
+  closeAdminUserModalBtn: document.getElementById("close-admin-user-modal-btn"),
+  adminUserModalTitle: document.getElementById("admin-user-modal-title"),
+  adminUserForm: document.getElementById("admin-user-form"),
+  adminUserIdInput: document.getElementById("admin-user-id-input"),
+  adminUserNameInput: document.getElementById("admin-user-name-input"),
+  adminUserEmailInput: document.getElementById("admin-user-email-input"),
+  adminUserRoleInput: document.getElementById("admin-user-role-input"),
+  adminUserActiveInput: document.getElementById("admin-user-active-input"),
+  adminUserPwLabel: document.getElementById("admin-user-pw-label"),
+  adminUserPwInput: document.getElementById("admin-user-pw-input"),
+  adminUserErrorMsg: document.getElementById("admin-user-error-msg"),
+  adminUserSubmitBtn: document.getElementById("admin-user-submit-btn"),
   navListeningCount: document.getElementById("nav-listening-count"),
   navReadingCount: document.getElementById("nav-reading-count"),
   navWritingCount: document.getElementById("nav-writing-count"),
@@ -1217,10 +1238,23 @@ async function switchSection(section) {
   }
 }
 
+function renderSiteBanners() {
+  const msg = (state.siteSettings?.maintenanceBanner || "").trim();
+  for (const el of [els.siteBannerLanding, els.siteBannerApp]) {
+    if (!el) continue;
+    el.textContent = msg;
+    el.classList.toggle("hidden", !msg);
+  }
+}
+
 function syncAuthGateView() {
   const authed = Boolean(state.user);
   if (els.landingGate) els.landingGate.classList.toggle("hidden", authed);
   if (els.appShell) els.appShell.classList.toggle("hidden", !authed);
+  if (els.navAdminBtn) {
+    els.navAdminBtn.classList.toggle("hidden", state.user?.role !== "superadmin");
+  }
+  renderSiteBanners();
 }
 
 async function loadAuthenticatedApp(progressOverride = null) {
@@ -1261,6 +1295,7 @@ async function initCatalog() {
     const meRes = await fetch("/api/auth/me", { credentials: "same-origin" }).catch(() => null);
     if (meRes && meRes.ok) {
       const meData = await meRes.json().catch(() => ({}));
+      if (meData.siteSettings) state.siteSettings = meData.siteSettings;
       if (meData.user) {
         state.user = meData.user;
         await loadAuthenticatedApp();
@@ -2629,12 +2664,135 @@ function renderDashboard() {
   `;
 }
 
+function renderAdminPanel() {
+  const isSuper = state.user?.role === "superadmin";
+  if (els.navAdminBtn) {
+    els.navAdminBtn.classList.toggle("hidden", !isSuper);
+    els.navAdminBtn.setAttribute("aria-pressed", String(state.showAdmin));
+    els.navAdminBtn.classList.toggle("active", state.showAdmin);
+  }
+  if (!els.adminPanel) return;
+  els.adminPanel.classList.toggle("hidden", !isSuper || !state.showAdmin);
+  if (!isSuper || !state.showAdmin) return;
+
+  const data = state.adminData;
+  if (!data) {
+    els.adminPanel.innerHTML = `<div class="dash-header"><h2 class="dash-title">LOADING SUPERADMIN...</h2></div>`;
+    return;
+  }
+
+  const st = data.stats || {};
+  const settings = data.siteSettings || state.siteSettings;
+  const q = state.adminSearch.trim().toLowerCase();
+  const users = (data.users || []).filter(
+    (u) => !q || u.email.toLowerCase().includes(q) || (u.displayName || "").toLowerCase().includes(q)
+  );
+
+  const rowsHtml = users
+    .map(
+      (u) => `
+      <tr>
+        <td>
+          <strong>${escapeHtml(u.displayName || "—")}</strong>
+          <div style="font-size:0.76rem;color:var(--text-muted);">${escapeHtml(u.email)}</div>
+        </td>
+        <td>
+          <span class="admin-role-badge ${u.role === "superadmin" ? "superadmin" : ""}">${escapeHtml(u.role.toUpperCase())}</span>
+          ${!u.isActive ? `<span class="admin-role-badge disabled">DISABLED</span>` : ""}
+        </td>
+        <td style="font-family:var(--font-mono);font-size:0.76rem;">
+          ${u.answeredCount} Q (${u.correctCount}&#10003; / ${u.wrongCount}&#10007;) &middot; ${u.writingCount} W &middot; ${u.speakingCount} S
+        </td>
+        <td style="font-family:var(--font-mono);font-size:0.74rem;color:var(--text-muted);">
+          ${escapeHtml((u.createdAt || "").slice(0, 10))}
+        </td>
+        <td>
+          <div class="admin-row-actions">
+            <button type="button" class="preset-btn" data-admin-edit-user="${u.id}">Edit / Password</button>
+            <button type="button" class="preset-btn" data-admin-reset-user="${u.id}">Reset Progress</button>
+            <button type="button" class="preset-btn" style="border-color:rgba(244,63,94,0.5);color:#fda4af;" data-admin-delete-user="${u.id}" ${u.email === "superadmin@superadmin.com" || u.id === state.user?.id ? "disabled" : ""}>Delete</button>
+          </div>
+        </td>
+      </tr>
+    `
+    )
+    .join("");
+
+  els.adminPanel.innerHTML = `
+    <div class="dash-header">
+      <div>
+        <span class="filter-kicker">SYSTEM CONTROL // SUPERADMIN</span>
+        <h2 class="dash-title">SUPERADMIN WEBSITE &amp; USER MANAGER</h2>
+      </div>
+      <div class="dash-user-bar">
+        <button type="button" class="nav-btn nav-btn-primary" id="admin-add-user-btn">+ Add User</button>
+        <button type="button" class="hud-btn" id="admin-refresh-btn">&#8635; Refresh</button>
+        <button type="button" class="hud-btn" id="close-admin-btn">Close &times;</button>
+      </div>
+    </div>
+
+    <div class="admin-kpi-grid">
+      <div class="dash-kpi"><span class="dash-kpi-label">TOTAL USERS</span><span class="dash-kpi-val">${st.totalUsers || 0}</span></div>
+      <div class="dash-kpi"><span class="dash-kpi-label">ACTIVE USERS</span><span class="dash-kpi-val">${st.activeUsers || 0}</span></div>
+      <div class="dash-kpi"><span class="dash-kpi-label">QUIZ ANSWERS</span><span class="dash-kpi-val">${st.totalAnswers || 0}</span></div>
+      <div class="dash-kpi"><span class="dash-kpi-label">WRITING / SPEAKING</span><span class="dash-kpi-val">${st.totalTasks || 0}</span></div>
+    </div>
+
+    <div class="admin-settings-box">
+      <form id="admin-settings-form" class="admin-settings-row">
+        <label class="auth-field">
+          <span>Site Announcement / Maintenance Banner</span>
+          <input type="text" id="admin-banner-input" class="library-search" value="${escapeHtml(settings.maintenanceBanner || "")}" placeholder="Leave blank for no banner..." />
+        </label>
+        <button type="button" class="hud-btn" id="admin-reg-toggle-btn" aria-pressed="${settings.registrationOpen}">
+          Public Registration: ${settings.registrationOpen ? "OPEN" : "CLOSED"}
+        </button>
+        <button type="submit" class="nav-btn nav-btn-primary">Save Site Settings</button>
+      </form>
+    </div>
+
+    <div class="admin-users-toolbar">
+      <input type="search" id="admin-user-search" class="library-search" value="${escapeHtml(state.adminSearch)}" placeholder="Search users by name or email..." />
+      <span class="pts-badge">${users.length} user${users.length === 1 ? "" : "s"} shown</span>
+    </div>
+
+    <div class="admin-table-wrap">
+      <table class="admin-table">
+        <thead>
+          <tr>
+            <th>USER</th>
+            <th>ROLE / STATUS</th>
+            <th>PRACTICE DATA</th>
+            <th>JOINED</th>
+            <th>ACTIONS</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${rowsHtml || `<tr><td colspan="5" style="text-align:center;color:var(--text-muted);">No matching users.</td></tr>`}
+        </tbody>
+      </table>
+    </div>
+  `;
+}
+
+async function loadAdminOverview() {
+  if (state.user?.role !== "superadmin") return;
+  const data = await apiFetch("/api/admin/overview");
+  state.adminData = data;
+  if (data.siteSettings) {
+    state.siteSettings = data.siteSettings;
+    renderSiteBanners();
+  }
+  renderAdminPanel();
+}
+
 function render() {
   const bundle = getSourceBundle();
   const sourceQuestions = bundle.questions;
   const filtered = getFilteredQuestions();
   renderNavbarAndHero();
   renderDashboard();
+  renderAdminPanel();
   renderLibrary();
   renderModeAndLevelToggles(sourceQuestions);
   renderTelemetry(filtered);
@@ -3320,6 +3478,7 @@ els.authForm.addEventListener("submit", async (e) => {
         : { email, password };
     const data = await apiFetch(endpoint, { method: "POST", body: JSON.stringify(body) });
     state.user = data.user;
+    if (data.siteSettings) state.siteSettings = data.siteSettings;
     closeAuthModal();
     els.authPasswordInput.value = "";
     await loadAuthenticatedApp(data.progress || null);
@@ -3342,10 +3501,13 @@ els.dashboardPanel.addEventListener("click", async (e) => {
     return;
   }
   if (e.target.id === "dash-logout-btn") {
+    clearTimeout(resumeSaveTimer);
     await apiFetch("/api/auth/logout", { method: "POST" }).catch(() => {});
     stopSpeech();
     state.user = null;
     state.showDashboard = false;
+    state.showAdmin = false;
+    state.adminData = null;
     state.catalog = [];
     state.loadedTests.clear();
     state.activeTestId = null;
@@ -3381,6 +3543,171 @@ els.dashboardPanel.addEventListener("click", async (e) => {
 window.addEventListener("beforeunload", flushResumeBeacon);
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "hidden") flushResumeBeacon();
+});
+
+function openAdminUserModal(userObj = null) {
+  if (!els.adminUserModal) return;
+  const isEdit = Boolean(userObj);
+  els.adminUserModalTitle.textContent = isEdit ? "EDIT USER & PASSWORD" : "CREATE NEW USER";
+  els.adminUserIdInput.value = isEdit ? String(userObj.id) : "";
+  els.adminUserNameInput.value = isEdit ? userObj.displayName || "" : "";
+  els.adminUserEmailInput.value = isEdit ? userObj.email || "" : "";
+  els.adminUserRoleInput.value = isEdit ? userObj.role || "user" : "user";
+  els.adminUserActiveInput.value = isEdit ? (userObj.isActive ? "1" : "0") : "1";
+  els.adminUserPwInput.value = "";
+  els.adminUserPwInput.required = !isEdit;
+  els.adminUserPwLabel.textContent = isEdit
+    ? "New Password (leave blank to keep current)"
+    : "Password (at least 6 characters)";
+  els.adminUserSubmitBtn.textContent = isEdit ? "Save User \u2192" : "Create User \u2192";
+  els.adminUserErrorMsg.classList.add("hidden");
+  els.adminUserModal.classList.remove("hidden");
+  els.adminUserNameInput.focus();
+}
+
+function closeAdminUserModal() {
+  els.adminUserModal?.classList.add("hidden");
+}
+
+els.navAdminBtn?.addEventListener("click", () => {
+  if (state.user?.role !== "superadmin") return;
+  state.showAdmin = !state.showAdmin;
+  if (state.showAdmin) {
+    state.showDashboard = false;
+    loadAdminOverview().catch((err) => {
+      state.loadError = err.message;
+      render();
+    });
+  }
+  render();
+});
+
+els.closeAdminUserModalBtn?.addEventListener("click", closeAdminUserModal);
+els.adminUserModal?.addEventListener("click", (e) => {
+  if (e.target === els.adminUserModal) closeAdminUserModal();
+});
+
+els.adminUserForm?.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const userId = Number(els.adminUserIdInput.value || 0);
+  const isEdit = userId > 0;
+  els.adminUserErrorMsg.classList.add("hidden");
+  els.adminUserSubmitBtn.disabled = true;
+  try {
+    const payload = {
+      userId,
+      displayName: els.adminUserNameInput.value.trim(),
+      email: els.adminUserEmailInput.value.trim(),
+      role: els.adminUserRoleInput.value,
+      isActive: els.adminUserActiveInput.value === "1",
+    };
+    const pw = els.adminUserPwInput.value;
+    if (isEdit) {
+      if (pw) payload.newPassword = pw;
+    } else {
+      payload.password = pw;
+    }
+    const data = await apiFetch(isEdit ? "/api/admin/users/update" : "/api/admin/users/create", {
+      method: "POST",
+      body: JSON.stringify(payload),
+    });
+    state.adminData = data;
+    closeAdminUserModal();
+    renderAdminPanel();
+  } catch (err) {
+    els.adminUserErrorMsg.textContent = err.message || "Failed to save user.";
+    els.adminUserErrorMsg.classList.remove("hidden");
+  } finally {
+    els.adminUserSubmitBtn.disabled = false;
+  }
+});
+
+els.adminPanel?.addEventListener("input", (e) => {
+  if (e.target.id === "admin-user-search") {
+    state.adminSearch = e.target.value;
+    renderAdminPanel();
+    const el = document.getElementById("admin-user-search");
+    if (el) {
+      el.focus();
+      el.selectionStart = el.selectionEnd = el.value.length;
+    }
+  }
+});
+
+els.adminPanel?.addEventListener("submit", async (e) => {
+  if (e.target.id !== "admin-settings-form") return;
+  e.preventDefault();
+  const banner = document.getElementById("admin-banner-input")?.value || "";
+  const regOpen = state.adminData?.siteSettings?.registrationOpen ?? state.siteSettings.registrationOpen;
+  const data = await apiFetch("/api/admin/settings", {
+    method: "POST",
+    body: JSON.stringify({ registrationOpen: regOpen, maintenanceBanner: banner }),
+  });
+  state.adminData = data;
+  if (data.siteSettings) {
+    state.siteSettings = data.siteSettings;
+    renderSiteBanners();
+  }
+  renderAdminPanel();
+});
+
+els.adminPanel?.addEventListener("click", async (e) => {
+  if (e.target.id === "close-admin-btn") {
+    state.showAdmin = false;
+    render();
+    return;
+  }
+  if (e.target.id === "admin-refresh-btn") {
+    await loadAdminOverview();
+    return;
+  }
+  if (e.target.id === "admin-add-user-btn") {
+    openAdminUserModal(null);
+    return;
+  }
+  if (e.target.id === "admin-reg-toggle-btn") {
+    const curOpen = state.adminData?.siteSettings?.registrationOpen ?? state.siteSettings.registrationOpen;
+    const banner = document.getElementById("admin-banner-input")?.value || "";
+    const data = await apiFetch("/api/admin/settings", {
+      method: "POST",
+      body: JSON.stringify({ registrationOpen: !curOpen, maintenanceBanner: banner }),
+    });
+    state.adminData = data;
+    if (data.siteSettings) {
+      state.siteSettings = data.siteSettings;
+      renderSiteBanners();
+    }
+    renderAdminPanel();
+    return;
+  }
+  const editBtn = e.target.closest("[data-admin-edit-user]");
+  if (editBtn) {
+    const uid = Number(editBtn.dataset.adminEditUser);
+    const target = (state.adminData?.users || []).find((u) => u.id === uid);
+    if (target) openAdminUserModal(target);
+    return;
+  }
+  const resetBtn = e.target.closest("[data-admin-reset-user]");
+  if (resetBtn) {
+    const uid = Number(resetBtn.dataset.adminResetUser);
+    const data = await apiFetch("/api/admin/users/reset-progress", {
+      method: "POST",
+      body: JSON.stringify({ userId: uid }),
+    });
+    state.adminData = data;
+    renderAdminPanel();
+    return;
+  }
+  const delBtn = e.target.closest("[data-admin-delete-user]");
+  if (delBtn) {
+    const uid = Number(delBtn.dataset.adminDeleteUser);
+    const data = await apiFetch("/api/admin/users/delete", {
+      method: "POST",
+      body: JSON.stringify({ userId: uid }),
+    });
+    state.adminData = data;
+    renderAdminPanel();
+  }
 });
 
 initCatalog();

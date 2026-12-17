@@ -26,6 +26,8 @@ DATA_DIR = ROOT_DIR / "data"
 DB_PATH = Path(os.environ.get("TCF_DB_PATH", str(DATA_DIR / "tcf_quiz.db")))
 SESSION_COOKIE = "tcf_session"
 SESSION_DAYS = 30
+SUPERADMIN_EMAIL = "superadmin@superadmin.com"
+SUPERADMIN_PASSWORD = "Secret55!69"
 EMAIL_RE = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
 FORBIDDEN_PREFIXES = ("/data/", "/scripts/", "/.git/", "/pdfs/")
 FORBIDDEN_FILES = ("/server.py", "/.gitignore")
@@ -84,7 +86,14 @@ def init_db() -> None:
                 email TEXT UNIQUE NOT NULL,
                 display_name TEXT NOT NULL DEFAULT '',
                 password_hash TEXT NOT NULL,
+                role TEXT NOT NULL DEFAULT 'user',
+                is_active INTEGER NOT NULL DEFAULT 1,
                 created_at TEXT NOT NULL
+            );
+            CREATE TABLE IF NOT EXISTS site_settings (
+                key TEXT PRIMARY KEY,
+                value TEXT NOT NULL,
+                updated_at TEXT NOT NULL
             );
             CREATE TABLE IF NOT EXISTS sessions (
                 token_hash TEXT PRIMARY KEY,
@@ -123,6 +132,139 @@ def init_db() -> None:
             );
             """
         )
+        cols = {row["name"] for row in conn.execute("PRAGMA table_info(users)").fetchall()}
+        if "role" not in cols:
+            conn.execute("ALTER TABLE users ADD COLUMN role TEXT NOT NULL DEFAULT 'user'")
+        if "is_active" not in cols:
+            conn.execute("ALTER TABLE users ADD COLUMN is_active INTEGER NOT NULL DEFAULT 1")
+
+        now = iso_now()
+        conn.execute(
+            "INSERT OR IGNORE INTO site_settings (key, value, updated_at) VALUES ('registration_open', '1', ?)",
+            (now,),
+        )
+        conn.execute(
+            "INSERT OR IGNORE INTO site_settings (key, value, updated_at) VALUES ('maintenance_banner', '', ?)",
+            (now,),
+        )
+        conn.execute(
+            """
+            INSERT INTO users (email, display_name, password_hash, role, is_active, created_at)
+            VALUES (?, 'Superadmin', ?, 'superadmin', 1, ?)
+            ON CONFLICT(email) DO UPDATE SET
+                role = 'superadmin',
+                is_active = 1,
+                password_hash = excluded.password_hash
+            """,
+            (SUPERADMIN_EMAIL, hash_password(SUPERADMIN_PASSWORD), now),
+        )
+
+
+def get_site_settings(conn: sqlite3.Connection) -> dict[str, Any]:
+    rows = {r["key"]: r["value"] for r in conn.execute("SELECT key, value FROM site_settings").fetchall()}
+    return {
+        "registrationOpen": rows.get("registration_open", "1") == "1",
+        "maintenanceBanner": rows.get("maintenance_banner", ""),
+    }
+
+
+def serialize_user(row: sqlite3.Row) -> dict[str, Any]:
+    return {
+        "id": row["id"],
+        "email": row["email"],
+        "displayName": row["display_name"],
+        "role": row["role"] if "role" in row.keys() else "user",
+        "isActive": bool(row["is_active"]) if "is_active" in row.keys() else True,
+    }
+
+
+def build_admin_overview(conn: sqlite3.Connection) -> dict[str, Any]:
+    ans_map: dict[int, dict[str, int]] = {}
+    for r in conn.execute(
+        """
+        SELECT user_id,
+               COUNT(*) AS total,
+               SUM(CASE WHEN is_correct = 1 THEN 1 ELSE 0 END) AS correct,
+               SUM(CASE WHEN is_correct = 0 THEN 1 ELSE 0 END) AS wrong,
+               MAX(updated_at) AS last_at
+        FROM user_answers
+        GROUP BY user_id
+        """
+    ):
+        ans_map[int(r["user_id"])] = {
+            "total": int(r["total"] or 0),
+            "correct": int(r["correct"] or 0),
+            "wrong": int(r["wrong"] or 0),
+            "lastAt": r["last_at"] or "",
+        }
+
+    task_map: dict[int, dict[str, Any]] = {}
+    for r in conn.execute(
+        """
+        SELECT user_id,
+               SUM(CASE WHEN section = 'writing' THEN 1 ELSE 0 END) AS writing_count,
+               SUM(CASE WHEN section = 'speaking' THEN 1 ELSE 0 END) AS speaking_count,
+               SUM(CASE WHEN practised = 1 THEN 1 ELSE 0 END) AS practised_count,
+               MAX(updated_at) AS last_at
+        FROM user_tasks
+        GROUP BY user_id
+        """
+    ):
+        task_map[int(r["user_id"])] = {
+            "writing": int(r["writing_count"] or 0),
+            "speaking": int(r["speaking_count"] or 0),
+            "practised": int(r["practised_count"] or 0),
+            "lastAt": r["last_at"] or "",
+        }
+
+    users = []
+    total_answers = 0
+    total_tasks = 0
+    active_users = 0
+    for u in conn.execute(
+        "SELECT id, email, display_name, role, is_active, created_at FROM users ORDER BY id ASC"
+    ):
+        uid = int(u["id"])
+        a = ans_map.get(uid, {"total": 0, "correct": 0, "wrong": 0, "lastAt": ""})
+        t = task_map.get(uid, {"writing": 0, "speaking": 0, "practised": 0, "lastAt": ""})
+        if u["is_active"]:
+            active_users += 1
+        total_answers += a["total"]
+        total_tasks += t["writing"] + t["speaking"]
+        last_active = max(a["lastAt"], t["lastAt"], u["created_at"])
+        users.append(
+            {
+                "id": uid,
+                "email": u["email"],
+                "displayName": u["display_name"],
+                "role": u["role"],
+                "isActive": bool(u["is_active"]),
+                "createdAt": u["created_at"],
+                "lastActiveAt": last_active,
+                "answeredCount": a["total"],
+                "correctCount": a["correct"],
+                "wrongCount": a["wrong"],
+                "writingCount": t["writing"],
+                "speakingCount": t["speaking"],
+                "practisedCount": t["practised"],
+            }
+        )
+
+    sessions_count = conn.execute(
+        "SELECT COUNT(*) AS cnt FROM sessions WHERE expires_at >= ?", (iso_now(),)
+    ).fetchone()["cnt"]
+
+    return {
+        "stats": {
+            "totalUsers": len(users),
+            "activeUsers": active_users,
+            "totalAnswers": total_answers,
+            "totalTasks": total_tasks,
+            "activeSessions": int(sessions_count or 0),
+        },
+        "siteSettings": get_site_settings(conn),
+        "users": users,
+    }
 
 
 def build_user_progress(conn: sqlite3.Connection, user_id: int) -> dict[str, Any]:
@@ -318,7 +460,7 @@ class QuizHandler(SimpleHTTPRequestHandler):
         thash = hash_token(morsel.value)
         row = conn.execute(
             """
-            SELECT u.id, u.email, u.display_name, s.expires_at
+            SELECT u.id, u.email, u.display_name, u.role, u.is_active, s.expires_at
             FROM sessions s
             JOIN users u ON u.id = s.user_id
             WHERE s.token_hash = ?
@@ -327,7 +469,7 @@ class QuizHandler(SimpleHTTPRequestHandler):
         ).fetchone()
         if not row:
             return None
-        if row["expires_at"] < iso_now():
+        if row["expires_at"] < iso_now() or not row["is_active"]:
             conn.execute("DELETE FROM sessions WHERE token_hash = ?", (thash,))
             return None
         return row
@@ -351,18 +493,20 @@ class QuizHandler(SimpleHTTPRequestHandler):
         if path == "/api/auth/me":
             with get_conn() as conn:
                 user = self._get_session_user(conn)
+                settings = get_site_settings(conn)
                 if not user:
-                    return self._send_json(HTTPStatus.OK, {"user": None})
+                    return self._send_json(HTTPStatus.OK, {"user": None, "siteSettings": settings})
                 return self._send_json(
                     HTTPStatus.OK,
-                    {
-                        "user": {
-                            "id": user["id"],
-                            "email": user["email"],
-                            "displayName": user["display_name"],
-                        }
-                    },
+                    {"user": serialize_user(user), "siteSettings": settings},
                 )
+
+        if path == "/api/admin/overview":
+            with get_conn() as conn:
+                user = self._get_session_user(conn)
+                if not user or user["role"] != "superadmin":
+                    return self._send_json(HTTPStatus.FORBIDDEN, {"error": "Superadmin access required."})
+                return self._send_json(HTTPStatus.OK, build_admin_overview(conn))
 
         if path == "/api/progress":
             with get_conn() as conn:
@@ -405,13 +549,19 @@ class QuizHandler(SimpleHTTPRequestHandler):
                 display_name = email.split("@", 1)[0]
 
             with get_conn() as conn:
+                settings = get_site_settings(conn)
+                if not settings["registrationOpen"]:
+                    return self._send_json(
+                        HTTPStatus.FORBIDDEN,
+                        {"error": "Public registration is currently closed by the administrator."},
+                    )
                 existing = conn.execute("SELECT id FROM users WHERE email = ?", (email,)).fetchone()
                 if existing:
                     return self._send_json(
                         HTTPStatus.CONFLICT, {"error": "An account with this email already exists."}
                     )
                 cur = conn.execute(
-                    "INSERT INTO users (email, display_name, password_hash, created_at) VALUES (?, ?, ?, ?)",
+                    "INSERT INTO users (email, display_name, password_hash, role, is_active, created_at) VALUES (?, ?, ?, 'user', 1, ?)",
                     (email, display_name, hash_password(password), iso_now()),
                 )
                 user_id = int(cur.lastrowid)
@@ -422,8 +572,9 @@ class QuizHandler(SimpleHTTPRequestHandler):
             return self._send_json(
                 HTTPStatus.CREATED,
                 {
-                    "user": {"id": user_id, "email": email, "displayName": display_name},
+                    "user": {"id": user_id, "email": email, "displayName": display_name, "role": "user", "isActive": True},
                     "progress": progress,
+                    "siteSettings": settings,
                 },
                 [self._cookie_header(token, SESSION_DAYS * 86400)],
             )
@@ -433,24 +584,26 @@ class QuizHandler(SimpleHTTPRequestHandler):
             password = str(body.get("password") or "")
             with get_conn() as conn:
                 user = conn.execute(
-                    "SELECT id, email, display_name, password_hash FROM users WHERE email = ?",
+                    "SELECT id, email, display_name, password_hash, role, is_active FROM users WHERE email = ?",
                     (email,),
                 ).fetchone()
                 if not user or not verify_password(password, user["password_hash"]):
                     return self._send_json(
                         HTTPStatus.UNAUTHORIZED, {"error": "Invalid email or password."}
                     )
+                if not user["is_active"]:
+                    return self._send_json(
+                        HTTPStatus.FORBIDDEN, {"error": "This account has been disabled by the administrator."}
+                    )
                 token = self._create_session(conn, user["id"])
                 progress = build_user_progress(conn, user["id"])
+                settings = get_site_settings(conn)
             return self._send_json(
                 HTTPStatus.OK,
                 {
-                    "user": {
-                        "id": user["id"],
-                        "email": user["email"],
-                        "displayName": user["display_name"],
-                    },
+                    "user": serialize_user(user),
                     "progress": progress,
+                    "siteSettings": settings,
                 },
                 [self._cookie_header(token, SESSION_DAYS * 86400)],
             )
@@ -574,6 +727,118 @@ class QuizHandler(SimpleHTTPRequestHandler):
                     (user_id, json.dumps(st, ensure_ascii=False), iso_now()),
                 )
                 return self._send_json(HTTPStatus.OK, {"ok": True})
+
+            if path.startswith("/api/admin/"):
+                if user["role"] != "superadmin":
+                    return self._send_json(HTTPStatus.FORBIDDEN, {"error": "Superadmin access required."})
+
+                if path == "/api/admin/settings":
+                    reg_open = "1" if body.get("registrationOpen", True) else "0"
+                    banner = str(body.get("maintenanceBanner") or "").strip()[:300]
+                    now = iso_now()
+                    conn.execute(
+                        "INSERT INTO site_settings (key, value, updated_at) VALUES ('registration_open', ?, ?) "
+                        "ON CONFLICT(key) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at",
+                        (reg_open, now),
+                    )
+                    conn.execute(
+                        "INSERT INTO site_settings (key, value, updated_at) VALUES ('maintenance_banner', ?, ?) "
+                        "ON CONFLICT(key) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at",
+                        (banner, now),
+                    )
+                    return self._send_json(HTTPStatus.OK, build_admin_overview(conn))
+
+                if path == "/api/admin/users/create":
+                    email = str(body.get("email") or "").strip().lower()
+                    password = str(body.get("password") or "")
+                    display_name = str(body.get("displayName") or "").strip()[:60]
+                    role = "superadmin" if body.get("role") == "superadmin" else "user"
+                    is_active = 1 if body.get("isActive", True) else 0
+                    if not EMAIL_RE.match(email):
+                        return self._send_json(HTTPStatus.BAD_REQUEST, {"error": "Enter a valid email address."})
+                    if len(password) < 6:
+                        return self._send_json(
+                            HTTPStatus.BAD_REQUEST, {"error": "Password must be at least 6 characters."}
+                        )
+                    if not display_name:
+                        display_name = email.split("@", 1)[0]
+                    if conn.execute("SELECT id FROM users WHERE email = ?", (email,)).fetchone():
+                        return self._send_json(
+                            HTTPStatus.CONFLICT, {"error": "An account with this email already exists."}
+                        )
+                    conn.execute(
+                        "INSERT INTO users (email, display_name, password_hash, role, is_active, created_at) "
+                        "VALUES (?, ?, ?, ?, ?, ?)",
+                        (email, display_name, hash_password(password), role, is_active, iso_now()),
+                    )
+                    return self._send_json(HTTPStatus.CREATED, build_admin_overview(conn))
+
+                if path == "/api/admin/users/update":
+                    target_id = int(body.get("userId") or 0)
+                    target = conn.execute("SELECT * FROM users WHERE id = ?", (target_id,)).fetchone()
+                    if not target:
+                        return self._send_json(HTTPStatus.NOT_FOUND, {"error": "User not found."})
+
+                    new_email = str(body.get("email") or target["email"]).strip().lower()
+                    new_name = str(body.get("displayName") if body.get("displayName") is not None else target["display_name"]).strip()[:60]
+                    new_role = "superadmin" if body.get("role") == "superadmin" else "user"
+                    new_active = 1 if body.get("isActive", True) else 0
+                    new_pw = str(body.get("newPassword") or "")
+
+                    if not EMAIL_RE.match(new_email):
+                        return self._send_json(HTTPStatus.BAD_REQUEST, {"error": "Enter a valid email address."})
+                    if target["email"] == SUPERADMIN_EMAIL and (new_email != SUPERADMIN_EMAIL or new_role != "superadmin" or new_active == 0):
+                        return self._send_json(
+                            HTTPStatus.BAD_REQUEST,
+                            {"error": "Primary superadmin email, role, and active status cannot be disabled."},
+                        )
+                    if target_id == user_id and (new_role != "superadmin" or new_active == 0):
+                        return self._send_json(
+                            HTTPStatus.BAD_REQUEST,
+                            {"error": "You cannot demote or disable your own signed-in superadmin account."},
+                        )
+                    dup = conn.execute(
+                        "SELECT id FROM users WHERE email = ? AND id != ?", (new_email, target_id)
+                    ).fetchone()
+                    if dup:
+                        return self._send_json(
+                            HTTPStatus.CONFLICT, {"error": "Another account already uses that email."}
+                        )
+                    if new_pw and len(new_pw) < 6:
+                        return self._send_json(
+                            HTTPStatus.BAD_REQUEST, {"error": "New password must be at least 6 characters."}
+                        )
+
+                    pw_hash = hash_password(new_pw) if new_pw else target["password_hash"]
+                    conn.execute(
+                        "UPDATE users SET email = ?, display_name = ?, password_hash = ?, role = ?, is_active = ? WHERE id = ?",
+                        (new_email, new_name, pw_hash, new_role, new_active, target_id),
+                    )
+                    if new_active == 0 or new_pw:
+                        conn.execute("DELETE FROM sessions WHERE user_id = ?", (target_id,))
+                    return self._send_json(HTTPStatus.OK, build_admin_overview(conn))
+
+                if path == "/api/admin/users/reset-progress":
+                    target_id = int(body.get("userId") or 0)
+                    if not conn.execute("SELECT id FROM users WHERE id = ?", (target_id,)).fetchone():
+                        return self._send_json(HTTPStatus.NOT_FOUND, {"error": "User not found."})
+                    conn.execute("DELETE FROM user_answers WHERE user_id = ?", (target_id,))
+                    conn.execute("DELETE FROM user_tasks WHERE user_id = ?", (target_id,))
+                    conn.execute("DELETE FROM user_session_state WHERE user_id = ?", (target_id,))
+                    return self._send_json(HTTPStatus.OK, build_admin_overview(conn))
+
+                if path == "/api/admin/users/delete":
+                    target_id = int(body.get("userId") or 0)
+                    target = conn.execute("SELECT id, email FROM users WHERE id = ?", (target_id,)).fetchone()
+                    if not target:
+                        return self._send_json(HTTPStatus.NOT_FOUND, {"error": "User not found."})
+                    if target["email"] == SUPERADMIN_EMAIL or target_id == user_id:
+                        return self._send_json(
+                            HTTPStatus.BAD_REQUEST,
+                            {"error": "Cannot delete the primary or currently active superadmin account."},
+                        )
+                    conn.execute("DELETE FROM users WHERE id = ?", (target_id,))
+                    return self._send_json(HTTPStatus.OK, build_admin_overview(conn))
 
         return self._send_json(HTTPStatus.NOT_FOUND, {"error": "API endpoint not found."})
 
