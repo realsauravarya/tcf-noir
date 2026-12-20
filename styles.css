@@ -2414,3 +2414,31 @@ body {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+.model-answer-box {
+  margin-bottom: 14px;
+  border-color: rgba(251, 191, 36, 0.35);
+}
+
+.model-answer-body {
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.model-answer-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.model-answer-text {
+  margin: 0;
+  white-space: pre-line;
+  line-height: 1.65;
+  color: #f8fafc;
+  font-size: 0.96rem;
+}

@@ -106,6 +106,7 @@ def collect_missing_strings(files: list[pathlib.Path]) -> list[str]:
                 ("title", "titleEn"),
                 ("doc1", "doc1En"),
                 ("doc2", "doc2En"),
+                ("modelAnswer", "modelAnswerEn"),
             ):
                 fr = (q.get(fr_k) or "").strip()
                 en = (q.get(en_k) or "").strip()
@@ -158,6 +159,7 @@ def apply_translations(files: list[pathlib.Path], cache: dict[str, str]) -> int:
                 ("title", "titleEn"),
                 ("doc1", "doc1En"),
                 ("doc2", "doc2En"),
+                ("modelAnswer", "modelAnswerEn"),
             ):
                 fr = (q.get(fr_k) or "").strip()
                 en = (q.get(en_k) or "").strip()

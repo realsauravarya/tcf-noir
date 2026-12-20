@@ -1981,6 +1981,26 @@ function renderSpeakingCard(q, idx, total) {
         ${renderEnSubHtml(q.prompt, q.promptEn)}
       </div>
 
+      ${
+        q.modelAnswer
+          ? `
+        <details class="phrase-bank model-answer-box"${state.speakingId === `${uid}::model` ? " open" : ""}>
+          <summary>B2 MODEL ANSWER (SIMPLE FRENCH &middot; CLICK TO REVEAL)</summary>
+          <div class="model-answer-body">
+            <div class="model-answer-head">
+              <span class="pts-badge">CEFR B2 &middot; ~${countFrenchWords(q.modelAnswer)} words</span>
+              <button type="button" class="speak-btn ${state.speakingId === `${uid}::model` ? "is-speaking" : ""}" data-speak-model="${escapeHtml(uid)}">
+                ${state.speakingId === `${uid}::model` ? "&#9632; Stop Audio" : "&#9654; Listen Model Answer (FR)"}
+              </button>
+            </div>
+            <p class="model-answer-text">${escapeHtml(q.modelAnswer)}</p>
+            ${renderEnSubHtml(q.modelAnswer, q.modelAnswerEn)}
+          </div>
+        </details>
+      `
+          : ""
+      }
+
       <div class="speaking-timer-bar">
         <div class="speaking-phase-row">
           ${phaseBtnsHtml}
@@ -3278,6 +3298,39 @@ els.quizStage.addEventListener("click", (e) => {
     const filtered = getFilteredQuestions();
     const q = filtered.find((item) => questionUid(item) === speakBtn.dataset.speakId);
     if (q) speakQuestionAudio(q);
+    return;
+  }
+
+  const speakModelBtn = e.target.closest("[data-speak-model]");
+  if (speakModelBtn) {
+    const filtered = getFilteredQuestions();
+    const q = filtered.find((item) => questionUid(item) === speakModelBtn.dataset.speakModel);
+    if (q?.modelAnswer) {
+      const modelUid = `${questionUid(q)}::model`;
+      if (state.speakingId === modelUid) {
+        stopSpeech();
+        renderStage();
+      } else if ("speechSynthesis" in window) {
+        stopSpeech();
+        const u = new SpeechSynthesisUtterance(q.modelAnswer);
+        const voices = window.speechSynthesis.getVoices();
+        const frVoice = voices.find((v) => v.lang.toLowerCase().startsWith("fr"));
+        if (frVoice) u.voice = frVoice;
+        u.lang = "fr-FR";
+        u.rate = state.speechRate;
+        u.onend = () => {
+          state.speakingId = null;
+          renderStage();
+        };
+        u.onerror = () => {
+          state.speakingId = null;
+          renderStage();
+        };
+        state.speakingId = modelUid;
+        window.speechSynthesis.speak(u);
+        renderStage();
+      }
+    }
     return;
   }
 
