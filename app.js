@@ -200,6 +200,7 @@ const state = {
   answerMeta: loadJsonStorage(STORAGE_ANSWER_META_KEY, {}),
   wrongKeys: new Set(),
   retryingKeys: new Set(),
+  openModelAnswers: new Set(),
   restoringResume: false,
 };
 
@@ -1984,7 +1985,7 @@ function renderSpeakingCard(q, idx, total) {
       ${
         q.modelAnswer
           ? `
-        <details class="phrase-bank model-answer-box"${state.speakingId === `${uid}::model` ? " open" : ""}>
+        <details class="phrase-bank model-answer-box" data-model-details="${escapeHtml(uid)}"${state.openModelAnswers.has(uid) ? " open" : ""}>
           <summary>B2 MODEL ANSWER (SIMPLE FRENCH &middot; CLICK TO REVEAL)</summary>
           <div class="model-answer-body">
             <div class="model-answer-head">
@@ -3298,6 +3299,17 @@ els.quizStage.addEventListener("click", (e) => {
     const filtered = getFilteredQuestions();
     const q = filtered.find((item) => questionUid(item) === speakBtn.dataset.speakId);
     if (q) speakQuestionAudio(q);
+    return;
+  }
+
+  const modelSummary = e.target.closest(".model-answer-box > summary");
+  if (modelSummary) {
+    const det = modelSummary.parentElement;
+    const uid = det?.dataset?.modelDetails;
+    if (uid) {
+      if (det.open) state.openModelAnswers.delete(uid);
+      else state.openModelAnswers.add(uid);
+    }
     return;
   }
 
